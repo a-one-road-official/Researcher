@@ -1,0 +1,1103 @@
+{
+ "name": "Heitec",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-06T00:06:53.633279+00:00",
+ "official_url": "https://www.heitec.de",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$512,000",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Güterbahnhofstraße 5, Erlangen, Bayern 91052, DE",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1973",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "HEITEC bietet End-To-End-Lösungen, Produkte und Dienstleistungen in den Bereichen des Anlagen- und Sondermaschinenbaus, der Automatisierung, Digitalisierung sowie der Elektronik – vom digitalen Modell bis hin zum 24/7 Service.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir sorgen für die Automatisierung Ihrer Produktionsprozesse – ganz nach Ihren Bedürfnissen. Mit weltweit über 300 installierten, schlüsselfertigen Anlagen bieten wir die nötige Expertise.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir beschleunigen Ihren Weg zur vernetzten Produktion mit unseren Industrie-4.0-Lösungen durch branchenübergreifende Automatisierungskompetenz.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir sind Ihr zuverlässiger Partner für ganzheitliche, sektorgekoppelte Energielösungen - von der Planung bis zum optimierten Betrieb, und garantiert flexible, zuverlässige und effiziente Projekte entlang der gesamten Energieversorgungskette.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir liefern maßgeschneiderte und zuverlässige Software-Engineering-Lösungen, die Industriekunden helfen, ihre Prozesse zu optimieren und Ihren Wettbewerbsvorteil sichern.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Maschinen & Prüfsysteme",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktions- und Montageanlagen, Handling- und Robotiksysteme sowie industrielle Mess-, Röntgen- und Prüftechnik.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Softwareprodukte für Produktion und Logistik, Smart-Factory-Anwendungen, Datenplattformen und digitale Energiemanagementlösungen.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit technisch hochwertigen, verlässlichen und wirtschaftlichen Lösungen verhilft HEITEC seit 1973 über 2.000 Kunden ihre Produktivität zu steigern und ihre Produkte zu optimieren. Unsere Mitarbeiterinnen und Mitarbeiter gewährleisten an zahlreichen Standorten im In- und Ausland Kundennähe und Branchenkompetenz.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Überzeugen Sie sich von unserem branchenspezifischen Know-how. Unsere erfolgreich abgeschlossenen Projekte zeigen, wie wir in enger Zusammenarbeit mit unseren Kunden kostensenkende, produktionssteigernde und individuelle Lösungen umsetzen.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Röntgentechnik zur Prüfung von Holz",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Durch ein weltweit einzigartiges Verfahren verwandelt unser Kunde 3RT Plantagenholz und Bambus innerhalb eines Tages in hochwertige Laubhölzer mit der Optik, Haptik und den Eigenschaften von über 100 Jahre gewachsenem Holz. Der nachhaltige Prozess kommt vollständig ohne schädliche Chemikalien aus und folgt konsequent dem Prinzip Reduce – Reuse – Recycle, das dem Unternehmen auch seinen Namen gibt.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unser Team ist unser wichtigster Erfolgsfaktor. Wir bieten eine Vielfalt an Benefits: von unseren flexiblen Arbeitszeitmodellen über Gesundheits- und Sportprogramme, Incentives bis zur betrieblichen Altersvorsorge.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bis zu 80 % der Geräte werden vorproduziert und können je nach Bedarf schnell finalisiert werden – maximale Flexibilität bei schwankender Nachfrage oder neuen Produktvarianten.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Übernahme der kompletten Systemintegration: Leiterplattenbestückung, Elektronikintegration, Funktionstest, mehrsprachige Dokumentation, Verpackung und gesetzeskonformes Labeling aus einer Hand.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Experten bei HEITEC unterstützen Sie gerne bei der Umsetzung ihrer Elektronikprojekte.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Lassen Sie sich von unseren abgeschlossenen Projekten inspirieren und erfahren Sie, wie wir Unternehmen geholfen haben, ihre Produktionsprozesse zu optimieren und ihre Wettbewerbsfähigkeit zu erhöhen.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Radstand Antriebssimulator",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Unser Kunde, der in der Spieleindustrie tätig ist, benötigte einen realistischen radbasierten Fahrsimulator für Hochleistungs-Rennsimulationssysteme. Das Projekt erforderte Fachwissen in den Bereichen Software, Hardware und eingebettete Systeme, um ein reaktionsschnelles und realistisches Fahrerlebnis zu ermöglichen.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Unser Kunde, ein wichtiger Akteur in der Elektrofahrzeugindustrie, benötigte umfassende Ingenieurdienstleistungen für die Entwicklung eines elektrischen Wechselrichter-Steuergeräts. Das Projekt zielte darauf ab, mechanische, Hardware- und Software-Aspekte zu integrieren und dabei Industriestandards wie ASPICE, AUTOSAR und ISO 26262 einzuhalten, um Sicherheit und Zuverlässigkeit zu gewährleisten.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Prüfung und Validierung von Wechselrichterkonstruktionen",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "HEITEC unterstützt ein führendes Augenlaser-Unternehmen mit innovativer Elektronik-Entwicklung, Prüftechnik sowie Konzeption und Integration von Medizin PCs für die Kunden-Endapplikation. Der Laser in der Anlage dient der refraktiven Chirurgie und wird eingesetzt, um Kurzund Weitsichtigkeit, Astigmatismus und Alterssichtigkeit zu behandeln.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "LEDs haben zahlreiche Vorteile. Sie gewährleisten mehr Farbtreue, zeigen fast keine Helligkeitsveränderungen, reduzieren das Gewicht um etwa 30 Prozent, verbrauchen ca. 50 Prozent weniger Strom und halten vielfach länger. Das führt zu einer verbesserten Lichtqualität für die Fluggäste beim Dimmen und sorgt für eine angenehme Bord-Atmosphäre und damit einem höheren Komfort für die Passagiere.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Flugzeugtestsystem mit einem modularen Echtzeit-System für den Test und die Integration sicherheitskritischer Produkte.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Das Blitzmessgerät erkennt und analysiert alle wichtigen Parameter von Blitzstoßströmen, um eine bessere Entscheidungsgrundlage für Wartungseinsätze zu erlangen. Gerade bei Windkraftanlagen im Offshore-Bereich wird aufgrund der anspruchsvollen klimatischen Bedingungen auf hoher See und den auftretenden Vibrationen am Einsatzort ein widerstandsfähiges verlässliches System benötigt.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Für einen führenden Spezialanbieter von Spektralphotometern hat HEITEC seine umfassende Kompetenz angewandt und die Konzeption und Fertigung der Elektronik eines Laborgeräts übernommen. Der Kunde stellt spektrophotometrische Instrumente zur Analyse von Proben im Kleinstvolumen her, die insbesondere in biologischen, chemischen und pharmazeutischen Laboratorien zum Einsatz kommen.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile, internetgestützte Datenerfassung und entsprechende Kommunikationswerkzeuge sind aus der Fertigung vieler Industriebetriebe nicht mehr wegzudenken. Deshalb entwickelte HEITEC für einen seiner Kunden eine Systemlösung, die eine komplexe Messdatenerfassung im Rahmen der internen Fertigung von Flüssigfiltersystemen ermöglichte.",
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "pass": 1
+   },
+   {
+    "quote": "Systemintegrator und Systemlieferant - vom Konzept bis zur Erprobung",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Hidden_Pages/Landingpages/sps_2026/TwoPager_Maritime_Solutions_Energie_%C3%9Cberwachungssysteme_-_SPS.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Maritime Solutions - vom Konzept bis zur ErprobungHEITEC",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Hidden_Pages/Landingpages/sps_2026/TwoPager_Maritime_Solutions_Energie_%C3%9Cberwachungssysteme_-_SPS.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Flexibilität: Hoher Individualisierungsgrad – projektorientierte Lösungen",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Hidden_Pages/Landingpages/sps_2026/TwoPager_Maritime_Solutions_Energie_%C3%9Cberwachungssysteme_-_SPS.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "• Ganzheitliche Projektbegleitung: Wir unterstützen in allen Phasen des",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Hidden_Pages/Landingpages/sps_2026/TwoPager_Maritime_Solutions_Energie_%C3%9Cberwachungssysteme_-_SPS.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Retrofit-Projektes: Engineering – Anlagendesign – Schaltschrankbau – Montage",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Hidden_Pages/Landingpages/sps_2026/TwoPager_Maritime_Solutions_Energie_%C3%9Cberwachungssysteme_-_SPS.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "• Herstelleroffene Lösungen: Projektierung und Fertigung sind „Herstelleroffen„.",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Hidden_Pages/Landingpages/sps_2026/TwoPager_Maritime_Solutions_Energie_%C3%9Cberwachungssysteme_-_SPS.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Systemintegrator und Systemlieferant - vom Konzept bis zur Erprobung",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Produkte___L%C3%B6sungen/Maritime_Solutions_Navigations-_Kommunikationssysteme.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Unsere Niederlassung in Kiel repräsentiert die E-Technik-Kompetenz im Schiffbau innerhalb der HEITEC",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Produkte___L%C3%B6sungen/Maritime_Solutions_Navigations-_Kommunikationssysteme.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Fertigungsstätten für ihre gewünschten Lösungen. Unser Leistungsprofil reicht von einzelnen Anlagen bis",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Produkte___L%C3%B6sungen/Maritime_Solutions_Navigations-_Kommunikationssysteme.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Maritime Solutions - vom Konzept bis zur ErprobungHEITEC",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Produkte___L%C3%B6sungen/Maritime_Solutions_Navigations-_Kommunikationssysteme.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Flexibilität: Hoher Individualisierungsgrad – projektorientierte Lösungen",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Produkte___L%C3%B6sungen/Maritime_Solutions_Navigations-_Kommunikationssysteme.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "off the shelf product",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "printed circuit board",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "minimal marketable product",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "minimum viable product",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "process ind and drives",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "pumps fans and compressors",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "safe release training engineer",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "off the shelf product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "printed circuit board",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "minimal marketable product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "minimum viable product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "process ind and drives",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "pumps fans and compressors",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "safe release training engineer",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "Bakery products and confectionery",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "Glass processing machines",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "Solar production machines",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover our products for your industry!",
+    "url": "https://www.heitec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our product portfolio includes a broad range of nozzles with a wide variety of melt channel diameters, gate options and nozzle lengths, providing an optimal solution for practically any injection challenge for plastic parts.",
+    "url": "https://www.heitec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our range of manifold designs provide the appropriate melt distribution for every application. All manifolds are optionally fully balanced, come with external heating and stand out for their melt flow without dead corners and their precise temperature control.",
+    "url": "https://www.heitec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Valve-gate systems are setting new standards in plastics injection moulding when it comes to gate quality, process reliability and reproducibility.",
+    "url": "https://www.heitec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Guaranteed reliability and performance for your mould. With our Flex-In systems or hot halves, we provide tailor-made end-to-end hot runner solutions for your applications.",
+    "url": "https://www.heitec.com/en/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Softwareprodukte für Produktion und Logistik, Smart-Factory-Anwendungen, Datenplattformen und digitale Energiemanagementlösungen.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Durch ein weltweit einzigartiges Verfahren verwandelt unser Kunde 3RT Plantagenholz und Bambus innerhalb eines Tages in hochwertige Laubhölzer mit der Optik, Haptik und den Eigenschaften von über 100 Jahre gewachsenem Holz. Der nachhaltige Prozess kommt vollständig ohne schädliche Chemikalien aus und folgt konsequent dem Prinzip Reduce – Reuse – Recycle, das dem Unternehmen auch seinen Namen gibt.",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial components",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "We offer innovative and highly efficient hot runner solutions for your demanding applications for the waste-free manufacturing of plastic parts.",
+    "url": "https://www.heitec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Durchstarten mit einer Karriere bei HEITEC",
+    "url": "https://www.heitec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "として、OHWRで開発された様々FMCを実装可能なSPEC（Simple PCIe FMC Carrier)を始め、特徴的なAMCを日本のユーザーに提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Heitec Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Heitec",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Penn State Harrisburg",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Heitec?",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Heitec generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Heitec have?",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "HEITEC AG I Güterbahnhofstraße 5 I 91052 Erlangen I +49 9131 877 0 I info@heitec.de I www.heitec.de",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Hidden_Pages/Landingpages/sps_2026/TwoPager_Maritime_Solutions_Energie_%C3%9Cberwachungssysteme_-_SPS.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "HEITEC AG I Dr.-Hell-Straße 6 I 24107 Kiel I +49 9131 877 0 I info@heitec.de I www.heitec.de",
+    "url": "https://www.heitec.de/fileadmin/user_upload/Produkte___L%C3%B6sungen/Maritime_Solutions_Navigations-_Kommunikationssysteme.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "既存の機械を接続したいメーカーやOEM、特に中小企業に役立ちます",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HEITEC Data Connector - Siemens — 利点 HEITEC Data Connector を使用すると、マシンがどれほど古くなったり、すでに自動化されていても、しきい値が低く、スマートファクトリーソリューションに簡単にアクセスできます。特定のビジネスニーズに合わせたスムーズなスケーリングのメリット HEITEC Data Connector は、幅広いコネクタと ...",
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "pass": 3
+   },
+   {
+    "quote": "Heitec - Siemens — エアランゲンに本社を置くHEITEC AG は、50年以上にわたり、自動化、デジタル化、電子機器、プラントエンジニアリングの分野で卓越してきました。1,200人以上の従業員を擁するHEITECは、さまざまな業界の生産性と効率を高めるカスタマイズされたソリューションを開発しています。自動化と ...",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover our products for your industry! - HEITEC — Hot runner technology made in Germany We offer innovative and highly efficient hot runner solutions for your demanding applications for the waste-free manufacturing of plastic parts.",
+    "url": "https://www.heitec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Your partner for end-to-end solutions: HEITEC AG — Nov 12, 2026 · HEITEC offers end-to-end solutions, products and services in the fields of plant and specialised machinery engineering, automation, digitalisation and electronics – from digital models right through to 24/7 service.",
+    "url": "https://www.heitec.de/en",
+    "pass": 3
+   },
+   {
+    "quote": "HEITEC: Electronics: HEITEC AG — Jun 24, 2026 · As a trend-setting solution provider of electronics, system, embedded, hardware and software solutions, HEITEC supplies electronics development, electronics production and housing technology - all under one roof, for maximum efficiency and quality.",
+    "url": "https://www.heitec.de/en/services/electronics",
+    "pass": 3
+   },
+   {
+    "quote": "Products - HEITEC — Hot runner systems & more - made by HEITEC HEITEC has been a pioneer in the field of hot runner systems and other hot runner products for almost 40 years and offers future-oriented solutions for your injection-moulded parts. We stand for experience and innovation in all aspects of hot runner technology. This know-how is reflected in our products. Find possible solutions for you",
+    "url": "https://www.heitec.com/en/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Products & Solutions: HEITEC AG — Special machinery Automotive Energy Intralogistics Medical technology Marine technology Packaging technology & pharmaceuticals Defense References Products & Solutions Machinery & Testing Systems Electronics & Systems Engineering Software & Digital Solutions Support About HEITEC Latest news Company portrait Careers Sustainability Locations ...",
+    "url": "https://www.heitec.de/en/products-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Heitec Revenue, Funding & Valuation - prospeo.io — Heitec has revenue of $150,000,000, estimated valuation of $480,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Heitec AG Information - RocketReachThe HEITEC - Overview, News & Similar companies | ZoomInfo.comHeitec - Crunchbase Company Profile & FundingHeitec Heiser Revenue, Funding & Valuation - prospeo.ioHeiTec - Crunchbase Company Profile & FundingHEITEC Hungary Kft. Company Profile - Hungary | Financials ... — Heitec AG is an Automation Machinery Manufacturing, Manufacturing General, and Manufacturing ",
+    "url": "https://rocketreach.co/heitec-ag-profile_b59ad739f60fa6a9",
+    "pass": 3
+   },
+   {
+    "quote": "The HEITEC - Overview, News & Similar companies | ZoomInfo.com — View The HEITEC (www.heitec.de) location in Bavaria, Germany , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/the-heitec-ag/426539760",
+    "pass": 3
+   },
+   {
+    "quote": "Heitec - Crunchbase Company Profile & FundingHeitec Heiser Revenue, Funding & Valuation - prospeo.ioHeiTec - Crunchbase Company Profile & FundingHEITEC Hungary Kft. Company Profile - Hungary | Financials ... — Heitec specializes in automation, digitalization, plant engineering, and electronics for the automotive, packaging, and energy sectors. Heitec Heiser has revenue of $85,555, estimated valuat",
+    "url": "https://www.crunchbase.com/organization/heitec-aa13",
+    "pass": 3
+   },
+   {
+    "quote": "Heitec Heiser Revenue, Funding & Valuation - prospeo.io — Heitec Heiser has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/heitec-heiser-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "として、日本のユーザーへハイテック社製品及びそのカスタマイズ製品を専門知識と共に提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "エンベックは、PICMGメンバーとして最新の産業用標準バス＆ファブリック・アーキテクチャを理解し、その規格製品をグローバルな視点で日本のユーザーに提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KWH社（旧ウィナーパワーエレクトロニクス社/ドイツ)正規代理店",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "として、多チャンネルかつ低ノイズ電源やクレートを日本のユーザーに提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "iseg Spezialelektronik社(ドイツ) 正規代理店",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "として、高電圧電源を日本のユーザー（特に科学研究・産業分野）に提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KHW社(旧ハートマンエレクトロニック/ドイツ)正規代理店として、VPXを始めとして幅広い高速バックプレーン製品とシステムプラットフォーム製品を提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SAFRAN Electronics & Defense 社認定の正規代理店として、",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "超精密時刻・タイミング同期技術 White Rabbit 及びアトミック・ルビジウム時計モジュールを日本のユーザーに提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Creotech社（ポーランド）認定の正規代理店",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "として、OHWRで開発された様々FMCを実装可能なSPEC（Simple PCIe FMC Carrier)を始め、特徴的なAMCを日本のユーザーに提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "として、PICMG2.11規格電源、コンパクトPCIシリアル規格電源等々を日本のユーザーに提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "として、航空宇宙用向けの高性能電気コネクタ・ソリューション（HYPERBITS™）と 革新的な固体サーマル・リテーナ（HEATBIND™）を日本国内のお客様へ提供致します",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "microTCA TECHNOLOGY LABの正規代理店",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "第23回日本加速器学会年会",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "設計開発=日本、量産=海外というケースでも、HEITEC社のグローバル・ネットワークにより、同じ型番・同じ部品を世界中で調達できるというアドバンテージがあります",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "熟知した日本人の技術営業員が、【組み込み制御システム】開発者の皆様をアシスト致します",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のお客様へ、",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製、PICMG2.11電源モジュールを日本国内で販売しております",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "エンベックはEPSのエキスパートとして日本のユーザーへEPSを提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "エンベックは、HEITEC（独）認定の国内正規ディストリビューターとして、日本のユーザーが必要とされる技術サポート・納期対応にてピースパーツを提供しています",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "エンベック株式会社より新製品情報・最新技術情報等、有益な情報をお届け致します",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "エンベック株式会社（Embeck. Co., Ltd)",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "〒140-0002 東京都品川区東品川2-2-25 サンウッド品川天王洲タワー2F",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "エンベック株式会社は、自社の行うサービス及び製品が社会に対し更なる発展をもたらすことを理想とし、この実現のために、共に考え、話し合い、そして実行を積み重ねながら、常に品質の安定及び向上に努めます",
+    "url": "https://www.embeck.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Heitec (@HeitecInternet) / X Heitec @HeitecInternet Aug 24, 2011 Siga agora a Gente e Pode concorrer as Promoções que vem por ai na Heitec Internet #RT 1 Heitec @HeitecInternet",
+    "url": "https://x.com/heitecinternet",
+    "pass": 3
+   },
+   {
+    "quote": "#technoject - Search / X A 96 cavity direct edge gate compact Heitec Starline Hot Runner System for the consumer packaging industry. Includes no cold runners, faster cycle times and good pack out. #hotrunners #starline #edgegate #injectionmolding #technoject #heitec #moldmaking",
+    "url": "https://x.com/hashtag/technoject",
+    "pass": 3
+   },
+   {
+    "quote": "@heitec | X The latest posts from @heitec",
+    "url": "https://x.com/heitec",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Heitec AG - LinkedIn Heitec AG | 6,251 followers on LinkedIn. Ihr Partner für Komplettlösungen und Industriekompetenz | HEITEC bietet qualitativ hochwertige, durchgängige und innovative Lösungen, Produkte und ...",
+    "url": "https://www.linkedin.com/company/heitec-ag",
+    "pass": 3
+   },
+   {
+    "quote": "HEITEC Digital Kft. - LinkedIn HEITEC Digital Kft. | 5,866 followers on LinkedIn. Machining Transformation by Process Integration, Automation, Digitization and Sustainability | We are passionate about creating the best digital ...",
+    "url": "https://www.linkedin.com/company/heitec-digital-kft",
+    "pass": 3
+   },
+   {
+    "quote": "HEITEC PTS GmbH | LinkedIn HEITEC PTS GmbH | 4,992 followers on LinkedIn. Highly automated X-Ray Solutions | High performance perfectly matched As a regional and owner-managed company, since 2010 we have been the largest mechanical engineering company in the international acting HEITEC Group. Competencies in the field of standard automation, software development and industrial X-ray technology as ",
+    "url": "https://in.linkedin.com/company/heitec-pts",
+    "pass": 3
+   },
+   {
+    "quote": "HEITEC AG - LinkedIn HEITEC AG | 6304 followers on LinkedIn. Ihr Partner für Komplettlösungen und Industriekompetenz | HEITEC bietet qualitativ hochwertige, durchgängige und innovative Lösungen, Produkte und Dienstleistungen in den Bereichen Automatisierung, Digitalisierung, Elektronik, Energietechnik, Software Engineering sowie Anlagen- und Sondermaschinenbau. Mit wirtschaftlichen Komplettlösunge",
+    "url": "https://hu.linkedin.com/company/heitec-ag",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "HeiTec Group - FacebookHeitec Computadores Ltda | Cotia SP - FacebookFacebook - log in or sign upHEI tec.automation | Neumarkt-Sankt Veit - FacebookHEITEC AG - FacebookFacebookHeiTec RIOcycling GmbH | Wallhausen - Facebook Oct 28, 2026 · HeiTec Group. 287 followers. Metallhandel Recycling- und Entsorungsdienstleistungen Strategisches Investment im Recyclingbereich Beratung am Versicherungsmarkt No",
+    "url": "https://www.facebook.com/HeiTecGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Heitec Computadores Ltda | Cotia SP - FacebookFacebook - log in or sign upHEI tec.automation | Neumarkt-Sankt Veit - FacebookHEITEC AG - FacebookFacebookHeiTec RIOcycling GmbH | Wallhausen - Facebook Nov 1, 2024 · Heitec Computadores Ltda, Cotia. 7,770 followers · 115 were here. LAN HOUSE E ASSISTÊNCIA TÉCNICA DE NOTEBOOK E MICROCOMPUTADORES Create an account or log into Facebook. Connect with fri",
+    "url": "https://www.facebook.com/heitec/",
+    "pass": 3
+   },
+   {
+    "quote": "HEI tec.automation | Neumarkt-Sankt Veit - Facebook Jun 9, 2026 · Es freut uns natürlich, dass die sg mit unserem gesponserten Ball das Heimspiel für sich entscheiden konnte 😊 #heitec #heitecautomation #automatisierung #automatisierungslösungen #team #karriere #freizeit #fußball HEI tec.automation is in Neumarkt-Sankt Veit, Germany.",
+    "url": "https://www.facebook.com/heitecautomation/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.heitec.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heitec.de/branchen/referenzen/heitec-fertigungspartner-medizintechnik",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.heitec.de/fileadmin/user_upload/Hidden_Pages/Landingpages/sps_2026/TwoPager_Maritime_Solutions_Energie_%C3%9Cberwachungssysteme_-_SPS.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.heitec.de/fileadmin/user_upload/Produkte___L%C3%B6sungen/Maritime_Solutions_Navigations-_Kommunikationssysteme.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://heltec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.heitec.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.heitec.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hytec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.embeck.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heitec.com/en/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shopify.com/blog/reseller-business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/heitec-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/heitec-ag-profile_b59ad739f60fa6a9",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/the-heitec-ag/426539760",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/heitec-aa13",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/heitecinternet",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/technoject",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/heitec-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/heitec-digital-kft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/heitec-pts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hu.linkedin.com/company/heitec-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HeiTecGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/heitec/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/heitecautomation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/heitec",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Heitec 日本 導入",
+   "results": [
+    "https://www.siemens.com/ja-jp/products/heitec-data-connector/",
+    "https://www.siemens.com/ja-jp/ecosystem/heitec/",
+    "https://heltec.co.jp/",
+    "http://www.heitec.jp/",
+    "https://hytec.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000002224.000026157.html",
+    "http://www.heitec.jp/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heitec 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.heitec.com/en/",
+    "https://hytec.co.jp/",
+    "https://www.embeck.jp/",
+    "https://www.hightec-sys.com/en/",
+    "https://www.n-denkei.co.jp/search/results/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heitec Japan",
+   "results": [
+    "https://www.heitec.de/en",
+    "https://www.heitec.de/en/services/electronics",
+    "https://www.heitec.com/en/products/",
+    "https://www.heitec.de/en/products-solutions",
+    "https://www.heitec.com/en/",
+    "https://hitecrcd.co.jp/",
+    "http://www.heitec.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heitec manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Heitec white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "https://www.shopify.com/blog/reseller-business",
+    "https://partner.vw.com/partner",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller/",
+    "https://nifty.ai/post/reselling-websites"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heitec founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/heitec-revenue",
+    "https://rocketreach.co/heitec-ag-profile_b59ad739f60fa6a9",
+    "https://www.zoominfo.com/c/the-heitec-ag/426539760",
+    "https://www.crunchbase.com/organization/heitec-aa13",
+    "https://prospeo.io/c/heitec-heiser-revenue",
+    "https://www.crunchbase.com/organization/heitec-7d97",
+    "https://www.emis.com/php/company-profile/HU/HEITEC_Hungary_Kft_en_13159809.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Heitec",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/drp_japan2026",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/cccvvv1/n/nd3d08f13d90e",
+    "https://note.com/social_explorer/n/n7abe50fb1883",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Heitec",
+   "results": [
+    "https://x.com/heitecinternet",
+    "https://x.com/",
+    "https://x.com/hashtag/technoject",
+    "https://help.x.com/en",
+    "https://x.com/Embeck5",
+    "https://x.com/JonHeyman/status/2127483215006839099",
+    "https://x.com/canapensante/status/2127687540433985658"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Heitec",
+   "results": [
+    "https://www.linkedin.com/company/heitec-ag",
+    "https://www.linkedin.com/company/heitec-digital-kft",
+    "https://in.linkedin.com/company/heitec-pts",
+    "https://hu.linkedin.com/company/heitec-ag",
+    "https://cn.linkedin.com/company/heitec-ag",
+    "https://ro.linkedin.com/company/heitec-ag",
+    "https://tr.linkedin.com/company/heitec-ag"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Heitec",
+   "results": [
+    "https://www.facebook.com/HeiTecGroup/",
+    "https://www.facebook.com/heitec/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/heitecautomation/",
+    "https://www.facebook.com/HEITEC-AG-203402540452118/",
+    "https://www.facebook.com/heitecriocycling/",
+    "https://www.facebook.com/HEITEC.AG/",
+    "https://www.facebook.com/people/HeiTec-Black-Metals-GmbH/61561822780664/",
+    "https://www.facebook.com/p/Heitec-AG-61557891808109/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Heitec note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://hitec-inc.co.jp/note.html",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/jtekt_kondou",
+    "http://heitec.jp/about/index.html",
+    "https://hitec-inc.co.jp/notes/20260527_ai_partner.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heitec X 投稿",
+   "results": [
+    "https://www.heitec.de/en/services/special-machinery/industrial-x-ray-technology",
+    "https://x.com/heitec",
+    "https://www.heitec.de/en",
+    "https://www.heitec.de/",
+    "https://www.heitec.com/en/",
+    "https://technoject.com/",
+    "https://twiranking.net/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部27頁・検索12回）"
+ }
+}

@@ -8,1424 +8,8 @@
  ],
  "context": "業界",
  "kind": "market",
- "researched_at": "2026-12-03T04:16:27.467090+00:00",
+ "researched_at": "2026-12-05T23:36:08.274641+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "情報収集では、複数の情報源を突き合わせて偏りを避けることも大切です",
-    "url": "https://work-strategy.com/gyoukai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "複数の視点を突き合わせ、自分の目で判断する姿勢が欠かせません",
-    "url": "https://work-strategy.com/gyoukai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "整理表ができたら、出典と内容を照合します",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "とし、人間による照合後にのみ",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "実際の業界研究では、この表の各情報に一次情報の出典と対象年度を付け、元資料との照合後に確認状態を記録します",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "雰囲気に流されず、数字とロジックに基づいた仮説を持てるようになる",
-    "url": "https://note.com/tatsuya_sabato/n/na08c7463d0fc",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Federal data sources give you the defensible foundation that proprietary research estimates cannot — and they're publicly available at no cost.",
-    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「（自分の分析や仮説）を踏まえた上で、（企業の未来や戦略に関する）質問をする」",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "最低でも3つは、このような「自分なりの仮説に基づいた未来への質問」を準備して、面接に臨みましょう",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これまであなたがデスクリサーチで築き上げてきた仮説を、現場の社員さんにぶつけ、",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【3】テスト・品質保証（QA）— 検証担当",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "その後、『納期を守れ』と言われる矛盾",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "確認できた事実、自分の仮説、まだ分からないことを分け、次に確かめる問いを1つ残す",
-    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "経営方針や事業内容、社風など企業により様々な特徴がありますが、企業選びの軸を明確にすることでブレや矛盾がなく説得力のある志望動機を書くことができます",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "論理矛盾が起こらない志望動機を書くためには、必ず大枠の論理、志望動機で言えば「どんな仕事をしたいのか」という大きな枠から整理して、徐々に「この業界・この企業で働きたい」という小さな枠に落とし込むことが重要になります",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "多くの創業者が、事業アイデアを思いついた段階で「自分のサービスを誰が買うか」を十分に検証しないまま走り始めてしまいます",
-    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIの分析はあくまで「仮説」——現実の顧客の声で検証することが不可欠です",
-    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "まずAIで仮説を作り、すぐに顧客ヒアリングで検証する流れを意識してください",
-    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Don't spend $15K on a customer survey to learn your industry's market size — that data exists for free in Census SUSB. Don't commission focus groups to estimate industry growth rates — Census CBP historical data calculates that directly. Primary research earns its ROI only when it answers questions that existing data can't.",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この2つの目的から逆算すると、調べるべき情報はある程度絞れます",
-    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "全体を俯瞰する業界地図、企業のデータを突き合わせる就職四季報、志望業界を掘り下げる業界別の専門書、そして業界の稼ぎ方そのものを読み解くビジネスモデル本まで、就活のフェーズに合わせて選べるように並べました",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業界と職種を「掛け算」で考えさせる構成",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "採用サイトの美しい言葉と、四季報の数字を突き合わせる作業が、企業研究の核心になります",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ケース面接やフェルミ推定の対策本は別に必要ですが、その前提となる業界理解はこの1冊で足ります",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "㉚ もうけの仕組み ビジネスモデル大図鑑 404社を徹底検証!｜会社四季報業界地図編集部 編／井上達彦 監修",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "もうけの仕組み: ビジネスモデル大図鑑 404社を徹底検証!",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "就職四季報の数字と、業界地図のシェア情報、業界別の本の記述を突き合わせると、この1行が書けるようになります",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、「企業概要」「事業ポートフォリオ」「財務」「採用情報」だけしか調べない計画になっていたら、「競合比較をもっと厚くしてください」「投資先や具体的プロジェクトも見てください」「人材戦略と採用サイトを照合してください」「若手社員の仕事内容を追加してください」と変更する",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そのうえで、「この3社の中期経営計画を比較し、今後3〜5年でどの領域へ投資しようとしているか整理してください」「統合報告書の人材戦略と採用サイトを照合し、各社がどんな人材を必要としているか比較してください」「決算説明資料から、各事業の利益構成と成長性を比較してください」と依頼する",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、個々の経験や主観に基づく情報もあるため、全てを鵜呑みにせず、自分なりに検証することが重要です",
-    "url": "https://typeshukatsu.jp/s/article/step/research/57960/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、SNS上の情報は誤った情報が混在していることも多いため、複数の信頼できる情報源を照合し、情報の正確性を見極める姿勢が重要です",
-    "url": "https://www.wakayama-uiturn.jp/arekore/arekore014",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "③その変化が業界の売上/コスト/採用に与える影響を短い仮説にする",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "次に、仮説を1つ立てたら、同じ数だけ「反対の根拠」も探す（例：成長業界でも減速要因は？）と、見落としが減ります",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "③自分の仮説が崩れていないか",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "3．業界研究の整理表を作る3ステップ",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "STEP 1｜調べたい業界と情報源を決める",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・検索方法：業界名や産業分類を調べ、対象となる統計表を探す",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・検索方法：サイト内で「経済構造実態調査」や関連する業界名を検索する",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・検索方法：企業名から書類を探し、「事業の内容」「事業等のリスク」などを確認する",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・検索方法：法律名やキーワードから該当する法令を探す",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・検索方法：「統計・資料」から必要な統計を探す",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "STEP 2｜ChatGPTで資料を整理する",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "使い方は大きく2つです",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "方法A：ChatGPTでWeb検索・閲覧が使える場合",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "STEP 3｜出典を確認して、業界同士を比較する",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "整理表の使い方をイメージできるよう、2つの架空業界を比較します",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "それが、今回の業界研究の整理表で目指した使い方です",
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ｜日本個別株デューデリジェンスセンター",
-    "url": "https://note.com/tatsuya_sabato/n/na08c7463d0fc",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ",
-    "url": "https://note.com/tatsuya_sabato/n/na08c7463d0fc",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "1本で、業界の儲け方・強いプレイヤーの条件・株価が反応しやすいニュースの型・決算で見る数字3つが分…",
-    "url": "https://note.com/tatsuya_sabato/n/na08c7463d0fc",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "単に事例を並べるのではなく、収益モデルの型として整理されているため、応用が効きます",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "特におすすめなのは、興味のある業界が見つかったらふせんを貼る、マーカーで印をつけるなどの方法で可視化すること",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "将来性や年収などを起点に、業界や興味の幅を広げていく方法も良いでしょう",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "すぐできる！業界研究のやり方・徹底解説｜就活＜28卒/29卒＞ | type就活",
-    "url": "https://typeshukatsu.jp/s/article/step/research/57960/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "すぐできる！業界研究のやり方・徹底解説｜就活＜28卒/29卒＞",
-    "url": "https://typeshukatsu.jp/s/article/step/research/57960/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "How to Research an Industry: Free Data Guide (2026) | VantaInsights",
-    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "How To Research An Industry: 2026 Methods & Data",
-    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "collectively cover employment, wages, revenue, pricing, and competitive structure across virtually every US industry. The challenge is knowing which source to use, when, and how to combine them into a coherent picture.",
-    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "This guide walks through a repeatable four-step methodology for industry research: define your industry scope, pull structural data, layer in wage and price context, and map the competitive landscape. Each step builds on the last. By the end, you'll have a sourced, cited, NAICS-classified view of any industry you're analyzing.",
-    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Step 1: Define Your Industry Using NAICS Codes",
-    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Why This Step Cannot Be Skipped",
-    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "(Other Services to Buildings). Document every relevant code before you start pulling data — it will save significant rework later. An industry research guide that skips this step isn't a guide; it's a liability.",
-    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "効率的なやり方って、結局どうすればいいの？",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "それは、従来のやり方があまりにも時代遅れで、非効率の塊だからです",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "次章からは、いよいよ具体的な「やり方」に入っていきます",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "第2章: もう迷わない！「業界研究の地図」を手に入れる最初の3ステップ【準備編】",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "たった3つのステップを踏むだけで、あなたの業界研究は驚くほどスムーズに進み始めます",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ1: 「ざっくり自己分析」を全ての始まりのコンパスにする",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ2: 壮大な業界地図を「5つの切り口」でざっくり掴む",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "まずはこの5分類を頭に入れて、自分がステップ1で見つけた価値観キーワードと照らし合わせてみましょう",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ3: ゴール設定の重要性 -「何を知るため」の調査なのか？-",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "最後のステップにして、最も重要なのが「ゴール設定」です",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "いきなりTwitterで「〇〇業界 やばい」と検索して、ネガティブな情報に振り回されるのは、最悪のリサーチ方法です",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この章では、集めた情報を単なる知識から、ESや面接で使える「必殺の武器」へと昇華させるための、具体的なアウトプット術と思考フレームワークを伝授します",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その業界には、どんな企業がいて、それぞれがどんな立ち位置（ガリバー型？群雄割拠？）なのかを、簡単な相関図で描いてみます",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "PEST分析などのフレームワークを使うと整理しやすくなります（後述）",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "思考を整理する魔法のフレームワークを使いこなせ！",
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "業界研究のやり方｜業界の絞り方と企業研究との違い | 就活Pass",
-    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "業界研究のやり方 — 業界の絞り方と、企業研究への進め方",
-    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "企業研究との違いから、俯瞰・深掘りの手順、一次情報の使い方までを順に整理しました",
-    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "業界研究の手順 — 俯瞰してから、一つに潜る",
-    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "進め方に迷ったら、広い視点から狭い視点へ、次の4段階で降りていくと迷いにくい",
-    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "調べた業界・企業の情報を整理する方法はありますか？",
-    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "業界分析フレームワークを多角的視点で解剖！メリットと実施方法を紹介 | ビズリーチ・キャンパス | ビズリーチ・キャンパス",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "1.以下の手順で該当企業を検索して、noteにあるか調べる",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "▼ご依頼方法の詳細については以下noteから",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "このnoteでは、NotebookLMを使って企業研究を引用付きで整理し、面接深掘りに耐える材料を作る手順をプロンプト付きで解説しています",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【6】ウォーターフォール型開発 — SIer特有の開発手法",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ": 「要件定義→設計→開発→テスト→運用という工程を、上から順に一気に進める方法",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "対比としてWeb系企業は「アジャイル型」（短期間で試行錯誤）を採用",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【10】SES（客先常駐型ビジネス）— 下層業者のモデル",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ": SIer業界は「垂直統合型」の重層的下請構造で支えられています",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "1. 受託開発費（主にウォーターフォール型）",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "- 金融機関（最高単価、大型案件）",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ": 下請構造、従来型ウォーターフォール開発、SES事業",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "これらに対応できるSIer（特にコンサル機能を持つ大手）は生き残り、従来型の下請構造に依存するSIerは淘汰される傾向が強まっています",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "2.2.2 指定業界とこれら類似業界の比較フレームワーク",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "短期的には「COBOLシステムからJavaやPythonへの移行支援」という大型案件がSIer業界に流入する可能性",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "：SIer業界は「プロジェクト駆動型」であり、繁忙期・閑散期が大きく異なります",
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "はじめての方へ｜日本株の決算・有報を読む、無料3本とDDCの使い方｜日本個別株デューデリジェンスセンター",
-    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "はじめての方へ｜日本株の決算・有報を読む、無料3本とDDCの使い方",
-    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "DDCの記事を、自分の調査に使う3ステップ",
-    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "はじめての業界研究のやり方完全ガイド｜就活の企業選びに効く情報収集術とは？ | 新聞科学研究所 ｜新聞の読み方・メリットがわかる",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "はじめての業界研究のやり方完全ガイド｜就活の企業選びに効く情報収集術とは？",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この記事では「なぜ業界研究が必要なのか」「どのように業界研究をすれば良いのか」と感じている人に向けて、立教大学キャリアセンター部長の首藤若菜さんが、業界研究の目的や具体的なやり方を詳しくお伝えします",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "業界研究のやり方｜４ステップで深掘り",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ーー 就活初心者でも実践できる「業界研究の進め方」を教えていただけますか",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【就活攻略】自己分析の手順を解説｜内定への第一歩は「自分軸」を持つこと",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "STEP1：どのような業界があるかを把握し、選択肢を増やす",
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Now, let's explore essential frameworks and models commonly used in industry analysis, providing you with practical insights and examples to help you effectively apply these tools.",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Porter's Five Forces is a powerful framework developed by Michael Porter to assess the",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "By applying these frameworks and models effectively, you can better understand your industry, identify strategic opportunities and threats, and develop a solid foundation for informed decision-making.",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Analyzing the market's size and growth is essential for understanding its dynamics and potential. Here's how to conduct a robust analysis:",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Stay ahead of the curve by closely monitoring and assessing market trends. Here's how to effectively evaluate trends within your industry.",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is central to success. Here's how to analyze customer behavior and preferences:",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "How to Conduct Competitor Analysis?",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Identifying your competitors is the first step in conducting a thorough competitor analysis. Competitors can be classified into several categories:",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Primary Market Research: Methods, Examples & Advantages | AMC Insights",
-    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Primary Market Research: Definition, Methods, Advantages, and Examples",
-    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ", explore its methods, weigh its pros and cons, and share practical examples to help you harness its power.",
-    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Primary Market Research Methods",
-    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Small groups discuss products or campaigns. A cosmetics brand might test ad concepts here. To learn more about how focus groups work, check out our full guide on focus groups and how to conduct them.",
-    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ": Choose methods and questions.",
-    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "How to Conduct Primary Market Research in Business",
-    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "はじめての方へ｜一次情報で日本株を読み解く、このnoteの使い方｜日本個別株デューデリジェンスセンター",
-    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "はじめての方へ｜一次情報で日本株を読み解く、このnoteの使い方",
-    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【最新版】業界研究のやり方やポイントをわかりやすく徹底解説",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "業界研究ノートの作り方は以下のステップで行ってみてください",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【step1】市場規模を把握する",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【step2】業界のビジネスモデルを理解する",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【step3】業界1位の企業を調べる",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【step4】新規参入企業を調べる",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【step5】自分の企業選びの軸に合っている企業を選ぶ",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【step6】興味ある業界の志望動機と自己PRを考える",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "step1：市場規模を把握する",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "step2：業界のビジネスモデルを理解する",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【最新版】業界研究のやり方やポイントをわかりやすく徹...",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "step3：業界1位の企業を調べる",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "step4：新規参入企業を調べる",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "step5：自分の企業選びの軸に合っている企業を選ぶ",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "step6：興味ある業界の志望動機と自己PRを考える",
-    "url": "https://unistyleinc.com/techniques/1404",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "業界研究のやり方がわからない！調べること一覧とノートの作り方を紹介【テンプレート付き】 | モテ就活",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "業界研究のやり方がわからない！調べること一覧とノートの作り方を紹介【テンプレート付き】",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "しかし、「業界研究のやり方がわからない」と感じている方も多いのではないでしょうか",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この記事では、業界研究の基本的なやり方と、調べるべきポイントを一覧で紹介し、効果的なノートの作り方やテンプレートもご提供します",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "就活で役立つ業界研究のやり方とノートの作り方",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "以下に、具体的なやり方とノートの作り方を解説します",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このステップでは、業界の未来を予測し、その成長可能性や方向性を理解することで、自分に適した企業や役割を見極めることができます",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このステップを通じて、業界の競争構造を理解し、自分がどのような立場で働きたいかを考える手助けになります",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "業界研究は就活の成功に向けた重要なステップです",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "具体的な調査項目を把握し、効率的なノート作成方法やテンプレートを活用することで、業界研究を効果的に進めましょう！",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【12個紹介】就活で必要な自己分析のやり方！ツール・AI・本などを使おう",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "広告業界の志望動機8選！代理店・営業・進行管理別に刺さる例文とコツ5選",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "オンライン監視型Webテストの秘密解剖！不正検知から対策までの完全ガイド",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【業界別】就活偏差値ランキング｜勝ち組ラインの特徴や診断方法を解説",
-    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIを使って業界構造を把握する具体的な方法",
-    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "——検索で見つからない競合（口コミ・地域密着型・別業種からの参入）が多数いる場合がある",
-    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "市場調査で「参入できそう」という感触を得たら、次のステップは顧客候補への直接ヒアリングです",
-    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "代表的な業界分析のフレームワークには、次のような4つの手法があります",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3C分析は、『Customer（市場・顧客）・Competitor（競合）・Company（自社）』の3つを並べて見て、「この業界で勝ち筋が生まれる条件」を整理するフレームワークです",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "に分けて整理し、次の一手を考えやすくする方法です",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "進め方はシンプルで、",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PEST分析は、企業や業界を取り巻く外部環境を「Politics（政治）」「Economy（経済）」「Society（社会）」「Technology（技術）」の4視点で整理し、追い風・逆風になりそうな変化を先回りして掴む方法です",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "進め方のコツは、",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ファイブフォース分析は、業界の「儲けやすさ・競争の厳しさ」を、5つの競争要因で分解して捉える方法です",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、サブスク型サービスなら、代替品（無料アプリ等）が多いほどCが強まり、解約率や値下げ圧力の説明がしやすい、というようになります",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "“業界分析の具体的な方法”をみていきましょう",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "業種特化型のSI、クラウドに強い企業、運用保守を効率化する企業など、勝ち方はさまざまです",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "そのため、視点の偏りを防ぐコツの意識や、環境変化に合わせて定期的に見直すことが重要になります",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これを避けるコツは、集め方を先にルール化すること",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "こうして同じ型で情報を並べると、企業比較の軸が揃い、志望動機や逆質問の説得力が一段上がります",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フレームワークは“答え”ではなく、あなたの意思決定を支える道具なのです",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Primary Vs Secondary Research: Methods & Data 2026 | VantaInsights",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Primary Vs Secondary Research: 2026 Methods & Data",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Primary vs secondary research is the most fundamental distinction in market research methodology. Understanding when to use each — and how to combine them — determines whether your analysis is credible, cost-effective, and actionable.",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Varies by source methodology",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Primary Research — Methods and When to Use Them",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Google's E-E-A-T framework (Experience, Expertise, Authoritativeness, Trustworthiness) rewards content backed by verifiable data. Secondary research from federal sources — Census, BLS,",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Costs vary widely by method: online surveys typically run $2K–$25K, in-depth interviews $5K–$30K, and focus groups $5K–$15K per session. By comparison, federal secondary data is free, and structured industry reports cost $239–$2,850. The ROI on primary research improves dramatically when secondary research has already established the market baseline.",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How To Calculate Market Size: 2026 Methods & Data",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Calculate market size top-down and bottom-up, with a worked example using free Census data. TAM, SAM, and SOM explained step by step.",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Market Research Methodology: 2026 Methods & Data",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Primary vs secondary, quantitative vs qualitative research, and how to use federal data as a research foundation, with a step-by-step plan.",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How To Do Market Research: 2026 Methods & Data",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Learn how to do market research using free federal data sources. Step-by-step guide covering Census, BLS, and FRED data for industry analysis.",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Ai Market Research: 2026 Methods & Data",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Get verified ai market research data from federal sources. VantaInsights AI Approach: Federal Data + Validated AI (VantaInsights Methodology, 2026).",
-    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How to Conduct an Industry Analysis? Template, Examples | Appinio Blog",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How to Conduct an Industry Analysis? Steps, Template, Examples",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Are you ready to unlock the secrets of Industry Analysis, equipping yourself with the knowledge to navigate markets and make informed strategic decisions? Dive into this guide, where we unravel the significance, objectives, and methods of Industry Analysis.",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How to Prepare for Industry Analysis?",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Let's start by going through the crucial preparatory steps for conducting a comprehensive industry analysis.",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". This involves gathering data directly from industry sources, stakeholders, and potential customers. Methods may include",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Industry Analysis Frameworks and Models",
-    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「高学歴じゃなくても、考え方とツールの使い方次第で戦える」をテーマに発信しています",
-    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この記事では、私が企業研究で試行錯誤した結果たどり着いた方法を共有します",
-    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIを使って企業の情報を構造的に集め、複数の企業を比較できるようにするやり方です",
-    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "私がやった企業研究の方法：AIで「調べるべきこと」を構造化した",
-    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここからは、私が実際にやった企業研究の方法についてお話しします",
-    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "就活での考え方とAIの使い方を書いてます",
-    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業界をまたいで「どう儲けているか」の型を学ぶ層です",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この章では、業界研究そのもののやり方から教えてくれる入門書を集めました",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2026年2月刊行のムックで、通常版から就活に必要な部分を抜き出し、業界研究のやり方の解説を足した構成になっています",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A4変型の大判で図版が大きく、電車の中で開くのは少し勇気が要りますが、机に広げて業界を比較する使い方には向いています",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "夏のインターン選考から本選考へ移る時期に、最新の情報を補充する目的で買い足す使い方もできます",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "使い方のコツは、通読しないことです",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ES提出直前や面接前日に該当ページだけ開き直す使い方が、いちばん費用対効果が高くなります",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "NA（回答拒否）表記の多さから企業の姿勢を読み取る、という使い方も定番です",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "読み方のコツは、NAの扱いにあります",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「データ集」ではなく「やり方の教科書」",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "前半では、業界研究の進め方、企業の絞り込み方、四季報データの読み解き方が、ワークシート形式で解説されます",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "244ページ・見開き完結型なので、志望度の高い業態から拾い読みができます",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "日本企業が内視鏡や画像診断で世界的なシェアを持つ一方、大型の治療機器では海外勢が優位という構図も明快です",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "小型衛星のコンステレーション、衛星データの農業・保険への応用、打ち上げコストの劇的な低下といったテーマが、事業としての採算性とともに語られます",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最後は、業界の枠を越えて「稼ぎ方の型」を学ぶ層です",
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【28卒】ChatGPTで企業研究する方法｜Deep Researchの使い方からコピペ用プロンプトまで｜CAREER DECODE｜28卒就活・企業研究",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【28卒】ChatGPTで企業研究する方法｜Deep Researchの使い方からコピペ用プロンプトまで",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に、一社を本格的に調べたり、同業他社まで横断して比較したりする場合は、通常のチャットだけでなく「Deep Research」を使うと企業研究のやり方が大きく変わります",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "今回は、28卒の企業研究を想定して、①ChatGPTの機能の使い分け、②Deep Researchの使い方、③企業研究で最初に渡すべき情報、④そのまま使えるプロンプト、⑤調査結果を志望動機につなげる方法までまとめます",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、「三井不動産・三菱地所・東急不動産を、最新のIR、統合報告書、中期経営計画、採用情報から比較し、志望動機を言い分けられるレベルまで分析する」といった使い方です",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP1：Deep Researchを選ぶ",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP2：何を知りたいかを伝える",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP3：比較企業・評価軸・自分のキャリア軸を伝える",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP4：企業公式サイトやIRなど、優先してほしい情報源を指定する",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP5：必要なら統合報告書や説明会資料をアップロードする",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP6：ChatGPTが作った調査計画を確認する",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP7：不足している論点があれば調査開始前に修正する",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP8：調査結果を読んで、気になる部分を追加で深掘りする",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "STEP9：最後に自分の経験・価値観と接続する",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に重要なのがSTEP6です",
-    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【例付き】業界研究ノートのやり方｜就活に効くまとめ方とは？ | 就活マガジン",
-    "url": "https://shukatsu-magazine.com/column/52152/?columnid=52152",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【例付き】業界研究ノートのやり方｜就活に効くまとめ方とは？",
-    "url": "https://shukatsu-magazine.com/column/52152/?columnid=52152",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業界研究ノートのやり方をゼロから丁寧に解説",
-    "url": "https://shukatsu-magazine.com/column/52152/?columnid=52152",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "作成の目的やメリット、具体的な書き方、活用のコツに加え、実際の記入例まで紹介",
-    "url": "https://shukatsu-magazine.com/column/52152/?columnid=52152",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Raksha Sharma - Jr. Team Lead at DATAINTELO | LinkedInGagandeep Singh - Manager, Market Prognosis (Global Market ...Types of Data in Research → Primary & Secondary Research - combining industry sources, databases, company intelligence, and expert inputs to validate market assumptions. → Competitive Intelligence & Benchmarking - analyzing competitors, products, pricing, capabilities, partnerships, ",
-    "url": "https://in.linkedin.com/in/raksha-sharma-399093128",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "検索結果の抜粋": [
    {
     "quote": "業界研究のやり方｜業界の絞り方と企業研究との違い | 就活Pass — この記事でわかること 1 業界研究と企業研究は、見ている距離が違う 2 何のために業界研究をするのか 3 業界研究の手順 — 俯瞰してから、一つに潜る 4 業界研究ノートの項目 早見表 5 情報源の選び方 — 一次情報から確かめる 6 調べたことを、比較できる ...",
@@ -1459,6 +43,54 @@
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "書籍やネット記事は全体像をつかむのに向き、企業の採用サイトやIR資料はより詳しい実態を教えてくれます",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "そして最も価値が高いのが、説明会やインターン、OB・OG訪問で得られる一次情報です",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ネットの情報だけで完結させず、必ず一次情報に触れることが説得力の差を生みます",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "エージェントは数多くの求人と業界動向を把握しており、あなたの適性を踏まえて意外な業界を提案してくれることもあります",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "求人紹介と合わせて業界のリアルな事情も教えてもらえるため、研究のスピードと精度が上がります",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "研究の過程で得た一次情報や、自分なりに考えた業界の課題・将来像は、他の学生と差をつける説得材料になります",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A. 全体像はネットで十分つかめますが、リアルな実態は説明会やOB訪問などの一次情報でしか分かりません",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ネットや書籍で全体像をつかみ、説明会やOB訪問の一次情報で実態を確かめ、集めた内容をESや面接で語れる形にまとめましょう",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "それぞれ「業界名＋統計」「業界名＋市場動向」などで検索する",
     "url": "https://note.com/clean_hound9453/n/n810825ede847",
@@ -2610,48 +1242,6 @@
     "url": "https://br-campus.jp/articles/report/2408",
     "pass": 3,
     "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業界分析を実際に進める際には、思いつきで検索するのではなく、まず統計や業界団体の資料、企業のIRなど信頼できるデータを集め、その分析結果を自身の就活戦略に落とし込んでいくことが重要です",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "まずは、公的統計や業界団体の資料で、市場規模や就業者数など“業界の骨格”を押さえ、成長しているのか成熟しているのかの方向感をつかみます",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "次に、経済産業省の統計やレポート、ニュースを使って直近の変化（需要、規制、技術、人手不足など）を整理し、「追い風になりそうな要素」「厳しくなる要素」を分けてメモします",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "開示書類がある企業ならEDINETで有価証券報告書の事業内容やリスクを確認すると、志望動機の根拠が一段強くなります",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "まず、統計やニュースから分かったことを「業界にとってプラスか・マイナスか」で整理します",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "日本自動車工業会によると、2024年の国内四輪車生産台数は約823万台で、前年からは減少しています",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.jama.or.jp/library/publish/mioj/ebook/2024/MIoJ2024_j.pdf",
-    "url": "https://br-campus.jp/articles/report/2408",
-    "pass": 3,
-    "first_seen": "2026-11-05"
    }
   ],
   "実例": [
@@ -3526,6 +2116,14 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Raksha Sharma - Jr. Team Lead at DATAINTELO | LinkedInGagandeep Singh - Manager, Market Prognosis (Global Market ...Types of Data in Research → Primary & Secondary Research - combining industry sources, databases, company intelligence, and expert inputs to validate market assumptions. → Competitive Intelligence & Benchmarking - analyzing competitors, products, pricing, capabilities, partnerships, ",
+    "url": "https://in.linkedin.com/in/raksha-sharma-399093128",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "一つの意見を鵜呑みにせず、良い面と悪い面の両方を見る癖をつけましょう",
@@ -3947,406 +2545,1209 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
+  ],
+  "手順・やり方": [
    {
-    "url": "https://note.com/tasuto11/n/n3d32991f6192",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/clean_hound9453/n/n810825ede847",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/n1kk0man/n/n6774bd1b26de",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://campus.doda.jp/career/company/000024.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.onecareer.jp/articles/790",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://unistyleinc.com/techniques/1404",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E6%A5%AD%E7%95%8C%E7%A0%94%E7%A9%B6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://job.mynavi.jp/start/special/column/howto_1203/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.stanby.com/magazine/entry/192706",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://np-labo.com/archives/episode/202507kiji-02",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.wakayama-uiturn.jp/arekore/arekore014",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://job.mynavi.jp/start/special/column/howto_0304/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://piecein.jp/campus/articles/industry-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://br-campus.jp/articles/report/2408",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tokyoshigoto-young.jp/column/6771",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://app.en-courage.com/articles/2019-07-15/8?locale=ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sinmido-recruit.com/columns/%E6%A5%AD%E7%95%8C%E7%A0%94%E7%A9%B6%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%EF%BD%9C%E5%B0%B1%E6%B4%BB%E3%81%A7%E5%B7%AE%E3%81%8C%E3%81%A4%E3%81%8F%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%A8%E6%95%B4%E7%90%86/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nkbb.nikkei.co.jp/km/usage/column-202309-023/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/recsup/n/ncac452672b5a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
+    "quote": "業界研究のやり方｜進め方・情報収集のコツを徹底解説【2026年最新】 - 働き方戦略ラボ",
     "url": "https://work-strategy.com/gyoukai-kenkyu/",
-    "status": "ok",
-    "method": "http"
+    "pass": 3,
+    "first_seen": "2026-12-05"
    },
    {
-    "url": "https://nvs.nikkei.co.jp/research/20251014-column/",
-    "status": "ok",
-    "method": "http"
+    "quote": "「業界研究って何をすればいいのか分からない」「そもそも進め方の正解が知りたい」——就活の中でも、業界研究は取っかかりがつかみにくく後回しにされがちなステップです",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    },
    {
-    "url": "https://libguides.ccsu.edu/c.php?g=1055343&p=7692217",
-    "status": "ok",
-    "method": "http"
+    "quote": "この記事では、業界研究のやり方と情報収集のコツを、2026年の就活事情を踏まえて具体的に解説します",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    },
    {
-    "url": "https://guides.library.newschool.edu/c.php?g=714555&p=5087147",
-    "status": "ok",
-    "method": "http"
+    "quote": "業界研究の3ステップ",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    },
    {
-    "url": "https://sawtoothsoftware.com/resources/blog/posts/primary-vs-secondary-research",
-    "status": "ok",
-    "method": "http"
+    "quote": "「俯瞰→絞る→深掘り」の3ステップ",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    },
    {
-    "url": "https://libguides.library.cpp.edu/c.php?g=495347&p=8646417",
-    "status": "ok",
-    "method": "http"
+    "quote": "最初のステップである俯瞰には、",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    },
    {
-    "url": "https://www.wgu.edu/blog/what-difference-between-primary-secondary-source2304.html",
-    "status": "ok",
-    "method": "http"
+    "quote": "着目したいのは、ビジネスモデル（どう収益を上げているか）、市場の成長性、働き方や仕事の進め方、求められる人物像、そして自分の価値観との相性です",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    },
    {
-    "url": "https://tubmandouglassfilms.org/analyzing-primary-sources/primarysources1.html",
-    "status": "ok",
-    "method": "http"
+    "quote": "特別なツールを揃える必要はなく、自分が続けやすい方法で情報を蓄積していくことが、無理なく研究を深めるコツです",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループディスカッション対策｜進め方・役割・評価されるコツを徹底解説",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "業界研究は「俯瞰→絞る→深掘り」の3ステップで進めるのが効率的で、目的は知識を集めることではなく",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3．業界研究の整理表を作る3ステップ",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "STEP 1｜調べたい業界と情報源を決める",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・検索方法：業界名や産業分類を調べ、対象となる統計表を探す",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・検索方法：サイト内で「経済構造実態調査」や関連する業界名を検索する",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・検索方法：企業名から書類を探し、「事業の内容」「事業等のリスク」などを確認する",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・検索方法：法律名やキーワードから該当する法令を探す",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・検索方法：「統計・資料」から必要な統計を探す",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "STEP 2｜ChatGPTで資料を整理する",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "使い方は大きく2つです",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "方法A：ChatGPTでWeb検索・閲覧が使える場合",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "STEP 3｜出典を確認して、業界同士を比較する",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "整理表の使い方をイメージできるよう、2つの架空業界を比較します",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "それが、今回の業界研究の整理表で目指した使い方です",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/na08c7463d0fc",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ",
+    "url": "https://note.com/tatsuya_sabato/n/na08c7463d0fc",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1本で、業界の儲け方・強いプレイヤーの条件・株価が反応しやすいニュースの型・決算で見る数字3つが分…",
+    "url": "https://note.com/tatsuya_sabato/n/na08c7463d0fc",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "単に事例を並べるのではなく、収益モデルの型として整理されているため、応用が効きます",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "特におすすめなのは、興味のある業界が見つかったらふせんを貼る、マーカーで印をつけるなどの方法で可視化すること",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "将来性や年収などを起点に、業界や興味の幅を広げていく方法も良いでしょう",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "すぐできる！業界研究のやり方・徹底解説｜就活＜28卒/29卒＞ | type就活",
+    "url": "https://typeshukatsu.jp/s/article/step/research/57960/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "すぐできる！業界研究のやり方・徹底解説｜就活＜28卒/29卒＞",
+    "url": "https://typeshukatsu.jp/s/article/step/research/57960/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "How to Research an Industry: Free Data Guide (2026) | VantaInsights",
+    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "How To Research An Industry: 2026 Methods & Data",
+    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "collectively cover employment, wages, revenue, pricing, and competitive structure across virtually every US industry. The challenge is knowing which source to use, when, and how to combine them into a coherent picture.",
+    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "This guide walks through a repeatable four-step methodology for industry research: define your industry scope, pull structural data, layer in wage and price context, and map the competitive landscape. Each step builds on the last. By the end, you'll have a sourced, cited, NAICS-classified view of any industry you're analyzing.",
+    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Step 1: Define Your Industry Using NAICS Codes",
+    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Why This Step Cannot Be Skipped",
+    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "(Other Services to Buildings). Document every relevant code before you start pulling data — it will save significant rework later. An industry research guide that skips this step isn't a guide; it's a liability.",
+    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "効率的なやり方って、結局どうすればいいの？",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "それは、従来のやり方があまりにも時代遅れで、非効率の塊だからです",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "次章からは、いよいよ具体的な「やり方」に入っていきます",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "第2章: もう迷わない！「業界研究の地図」を手に入れる最初の3ステップ【準備編】",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "たった3つのステップを踏むだけで、あなたの業界研究は驚くほどスムーズに進み始めます",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ1: 「ざっくり自己分析」を全ての始まりのコンパスにする",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ2: 壮大な業界地図を「5つの切り口」でざっくり掴む",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "まずはこの5分類を頭に入れて、自分がステップ1で見つけた価値観キーワードと照らし合わせてみましょう",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ3: ゴール設定の重要性 -「何を知るため」の調査なのか？-",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "最後のステップにして、最も重要なのが「ゴール設定」です",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "いきなりTwitterで「〇〇業界 やばい」と検索して、ネガティブな情報に振り回されるのは、最悪のリサーチ方法です",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この章では、集めた情報を単なる知識から、ESや面接で使える「必殺の武器」へと昇華させるための、具体的なアウトプット術と思考フレームワークを伝授します",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その業界には、どんな企業がいて、それぞれがどんな立ち位置（ガリバー型？群雄割拠？）なのかを、簡単な相関図で描いてみます",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "PEST分析などのフレームワークを使うと整理しやすくなります（後述）",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "思考を整理する魔法のフレームワークを使いこなせ！",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "業界研究のやり方｜業界の絞り方と企業研究との違い | 就活Pass",
+    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "業界研究のやり方 — 業界の絞り方と、企業研究への進め方",
+    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "企業研究との違いから、俯瞰・深掘りの手順、一次情報の使い方までを順に整理しました",
+    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "業界研究の手順 — 俯瞰してから、一つに潜る",
+    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "進め方に迷ったら、広い視点から狭い視点へ、次の4段階で降りていくと迷いにくい",
+    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "調べた業界・企業の情報を整理する方法はありますか？",
+    "url": "https://www.shupass.jp/guides/gyokai-kenkyu-yarikata",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "業界分析フレームワークを多角的視点で解剖！メリットと実施方法を紹介 | ビズリーチ・キャンパス | ビズリーチ・キャンパス",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "1.以下の手順で該当企業を検索して、noteにあるか調べる",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "▼ご依頼方法の詳細については以下noteから",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "このnoteでは、NotebookLMを使って企業研究を引用付きで整理し、面接深掘りに耐える材料を作る手順をプロンプト付きで解説しています",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【6】ウォーターフォール型開発 — SIer特有の開発手法",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ": 「要件定義→設計→開発→テスト→運用という工程を、上から順に一気に進める方法",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "対比としてWeb系企業は「アジャイル型」（短期間で試行錯誤）を採用",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【10】SES（客先常駐型ビジネス）— 下層業者のモデル",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ": SIer業界は「垂直統合型」の重層的下請構造で支えられています",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "1. 受託開発費（主にウォーターフォール型）",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "- 金融機関（最高単価、大型案件）",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ": 下請構造、従来型ウォーターフォール開発、SES事業",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "これらに対応できるSIer（特にコンサル機能を持つ大手）は生き残り、従来型の下請構造に依存するSIerは淘汰される傾向が強まっています",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "2.2.2 指定業界とこれら類似業界の比較フレームワーク",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "短期的には「COBOLシステムからJavaやPythonへの移行支援」という大型案件がSIer業界に流入する可能性",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "：SIer業界は「プロジェクト駆動型」であり、繁忙期・閑散期が大きく異なります",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "はじめての方へ｜日本株の決算・有報を読む、無料3本とDDCの使い方｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "はじめての方へ｜日本株の決算・有報を読む、無料3本とDDCの使い方",
+    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "DDCの記事を、自分の調査に使う3ステップ",
+    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "はじめての業界研究のやり方完全ガイド｜就活の企業選びに効く情報収集術とは？ | 新聞科学研究所 ｜新聞の読み方・メリットがわかる",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "はじめての業界研究のやり方完全ガイド｜就活の企業選びに効く情報収集術とは？",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この記事では「なぜ業界研究が必要なのか」「どのように業界研究をすれば良いのか」と感じている人に向けて、立教大学キャリアセンター部長の首藤若菜さんが、業界研究の目的や具体的なやり方を詳しくお伝えします",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "業界研究のやり方｜４ステップで深掘り",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ーー 就活初心者でも実践できる「業界研究の進め方」を教えていただけますか",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【就活攻略】自己分析の手順を解説｜内定への第一歩は「自分軸」を持つこと",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "STEP1：どのような業界があるかを把握し、選択肢を増やす",
+    "url": "https://np-labo.com/archives/episode/202507kiji-02",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Now, let's explore essential frameworks and models commonly used in industry analysis, providing you with practical insights and examples to help you effectively apply these tools.",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Porter's Five Forces is a powerful framework developed by Michael Porter to assess the",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "By applying these frameworks and models effectively, you can better understand your industry, identify strategic opportunities and threats, and develop a solid foundation for informed decision-making.",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Analyzing the market's size and growth is essential for understanding its dynamics and potential. Here's how to conduct a robust analysis:",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Stay ahead of the curve by closely monitoring and assessing market trends. Here's how to effectively evaluate trends within your industry.",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is central to success. Here's how to analyze customer behavior and preferences:",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "How to Conduct Competitor Analysis?",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Identifying your competitors is the first step in conducting a thorough competitor analysis. Competitors can be classified into several categories:",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Primary Market Research: Methods, Examples & Advantages | AMC Insights",
+    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Primary Market Research: Definition, Methods, Advantages, and Examples",
+    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ", explore its methods, weigh its pros and cons, and share practical examples to help you harness its power.",
+    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Primary Market Research Methods",
+    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Small groups discuss products or campaigns. A cosmetics brand might test ad concepts here. To learn more about how focus groups work, check out our full guide on focus groups and how to conduct them.",
+    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ": Choose methods and questions.",
+    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "How to Conduct Primary Market Research in Business",
+    "url": "https://amc-insights.com/2025/04/28/primary-market-research/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "はじめての方へ｜一次情報で日本株を読み解く、このnoteの使い方｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "はじめての方へ｜一次情報で日本株を読み解く、このnoteの使い方",
+    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【最新版】業界研究のやり方やポイントをわかりやすく徹底解説",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "業界研究ノートの作り方は以下のステップで行ってみてください",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【step1】市場規模を把握する",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【step2】業界のビジネスモデルを理解する",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【step3】業界1位の企業を調べる",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【step4】新規参入企業を調べる",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【step5】自分の企業選びの軸に合っている企業を選ぶ",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【step6】興味ある業界の志望動機と自己PRを考える",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "step1：市場規模を把握する",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "step2：業界のビジネスモデルを理解する",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【最新版】業界研究のやり方やポイントをわかりやすく徹...",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "step3：業界1位の企業を調べる",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "step4：新規参入企業を調べる",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "step5：自分の企業選びの軸に合っている企業を選ぶ",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "step6：興味ある業界の志望動機と自己PRを考える",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "業界研究のやり方がわからない！調べること一覧とノートの作り方を紹介【テンプレート付き】 | モテ就活",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "業界研究のやり方がわからない！調べること一覧とノートの作り方を紹介【テンプレート付き】",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "しかし、「業界研究のやり方がわからない」と感じている方も多いのではないでしょうか",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この記事では、業界研究の基本的なやり方と、調べるべきポイントを一覧で紹介し、効果的なノートの作り方やテンプレートもご提供します",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "就活で役立つ業界研究のやり方とノートの作り方",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "以下に、具体的なやり方とノートの作り方を解説します",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "このステップでは、業界の未来を予測し、その成長可能性や方向性を理解することで、自分に適した企業や役割を見極めることができます",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "このステップを通じて、業界の競争構造を理解し、自分がどのような立場で働きたいかを考える手助けになります",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "業界研究は就活の成功に向けた重要なステップです",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "具体的な調査項目を把握し、効率的なノート作成方法やテンプレートを活用することで、業界研究を効果的に進めましょう！",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【12個紹介】就活で必要な自己分析のやり方！ツール・AI・本などを使おう",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "広告業界の志望動機8選！代理店・営業・進行管理別に刺さる例文とコツ5選",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "オンライン監視型Webテストの秘密解剖！不正検知から対策までの完全ガイド",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【業界別】就活偏差値ランキング｜勝ち組ラインの特徴や診断方法を解説",
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIを使って業界構造を把握する具体的な方法",
+    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "——検索で見つからない競合（口コミ・地域密着型・別業種からの参入）が多数いる場合がある",
+    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "市場調査で「参入できそう」という感触を得たら、次のステップは顧客候補への直接ヒアリングです",
+    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "代表的な業界分析のフレームワークには、次のような4つの手法があります",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3C分析は、『Customer（市場・顧客）・Competitor（競合）・Company（自社）』の3つを並べて見て、「この業界で勝ち筋が生まれる条件」を整理するフレームワークです",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "に分けて整理し、次の一手を考えやすくする方法です",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "進め方はシンプルで、",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PEST分析は、企業や業界を取り巻く外部環境を「Politics（政治）」「Economy（経済）」「Society（社会）」「Technology（技術）」の4視点で整理し、追い風・逆風になりそうな変化を先回りして掴む方法です",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "進め方のコツは、",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ファイブフォース分析は、業界の「儲けやすさ・競争の厳しさ」を、5つの競争要因で分解して捉える方法です",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば、サブスク型サービスなら、代替品（無料アプリ等）が多いほどCが強まり、解約率や値下げ圧力の説明がしやすい、というようになります",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "“業界分析の具体的な方法”をみていきましょう",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "業種特化型のSI、クラウドに強い企業、運用保守を効率化する企業など、勝ち方はさまざまです",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "そのため、視点の偏りを防ぐコツの意識や、環境変化に合わせて定期的に見直すことが重要になります",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "これを避けるコツは、集め方を先にルール化すること",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "こうして同じ型で情報を並べると、企業比較の軸が揃い、志望動機や逆質問の説得力が一段上がります",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フレームワークは“答え”ではなく、あなたの意思決定を支える道具なのです",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Primary Vs Secondary Research: Methods & Data 2026 | VantaInsights",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Primary Vs Secondary Research: 2026 Methods & Data",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Primary vs secondary research is the most fundamental distinction in market research methodology. Understanding when to use each — and how to combine them — determines whether your analysis is credible, cost-effective, and actionable.",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Varies by source methodology",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Primary Research — Methods and When to Use Them",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Google's E-E-A-T framework (Experience, Expertise, Authoritativeness, Trustworthiness) rewards content backed by verifiable data. Secondary research from federal sources — Census, BLS,",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Costs vary widely by method: online surveys typically run $2K–$25K, in-depth interviews $5K–$30K, and focus groups $5K–$15K per session. By comparison, federal secondary data is free, and structured industry reports cost $239–$2,850. The ROI on primary research improves dramatically when secondary research has already established the market baseline.",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How To Calculate Market Size: 2026 Methods & Data",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Calculate market size top-down and bottom-up, with a worked example using free Census data. TAM, SAM, and SOM explained step by step.",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Market Research Methodology: 2026 Methods & Data",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Primary vs secondary, quantitative vs qualitative research, and how to use federal data as a research foundation, with a step-by-step plan.",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How To Do Market Research: 2026 Methods & Data",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Learn how to do market research using free federal data sources. Step-by-step guide covering Census, BLS, and FRED data for industry analysis.",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Ai Market Research: 2026 Methods & Data",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Get verified ai market research data from federal sources. VantaInsights AI Approach: Federal Data + Validated AI (VantaInsights Methodology, 2026).",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How to Conduct an Industry Analysis? Template, Examples | Appinio Blog",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How to Conduct an Industry Analysis? Steps, Template, Examples",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Are you ready to unlock the secrets of Industry Analysis, equipping yourself with the knowledge to navigate markets and make informed strategic decisions? Dive into this guide, where we unravel the significance, objectives, and methods of Industry Analysis.",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How to Prepare for Industry Analysis?",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Let's start by going through the crucial preparatory steps for conducting a comprehensive industry analysis.",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ". This involves gathering data directly from industry sources, stakeholders, and potential customers. Methods may include",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Industry Analysis Frameworks and Models",
+    "url": "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「高学歴じゃなくても、考え方とツールの使い方次第で戦える」をテーマに発信しています",
+    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この記事では、私が企業研究で試行錯誤した結果たどり着いた方法を共有します",
+    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIを使って企業の情報を構造的に集め、複数の企業を比較できるようにするやり方です",
+    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "私がやった企業研究の方法：AIで「調べるべきこと」を構造化した",
+    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここからは、私が実際にやった企業研究の方法についてお話しします",
+    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "就活での考え方とAIの使い方を書いてます",
+    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "業界をまたいで「どう儲けているか」の型を学ぶ層です",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この章では、業界研究そのもののやり方から教えてくれる入門書を集めました",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2026年2月刊行のムックで、通常版から就活に必要な部分を抜き出し、業界研究のやり方の解説を足した構成になっています",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A4変型の大判で図版が大きく、電車の中で開くのは少し勇気が要りますが、机に広げて業界を比較する使い方には向いています",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "夏のインターン選考から本選考へ移る時期に、最新の情報を補充する目的で買い足す使い方もできます",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "使い方のコツは、通読しないことです",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ES提出直前や面接前日に該当ページだけ開き直す使い方が、いちばん費用対効果が高くなります",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "NA（回答拒否）表記の多さから企業の姿勢を読み取る、という使い方も定番です",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "読み方のコツは、NAの扱いにあります",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「データ集」ではなく「やり方の教科書」",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "前半では、業界研究の進め方、企業の絞り込み方、四季報データの読み解き方が、ワークシート形式で解説されます",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "244ページ・見開き完結型なので、志望度の高い業態から拾い読みができます",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "日本企業が内視鏡や画像診断で世界的なシェアを持つ一方、大型の治療機器では海外勢が優位という構図も明快です",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "小型衛星のコンステレーション、衛星データの農業・保険への応用、打ち上げコストの劇的な低下といったテーマが、事業としての採算性とともに語られます",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "最後は、業界の枠を越えて「稼ぎ方の型」を学ぶ層です",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【28卒】ChatGPTで企業研究する方法｜Deep Researchの使い方からコピペ用プロンプトまで｜CAREER DECODE｜28卒就活・企業研究",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【28卒】ChatGPTで企業研究する方法｜Deep Researchの使い方からコピペ用プロンプトまで",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に、一社を本格的に調べたり、同業他社まで横断して比較したりする場合は、通常のチャットだけでなく「Deep Research」を使うと企業研究のやり方が大きく変わります",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "今回は、28卒の企業研究を想定して、①ChatGPTの機能の使い分け、②Deep Researchの使い方、③企業研究で最初に渡すべき情報、④そのまま使えるプロンプト、⑤調査結果を志望動機につなげる方法までまとめます",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、「三井不動産・三菱地所・東急不動産を、最新のIR、統合報告書、中期経営計画、採用情報から比較し、志望動機を言い分けられるレベルまで分析する」といった使い方です",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "STEP1：Deep Researchを選ぶ",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "STEP2：何を知りたいかを伝える",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "STEP3：比較企業・評価軸・自分のキャリア軸を伝える",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "STEP4：企業公式サイトやIRなど、優先してほしい情報源を指定する",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
    }
-  ]
- },
- "search_log": [
-  {
-   "query": "業界分析・業界構造の調べ方（一次情報から） site:note.com",
-   "results": [
-    "https://note.com/tasuto11/n/n3d32991f6192",
-    "https://note.com/clean_hound9453/n/n810825ede847",
-    "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "https://note.com/n1kk0man/n/n6774bd1b26de",
-    "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "https://note.com/4kodai_student/n/n298d2518aad8",
-    "https://note.com/research_blog/n/n211dd16e6f9f",
-    "https://note.com/aruaruteitei/n/nc1522b0eea97",
-    "https://note.com/careercompass_c/n/n078a218cf3c9",
-    "https://note.com/quick_koala7217/n/nee93ae74395c"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "業界分析・業界構造の調べ方（一次情報から） note",
-   "results": [
-    "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "https://note.com/tasuto11/n/n3d32991f6192",
-    "https://campus.doda.jp/career/company/000024.html",
-    "https://www.onecareer.jp/articles/790",
-    "https://unistyleinc.com/techniques/1404",
-    "https://note.com/tag/%E6%A5%AD%E7%95%8C%E7%A0%94%E7%A9%B6",
-    "https://job.mynavi.jp/start/special/column/howto_1203/index.html",
-    "https://jp.stanby.com/magazine/entry/192706",
-    "https://np-labo.com/archives/episode/202507kiji-02",
-    "https://note.com/tomo_job_change/n/n400804952227"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "業界分析・業界構造の調べ方（一次情報から） やり方",
-   "results": [
-    "https://np-labo.com/archives/episode/202507kiji-02",
-    "https://www.wakayama-uiturn.jp/arekore/arekore014",
-    "https://job.mynavi.jp/start/special/column/howto_0304/index.html",
-    "https://piecein.jp/campus/articles/industry-research/",
-    "https://br-campus.jp/articles/report/2408",
-    "https://www.onecareer.jp/articles/790",
-    "https://tokyoshigoto-young.jp/column/6771",
-    "https://app.en-courage.com/articles/2019-07-15/8?locale=ja",
-    "https://typeshukatsu.jp/s/article/step/research/57960/",
-    "https://crex-consulting.com/column/research/industry-analysis-guide/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "業界分析・業界構造の調べ方（一次情報から） 事例",
-   "results": [
-    "https://br-campus.jp/articles/report/2408",
-    "https://www.wakayama-uiturn.jp/arekore/arekore014",
-    "https://tokyoshigoto-young.jp/column/6771",
-    "https://app.en-courage.com/articles/2019-07-15/8?locale=ja",
-    "https://www.onecareer.jp/articles/790",
-    "https://piecein.jp/campus/articles/industry-research/",
-    "https://job.mynavi.jp/start/special/column/howto_0304/index.html",
-    "https://sinmido-recruit.com/columns/%E6%A5%AD%E7%95%8C%E7%A0%94%E7%A9%B6%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%EF%BD%9C%E5%B0%B1%E6%B4%BB%E3%81%A7%E5%B7%AE%E3%81%8C%E3%81%A4%E3%81%8F%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%A8%E6%95%B4%E7%90%86/",
-    "https://nkbb.nikkei.co.jp/km/usage/column-202309-023/",
-    "https://note.com/recsup/n/ncac452672b5a"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "industry analysis primary sources method",
-   "results": [
-    "https://libguides.ccsu.edu/c.php?g=1055343&p=7692217",
-    "https://guides.library.newschool.edu/c.php?g=714555&p=5087147",
-    "https://sawtoothsoftware.com/resources/blog/posts/primary-vs-secondary-research",
-    "https://libguides.library.cpp.edu/c.php?g=495347&p=8646417",
-    "https://www.wgu.edu/blog/what-difference-between-primary-secondary-source2304.html",
-    "https://tubmandouglassfilms.org/analyzing-primary-sources/primarysources1.html",
-    "https://www.thehartford.com/business-insurance/strategy/market-research/primary-second-research",
-    "https://www.carleton.edu/history/resources/history-study-guides/primary/",
-    "https://www.quora.com/What-are-the-sources-of-information-for-industry-analysis",
-    "https://akta.pro/blog/industry-analysis-method-data-sources-and-example"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:note.com 業界分析・業界構造の調べ方（一次情報から）",
-   "results": [
-    "https://note.com/tasuto11/n/n3d32991f6192",
-    "https://note.com/akatsukikaname7/n/n07b57c8b129d",
-    "https://note.com/clean_hound9453/n/n810825ede847",
-    "https://note.com/research_k/n/nfeb8000bc936",
-    "https://note.com/n1kk0man/n/n6774bd1b26de",
-    "https://note.com/aruaruteitei/n/n5a56033bc157",
-    "https://note.com/4kodai_student/n/n298d2518aad8",
-    "https://note.com/research_blog/n/n211dd16e6f9f",
-    "https://note.com/aruaruteitei/n/nc1522b0eea97",
-    "https://note.com/__rikamania/n/n40199dd4eb57"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 業界分析・業界構造の調べ方（一次情報から）",
-   "results": [
-    "https://x.com/AlphaAdvisorsJP/article/2092502539434598691",
-    "https://x.com/zakiryo1533/article/2052013412876697725",
-    "https://x.com/FABYMETAL4/status/2003416656278892986",
-    "https://x.com/enspire_co_jp/article/2074234052664811545",
-    "https://x.com/shu__foreign",
-    "https://x.com/marcari_nc",
-    "https://x.com/luigi_jpn/article/2090779211283976223",
-    "https://x.com/ai_jitan/article/2090194196737171862",
-    "https://x.com/yuto_1933/status/2121955819743052287",
-    "https://x.com/swarm_japan/article/2056130980717703222"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:linkedin.com 業界分析・業界構造の調べ方（一次情報から）",
-   "results": [
-    "https://jp.linkedin.com/pulse/claude-skills-baseline-competitive-analysis-scott-germaise-tnzje?tl=ja",
-    "https://jp.linkedin.com/pulse/beyond-hype-engine-research-backed-analysis-20-essential-khera-itbac?tl=ja",
-    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%82%A8%E3%83%AB%E3%82%A8%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%BC%E3%82%A4%E3%83%BC%E3%82%A8%E3%82%B9%E3%82%B7%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%A4%E3%83%BC%E3%82%A8%E3%83%8C%E3%83%86%E3%82%A3%E3%83%BC%E3%83%96%E3%82%A4-7516359970494328832-fwilf/",
-    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B7%E3%83%BC%E3%82%A4%E3%83%BC%E3%82%A8%E3%83%8C%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A4%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%B7%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%AB%E3%82%A2%E3%82%A4%E3%82%A8%E3%83%8C%E3%82%B8%E3%83%BC-7516261219343867904-k7bef/",
-    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%82%A8%E3%83%8C%E3%82%A8%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A2%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A4%E3%83%BC%E3%82%A8%E3%82%B9%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%AB%E3%83%86%E3%82%A3%E3%83%BC%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E3%81%A8%E5%B0%86%E6%9D%A5%E5%B1%95%E6%9C%9B-mr-pro-highpoint-tmzhf/",
-    "https://www.linkedin.com/posts/sustainablelabinc_integratedreporting-ai-machinereadability-activity-7518188495190835200-FMd_",
-    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%83%94%E3%83%BC%E3%82%A2%E3%82%A4%E3%82%A8%E3%83%A0%E3%82%AA%E3%83%BC%E3%82%BC%E3%83%83%E3%83%88%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%83%BC%E3%82%A4%E3%83%BC%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E3%81%A8%E5%B0%86%E6%9D%A5%E5%B1%95%E6%9C%9B-market-xcel-data-4tunf/",
-    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%82%A8%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%80%E3%83%96%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%A4%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%B7%E3%83%BC%E3%82%A8%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%8C%E3%82%A2%E3%82%A4%E3%82%A8%E3%83%8C%E3%82%B8%E3%83%BC%E6%A9%9F%E5%99%A8%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD-7516359184385482752-lzyof/",
-    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%82%A8%E3%83%AB%E3%82%A8%E3%83%BC%E3%83%A6%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%A4%E3%82%B7%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%B7%E3%83%BC%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%83%BC%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD%E7%94%A8%E9%80%94%E5%88%A5-7516532140638064641-en57e/",
-    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%83%96%E3%82%A4%E3%82%A4%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E3%81%A8%E5%B0%86%E6%9D%A5%E5%B1%95%E6%9C%9B-mr-rx-intelligence-center-bjfsf/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:facebook.com 業界分析・業界構造の調べ方（一次情報から）",
-   "results": [
-    "https://www.facebook.com/akira.morikawa/posts/%E3%81%8A%E4%BB%98%E3%81%8D%E5%90%88%E3%81%84%E3%81%AE%E3%81%82%E3%82%8B%E7%BE%8E%E5%AE%B9%E5%AE%A4%E6%A5%AD%E7%95%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%8B%95%E7%94%BB%E3%81%A7%E8%AA%9E%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E6%AC%A1%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%E3%81%8C%E8%A6%8B%E3%81%88%E3%82%8B%E3%81%8B%E3%82%82%E5%8B%95%E7%94%BB%E3%81%B8%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%AF%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E6%AC%84%E3%81%AB/10243291194754762/",
-    "https://www.facebook.com/groups/8718542291572772/posts/26042132752120457/",
-    "https://www.facebook.com/groups/2331380300417020/posts/4743463619208664/",
-    "https://www.facebook.com/hkunimitsu/posts/%E4%BB%8A%E6%97%A5%E3%81%AFai%E9%96%8B%E7%99%BA%E3%81%AE%E6%9C%80%E5%85%88%E7%AB%AF%E3%81%A8%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%81%AE%E6%95%99%E8%82%B2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%BE%E3%81%A8%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E3%83%BC2026%E5%B9%B4ai%E9%96%8B%E7%99%BA%E3%81%AE%E6%96%B0%E6%BD%AE%E6%B5%81openmythos%E3%81%8C%E5%91%8A%E3%81%92%E3%81%9F%E5%80%8B%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AE%E5%B9%95%E9%96%8B%E3%81%91%E4%BB%8Aai%E6%A5%AD%E7%95%8C%E3%81%A7%E8%B5%B7%E3%81%8D%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AF%E5%8D%98/10163581897773283/",
-    "https://www.facebook.com/100070217050605/posts/%E6%98%8E%E6%97%A5%E3%81%AE%E5%8B%89%E5%BC%B7%E4%BC%9A%E3%81%A7%E3%81%AF-%E7%B7%8A%E6%80%A5%E3%81%A7%E4%BB%A5%E4%B8%8B%E3%81%AE%E4%BB%B6%E3%81%A8-php%E9%96%A2%E4%BF%82%E3%82%82%E5%8F%82%E5%8A%A0%E8%80%85%E3%81%8B%E3%82%89%E5%B8%8C%E6%9C%9B%E3%81%8C%E5%87%BA%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%AF-%E9%A0%85%E7%9B%AE%E3%81%AB%E8%BF%BD%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%99%E5%8F%82%E5%8A%A0%E8%80%85%E3%81%AE%E3%81%BF%E3%81%AA%E3%81%95%E3%82%93%E3%81%A8%E3%81%AF%E7%B0%A1%E5%8D%98%E3%81%AA%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%82%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86%E3%81%8B%E3%81%A8%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/1155100090173882/",
-    "https://www.facebook.com/61575766694147/videos/%E5%A4%A7%E5%AD%A6%E3%81%A7%E5%AD%A6%E3%82%93%E3%81%A7%E3%81%84%E3%82%8B%E5%9C%9F%E6%9C%A8%E5%BB%BA%E7%AF%89%E3%81%AE%E7%9F%A5%E8%AD%98%E3%81%A3%E3%81%A6%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E6%A5%AD%E7%95%8C%E3%81%A7%E3%81%A9%E3%81%86%E6%B4%BB%E3%81%8D%E3%82%8B%E3%82%93%E3%81%A0%E3%82%8D%E3%81%86youtube%E3%81%AB%E3%81%A6%E5%9C%9F%E6%9C%A8%E5%BB%BA%E7%AF%89%E7%B3%BB%E7%A4%BE%E5%93%A1%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E5%8B%95%E7%94%BB%E3%82%92%E5%85%AC%E9%96%8B%E4%B8%AD%E5%8B%95%E7%94%BB%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E5%AD%A6%E7%94%9F%E6%99%82%E4%BB%A3%E3%81%AE%E5%AD%A6%E3%81%B3%E3%81%8C%E5%AE%9F%E9%9A%9B%E3%81%AE%E7%8F%BE/1032968596012041/",
-    "https://www.facebook.com/sakurakozo/videos/%E6%9C%AC%E7%B7%A8%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E5%A3%B2%E4%B8%8A100%E5%84%84%E5%B9%B3%E5%9D%87%E5%B9%B4%E5%8F%8E1000%E4%B8%87%E5%86%86%E3%81%B8%E6%A7%8B%E9%80%A0%E8%A8%AD%E8%A8%88%E4%BC%9A%E7%A4%BE%E3%81%95%E3%81%8F%E3%82%89%E6%A7%8B%E9%80%A0%E3%81%8C%E6%8F%8F%E3%81%8F%E6%AC%A1%E3%81%AE20%E5%B9%B4%E3%81%A8%E3%81%AF-%E5%BB%BA%E7%AF%89-%E8%A8%AD%E8%A8%88-%E7%A4%BE%E5%93%A1%E7%B7%8F%E4%BC%9A%E5%A3%B2%E4%B8%8A100%E5%84%84%E5%86%86%E5%B9%B3%E5%9D%87%E5%B9%B4%E5%8F%8E1000%E4%B8%87%E5%86%86%E3%81%93%E3%82%8C%E3%81%8C%E5%89%B5%E6%A5%AD20%E5%91%A8/1165500799338529/",
-    "https://www.facebook.com/groups/210626782302534/posts/29602342279370928/",
-    "https://www.facebook.com/legalscape/posts/%E6%96%B0%E6%A9%9F%E8%83%BD%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%AC%E3%83%AB%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81ailegalscape%E3%81%8Ce-gov%E5%8F%8E%E9%8C%B2%E3%81%AE%E7%8F%BE%E8%A1%8C%E6%B3%95%E4%BB%A4%E6%9D%A1%E6%96%87%E3%82%92ai%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E5%AF%BE%E8%B1%A1%E3%81%AB%E8%BF%BD%E5%8A%A0%E6%9B%B8%E7%B1%8D%E5%88%A4%E4%BE%8B%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E6%B3%95%E4%BB%A4%E3%82%921%E3%81%A4%E3%81%AE%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%A7%E6%A8%AA/1532157085273887/",
-    "https://www.facebook.com/amm.hira/posts/%E3%81%82%E3%82%89%E3%82%86%E3%82%8B%E4%BA%BA%E3%81%AB%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC-%E3%81%AEokada%E3%81%A7%E3%81%99-%E8%91%97%E8%80%85%E3%81%AE%E3%81%8A%E4%B8%80%E4%BA%BA%E7%B4%B0%E8%B0%B7%E5%8A%9F%E3%81%95%E3%82%93%E3%81%AE%E8%91%97%E6%9B%B8%E3%81%8B%E3%82%89%E3%81%AF%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%82%82%E4%BD%95%E5%BA%A6%E3%82%82%E5%AD%A6%E3%81%B0%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E3%81%93%E3%81%A8/4239666602822924/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "業界分析・業界構造の調べ方（一次情報から） note 社長",
-   "results": [
-    "https://note.com/tag/%E6%A5%AD%E7%95%8C%E7%A0%94%E7%A9%B6",
-    "https://rookie.levtech.jp/guide/detail/360019/",
-    "https://campus.doda.jp/career/company/000024.html",
-    "https://note.com/tasuto11/n/n3d32991f6192",
-    "https://www.onecareer.jp/articles/790",
-    "https://job.mynavi.jp/start/special/column/howto_0304/index.html",
-    "https://jp.stanby.com/magazine/entry/192706",
-    "https://note.com/noted_hyssop5858/n/n6dc3034e7fb5",
-    "https://journal.rikunabi.com/p/knowhow/56272.html",
-    "https://note.com/tktr_rr/n/n3f389c555a34"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "業界分析・業界構造の調べ方（一次情報から） X 投稿",
-   "results": [
-    "https://np-labo.com/archives/episode/202507kiji-02",
-    "https://job.mynavi.jp/start/special/column/howto_0304/index.html",
-    "https://job.career-tasu.jp/guide/study/industry-commentary/",
-    "https://www.talent-book.jp/talentbook_official/knowhows/55857",
-    "https://www.onecareer.jp/articles/790",
-    "https://campus.doda.jp/career/company/000024.html",
-    "https://www.ajsa.or.jp/kentei/sns/x/x-works-for-which-industries.html",
-    "https://typeshukatsu.jp/s/article/step/research/57960/",
-    "https://job.rikunabi.com/contents/industry/2489/",
-    "https://crex-consulting.com/column/research/industry-analysis-guide/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "industry analysis primary sources method site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/pulse/primary-vs-secondary-market-research-types-sources-examples-",
-    "https://www.linkedin.com/top-content/training-development/career-pathing-strategies/industry-research-techniques/",
-    "https://www.linkedin.com/pulse/what-5-primary-market-research-methods-ibiglobalresearchsolutions-abkxf",
-    "https://www.linkedin.com/posts/institute-of-historical-research_sources-to-data-excel-and-alternatives-for-activity-7516913208448880640-Y5eT",
-    "https://www.linkedin.com/pulse/primary-secondary-sources-philip-lindeman-md-phd",
-    "https://www.linkedin.com/posts/the-martec-group_actionable-research-for-uncertain-times-activity-7359225576932433920-Yr3X",
-    "https://www.linkedin.com/top-content/marketing/understanding-marketing-funnel-stages/market-research-and-analysis/",
-    "https://www.linkedin.com/pulse/understanding-primary-secondary-market-research-key-differences-hxehf",
-    "https://www.linkedin.com/pulse/primary-market-research-when-use-look-elsewhere-np6lc",
-    "https://www.linkedin.com/pulse/market-research-methods-ultimate-guide-primary-secondary-jp96f"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  }
- ],
- "missing": {},
- "new_this_run": {
+  ],
   "突き合わせ・推定": [
    {
     "quote": "情報収集では、複数の情報源を突き合わせて偏りを避けることも大切です",
@@ -4359,43 +3760,608 @@
     "url": "https://work-strategy.com/gyoukai-kenkyu/",
     "pass": 3,
     "first_seen": "2026-12-03"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "一つは、知名度やイメージだけで業界を選び、実態とのギャップに後で苦しむケース",
-    "url": "https://work-strategy.com/gyoukai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
    },
    {
-    "quote": "もう一つは、情報を集めることが目的化してしまい、いつまでも選考に進めないケースです",
-    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "quote": "整理表ができたら、出典と内容を照合します",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
     "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "一つの意見を鵜呑みにせず、良い面と悪い面の両方を見る癖をつけましょう",
-    "url": "https://work-strategy.com/gyoukai-kenkyu/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "華やかなイメージや知名度だけで判断すると、入社後のギャップにつながりやすいので注意が必要です",
-    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "quote": "とし、人間による照合後にのみ",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "業界研究では、いくつかの落とし穴があります",
-    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "quote": "実際の業界研究では、この表の各情報に一次情報の出典と対象年度を付け、元資料との照合後に確認状態を記録します",
+    "url": "https://note.com/clean_hound9453/n/n810825ede847",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "雰囲気に流されず、数字とロジックに基づいた仮説を持てるようになる",
+    "url": "https://note.com/tatsuya_sabato/n/na08c7463d0fc",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Federal data sources give you the defensible foundation that proprietary research estimates cannot — and they're publicly available at no cost.",
+    "url": "https://vantainsights.com/insights/how-to-research-an-industry",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「（自分の分析や仮説）を踏まえた上で、（企業の未来や戦略に関する）質問をする」",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "最低でも3つは、このような「自分なりの仮説に基づいた未来への質問」を準備して、面接に臨みましょう",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これまであなたがデスクリサーチで築き上げてきた仮説を、現場の社員さんにぶつけ、",
+    "url": "https://note.com/akatsukikaname7/n/n07b57c8b129d",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【3】テスト・品質保証（QA）— 検証担当",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "その後、『納期を守れ』と言われる矛盾",
+    "url": "https://note.com/aruaruteitei/n/n5a56033bc157",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "確認できた事実、自分の仮説、まだ分からないことを分け、次に確かめる問いを1つ残す",
+    "url": "https://note.com/tatsuya_sabato/n/na9bc92107c20",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "経営方針や事業内容、社風など企業により様々な特徴がありますが、企業選びの軸を明確にすることでブレや矛盾がなく説得力のある志望動機を書くことができます",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "論理矛盾が起こらない志望動機を書くためには、必ず大枠の論理、志望動機で言えば「どんな仕事をしたいのか」という大きな枠から整理して、徐々に「この業界・この企業で働きたい」という小さな枠に落とし込むことが重要になります",
+    "url": "https://unistyleinc.com/techniques/1404",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "多くの創業者が、事業アイデアを思いついた段階で「自分のサービスを誰が買うか」を十分に検証しないまま走り始めてしまいます",
+    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIの分析はあくまで「仮説」——現実の顧客の声で検証することが不可欠です",
+    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "まずAIで仮説を作り、すぐに顧客ヒアリングで検証する流れを意識してください",
+    "url": "https://www.speranzapt.com/insight/articles/startup-market-research-ai.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Don't spend $15K on a customer survey to learn your industry's market size — that data exists for free in Census SUSB. Don't commission focus groups to estimate industry growth rates — Census CBP historical data calculates that directly. Primary research earns its ROI only when it answers questions that existing data can't.",
+    "url": "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この2つの目的から逆算すると、調べるべき情報はある程度絞れます",
+    "url": "https://note.com/4kodai_student/n/n298d2518aad8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "全体を俯瞰する業界地図、企業のデータを突き合わせる就職四季報、志望業界を掘り下げる業界別の専門書、そして業界の稼ぎ方そのものを読み解くビジネスモデル本まで、就活のフェーズに合わせて選べるように並べました",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "業界と職種を「掛け算」で考えさせる構成",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "採用サイトの美しい言葉と、四季報の数字を突き合わせる作業が、企業研究の核心になります",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ケース面接やフェルミ推定の対策本は別に必要ですが、その前提となる業界理解はこの1冊で足ります",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "㉚ もうけの仕組み ビジネスモデル大図鑑 404社を徹底検証!｜会社四季報業界地図編集部 編／井上達彦 監修",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "もうけの仕組み: ビジネスモデル大図鑑 404社を徹底検証!",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "就職四季報の数字と、業界地図のシェア情報、業界別の本の記述を突き合わせると、この1行が書けるようになります",
+    "url": "https://note.com/tasuto11/n/n3d32991f6192",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、「企業概要」「事業ポートフォリオ」「財務」「採用情報」だけしか調べない計画になっていたら、「競合比較をもっと厚くしてください」「投資先や具体的プロジェクトも見てください」「人材戦略と採用サイトを照合してください」「若手社員の仕事内容を追加してください」と変更する",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そのうえで、「この3社の中期経営計画を比較し、今後3〜5年でどの領域へ投資しようとしているか整理してください」「統合報告書の人材戦略と採用サイトを照合し、各社がどんな人材を必要としているか比較してください」「決算説明資料から、各事業の利益構成と成長性を比較してください」と依頼する",
+    "url": "https://note.com/shukatsu_decode/n/ncf4c08c027df",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、個々の経験や主観に基づく情報もあるため、全てを鵜呑みにせず、自分なりに検証することが重要です",
+    "url": "https://typeshukatsu.jp/s/article/step/research/57960/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、SNS上の情報は誤った情報が混在していることも多いため、複数の信頼できる情報源を照合し、情報の正確性を見極める姿勢が重要です",
+    "url": "https://www.wakayama-uiturn.jp/arekore/arekore014",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "③その変化が業界の売上/コスト/採用に与える影響を短い仮説にする",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "次に、仮説を1つ立てたら、同じ数だけ「反対の根拠」も探す（例：成長業界でも減速要因は？）と、見落としが減ります",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "③自分の仮説が崩れていないか",
+    "url": "https://br-campus.jp/articles/report/2408",
+    "pass": 3,
+    "first_seen": "2026-11-05"
    }
   ]
  },
- "runs": 27,
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/tktr_rr/n/n3f389c555a34",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomo_job_change/n/n400804952227",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/primalcolors/n/n539d69463238",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ao_1984/n/n821c3549782e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/s_slab/n/n874666d4e4e1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/recsup/n/ncac452672b5a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/start/special/column/howto_1203/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campus.doda.jp/career/company/000024.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://journal.rikunabi.com/p/knowhow/56272.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hr.ababa.co.jp/article/preparation/how-to-do-industry-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crex-consulting.com/column/research/industry-analysis-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://br-campus.jp/articles/report/2408",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crex-consulting.com/column/research/industry-analysis-frameworks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ndlsearch.ndl.go.jp/rnavi/business/post_102076",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkbb.nikkei.co.jp/km/usage/column-202309-023/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nvs.nikkei.co.jp/research/20251014-column/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.onecareer.jp/articles/790",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jws-japan.or.jp/whitecareer/blog/4473",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "業界分析・業界構造の調べ方（一次情報から） site:note.com",
+   "results": [
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://note.com/tomo_job_change/n/n400804952227",
+    "https://note.com/primalcolors/n/n539d69463238",
+    "https://note.com/ao_1984/n/n821c3549782e",
+    "https://note.com/s_slab/n/n874666d4e4e1",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://note.com/jobhuntkeyence/n/n01bbf725a22e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "業界分析・業界構造の調べ方（一次情報から） note",
+   "results": [
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://job.mynavi.jp/start/special/column/howto_1203/index.html",
+    "https://campus.doda.jp/career/company/000024.html",
+    "https://journal.rikunabi.com/p/knowhow/56272.html",
+    "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "https://hr.ababa.co.jp/article/preparation/how-to-do-industry-research/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "業界分析・業界構造の調べ方（一次情報から） やり方",
+   "results": [
+    "https://crex-consulting.com/column/research/industry-analysis-guide/",
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://br-campus.jp/articles/report/2408",
+    "https://crex-consulting.com/column/research/industry-analysis-frameworks/",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://rnavi.ndl.go.jp/jp/guides/theme_honbun_102076.html",
+    "https://nkbb.nikkei.co.jp/km/usage/column-202309-023/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "業界分析・業界構造の調べ方（一次情報から） 事例",
+   "results": [
+    "https://br-campus.jp/articles/report/2408",
+    "https://crex-consulting.com/column/research/industry-analysis-guide/",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://nvs.nikkei.co.jp/research/20251014-column/",
+    "https://work-strategy.com/gyoukai-kenkyu/",
+    "https://www.onecareer.jp/articles/790",
+    "https://jws-japan.or.jp/whitecareer/blog/4473"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "industry analysis primary sources method",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 業界分析・業界構造の調べ方（一次情報から）",
+   "results": [
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://note.com/tomo_job_change/n/n400804952227",
+    "https://note.com/primalcolors/n/n539d69463238",
+    "https://note.com/ao_1984/n/n821c3549782e",
+    "https://note.com/s_slab/n/n874666d4e4e1",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://note.com/jobhuntkeyence/n/n01bbf725a22e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 業界分析・業界構造の調べ方（一次情報から）",
+   "results": [
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://note.com/tomo_job_change/n/n400804952227",
+    "https://note.com/primalcolors/n/n539d69463238",
+    "https://note.com/ao_1984/n/n821c3549782e",
+    "https://note.com/s_slab/n/n874666d4e4e1",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://note.com/jobhuntkeyence/n/n01bbf725a22e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 業界分析・業界構造の調べ方（一次情報から）",
+   "results": [
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://note.com/tomo_job_change/n/n400804952227",
+    "https://note.com/primalcolors/n/n539d69463238",
+    "https://note.com/ao_1984/n/n821c3549782e",
+    "https://note.com/s_slab/n/n874666d4e4e1",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://note.com/jobhuntkeyence/n/n01bbf725a22e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 業界分析・業界構造の調べ方（一次情報から）",
+   "results": [
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://note.com/tomo_job_change/n/n400804952227",
+    "https://note.com/primalcolors/n/n539d69463238",
+    "https://note.com/ao_1984/n/n821c3549782e",
+    "https://note.com/s_slab/n/n874666d4e4e1",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://note.com/jobhuntkeyence/n/n01bbf725a22e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "業界分析・業界構造の調べ方（一次情報から） note 社長",
+   "results": [
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://crex-consulting.com/column/research/industry-analysis-guide/",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://www.youtube.com/watch?v=RfaoWqQZKn0",
+    "https://shukatsu.scenario-p.co.jp/column/gyokai-kenkyu/",
+    "https://www.s-agent.jp/column/63652",
+    "https://hr.ababa.co.jp/article/preparation/how-to-do-industry-research/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "業界分析・業界構造の調べ方（一次情報から） X 投稿",
+   "results": [
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://crex-consulting.com/column/research/industry-analysis-guide/",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://rnavi.ndl.go.jp/jp/guides/theme_honbun_102076.html",
+    "https://www.youtube.com/watch?v=RfaoWqQZKn0",
+    "https://qiita.com/atkyoshizumi/items/867988b2d4d725bf4440",
+    "https://nkbb.nikkei.co.jp/km/usage/column-202309-023/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "industry analysis primary sources method site:linkedin.com",
+   "results": [
+    "https://akta.pro/blog/industry-analysis-method-data-sources-and-example",
+    "https://vantainsights.com/insights/primary-vs-secondary-research",
+    "https://analyzing.markets/methods/industry-analysis/",
+    "https://corporatefinanceinstitute.com/resources/management/industry-analysis-methods/",
+    "https://www.managementstudyguide.com/sources_of_data.htm",
+    "https://www.researchgate.net/publication/364279913_A_Concise_Guide_to_Use_and_Analysis_of_Primary_Sources",
+    "https://vantainsights.com/insights/diy-industry-analysis-checklist",
+    "https://pestleanalysis.com/primary-source-analysis/",
+    "https://www.appinio.com/en/blog/market-research/industry-analysis",
+    "https://researchmethod.net/primary-data/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {},
+ "new_this_run": {
+  "一次情報の探し方": [
+   {
+    "quote": "書籍やネット記事は全体像をつかむのに向き、企業の採用サイトやIR資料はより詳しい実態を教えてくれます",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "そして最も価値が高いのが、説明会やインターン、OB・OG訪問で得られる一次情報です",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ネットの情報だけで完結させず、必ず一次情報に触れることが説得力の差を生みます",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "エージェントは数多くの求人と業界動向を把握しており、あなたの適性を踏まえて意外な業界を提案してくれることもあります",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "求人紹介と合わせて業界のリアルな事情も教えてもらえるため、研究のスピードと精度が上がります",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "研究の過程で得た一次情報や、自分なりに考えた業界の課題・将来像は、他の学生と差をつける説得材料になります",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A. 全体像はネットで十分つかめますが、リアルな実態は説明会やOB訪問などの一次情報でしか分かりません",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ネットや書籍で全体像をつかみ、説明会やOB訪問の一次情報で実態を確かめ、集めた内容をESや面接で語れる形にまとめましょう",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "業界研究のやり方｜進め方・情報収集のコツを徹底解説【2026年最新】 - 働き方戦略ラボ",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「業界研究って何をすればいいのか分からない」「そもそも進め方の正解が知りたい」——就活の中でも、業界研究は取っかかりがつかみにくく後回しにされがちなステップです",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この記事では、業界研究のやり方と情報収集のコツを、2026年の就活事情を踏まえて具体的に解説します",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "業界研究の3ステップ",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「俯瞰→絞る→深掘り」の3ステップ",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "最初のステップである俯瞰には、",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "着目したいのは、ビジネスモデル（どう収益を上げているか）、市場の成長性、働き方や仕事の進め方、求められる人物像、そして自分の価値観との相性です",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "特別なツールを揃える必要はなく、自分が続けやすい方法で情報を蓄積していくことが、無理なく研究を深めるコツです",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループディスカッション対策｜進め方・役割・評価されるコツを徹底解説",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "業界研究は「俯瞰→絞る→深掘り」の3ステップで進めるのが効率的で、目的は知識を集めることではなく",
+    "url": "https://work-strategy.com/gyoukai-kenkyu/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ]
+ },
+ "runs": 28,
  "first_researched_at": "2026-11-05T00:01:43.287812+00:00"
 }

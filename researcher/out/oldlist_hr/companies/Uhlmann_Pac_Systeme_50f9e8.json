@@ -1,0 +1,467 @@
+{
+ "name": "Uhlmann Pac-Systeme",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T23:49:26.836993+00:00",
+ "official_url": "https://www.uhlmann.de/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Uhlmann Pac-Systeme is the world’s leading system provider for the packaging of pharmaceuticals in blisters, trays, bottles and cartons.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "in the area of pharmaceutical packaging as well as consulting, project management, services and digital solutions.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "and more than 40 agencies provide support in all matters relating to pharmaceutical packaging.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "We provide holistic support in the development and implementation of new packaging solutions – with a focus on their environmental impact. Here you will find further information about our consulting services and the capabilities of the Uhlmann Packaging Competence Center.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "From material selection through to validated line integration, our in-depth expertise and smart technologies enable the process-reliable implementation of more resource-efficient and circular pharmaceutical packaging.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "Packaging for parenteral products",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "Parenteral medicines are becoming increasingly important worldwide, yet secondary packaging presents the pharmaceutical industry with a wide range of challenges. Uhlmann solutions make parenteral packaging safe, gentle and efficient.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "Supplying patients with safe and effective medicinal products – this is made possible by rules on traceability or track-and-trace solutions in the pharmaceutical industry.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "Award for company-wide AI transformation approach",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "How SAP and Uhlmann future proof value creation",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "in daily use for international pharmaceutical companies, generics manufacturers and contract packagers.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "and more than 40 agencies provide support in all matters relating to pharmaceutical packaging.",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Where Uhlmann is part of the family",
+    "url": "https://www.uhlmann.de/en",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Uhlmann Pac-Systeme | Laupheim - FacebookUhlmann Pac-Systeme GmbH & Co. KGUhlmannPacSysteme - YouTube 1 day ago · For the first time, Uhlmann Pac-Systeme, KOCH Pac- Systeme GmbH and Cremer Speciaalmachines B.V. are presenting their activities and priorities in a joint Uhlmann Group Sustainability Report. Current jobs at Muster! Career and interesting jobs with perspective on a comfortable and easy",
+    "url": "https://www.facebook.com/UhlmannPacSysteme/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.uhlmann.de/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.chilis.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chilis.com/locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yelp.com/search?find_desc=chilis&find_loc=Groton,+CT+06340",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://modelrec.com/best-counter-depth-french-door-refrigerators/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhg.com/best-counter-depth-refrigerators-11726690",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://whoismcafee.com/best-counter-depth-french-door-refrigerators/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhg.com/best-french-door-refrigerators-7485324",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://xhamster.com/gay/search/glasses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xhamster.com/gay/search/gay+men+with+glasses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaymaletube.com/blocked-us-arizona/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaydemon.com/gallery/tag/glasses/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tickets.ai.obi.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://authenticator.obi.org/login/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://donorexpress.obi.org/external/files/sops/480.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://donorexpress.obi.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://heaterguides.com/how-to-switch-from-tank-water-heater-to-tankless/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://realitypathing.com/water-heater-switching-from-tank-to-tankless-diy-installation-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://waterheatersnow.com/switching-from-tank-to-tankless-water-heater-a-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airworkssolutions.com/blog/switching-from-tank-to-tankless-water-heater",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/UhlmannPacSysteme/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Uhlmann Pac-Systeme 日本 導入",
+   "results": [
+    "https://www.chilis.com/",
+    "https://www.chilis.com/locations",
+    "https://www.yelp.com/search?find_desc=chilis&find_loc=Groton,+CT+06340",
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/login",
+    "https://myaccount.microsoft.com/ "
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "Uhlmann Pac-Systeme 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://modelrec.com/best-counter-depth-french-door-refrigerators/",
+    "https://www.bhg.com/best-counter-depth-refrigerators-11726690",
+    "https://whoismcafee.com/best-counter-depth-french-door-refrigerators/",
+    "https://www.bhg.com/best-french-door-refrigerators-7485324",
+    "https://www.ofzenandcomputing.com/best-counter-depth-refrigerator-french-door/",
+    "https://www.ofzenandcomputing.com/best-french-door-refrigerator-counter-depth/",
+    "https://www.pwice.com/best-counter-depth-french-door-refrigerators/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uhlmann Pac-Systeme Japan",
+   "results": [
+    "https://xhamster.com/gay/search/glasses",
+    "https://xhamster.com/gay/search/gay+men+with+glasses",
+    "https://www.gaymaletube.com/cat/glasses",
+    "https://www.gaydemon.com/gallery/tag/glasses/",
+    "https://www.xgaytube.com/category/glasses",
+    "https://www.good-gay.com/category/glasses"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "Uhlmann Pac-Systeme manufacturing customer case study",
+   "results": [
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/manage-organizations-for-a-work-or-school-account-in-the-my-account-portal",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-gb/contactus"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Uhlmann Pac-Systeme white label OR reseller OR partner program",
+   "results": [
+    "https://tickets.ai.obi.org/",
+    "https://authenticator.obi.org/login/",
+    "https://donorexpress.obi.org/external/files/sops/480.pdf",
+    "https://donorexpress.obi.org/",
+    "https://dexform.proxy.obi.org/FAQ_FINAL.pdf",
+    "https://eng.proxy.obi.org/internal/auth/signin",
+    "https://dexform.proxy.obi.org/",
+    "https://therapeuticform0075.proxy.obi.org/",
+    "https://eng.proxy.obi.org/gateway/high-school/championship",
+    "https://tickets.ai.obi.org/view-vouchers"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Uhlmann Pac-Systeme founded funding employees revenue",
+   "results": [
+    "https://heaterguides.com/how-to-switch-from-tank-water-heater-to-tankless/",
+    "https://realitypathing.com/water-heater-switching-from-tank-to-tankless-diy-installation-overview/",
+    "https://waterheatersnow.com/switching-from-tank-to-tankless-water-heater-a-guide/",
+    "https://airworkssolutions.com/blog/switching-from-tank-to-tankless-water-heater",
+    "https://tanklessauthority.com/converting-tank-to-tankless/",
+    "https://www.hometips.com/diy-how-to/water-heater-tankless-install.html",
+    "https://www.onehourheatandair.com/expert-tips/home-life/how-to-make-the-tank-to-tankless-water-heater-co/",
+    "https://h2obungalow.com/how-to-change-to-a-tankless-water-heater/",
+    "https://www.homedepot.com/c/ah/how-to-install-a-tankless-gas-water-heater/9ba683603be9fa5395fab904246ec3f",
+    "https://afmplumbingheating.com/converting-tankless-water-heater-practical/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:note.com Uhlmann Pac-Systeme",
+   "results": [
+    "https://www.ferroman.com/raju-koirala-ferroman-mena-apac/",
+    "https://www.ferroman.com/",
+    "https://www.ferroman.com/special-steel/",
+    "https://www.ferroman.com/who-we-are/",
+    "https://www.ferroman.com/news-release/",
+    "https://www.ferroman.com/running-wolf-132-aka-mika-neffling/",
+    "https://www.ferroman.com/heatbox-heating/",
+    "https://www.ferroman.com/what-we-do/",
+    "https://www.ferroman.com/ola-axelsson-appointed-ceo-to-drive-digitalization-and-green-steel-innovation/",
+    "https://www.ferroman.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Uhlmann Pac-Systeme",
+   "results": [
+    "https://en.wikipedia.org/wiki/Kimi_Antonelli",
+    "https://it.wikipedia.org/wiki/Andrea_Kimi_Antonelli",
+    "https://www.bbc.co.uk/sport/formula1/articles/c6m2dj7ze9v2o",
+    "https://www.youtube.com/watch?v=75g-CHdWTTQ",
+    "https://www.youtube.com/watch?v=FxOsiO6o4Wg",
+    "https://www.bbc.co.uk/sport/formula1/articles/c0rdvxdwwwwo",
+    "https://roundtable.io/sports/f1/news/kimi-antonellis-historic-2026-f1-season-all-the-records-broken",
+    "https://www.formula1.com/en/drivers/kimi-antonelli",
+    "https://www.espn.com/f1/story/_/id/49535255/who-kimi-antonelli-mercedes-age-career-salary-f1-records",
+    "https://www.skysports.com/f1/news/13606682/kimi-antonelli-crowned-2026-f1-world-champion-as-max-verstappen-wins-wild-mexico-city-grand-prix-from-lewis-hamilton"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com Uhlmann Pac-Systeme",
+   "results": [
+    "https://www.xvideos.com/video.ieiebhf60f8/abg_jepang",
+    "https://en.m.wikipedia.org/wiki/Amazon_(company)",
+    "https://hiring.amazon.com/",
+    "https://www.amazon.jobs/",
+    "https://www.facebook.com/Amazon/",
+    "https://www.amazon.com/",
+    "https://www.amazon.com/stores/Homepage/page/1C97BE5A-7354-49E3-828D-1A49B8513E5E",
+    "https://amc.amazon.com/",
+    "https://music.amazon.com/",
+    "https://pharmacy.amazon.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:facebook.com Uhlmann Pac-Systeme",
+   "results": [
+    "https://www.amazon.com/celine-tshirt/s?k=celine+tshirt",
+    "https://www.amazon.com/celine-tshirt-men/s?k=celine+tshirt+men",
+    "https://www.ebay.com/sch/i.html?_nkw=celine+t+shirt+men&_sop=12",
+    "https://www.ebay.com/b/celine-t-shirt/bn_7024742228",
+    "https://www.celine.com/en-us/women/ready-to-wear/t-shirts-and-sweatshirts/",
+    "https://www.celine.com/en-int/men/ready-to-wear/t-shirts-and-sweatshirts/",
+    "https://www.etsy.com/market/celine_logo_shirt",
+    "https://www.mrporter.com/en-us/mens/designer/celine/clothing/t-shirts/logo-t-shirts",
+    "https://www.mrporter.com/en-us/mens/designer/celine/clothing/t-shirts/printed-t-shirts",
+    "https://www.etsy.com/market/celine_tshirt"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Uhlmann Pac-Systeme note 社長",
+   "results": [
+    "https://www.merakigreekgrill.com/",
+    "https://www.merakigreekgrill.com/menu",
+    "https://www.merakigreekgrill.com/locations",
+    "https://www.merakigreekgrill.com/catering",
+    "https://www.merakigreekgrill.com/about-1",
+    "https://www.merakigreekgrill.com/catering-details",
+    "https://www.merakigreekgrill.com/press",
+    "https://www.merakigreekgrill.com/pioneer-pkwy-apply",
+    "https://www.merakigreekgrill.com/press/page/2",
+    "https://www.merakigreekgrill.com/blog-feed.xml"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Uhlmann Pac-Systeme X 投稿",
+   "results": [
+    "https://www.uhlmann.de/en",
+    "https://www.uhlmann.de/zh",
+    "https://www.uhlmann-group.com/",
+    "https://www.facebook.com/UhlmannPacSysteme/",
+    "https://www.youtube.com/UhlmannPacSysteme",
+    "https://career.uhlmann.de/",
+    "https://career.uhlmann.de/eng"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

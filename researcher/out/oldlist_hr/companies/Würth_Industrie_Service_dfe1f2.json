@@ -1,0 +1,843 @@
+{
+ "name": "Würth Industrie Service",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T23:55:39.977852+00:00",
+ "official_url": "https://www.wuerth-industrie.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Informieren Sie sich über unsere Events, kommen Sie vorbei und lassen Sie uns gemeinsam über Ihre Möglichkeiten rund um ein effizientes C-Teile-Management sprechen.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "C-Teile-Management für maximale Versorgungssicherheit und Produktivität!",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Würth Industrie Service bietet Ihnen ganzheitliche Logistiksysteme für die automatisierte, effiziente Versorgung mit Produktionsmaterialien sowie Hilfs- und Betriebsstoffen.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsversorgung",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Automatische just-in-time Nachbestückung von Produktionsmaterialien durch das Zwei-Behälter-System mit RFID-Technologie.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Unser Sortiment umfasst mehr als 1.400.000 Artikel. Darunter Verbindungselemente im Bereich Standard- und Sonderteile sowie MRO-Produkte.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Mehr zu unserer Produktpalette",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Unser hauseigenes akkreditiertes Prüflabor ist für mehr als 80 normgerechte Verfahren akkreditiert und agiert als offizielle Prüfstelle.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Mehr zu unserem Prüflabor",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Wir nehmen Ihnen den Beschaffungsprozess der Sonder- und Zeichnungsteile ab und unterstützen Sie von der Idee bis zur Serie.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "18.11.2026 | Handschuhe, Klebstoffe oder Schraubendreher: In produzierenden Unternehmen müssen zahlreiche Hilfs- und Betriebsstoffe zuverlässig und bedarfsgerecht zur Verfügung stehen. Was vielerorts noch über manuelle Prozesse und personell besetzten Materialausgaben organisiert wird, lässt sich heute digital und automatisiert abbilden. Mit dem 1.000sten ORSY",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Katastrophenschutz erprobt Ernstfall im Taubertal",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "TechDay und Programming Day 2026",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Programmieren erleben: Würth Industrie Service lädt zum Programming Day 2026 ein",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "19.03.2026 | Wie entsteht eigentlich Software, die ganze Prozesse steuert, digitale Lösungen ermöglicht oder Menschen im Arbeitsalltag unterstützt? Diese und viele weitere Fragen beantwortet die Würth Industrie Service GmbH & Co. KG beim Programming Day am Mittwoch, dem 1. April 2026 im Industriepark Würth in Bad Mergentheim.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "16.02.2026 |Wie gestaltet sich die digitale Zukunft der Industrie und welche Technologien prägen den Arbeitsalltag eines international agierenden Unternehmens mit hochautomatisierten Logistiklösungen? Antworten darauf erhalten Studierende beim TechDay der Würth Industrie Service am 04. März 2026 im Industriepark Würth in Bad Mergentheim.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "05.06.2025 | Wo Solidarität auf Verbundenheit trifft, Verantwortung auf Engagement und Gemeinschaft auf Unterstützung: Anlässlich des 26. Ketterberg Dialogs im April 2025 nutzte die Würth Industrie Service erneut die Gelegenheit, Gutes zu tun. So konnten 2.750 Euro für die gemeinnützige Organisation „Freunde helfen! Konvoi gGmbH“ gesammelt werden.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "11.03.2025 | Wir haben für jedes indirekte Material die passende automatisierte Systemlösung. Nehmen Sie die Herausforderung an und machen Sie Ihre Prozesse bei unserem Triathlon der Systeme zukunftsfähig. Ob Schnelligkeit, Ausdauer oder Präzision – wer in allen Disziplinen punktet, erreicht optimierte und kosteneffiziente Prozesse.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "26.02.2025 | Als führender Spezialist in der C-Teile-Logistik bieten wir maßgeschneiderte Lösungen zur Optimierung Ihrer Beschaffungs- und Logistikprozesse – von der Produktion über die Materialwirtschaft bis hin zum direkten Einsatz am Arbeitsplatz. Boosten Sie Ihre Produktion, Materialwirtschaft sowie Arbeitsplatzversorgung.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Produktion trifft auf Logistik",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "04.02.2025 | Vom 11. bis 13. März 2025 zeigt die LogiMAT 2025 als führende Intralogistikmesse, was die Branche bewegt. Auch die Würth Industrie Service sowie die Adolf Würth GmbH & Co. KG sind in Stuttgart gemeinsam vor Ort und stellen auf ihrem Gemeinschaftsstand H31 in Halle 1 die ganzheitlichen Lösungen für die Produktions- und Betriebsmittelversorgung bis hin zum Verbrauchsort vor.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Regalsysteme des C-Teile-Experten für eine gesteigerte Produktivität entlang der Materialwirtschaft und Lagerhaltung. Und das ganz nach dem Motto „Raus vom Fahrzeug, rein in die Station!“.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "12.09.2024 | Olympiaden meistern, Pokale basteln, im Wildpark klettern: All das bot das 14. MiKi-Sommerlager der Würth Industrie Service. Vom 26. August bis 06. September 2024 wurdenrund 60 Mitarbeiter Kinder im Alter von 6 bis 11 Jahren mit einem abwechslungsreichen Programm rund um das Gelände der Kopernikus Realschule in Bad Mergentheim betreut.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "01.08.2024 | Nun konnte das erweiterte Logistikzentrum der Würth Industrie Service planmäßig in Betrieb genommen werden. Mit Baudimensionen auf Rekordniveau, wie es sie selten in dieser Gesamtkomplexität gibt, reiht sich das Projekt als bedeutender Meilenstein in die 25-jährige Firmengeschichte des CTeile-Experten ein.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "10.06.2024 | Rund 5.900 Unternehmen und Institutionen mit insgesamt knapp 15 Millionen Beschäftigten haben die Charta der Vielfalt bereits unterzeichnet und es werden kontinuierlich mehr. Keine Frage, dass die Würth Industrie Service eine solche Initiative unterstützt und seit April 2024 zu den Unterzeichnern zählt.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Würth Industrie Service versorgt produzierende Industrieunternehmen mit modular aufgebauten C-Teile-Management-Lösungen. Das ergibt bis heute mehr als 20.000 individuelle Beschaffungslösungen unter der Marke CPS",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Baukastenartig können sich Kunden jede Systemlösung entsprechend Ihrer Situation anpassen:",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "entsprechend Ihrer individuellen Bedürfnisse",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "entsprechend Ihrer Mengenbedarfe",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "entsprechend Ihrer spezifischen Branche",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Im Mittelpunkt aller C-Teile-Lösungen steht die Sicherheit im Produkt, im Prozess und in der Belieferung. Alle C-Teile zum richtigen Zeitpunkt, in der richtigen Menge, in der richtigen Qualität, am richtigen Ort, zum angemessenen Preis zur Verfügung stellen.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Handschuhe, Klebstoffe oder Schraubendreher: In produzierenden Unternehmen müssen zahlreiche Hilfs- und Betriebsstoffe zuverlässig und bedarfsgerecht zur Verfügung stehen. Was vielerorts noch über manuelle Prozesse und personell besetzten Materialausgaben organisiert wird, lässt sich heute digital und automatisiert abbilden. Mit dem 1.000sten ORSY",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Smarte Versorgung für saubere Prozesse",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Regalwelt. An über 100 SEMO-Stationen mit rund 8.000 Behältern und mehr als 200 Artikeln wird eine effiziente und bedarfsgerechte Lagerhaltung sowie Materialbeschaffung ermöglicht, die Zeit und Kosten spart und die Produktivität steigert.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "seit letztem Jahr am Standort Nilkheim/Aschaffenburg für eine gesteigerte Produktivität. Nicht nur am Routenzug selbst, sondern auch im Durchgangsbereich von Montage zum Supermarkt sorgt das Gerät für maximale Flexibilität.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Seit nun über 25 Jahren setzt die WOLF GmbH als einer der ersten Kanban-Kunden der Würth Industrie Service auf die intelligenten Kanban-Systemlösungen, um ein Höchstmaß an Prozess-, Qualitäts- und Versorgungssicherheit zu realisieren. Am 15. und 16. Dezember 2022 feierten WOLF und Würth Industrie Service in Bad Mergentheim den Meilenstein.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Für die digitale Lagerverwaltung und lückenlose Nachschubsteuerung innerhalb der Produktionsversorgung setzt WISAR, Wyser + Anliker auf das Waagensystem iSCALE. Das System meldet dabei die Bedarfe von Produktionsmaterialien und weiteren Kleinteilen anhand von Gewicht.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Vernetzte und aufeinander abgestimmte Logistikabläufe bilden den Ausgangspunkt für Industrie 4.0 im modernen C-Teile-Management. Durch den Einsatz der RFID-Technologie profitiert nun auch AGCO | Fendt am Produktionsstandort für Ladewagenbau in Waldstetten.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Äußerst vielfältige Möglichkeiten zu haben, die Versorgung der Produktionslinien mit C-Teilen neu zu strukturieren und auf die Prozesse in der Fertigung passgenau auszurichten - das war die Herausforderung bei Bauer Gear Motor GmbH.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Um die maximale Verfügbarkeit von C-Teile im Fertigungsprozess zu sichern, müssen geeignete Servicelösungen zur automatischen Nachbestückung realisiert werden. Der Automatisierungsspezialist Festo wurde daher mit einer neuen RFID-Lösung ausgestattet.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Für den Innovationstreiber Gerhardi Kunststofftechnik GmbH ist ein scannergestützes Beschaffungssystem mit Online-Shop-Anbindung eine unverzichtbare Voraussetzung für einen nahtlosen Ablauf der \"Just-in-time\"-Produktion. Ein automatisierter Prozess war gefragt, der standardisiert ist, aber flexible Bestellmöglichkeiten offen lässt.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Höchstes Qualitätsniveau, Präzision, Beständigkeit und Sicherheit sind im Hause SENNEBOGEN bei Maschinen und bei Prozessen gefragt. Um bei jährlich mehreren Tonnen verbauten Verschraubungen absolute Liefergenauigkeit zu gewährleisten, setzt SENNEBOGEN auf den Einsatz innovativer Technologien zur Produktionsversorgung.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Produkt- und Systembroschüren",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Ergänzende Datenschutzhinweise, insbesondere zu Ihren Rechten auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Beschwerde, finden Sie in unserer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie sind noch gar nicht Würth Kunde? Dann registrieren Sie sich hier einfach online in wenigen Schritten. Bei einer erfolgreichen Prüfung der eingegebenen Daten haben Sie Zugriff auf alle Preise und können sofort bestellen. Klicken Sie dazu auf",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Um sich mit Ihrer Mobilfunknummer einloggen zu können, muss diese im Registrierungsprozess verifiziert worden sein. Bitte nutzen Sie Ihre Partnernummer, wenn Sie Ihre Mobilfunknummer noch nicht verifiziert haben. Nach dem Login haben Sie die Möglichkeit diese unter \"Mein Konto\" zu verifizieren.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie sind noch kein Würth-Kunde? Sie können sich mit wenigen Schritten online registrieren. Wenn Sie sich erfolgreich registriert haben, können Sie alle Preise sehen und eine Bestellung auslösen. Klicken Sie auf \"Jetzt registrieren\".",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Mit Produkten aus Bereichen wie Hydraulik, Pneumatik, Anschlagmittel und vielen weiteren erweitern wir kontinuierlich unser technisches Industriesortiment für Sie.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Gemeinsam mit Ihnen und basierend auf Ihren Anforderungen entwickeln wir uns stetig weiter. Unser Sortiment und Knowhow gehen weit über den klassischen C-Teile Bereich hinaus, sodass Sie auch bei technisch anspruchsvollen Produkten auf uns zählen können.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte und Zubehör für druckluftbetriebene Systeme",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Unser breites Produktspektrum an Schellen lässt keine Wünsche offen",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Passgenaue Produkte und Lösungen für jede Branche",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Ob im klassischen Anlagen- und Maschinenbau, in den Windanlagen an der Küste Deutschlands, den Erzminen Australiens oder auf den Schienen Europas, unsere Produkte und Dienstleistungen sind überall gleichermaßen vertreten. Gemeinsam. Verantwortungsvoll. Innovativ.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Diskutieren Sie Ihre Anforderungen mit unseren Expertinnen und Experten. Wir finden gemeinsam eine Lösung für Ihre technische Fragestellung beraten Sie hingehend der passenden Produkt- und Systemlösungen.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "productsupport@wuerth-industrie.com",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Ergänzende Datenschutzhinweise, insbesondere zu Ihren Rechten auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Beschwerde, finden Sie in unserer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie sind noch gar nicht Würth Kunde? Dann registrieren Sie sich hier einfach online in wenigen Schritten. Bei einer erfolgreichen Prüfung der eingegebenen Daten haben Sie Zugriff auf alle Preise und können sofort bestellen. Klicken Sie dazu auf",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Um sich mit Ihrer Mobilfunknummer einloggen zu können, muss diese im Registrierungsprozess verifiziert worden sein. Bitte nutzen Sie Ihre Partnernummer, wenn Sie Ihre Mobilfunknummer noch nicht verifiziert haben. Nach dem Login haben Sie die Möglichkeit diese unter \"Mein Konto\" zu verifizieren.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie sind noch kein Würth-Kunde? Sie können sich mit wenigen Schritten online registrieren. Wenn Sie sich erfolgreich registriert haben, können Sie alle Preise sehen und eine Bestellung auslösen. Klicken Sie auf \"Jetzt registrieren\".",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Zukunft der Automobilindustrie im Fokus beim Automotive Symposium der Würth Industrie Service",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "11.03.2024 | Das Würth Industrial NetWORK, kurz WINWORK",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Karrierekompass: Ausbildung mit Zukunft bei Würth Industrie Service",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Zu den Karrieremöglichkeiten",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Zu den Karrieremöglichkeiten",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/profil_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Wir versorgen Sie gerne mit allen Informationen und Neuigkeiten zu unserem Unternehmen. Neben Fachthemen rund um die Themen C-Teile-Beschaffung, Logistik, Innovationen, Industrie 4.0, Systeme sowie Produkte, informieren wir Sie auch über Neuigkeiten der Würth-Gruppe sowie über die Themen Unternehmen, Karriere, Engagement und Veranstaltungen.",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/profil_cteilepartner.php",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "pass": 1
+   },
+   {
+    "quote": "info@wuerth-industrie.com",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/profil_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/profil_cteilepartner.php",
+    "pass": 1
+   },
+   {
+    "quote": "info@wuerth-industrie.com",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/kontakt_ansprechpartner/ihre_ansprechpartner/kontaktinformationen.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/kontakt_ansprechpartner/ihre_ansprechpartner/kontaktinformationen.php",
+    "pass": 1
+   },
+   {
+    "quote": "info@wuerth-industrie.com",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/kontakt_ansprechpartner/anfahrtsbeschreibungen/anfahrt_drillberg.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/kontakt_ansprechpartner/anfahrtsbeschreibungen/anfahrt_drillberg.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/oikos_group/oikos_group.php",
+    "pass": 1
+   },
+   {
+    "quote": "Sie erhalten Ihre Partnernummer zusammen mit den Informationen zum Login im Würth Online-Shop nach erfolgreicher Registrierung oder Freischaltung durch Ihren Ansprechpartner im Außendienst per E-Mail an die von Ihnen angegebene E-Mail Adresse zugestellt. Sollten Sie diese Daten gerade nicht zur Hand haben, rufen Sie einfach unsere Service Hotline an unter der Telefonnummer",
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/kontakt_ansprechpartner/ihre_ansprechpartner/kontaktformular_wuerthindustrie.php",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/success_stories.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/produkt/hydraulikpneumatik/technischesindustriesortiment.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/wuerthindustrie_cteilepartner.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/profil_cteilepartner.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/kontakt_ansprechpartner/ihre_ansprechpartner/kontaktinformationen.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/kontakt_ansprechpartner/anfahrtsbeschreibungen/anfahrt_drillberg.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/cteile_management/referenzen/oikos_group/oikos_group.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/kontakt_ansprechpartner/ihre_ansprechpartner/kontaktformular_wuerthindustrie.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.wuerth-industrie.com/web/media/pictures/wuerthindustrie/unternehmen/presse/2026/HP_Presseinformation_Partnerschaft_Kannegiesser_und_Wuerth_Industrie_Service.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/media/pictures/wuerthindustrie/unternehmen/presse/2025_1/Presseinformation_Girls_Day_Einladung.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/media/system/layout_wl2bootstrap/bootstrap_system_images/svg_logos/logo_wis.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wuerth-industrie.com/web/media/pictures/wuerthindustrie/unternehmen/presse/bilder_newsroom/2026_1/FirstSpirit_1772177029868Jubilaeum_res_wl2_frontpage_580.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://neis1.com/premium-audit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.neisinsurance.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.neisinsurance.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnicalculator.com/math/square-root",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://texaslonghorns.com/sports/football/roster/brady-sarkisian/16984",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://longhornswire.usatoday.com/story/sports/2025/04/06/getting-to-know-new-dad-steve-sarkisians-first-son-texas-longhorns/82955331007/",
+    "status": "http_402",
+    "method": "http"
+   },
+   {
+    "url": "https://www.on3.com/teams/texas-longhorns/news/brady-sarkisian-son-of-steve-sarkisian-commits-to-the-texas-longhorns-as-a-preferred-walk-on/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sportskeeda.com/college-football/news-i-took-headsets-off-steve-sarkisian-shares-proud-dad-moment-watching-son-brady-play-for-the-longhorns",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.msn.com/en-us/play/games/Jigsaw-Solitaire/cg-9nljmfbvx7xj",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jigsolitaire.online/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://playgama.com/game/jigsaw-solitaire-puzzle",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jigsolitaire.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/sriram-srinivasan-75b17020",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sriram-srinivasan-68342425",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sriram-srinivasan-9bba6a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sriram-srinivasan-7168586",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/manage-organizations-for-a-work-or-school-account-in-the-my-account-portal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/United_States_one-hundred-dollar_bill",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coin-identifier.com/blog/historical-coin-profiles/who-is-on-the-100-dollar-bill",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uscurrency.gov/denominations/100",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thesilverpicker.com/currency-collecting/100-dollar-bills-worth-money/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Würth Industrie Service 日本 導入",
+   "results": [
+    "https://neis1.com/premium-audit",
+    "https://www.neisinsurance.com/",
+    "https://www.neisinsurance.com/about-us/",
+    "https://www.omnicalculator.com/math/square-root",
+    "https://www.storyofmathematics.com/square-roots/square-root-of-123/",
+    "https://factually.co/fact-checks/science/square-root-123-f50238",
+    "https://www.easycalculation.com/square-roots-123.html",
+    "https://www.wordplays.com/crossword-solver/___-discord.comsquare-root-123",
+    "https://www.wordplays.com/crossword-solver/discord.com-quare-root-123",
+    "https://www.wolframalpha.com/input?i=square+root+123"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Würth Industrie Service 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://texaslonghorns.com/sports/football/roster/brady-sarkisian/16984",
+    "https://longhornswire.usatoday.com/story/sports/2025/04/06/getting-to-know-new-dad-steve-sarkisians-first-son-texas-longhorns/82955331007/",
+    "https://www.on3.com/teams/texas-longhorns/news/brady-sarkisian-son-of-steve-sarkisian-commits-to-the-texas-longhorns-as-a-preferred-walk-on/",
+    "https://www.sportskeeda.com/college-football/news-i-took-headsets-off-steve-sarkisian-shares-proud-dad-moment-watching-son-brady-play-for-the-longhorns",
+    "https://www.collegenetworth.com/brady-sarkisian-texas/",
+    "https://www.heartlandcollegesports.com/2022/12/15/steve-sarkisians-son-brady-commits-to-texas-as-preferred-walk-on/",
+    "https://atozsports.com/college-football/texas-longhorns-news/steve-sarkisian-gets-to-be-a-dad-shares-emotional-thoughts-about-watching-his-son-brady-play-for-texas-football/",
+    "https://bluewaterhealthyliving.com/news/national-news/texas/getting-to-know-steve-sarkisians-first-son-texas-lb-brady/",
+    "https://thecelebritymag.co.uk/brady-sarkisian/",
+    "https://www.kxan.com/video/steve-sarkisian-calls-his-sons-first-tackle-a-cool-dad-moment/11095675/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Würth Industrie Service Japan",
+   "results": [
+    "https://www.msn.com/en-us/play/games/Jigsaw-Solitaire/cg-9nljmfbvx7xj",
+    "https://jigsolitaire.online/",
+    "https://playgama.com/game/jigsaw-solitaire-puzzle",
+    "https://jigsolitaire.net/",
+    "https://cardandpuzzle.com/jigsaw-solitaire/",
+    "https://moondropgames.com/game/jigsaw-solitaire",
+    "https://jigsolitaire.com/en/",
+    "https://allwebgames.com/g/jigsaw-solitaire-488525",
+    "https://playgama.com/game/jigpic-solitaire",
+    "https://www.crazygames.com/game/jigpic-solitaire"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Würth Industrie Service manufacturing customer case study",
+   "results": [
+    "https://www.linkedin.com/in/sriram-srinivasan-75b17020",
+    "https://www.linkedin.com/in/sriram-srinivasan-68342425",
+    "https://www.linkedin.com/in/sriram-srinivasan-9bba6a",
+    "https://www.linkedin.com/in/sriram-srinivasan-7168586",
+    "https://www.linkedin.com/in/sriram-srinivasan00",
+    "https://www.linkedin.com/in/sriramsr",
+    "https://www.linkedin.com/in/sriram-srinivasan-840717b",
+    "https://www.linkedin.com/in/sriram-ts",
+    "https://ca.linkedin.com/in/sriram-srinivasan-b6a693333",
+    "https://in.linkedin.com/in/sriram-srinivasan-"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Würth Industrie Service white label OR reseller OR partner program",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/manage-organizations-for-a-work-or-school-account-in-the-my-account-portal",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-gb/contactus"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Würth Industrie Service founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/United_States_one-hundred-dollar_bill",
+    "https://coin-identifier.com/blog/historical-coin-profiles/who-is-on-the-100-dollar-bill",
+    "https://www.uscurrency.gov/denominations/100",
+    "https://thesilverpicker.com/currency-collecting/100-dollar-bills-worth-money/",
+    "https://www.youtube.com/watch?v=DpuDOTvEZWM",
+    "https://www.wikihow.com/Check-if-a-100-Dollar-Bill-Is-Real",
+    "https://www.chroniclecollectibles.com/c-note-100-dollar-bill/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Würth Industrie Service",
+   "results": [
+    "https://www.thesaurus.com/browse/hate",
+    "https://www.wordhippo.com/what-is/the-opposite-of/hatred.html",
+    "https://www.synonyms.com/antonyms/hate+",
+    "https://www.wordhippo.com/what-is/the-opposite-of/hate.html",
+    "https://www.powerthesaurus.org/hate/antonyms",
+    "https://www.merriam-webster.com/thesaurus/hate",
+    "https://www.merriam-webster.com/thesaurus/hates",
+    "https://promova.com/antonyms-of/hate",
+    "https://www.examveda.com/antonym-of-hate-100651/",
+    "https://www.classicthesaurus.com/hate/antonyms/hatred"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Würth Industrie Service",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "https://www.calculateme.com/length/meters/to-centimeters/10",
+    "https://www.rapidtables.com/convert/length/cm-to-meter.html",
+    "https://www.unitconverters.net/length/m-to-cm.htm",
+    "https://www.omnicalculator.com/conversion/centimeter",
+    "https://www.symbolab.com/calculator/construction/meters_centimeters_calculator",
+    "https://www.metric-conversions.org/length/meters-to-centimeters.htm",
+    "https://www.unitconverters.net/length/cm-to-inches.htm",
+    "https://brainly.in/question/60749358",
+    "https://www.thecalculatorsite.com/conversions/common/height-converter.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com Würth Industrie Service",
+   "results": [
+    "https://www.rd.com/article/christmas-jokes/",
+    "https://parade.com/1059328/marynliles/christmas-jokes/",
+    "https://www.goodhousekeeping.com/holidays/christmas-ideas/a35399/christmas-jokes/",
+    "https://upjoke.com/christmas-jokes",
+    "https://www.familyeducation.com/entertainment-activities/holidays/christmas/festive-christmas-jokes-to-make-kids-chuckle",
+    "https://www.southernliving.com/christmas-jokes-puns-6524971",
+    "https://www.familyeducation.com/entertainment-activities/holidays/christmas/dad-jokes-for-christmas-to-sleigh-the-season",
+    "https://www.goodhousekeeping.com/uk/christmas/a62814552/christmas-jokes/",
+    "https://www.today.com/life/holidays/christmas-jokes-rcna48067",
+    "https://www.humormatters.com/holidays/Christmas/xmasjokes.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com Würth Industrie Service",
+   "results": [
+    "https://ifcatholics.net/contact-us",
+    "https://www.ifcatholics.net/",
+    "https://thechurchmap.com/church/id/idaho-falls/pope-saint-john-paul-ii-parish",
+    "https://www.findglocal.com/US/Idaho-Falls/101328098142484/Pope-Saint-John-Paul-II-Parish---Parroquia-Papa-San-Juan-Pablo-II",
+    "https://churchdirectoryusa.com/churches/idaho/idaho-falls/saint-john-paul-ii-catholic-church",
+    "https://www.chamberofcommerce.com/business-directory/idaho/idaho-falls/catholic-church/37184538-pope-saint-john-paul-ii-parish",
+    "https://www.facebook.com/ifcatholics.net/",
+    "https://www.mapquest.com/us/idaho/pope-saint-john-paul-ii-parish-809139584",
+    "https://www.mapquest.com/us/idaho/pope-st-john-paul-ii-catholic-parish-380484154",
+    "https://massfinderapp.com/idaho/idaho-falls/pope-saint-john-paul-ii-parish/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Würth Industrie Service note 社長",
+   "results": [
+    "https://www.ziprecruiter.com/",
+    "https://support.ziprecruiter.com/s/article/How-to-Add-a-New-User",
+    "https://support.ziprecruiter.com/candidate/s/article/Why-did-I-receive-an-email-that-my-application-got-a-Thumbs-Up",
+    "https://support.ziprecruiter.com/s/topic/0TO0f000000DncrGAC/subscription-and-billing",
+    "https://support.ziprecruiter.com/candidate/s/topic/0TO0f000000saw2GAA/managing-job-alerts-email-or-text",
+    "https://support.ziprecruiter.com/candidate/s/contactsupport",
+    "https://support.ziprecruiter.com/s/topic/0TO0f000000Dnc2GAC/job-posting-plans",
+    "https://support.ziprecruiter.com/candidate/s/topic/0TO0f000000sawlGAA/searching-for-a-job",
+    "https://support.ziprecruiter.com/candidate/s/",
+    "https://support.ziprecruiter.com/candidate/s/topic/0TO0f000000savTGAQ/getting-started"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Würth Industrie Service X 投稿",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/manage-organizations-for-a-work-or-school-account-in-the-my-account-portal",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-gb/contactus"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部24頁・検索12回）"
+ }
+}

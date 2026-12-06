@@ -8,7 +8,7 @@
  ],
  "context": "手順",
  "kind": "market",
- "researched_at": "2026-12-03T04:18:04.053888+00:00",
+ "researched_at": "2026-12-05T23:42:32.573419+00:00",
  "evidence": {
   "実例": [
    {
@@ -254,6 +254,52 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "例えば、月64時間以上勤務できる非常勤看護職員を1名採用すれば、64÷160＝0.4人が加算され、合計2.7人となります",
+    "url": "https://comimi.jp/archives/column/fte-kaigo",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "月112時間以上勤務できる非常勤看護職員を1名採用すれば、112÷160＝0.7人が加算され、合計3.0人となり、ようやく基準を満たすことができます",
+    "url": "https://comimi.jp/archives/column/fte-kaigo",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "具体的には、産休・育休に入った常勤職員の代わりに、複数のパート職員を採用し、その合計勤務時間が常勤1人分以上になるように配置すれば、人員配置基準を満たすことができます",
+    "url": "https://comimi.jp/archives/column/fte-kaigo",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "毎月の常勤換算数の推移を確認することで、人員不足の兆候を早期に発見し、採用活動やシフト調整などの対策を先手で打つことが可能になります",
+    "url": "https://comimi.jp/archives/column/fte-kaigo",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "手計算によるミスを防ぐためにも、こうした公的なツールを積極的に活用することをおすすめします",
+    "url": "https://comimi.jp/archives/column/fte-kaigo",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "計算シートには、職種ごとの常勤換算数を自動集計する機能や、人員配置基準との照合機能が備わっているものもあります",
+    "url": "https://comimi.jp/archives/column/fte-kaigo",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "認知・リード獲得に加え、事業開発の仮説検証や講演・勉強会など、",
+    "url": "https://comimi.jp/archives/column/fte-kaigo",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "有休・産休・兼務など、間違いやすいケースの扱い",
@@ -327,204 +373,83 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "計算シートには、職種ごとの常勤換算数を自動集計する機能や、人員配置基準との照合機能が備わっているものもあります",
-    "url": "https://comimi.jp/archives/column/fte-kaigo",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "認知・リード獲得に加え、事業開発の仮説検証や講演・勉強会など、",
-    "url": "https://comimi.jp/archives/column/fte-kaigo",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "例えば、月64時間以上勤務できる非常勤看護職員を1名採用すれば、64÷160＝0.4人が加算され、合計2.7人となります",
-    "url": "https://comimi.jp/archives/column/fte-kaigo",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "月112時間以上勤務できる非常勤看護職員を1名採用すれば、112÷160＝0.7人が加算され、合計3.0人となり、ようやく基準を満たすことができます",
-    "url": "https://comimi.jp/archives/column/fte-kaigo",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "具体的には、産休・育休に入った常勤職員の代わりに、複数のパート職員を採用し、その合計勤務時間が常勤1人分以上になるように配置すれば、人員配置基準を満たすことができます",
-    "url": "https://comimi.jp/archives/column/fte-kaigo",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "毎月の常勤換算数の推移を確認することで、人員不足の兆候を早期に発見し、採用活動やシフト調整などの対策を先手で打つことが可能になります",
-    "url": "https://comimi.jp/archives/column/fte-kaigo",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "手計算によるミスを防ぐためにも、こうした公的なツールを積極的に活用することをおすすめします",
-    "url": "https://comimi.jp/archives/column/fte-kaigo",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/yudai_ops/n/nb01da119aaf4",
+    "url": "https://en.wikipedia.org/wiki/1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/revenuescope/n/n00fd31afad70",
+    "url": "https://zh.wikipedia.org/wiki/1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/zh-tw/1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://simple.wikipedia.org/wiki/1_(number)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/%E2%88%921",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fin_fhi/n/n35134159803f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/shinkin_ai/n/n936be826b6ef",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/markeducation/n/n90132f936d08",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/high_city/n/n0bdd75891593",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/rmondo/n/n172b15c2283d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/work_types/n/n09039190c32b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/work_types/n/nbde661f22ba5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nautical_note/n/n7dd8c231dcc5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/omori55/n/ncc91a5db38aa",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://diamond.jp/articles/-/346088?page=3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://v-world.io/@neneko_mashiro/questions/6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jil.go.jp/institute/siryo/2013/documents/0124_02.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.segasammy.co.jp/cms/wp-content/uploads/pdf/ja/ir/all_ar2016_j.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.cmoa.jp/reader/sample/title_id/380675/content_id/100003806750001/?srsltid=AY6E961P45PM4qoObgcR5X5N4CZWo9XE7kk9IWc8QqJihuRwucT4X7ys",
-    "status": "http_503",
-    "method": "http"
-   },
-   {
-    "url": "https://dokugaku.info/koremade_sikaku/boki/kakomon_boki_3/142/gif_5.htm",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "http://nozomi.2ch.sc/test/read.cgi/pachi/1424022865",
+    "url": "https://www.wikiwand.com/en/1",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://odaira.com/blog-profit-management2-15/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bixid.net/Blog/Article/20220908",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sp-21.co.jp/study/scatter-1-sales/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nan.ac/solutions/23743",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://management-accounting.biz/sales-per-employee/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mt-shindan.com/blog/pareto-principle-measure-excel/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.linkedin.com/pulse/headcount-vs-fte-why-workforce-metrics-keep-getting-up-tskhay-phd-b9tec",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.cfo.com/news/why-a-smaller-it-headcount-is-not-necessarily-better-metric-of-the-month/689534/",
+    "url": "https://www.numberempire.com/1",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.subscript.com/the-dive/why-revenue-per-employee-is-misleading-in-2025",
+    "url": "https://zh.wiktionary.org/wiki/1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Revenue",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.employee-monitoring.net/blog/what-is-headcount",
+    "url": "https://www.investopedia.com/terms/r/revenue.asp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://corporatefinanceinstitute.com/resources/accounting/revenue/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://agileworkforceplanning.com/headcount-vs-fte/",
+    "url": "https://www.merriam-webster.com/dictionary/revenue",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/glossary/revenue/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hrbench.com/resource/learn/revenue-per-employee",
+    "url": "https://www.freshbooks.com/glossary/accounting/revenue",
     "status": "ok",
     "method": "http"
    }
@@ -534,131 +459,76 @@
   {
    "query": "1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き site:note.com",
    "results": [
-    "https://note.com/yudai_ops/n/nb01da119aaf4",
-    "https://note.com/revenuescope/n/n00fd31afad70",
-    "https://note.com/fin_fhi/n/n35134159803f",
-    "https://note.com/shinkin_ai/n/n936be826b6ef",
-    "https://note.com/markeducation/n/n90132f936d08",
-    "https://note.com/high_city/n/n0bdd75891593",
-    "https://note.com/yoruo_hanada/n/n8fc87e28eee8"
+    "https://en.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/zh-tw/1",
+    "https://simple.wikipedia.org/wiki/1_(number)",
+    "https://ja.wikipedia.org/wiki/1",
+    "https://en.wikipedia.org/wiki/−1",
+    "https://www.numberempire.com/1",
+    "https://www.youtube.com/watch?v=jVeYnCehEFE",
+    "https://www.wikiwand.com/en/1",
+    "https://zh.wiktionary.org/wiki/1"
    ],
    "engines": [
     "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き note",
    "results": [
-    "https://note.com/fin_fhi/n/n35134159803f",
-    "https://note.com/rmondo/n/n172b15c2283d",
-    "https://note.com/work_types/n/n09039190c32b",
-    "https://note.com/work_types/n/nbde661f22ba5",
-    "https://www.youtube.com/watch?v=yR85LTWbe_k",
-    "https://note.com/nautical_note/n/n7dd8c231dcc5",
-    "https://note.com/omori55/n/ncc91a5db38aa",
-    "https://diamond.jp/articles/-/346088?page=3"
+    "https://en.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/zh-tw/1",
+    "https://simple.wikipedia.org/wiki/1_(number)",
+    "https://ja.wikipedia.org/wiki/1",
+    "https://en.wikipedia.org/wiki/−1",
+    "https://www.youtube.com/watch?v=jVeYnCehEFE",
+    "https://www.wikiwand.com/en/1",
+    "https://www.numberempire.com/1",
+    "https://zh.wiktionary.org/wiki/1"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 8
+   "n_hits": 10
   },
   {
    "query": "1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き やり方",
-   "results": [
-    "https://v-world.io/@neneko_mashiro/questions/6",
-    "https://www.jil.go.jp/institute/siryo/2013/documents/0124_02.pdf",
-    "https://www.segasammy.co.jp/cms/wp-content/uploads/pdf/ja/ir/all_ar2016_j.pdf",
-    "https://www.cmoa.jp/reader/sample/title_id/380675/content_id/100003806750001/?srsltid=AY6E961P45PM4qoObgcR5X5N4CZWo9XE7kk9IWc8QqJihuRwucT4X7ys",
-    "https://dokugaku.info/koremade_sikaku/boki/kakomon_boki_3/142/gif_5.htm",
-    "http://nozomi.2ch.sc/test/read.cgi/pachi/1424022865"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 6
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き 事例",
    "results": [
-    "https://odaira.com/blog-profit-management2-15/",
-    "https://bixid.net/Blog/Article/20220908",
-    "https://note.com/fin_fhi/n/n35134159803f",
-    "https://sp-21.co.jp/study/scatter-1-sales/",
-    "https://nan.ac/solutions/23743",
-    "https://management-accounting.biz/sales-per-employee/",
-    "https://mt-shindan.com/blog/pareto-principle-measure-excel/",
-    "https://www.soumu.go.jp/main_content/001093036.pdf",
-    "https://ipo-method.com/internal-control/9308/"
+    "https://en.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/zh-tw/1",
+    "https://simple.wikipedia.org/wiki/1_(number)",
+    "https://ja.wikipedia.org/wiki/1",
+    "https://en.wikipedia.org/wiki/−1",
+    "https://www.youtube.com/watch?v=jVeYnCehEFE",
+    "https://www.wikiwand.com/en/1",
+    "https://www.numberempire.com/1",
+    "https://zh.wiktionary.org/wiki/1"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 10
   },
   {
    "query": "revenue per employee headcount vs FTE average headcount false trend",
    "results": [
-    "https://www.linkedin.com/pulse/headcount-vs-fte-why-workforce-metrics-keep-getting-up-tskhay-phd-b9tec",
-    "https://www.cfo.com/news/why-a-smaller-it-headcount-is-not-necessarily-better-metric-of-the-month/689534/",
-    "https://www.subscript.com/the-dive/why-revenue-per-employee-is-misleading-in-2025",
-    "https://www.employee-monitoring.net/blog/what-is-headcount",
-    "https://agileworkforceplanning.com/headcount-vs-fte/",
-    "https://www.hrbench.com/resource/learn/revenue-per-employee",
-    "https://www.chrmp.com/fte-vs-headcount/",
-    "https://kevinyeo.substack.com/p/revenue-per-employee-a-useful-metric",
-    "https://clarity-hq.com/clarity-updates/revenue-per-employee-accounting-firm-metric/",
-    "https://www.thehumancapitalhub.com/articles/revenue-per-fte-the-productivity-number-that-flatters-misleads-and-sometimes-lies"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "site:note.com 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き",
-   "results": [
-    "https://note.com/revenuescope/n/n00fd31afad70",
-    "https://note.com/markeducation/n/n90132f936d08",
-    "https://note.com/dpopsgroup/n/n6ead1340b46d",
-    "https://note.com/shinkin_ai/n/n936be826b6ef",
-    "https://note.com/bizgem_1220/n/n09441131d3fe",
-    "https://note.com/high_city/n/n0bdd75891593",
-    "https://note.com/fin_fhi/n/n35134159803f"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:x.com 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き",
-   "results": [
-    "https://x.com/nakagawa_soukei/status/2061929852383428834",
-    "https://x.com/ytr_growthpilot/status/2097468777327726704",
-    "https://x.com/hashimoto721/status/2114755043706724785",
-    "https://x.com/ONLY_STORY_/status/2125545040374288578",
-    "https://x.com/RokuhanaYutaka/status/2101897629336740103",
-    "https://x.com/katokeidai/status/2040210248619917646",
-    "https://x.com/JDORAGONjiss/status/2126171327153508552"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き",
-   "results": [
-    "https://www.linkedin.com/posts/china-hr-network_hr知识贴如何计算离职率分母定义为本月累计在册人数累计在册人数是指本月曾经在册的员工的总数-activity-6040324396772573184-hP7T",
-    "https://in.linkedin.com/in/suryanarayanadoolla",
-    "https://jp.linkedin.com/posts/祐二-古澤-8787022a5_1人あたり売上高12億円-anthropicの売上と従業員数から計算してみた-activity-7435255695031218176-YrwR",
-    "https://jp.linkedin.com/posts/koyo-katsuki-23032016b_セリア従業員1人あたり売上高首位100均維持の秘訣は小さな本社-日本経済新聞-activity-7516387911714480128-gjCC",
-    "https://www.linkedin.com/pulse/今の売上のつくり方を考える12の問い-一佐-森口-fsgyc/",
-    "https://cn.linkedin.com/pulse/如何正确计算员工离职率-启威-时",
-    "https://jp.linkedin.com/pulse/医師の年収は妥当か売上との関係から考える-md-phd-tamura-ccllc"
+    "https://en.wikipedia.org/wiki/Revenue",
+    "https://www.investopedia.com/terms/r/revenue.asp",
+    "https://corporatefinanceinstitute.com/resources/accounting/revenue/",
+    "https://www.merriam-webster.com/dictionary/revenue",
+    "https://dealhub.io/glossary/revenue/",
+    "https://www.freshbooks.com/glossary/accounting/revenue",
+    "https://www.merriam-webster.com/simple/revenue"
    ],
    "engines": [
     "ddgs:yahoo"
@@ -666,79 +536,89 @@
    "n_hits": 7
   },
   {
+   "query": "site:note.com 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
    "query": "site:facebook.com 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き",
    "results": [
-    "https://www.facebook.com/groups/627324771859424/posts/1328749891716905/",
-    "https://www.facebook.com/znewsonline/videos/527水開催職員10名以下で実現集客からサービス提供まで半自動的に流れていく体制を構築/1994655171396469/",
-    "https://www.facebook.com/hiroki.saito.148/videos/損益分岐点は出勤する人数で決まります2名で回す店なら月商75万円1名なら55万円1日78人で黒字になります根元だけの白髪染め専門店を5店舗経営しています開業費用/2044817016164696/",
-    "https://www.facebook.com/dandoriwork/photos/住宅会社の経営者の方おすすめ11月1日開催セミナー半径3km圏で社員1人あたり売上生産性1億円を実現する超地域密着型経営の全貌とは今回のテーマは超地域密着型経営/5563210563768797/",
-    "https://www.facebook.com/imakarasuugaku/videos/今月の売上目標の170ですとaiに言われたらまず何を足したと聞いてみてください-家具の注文は受注納品返品と同じ注文が何行にも記録されます受注の行まで足すと同じ売/4466059970299960/",
-    "https://www.facebook.com/kayano55/videos/独立起業した人の年商売上と年収所得利益は個人事業主のままでいるか会社を設立して法人化しているかによって数字の定義や実態が大きく異なります公的な統計データに基づく/980333678470506/",
-    "https://www.facebook.com/WHITECROSSInc/videos/院長依存を手放すまでに踏んだ3つの罠/1690024092818583/"
+    "https://en.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/zh-tw/1",
+    "https://simple.wikipedia.org/wiki/1_(number)",
+    "https://ja.wikipedia.org/wiki/1",
+    "https://en.wikipedia.org/wiki/−1",
+    "https://www.numberempire.com/1",
+    "https://www.youtube.com/watch?v=jVeYnCehEFE",
+    "https://www.wikiwand.com/en/1",
+    "https://zh.wiktionary.org/wiki/1"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き note 社長",
    "results": [
-    "https://note.com/fin_fhi/n/n35134159803f",
-    "https://note.com/rmondo/n/n172b15c2283d",
-    "https://note.com/inspiral/n/ncac8d2c0fadf",
-    "https://www.youtube.com/watch?v=yR85LTWbe_k",
-    "https://note.com/work_types/n/n09039190c32b",
-    "https://diamond.jp/articles/-/346089?page=2",
-    "https://note.com/mad2007takahashi/n/nf75ad11fbbf5",
-    "https://casemensetsu.com/columns/sales-breakdown-pattern"
+    "https://en.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/zh-tw/1",
+    "https://simple.wikipedia.org/wiki/1_(number)",
+    "https://ja.wikipedia.org/wiki/1",
+    "https://en.wikipedia.org/wiki/−1",
+    "https://www.youtube.com/watch?v=jVeYnCehEFE",
+    "https://www.wikiwand.com/en/1",
+    "https://www.numberempire.com/1",
+    "https://zh.wiktionary.org/wiki/1"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 8
+   "n_hits": 10
   },
   {
    "query": "1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き X 投稿",
    "results": [
-    "https://ngc.nikkei.com/",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94236",
-    "https://www.sumitomocorp.com/-/media/Files/hq/ir/report/yuho/2025/202603yuho.pdf?sc_lang=ja",
-    "https://www.smfg.co.jp/investor/financial/yuho/2026_pdf/20261113_fy_fg.pdf",
-    "https://www.nri-social.co.jp/haken/faq/index.php?sid=391218&lang=ja&action=show&cat=8",
-    "https://www.astellas.com/content/dam/astellas-com/jp/ja/documents/integrated-reports/integrated-report-2025-jp.pdf",
-    "https://www.moj.go.jp/isa/content/930005219.pdf",
-    "https://global.toyota/pages/global_toyota/sustainability/report/sdb/sdb26_jp.pdf",
-    "https://jicpa.or.jp/specialized_field/exclusive/pdf/tebiki.pdf"
+    "https://en.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/wiki/1",
+    "https://zh.wikipedia.org/zh-tw/1",
+    "https://simple.wikipedia.org/wiki/1_(number)",
+    "https://ja.wikipedia.org/wiki/1",
+    "https://en.wikipedia.org/wiki/−1",
+    "https://www.youtube.com/watch?v=jVeYnCehEFE",
+    "https://www.wikiwand.com/en/1",
+    "https://www.numberempire.com/1",
+    "https://zh.wiktionary.org/wiki/1"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 10
   },
   {
    "query": "revenue per employee headcount vs FTE average headcount false trend site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/top-content/retail-merchandising/retail-performance-metrics/revenue-per-employee-statistics/",
-    "https://www.linkedin.com/posts/alikhanfirooz_how-to-calculate-revenue-per-employee-revenue-activity-7512178279509032960-NziR",
-    "https://www.linkedin.com/posts/rayrike_1m-arr-per-employee-activity-7420470102338228225-87Wi",
-    "https://www.linkedin.com/pulse/headcount-vs-fte-why-workforce-metrics-keep-getting-up-tskhay-phd-b9tec",
-    "https://www.linkedin.com/posts/cj-gustafson-13140948_revenue-per-employee-stats-this-week-i-decided-activity-7388917482734116864-2f-0",
-    "https://www.linkedin.com/posts/ryanallis_revenue-per-employee-is-the-most-valuable-activity-7389350005750259712-CFCN",
-    "https://www.linkedin.com/top-content/career/strategic-career-planning/strategic-headcount-planning/",
-    "https://www.linkedin.com/posts/matt-schulman-15911861_how-large-should-your-hr-recruitment-teams-activity-7407781771288698880-25Xc",
-    "https://www.linkedin.com/top-content/business-strategy/measuring-business-performance/firm-productivity-and-profitability-metrics/",
-    "https://www.linkedin.com/posts/alikhanfirooz_5-excel-formulas-for-workforce-planning-activity-7510386647511773185-B5yN"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-07T01:58:53.836418+00:00"
 }

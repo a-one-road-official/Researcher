@@ -1,0 +1,1001 @@
+{
+ "name": "Aixtron",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T23:45:28.723863+00:00",
+ "official_url": "https://www.aixtron.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$759,000",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Dornkaulstr. 2, Herzogenrath, NRW 52134, DE",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "AIXTRON LIMITED ANDERSON ROAD SWAVESEY, CAMBRIDGE, CB24 4FQ, GB",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1983",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bis heute hat unser ursprünglicher Forschergeist und der hohe Qualitätsanspruch bei AIXTRON Bestand. Wir sind spezialisiert auf führende Technologien zu Materialbeschichtung aus der Gasphase. Präzision, Sorgfalt und Liebe zum Detail haben bei AIXTRON oberste Priorität und garantieren unseren Kunden beste Anlagen- und Servicequalität, auf die man sich verlassen kann.",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Die AIX 2800G4 hat uns in allen Testphasen überzeugt, so dass wir uns nun darauf freuen, die Anlage zum Start der Serienproduktion unserer nächsten Generation optoelektronischer Komponenten zu nutzen.\"",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Klaus Anselm, Vice President of Semiconductor Products bei Applied Optoelectronics, Inc. (AOI)",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "„Die AIX G5+ C Planetenanlage kombiniert eine hervorragende Homogenität der Waferoberfläche mit einer exzellenten Wiederholbarkeit (run-to-run) bei niedrigsten Betriebskosten – Aspekte, die für eine effiziente Massenproduktion von GaN-on-Si-Mikro-LED-Displays entscheidend sind.\"",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "„Wir nutzen die Anlagen-Technologie von AIXTRON bereits seit Jahren für die Herstellung anspruchsvoller optoelektronischer Bauelemente und haben daher großes Vertrauen in die AIX 2800G4-TM.\"",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jin Zhangyu, Präsident von Xiamen Changelight",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"AIXTRONs AIX G5+ MOCVD-Anlage erfüllt aufgrund ihres Batch Reactor-Konzepts alle Anforderungen unter gleichzeitiger Einhaltung eines wirtschaftlichen Produktionsbetriebs.\"",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zu den Pressemitteilungen",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "› Als eines der führenden Technologieunternehmen sind Innovationen für den Bereich Energieeffizienz und die Schonung der natürlichen Ressourcen unser ureigenes Interesse und Kerngeschäft. Durch unsere Produkte sparen AIXTRON-Kunden Energie, Kosten und senken ihre CO2-Emissionen und damit ihre Auswirkungen auf das Klima.",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Vice President Marketing",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President Investor Relations & Corporate Communications",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. Michael Heuken",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President Advanced Technologies",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Presse & Öffentlichkeitsarbeit",
+    "url": "https://www.aixtron.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner & Kontaktmöglichkeiten :: AIXTRON",
+    "url": "https://www.aixtron.com/de/unternehmen/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President Investor Relations & Corporate Communications",
+    "url": "https://www.aixtron.com/de/unternehmen/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Vice President Marketing",
+    "url": "https://www.aixtron.com/de/unternehmen/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. Michael Heuken",
+    "url": "https://www.aixtron.com/de/unternehmen/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President Advanced Technologies",
+    "url": "https://www.aixtron.com/de/unternehmen/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Presse & Öffentlichkeitsarbeit",
+    "url": "https://www.aixtron.com/de/unternehmen/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Vice President Marketing",
+    "url": "https://www.aixtron.com/de/service/adressen",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President Investor Relations & Corporate Communications",
+    "url": "https://www.aixtron.com/de/service/adressen",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. Michael Heuken",
+    "url": "https://www.aixtron.com/de/service/adressen",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President Advanced Technologies",
+    "url": "https://www.aixtron.com/de/service/adressen",
+    "pass": 1
+   },
+   {
+    "quote": "Presse & Öffentlichkeitsarbeit",
+    "url": "https://www.aixtron.com/de/service/adressen",
+    "pass": 1
+   },
+   {
+    "quote": "DGAP-News: AIXTRON SE beabsichtigt freiwilliges Delisting ihrer American Depositary Shares (ADS) von der NASDAQ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "Leading provider of deposition equipment to the semi industry to produce devices as VCSEL, µLED, SiC & GaN-Power, GaN RFAIXTRON SE is a leading provider of deposition equipment to the semiconductor industry.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "With its leading enabling technologies to deposit complex materials, AIXTRON allows manufacturers to improve performance, yield and quality in the fabrication process of advanced microelectronic and optoelectronic devices.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON is listed in the Prime Standard market segment of the Frankfurt Stock Exchange and is also included in indices, such as MDAX and TecDAX or the Euro STOXX 600. In addition, AIXTRON is included in sustainability indices, such as Natur-Aktien-Index (NAI).",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SuperHero Fire Protection,LLC.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Se has approximately",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Limited has approximately",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "· Delayed Price · Currency is EUR",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "EQS-Adhoc: AIXTRON SE to initiate a share buyback program for share-based remuneration programs",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron price target lowered to EUR 50 from EUR 61 at Citi",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron price target lowered to EUR 52.50 from EUR 54 at JPMorgan",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "421 Tagore Industrial Avenue #01-26",
+    "url": "https://www.aixtron.com/de/service/adressen",
+    "pass": 1
+   },
+   {
+    "quote": "Semiconductor Manufacturing",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "With its leading enabling technologies to deposit complex materials, AIXTRON allows manufacturers to improve performance, yield and quality in the fabrication process of advanced microelectronic and optoelectronic devices.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our technology. Your future. AIXTRON LIMITED is subsidiary companys of AXITRON SE located over world, which is a machinery company, specialises in manufacturing metalorganic chemical vapour deposition (MOCVD) equipmentfor, clients in the semiconductor industry. #AIXTRON China Ltd. #AIXTRON Ltd (UK) #AIXTRON K.K. (Japan) #AIXTRON Korea Co., Ltd #AIXTRON Taiwan Co., Ltd. #AIXTRON Malaysia Sdn Bhd",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Shinagawa-ku, Tokyo 140-0001",
+    "url": "https://www.aixtron.com/de/service/adressen",
+    "pass": 1
+   },
+   {
+    "quote": "開発・製造拠点はドイツの本社とイギリスのケンブリッジにあり、アメリカ合衆国、台湾、日本などに販売拠点を持っている",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "）は、東京（北品川）にオフィスを置く",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON - AIXTRON K.K. Japan (JP-8ec59b9c) | Office | AIXA site | 9F, JP | The Buildout",
+    "url": "https://thebuildout.ai/sites/d967db97-dfdb-4e3a-8ae3-a9a234937d97",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON - AIXTRON K.K. Japan (JP-8ec59b9c)",
+    "url": "https://thebuildout.ai/sites/d967db97-dfdb-4e3a-8ae3-a9a234937d97",
+    "pass": 3
+   },
+   {
+    "quote": "9F, Daiwa Shinagawa North Bld, 1-8-11 Kitashinagawa, Shinagawa-ku, Tokyo 140-0001, Japan",
+    "url": "https://thebuildout.ai/sites/d967db97-dfdb-4e3a-8ae3-a9a234937d97",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON K.K. Japan: Official AIXTRON address page lists AIXTRON K.K. Japan at Daiwa Shinagawa North Building, Tokyo.",
+    "url": "https://thebuildout.ai/sites/d967db97-dfdb-4e3a-8ae3-a9a234937d97",
+    "pass": 3
+   },
+   {
+    "quote": "Our technology. Your future. AIXTRON LIMITED is subsidiary companys of AXITRON SE located over world, which is a machinery company, specialises in manufacturing metalorganic chemical vapour deposition (MOCVD) equipmentfor, clients in the semiconductor industry. #AIXTRON China Ltd. #AIXTRON Ltd (UK) #AIXTRON K.K. (Japan) #AIXTRON Korea Co., Ltd #AIXTRON Taiwan Co., Ltd. #AIXTRON Malaysia Sdn Bhd",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "11月、フランクフルト証券取引所に株式を上場した",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "12月30日まで上場していた",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "DGAP-News: AIXTRON SE beabsichtigt freiwilliges Delisting ihrer American Depositary Shares (ADS) von der NASDAQ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "米国、中国企業による独アイクストロン子会社買収を禁止",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "The Buildout is now part of Gloom →",
+    "url": "https://thebuildout.ai/sites/d967db97-dfdb-4e3a-8ae3-a9a234937d97",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Se Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Aixtron Se",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON is listed in the Prime Standard market segment of the Frankfurt Stock Exchange and is also included in indices, such as MDAX and TecDAX or the Euro STOXX 600. In addition, AIXTRON is included in sustainability indices, such as Natur-Aktien-Index (NAI).",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Aixtron Se?",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Se generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Aixtron Se have?",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Limited Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Limited Revenue",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Aixtron Limited",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Aixtron Limited?",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Limited generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Aixtron Limited have?",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON SE (ETR:AIXA) Revenue",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON SE had revenue of 183.61M EUR in the quarter ending September 30, 2026, with 53.58% growth. This brings the company's total for the last twelve months to 545.14M, down 8.57% year-over-year. In the year 2025, AIXTRON SE had annual revenue of 556.55M, down 12.10%. That makes AIXTRON SE the 10,325th largest company in the world by revenue and 190th in Germany.",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アイクストロン - Wikipedia — アイクストロン （Aixtron SE）は、 GaN 用 MOCVD 装置や SiC エピタキシャル成長 装置を中心とする、 化合物半導体 製造装置の開発・販売を行う 多国籍企業。 ドイツ ・ ノルトライン＝ヴェストファーレン州 のヘルツォーゲンラートに本拠を置く。 フランクフルト証券取引所 上場企業（FWB: AIXA）。",
+    "url": "https://ja.wikipedia.org/wiki/アイクストロン",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON 企業研究 | SemiMap — Oct 18, 2026 · AIXTRONを、立ち位置、収益、強みとリスク、待遇、勤務地と職種、これから、入口の7章で調べる企業研究です。 公式情報とIRの参照日を付けています。",
+    "url": "https://semimap.ai/site/semiconductor-company-research/aixtron/",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON Press Information & Releases :: AIXTRON — Oct 18, 2022 · AIXTRON to support development of GaAs and InP based optoelectronics in Japan Herzogenrath, October 18, 2022 – AIXTRON SE (FSE: AIXA), a worldwide leading provider of deposition equipment to the semiconductor industry, has received an order for an AIX 2800G4 MOCVD System from FURUKAWA FITEL OPTICAL DEVICE CO., LTD.",
+    "url": "https://www.aixtron.com/en/press/press-releases/Furukawa+in+Japan+selects+AIXTRONs+MOCVD+technology+for+the+production+of+optoelectronic+devices+/+AIXTRON+to+support+development+of+GaAs+and+InP+based+optoelectronics+in+Japan_n2096",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON Investor Relations News — 3 days ago · AIXTRON to acquire ALD company ISAC Research Herzogenrath, Daejeon, December 2, 2026 – AIXTRON SE (FSE: AIXA), a leading provider of deposition equipment for the semiconductor industry, today signed an agreement to acquire 100% of the shares in ISAC Research, a South Korean manufacturer of atomic layer deposition (ALD) equipment.",
+    "url": "https://www.aixtron.com/en/investors/news/AIXTRON+to+acquire+ALD+company+ISAC+Research_n8088087",
+    "pass": 3
+   },
+   {
+    "quote": "アイクストロン株式会社（東京都）の会社概要・役員 | Compalyze — 日本には営業窓口と保守部品の担当窓口が置かれ、国内の装置ユーザーを支援する。 AIXTRON SEは気相からの材料成膜技術を専門とし、化合物半導体や2Dナノ材料向けの成膜装置を開発・製造する。",
+    "url": "https://compalyze.co.jp/company/9010701016921",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON – System Production with Attention to Detail. — Shaping future requires a spirit of innovation. We are passionate about research & development – with attention to detail & an understanding of the essentials.",
+    "url": "https://www.aixtron.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON - AIXTRON K.K. Japan (JP-8ec59b9c) | Office | AIXA ... — AIXTRON K.K. Japan: Official AIXTRON address page lists AIXTRON K.K. Japan at Daiwa Shinagawa North Building, Tokyo.",
+    "url": "https://thebuildout.ai/sites/d967db97-dfdb-4e3a-8ae3-a9a234937d97",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON SE | LinkedIn — AIXTRON SE | LinkedInのフォロワー数24,794人。Challenge the impossible. Are you ready? | AIXTRON is the world’s leading manufacturer of deposition systems for the production of next-generation semiconductors. As such, we play a crucial role in the development of innovative products that are changing the world – both now and in the years to come. AIXTRON is at the heart of it all ...",
+    "url": "https://jp.linkedin.com/company/aixtron-se",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON Service Centers: All Adresses Worldwide. — Service around the world. For us, that’s a given. We would be happy to answer any questions you may have and we look forward to hearing from you.",
+    "url": "https://www.aixtron.com/en/service/adresses",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron - Wikipedia — Aixtron SE is a German technology company headquartered in Herzogenrath, Germany. Its shares are listed on the Frankfurt Stock Exchange and it is a constituent of the MDAX and TecDAX indices.",
+    "url": "https://en.wikipedia.org/wiki/Aixtron",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Se Revenue, Funding & Valuation - prospeo.io — Aixtron Se has revenue of $560,500,000, estimated valuation of $1,793,600,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron Limited Revenue, Funding & Valuation - prospeo.io — Aixtron Limited has revenue of $4,876,635, estimated valuation of $15,700,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON SE (ETR:AIXA) Revenue - Stock Analysis — 1 day ago · Current and historical revenue information for AIXTRON SE (ETR:AIXA) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON Annual Report 2025- englisch — It discussed and approved the budget for 2026 submitted by the Executive Board, which includes, among other elements, detailed revenue, earnings, financial and investment planning as well as the personnel development plan of the AIXTRON Group.",
+    "url": "https://www.aixtron.com/investoren/publikationen/2025/en/Annual+Report+2025.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "NEWS on X: \"#AIXTRON reportedly plans to acquire South Korea ... #AIXTRON reportedly plans to acquire South Korea’s ISAC Research for mid-double-digit millions of euros, adding atomic layer deposition (ALD) to unlock new process opportunities in #MicroLED, power electronics, and optoelectronics. 💡More: https://t.co/6KY0ZccVVE 🔗",
+    "url": "https://x.com/NEWS2082680/status/2128761235307119054",
+    "pass": 3
+   },
+   {
+    "quote": "456X on X: \"Aixtron could reach an operating margin in the ... Aixtron could reach an operating margin in the low 30s, analysts estimate, as higher-power optical lasers and a recovery in power devices drive equipment demand. Near-packaged and co-packaged optics need ultra-high-power lasers with larger dies and more intensive epitaxy.",
+    "url": "https://x.com/OptionKing666/status/2127574033126531105",
+    "pass": 3
+   },
+   {
+    "quote": "on X: \"AIXTRON and Nokia expand collaboration to scale InP ... AIXTRON and Nokia expand collaboration to scale InP photonics for AI infrastructure AIXTRON SE announced that Nokia has placed several repeat orders for AIXTRON’s G10-AsP systems, with deliveries scheduled throughout 2027. The new orders follow the successful installation of Nokia’s first G10-AsP system last year and represent a signif",
+    "url": "https://x.com/1p_semicon/status/2125332843207475499",
+    "pass": 3
+   },
+   {
+    "quote": "TrendForce on X: \"RT @NEWS2082680: #AIXTRON reportedly plans ... RT @NEWS2082680: #AIXTRON reportedly plans to acquire South Korea’s ISAC Research for mid-double-digit millions of euros, adding atomic lay…",
+    "url": "https://x.com/trendforce/status/2128764072456056872",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AIXTRON SE - LinkedIn AIXTRON is the world’s leading manufacturer of deposition systems for the production of next-generation semiconductors. As such, we play a crucial role in the development of innovative products ...",
+    "url": "https://www.linkedin.com/company/aixtron-se",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON INC - LinkedIn AIXTRON INC Santa Clara, United States - California 9,443 followers Our technology. Your future",
+    "url": "https://www.linkedin.com/company/aixtroninc",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON SE - 领英 AIXTRON SE | 在领英上有 26,059 位关注者。Challenge the impossible. Are you ready? | AIXTRON is the world’s leading manufacturer of deposition systems for the production of next-generation semiconductors. As such, we play a crucial role in the development of innovative products that are changing the world – both now and in the years to come. AIXTRON is at the heart of it all ...",
+    "url": "https://cn.linkedin.com/company/aixtron-se",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON SE | LinkedIn AIXTRON SE Semiconductor Manufacturing Herzogenrath, NRW 25,420 followers Challenge the impossible. Are you ready? Report this company Overview Jobs About us AIXTRON is the world’s leading manufacturer of deposition systems for the production of next-generation semiconductors.",
+    "url": "https://in.linkedin.com/company/aixtron-se",
+    "pass": 3
+   },
+   {
+    "quote": "Tomoyasu Machino - AIXTRON K.K. - Representative Director ...アイクストロン（株） 代表取締役社長 町野友康氏 | 電子デバイス産業...アイクストロン株式会社（東京都）の会社概要・役員 | Compalyze加藤貞顕 - WikipediaManagement: The Executive Board of AIXTRON SE AIXTRON K.K. - Representative Director & President · 職歴: AIXTRON KK · 場所: 東京 · LinkedInのつながり120人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTomoyasu Machinoさんのプロフィールを閲覧しましょう。 Oct 3, 2025 · MOCVD装置で世界トップの独アイ",
+    "url": "https://jp.linkedin.com/in/tomoyasu-machino-9586504b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AIXTRON SE | Herzogenrath - FacebookAixtron - FacebookFacebook - log in or sign upAIXTRON AIXTOX A1-STe/90 - Power Tools - Chanhassen ...AIXTRON SE - Schülerpraktikum: Eine Chance für beide ...AIXTRON SE - Heute stellen wir Euch unseren ... - FacebookDr Le setting up the microscope for graphene analysis Jun 15, 2026 · AIXTRON SE, Herzogenrath. 341 likes · 2 talking about this · 3 were here. Challe",
+    "url": "https://www.facebook.com/aixtronse/",
+    "pass": 3
+   },
+   {
+    "quote": "Aixtron - Facebook Aixtron - Facebook ... Aixtron",
+    "url": "https://www.facebook.com/pages/Aixtron/116517815083216/",
+    "pass": 3
+   },
+   {
+    "quote": "AIXTRON AIXTOX A1-STe/90 - Power Tools - Chanhassen ... AIXTRON A1-STe / 90 is a technologically advanced wafer and mask scrubber designed for cleaning and polishing semiconductor wafers and other flat silicon and non-silicon substrates such as quartz, sapphire, and other flat surfaces.",
+    "url": "https://www.facebook.com/marketplace/item/1534127424212276/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aixtron.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aixtron.com/de/unternehmen/ansprechpartner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aixtron.com/de/service/adressen",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://semimap.ai/site/semiconductor-company-research/aixtron/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thebuildout.ai/sites/d967db97-dfdb-4e3a-8ae3-a9a234937d97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/aixtron-se",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logicmonitor.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Aixtron",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/aixtron-se-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/aixtron-limited-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/NEWS2082680/status/2128761235307119054",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OptionKing666/status/2127574033126531105",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/1p_semicon/status/2125332843207475499",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/trendforce/status/2128764072456056872",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aixtron-se",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aixtroninc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/aixtron-se",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/aixtron-se",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aixtronse/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Aixtron/116517815083216/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/marketplace/item/1534127424212276/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/tomoyasu-machino-9586504b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aixtron 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイクストロン",
+    "https://semimap.ai/site/semiconductor-company-research/aixtron/",
+    "https://www.aixtron.com/en/press/press-releases/Furukawa+in+Japan+selects+AIXTRONs+MOCVD+technology+for+the+production+of+optoelectronic+devices+/+AIXTRON+to+support+development+of+GaAs+and+InP+based+optoelectronics+in+Japan_n2096",
+    "https://www.aixtron.com/en/investors/news/AIXTRON+to+acquire+ALD+company+ISAC+Research_n8088087",
+    "https://compalyze.co.jp/company/9010701016921",
+    "https://www.sangyo-times.jp/article.aspx?ID=13893",
+    "https://www.sangyo-times.jp/article.aspx?ID=8175"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aixtron 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.aixtron.com/en",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://jpmktg.winbond.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aixtron Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイクストロン",
+    "https://thebuildout.ai/sites/d967db97-dfdb-4e3a-8ae3-a9a234937d97",
+    "https://jp.linkedin.com/company/aixtron-se",
+    "https://www.aixtron.com/en",
+    "https://www.aixtron.com/en/service/adresses",
+    "https://compalyze.co.jp/company/9010701016921",
+    "https://baseconnect.in/companies/96c0bfef-6481-4c42-a266-07f9b5c2b08d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aixtron manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aixtron white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.nutanix.com/partners/resellers",
+    "https://www.logicmonitor.com/partners",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aixtron founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aixtron",
+    "https://prospeo.io/c/aixtron-se-revenue",
+    "https://prospeo.io/c/aixtron-limited-revenue",
+    "https://stockanalysis.com/quote/etr/AIXA/revenue/",
+    "https://www.aixtron.com/investoren/publikationen/2025/en/Annual+Report+2025.pdf",
+    "https://stockanalysis.com/quote/etr/AIXA/financials/",
+    "https://compworth.com/company/aixtron-se"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aixtron",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Aixtron",
+   "results": [
+    "https://x.com/NEWS2082680/status/2128761235307119054",
+    "https://x.com/OptionKing666/status/2127574033126531105",
+    "https://x.com/1p_semicon/status/2125332843207475499",
+    "https://x.com/trendforce/status/2128764072456056872",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/NEWS2082680/status/2127674059223867421"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aixtron",
+   "results": [
+    "https://www.linkedin.com/company/aixtron-se",
+    "https://www.linkedin.com/company/aixtroninc",
+    "https://cn.linkedin.com/company/aixtron-se",
+    "https://in.linkedin.com/company/aixtron-se",
+    "https://jp.linkedin.com/company/aixtron-se",
+    "https://uk.linkedin.com/company/aixtron-se",
+    "https://my.linkedin.com/company/aixtron-se"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aixtron",
+   "results": [
+    "https://www.facebook.com/aixtronse/",
+    "https://www.facebook.com/pages/Aixtron/116517815083216/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/marketplace/item/1534127424212276/",
+    "https://www.facebook.com/aixtronse/posts/heute-stellen-wir-euch-unseren-kollegen-benedikt-braun-vor-it-modern-workplace-a/424107670602107/",
+    "https://www.facebook.com/aixtronse/posts/schülerpraktikum-eine-chance-für-beide-seiten-schülerpraktika-sind-für-junge-men/348836274795914/",
+    "https://www.facebook.com/ARCGrapheneHub/photos/dr-le-setting-up-the-microscope-for-graphene-analysis/111937056851829/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aixtron note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/aixinc",
+    "https://jp.linkedin.com/in/tomoyasu-machino-9586504b",
+    "https://www.aixtron.com/en/company/management/executive-board",
+    "https://compalyze.co.jp/company/9010701016921",
+    "https://www.sangyo-times.jp/article.aspx?ID=13893"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aixtron X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

@@ -5,21 +5,33 @@
   "ちゅうぎんキャリア"
  ],
  "context": "瀬戸内の地場（広島）",
- "researched_at": "2026-12-05T12:31:04.819058+00:00",
+ "researched_at": "2026-12-05T23:39:44.557002+00:00",
  "official_url": "https://www.chugoku-np.co.jp/",
  "identified_by": "given",
  "profile": {
   "創業年度": [
    {
-    "label": "設立日",
-    "value": "設立日：1892年5月",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "label": "設立",
+    "value": "設立：1892年5月5日",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
     "pass": 3
    },
    {
     "label": "創業/設立",
     "value": "創業／1892（明治25）年5月5日",
     "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "label": "設立年月",
+    "value": "設立年月：1892年5月5日創刊",
+    "url": "https://career-platform.com/contents_6695.html",
+    "pass": 3
+   },
+   {
+    "label": "設立日",
+    "value": "設立日：1892年5月",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
     "pass": 3
    },
    {
@@ -35,11 +47,67 @@
     "pass": 3
    }
   ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　岡畠 鉄也",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長：岡畠　鉄也",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "岡畠 鉄也",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "岡畠　鉄也",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "岡畠鉄也",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 岡畠 鉄也",
+    "url": "https://www.onecareer.jp/companies/7139",
+    "pass": 3
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "木原　慎二",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   }
+  ],
   "資本金": [
    {
     "label": "資本金",
     "value": "3億円",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
+    "pass": 3
+   },
+   {
+    "label": "資本金",
+    "value": "3億円",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "label": "資本金",
+    "value": "3億円",
+    "url": "https://career-platform.com/contents_6695.html",
     "pass": 3
    },
    {
@@ -50,14 +118,14 @@
    },
    {
     "label": "資本金",
-    "value": "300百万円 AI生成 info",
-    "url": "https://www.onecareer.jp/companies/7139",
+    "value": "3億円",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
     "pass": 3
    },
    {
     "label": "資本金",
-    "value": "3億円",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "value": "300百万円 AI生成 info",
+    "url": "https://www.onecareer.jp/companies/7139",
     "pass": 3
    },
    {
@@ -70,8 +138,20 @@
   "従業員数": [
    {
     "label": "従業員数",
-    "value": "388人",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "value": "388名　※2025年12月1日現在",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "386名（2026年1月現在）",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "label": "社員数（正社員のみ）",
+    "value": "403 名",
+    "url": "https://career-platform.com/contents_6695.html",
     "pass": 3
    },
    {
@@ -82,14 +162,14 @@
    },
    {
     "label": "従業員数",
-    "value": "457名",
-    "url": "https://www.onecareer.jp/companies/7139",
+    "value": "388人",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
     "pass": 3
    },
    {
     "label": "従業員数",
-    "value": "386名（2026年1月現在）",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "value": "457名",
+    "url": "https://www.onecareer.jp/companies/7139",
     "pass": 3
    },
    {
@@ -117,83 +197,19 @@
     "pass": 3
    }
   ],
-  "売上高": [
-   {
-    "label": "売上高",
-    "value": "198億4911万6000円",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
-    "pass": 3
-   },
-   {
-    "label": "売上高",
-    "value": "198億4911万円",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
-    "pass": 3
-   },
-   {
-    "label": "売上高",
-    "value": "198億円 ※2024年12月期",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3
-   },
-   {
-    "label": "売上高",
-    "value": "19,800百万円 AI生成 info",
-    "url": "https://www.onecareer.jp/companies/7139",
-    "pass": 3
-   },
-   {
-    "label": "売上高",
-    "value": "198億円（2024年12月期）",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3
-   },
-   {
-    "label": "売上高",
-    "value": "67億円（2025年3月実績）",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   }
-  ],
-  "代表者": [
-   {
-    "label": "代表者",
-    "value": "岡畠鉄也",
-    "url": "https://syukatsu-kaigi.jp/companies/18431",
-    "pass": 3
-   },
-   {
-    "label": "代表取締役社長",
-    "value": "岡畠　鉄也",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3
-   },
-   {
-    "label": "代表者",
-    "value": "代表取締役 岡畠 鉄也",
-    "url": "https://www.onecareer.jp/companies/7139",
-    "pass": 3
-   },
-   {
-    "label": "代表者",
-    "value": "代表取締役社長：岡畠　鉄也",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3
-   },
-   {
-    "label": "代表取締役社長",
-    "value": "岡畠 鉄也",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3
-   },
-   {
-    "label": "代表取締役社長",
-    "value": "木原　慎二",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   }
-  ],
   "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "新聞発行・デジタル配信、広告、出版、イベント・スポーツ事業",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
+    "pass": 3
+   },
+   {
+    "label": "事業概要",
+    "value": "・朝刊、「中国新聞SELECT」の発行 ・広告業務 ・中国新聞販売所の運営管理 ・中国新聞デジタル、カープ公式アプリ「カーチカチ！」等の運営 ・サブ媒体、本の発行 ・スポーツ・文化事業の企画、開催 など",
+    "url": "https://career-platform.com/contents_6695.html",
+    "pass": 3
+   },
    {
     "label": "事業内容",
     "value": "・朝刊、「中国新聞SELECT」の発行 ・広告業務 ・中国新聞販売所の運営管理 ・中国新聞デジタル、カープ公式アプリ「カーチカチ！」等の運営 ・サブ媒体、本の発行 ・スポーツ・文化事業の企画、開催 など カーチカチ！はファン必見のアプリです",
@@ -212,130 +228,47 @@
     "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
     "pass": 3
    }
-  ]
- },
- "evidence": {
-  "創業年度": [
+  ],
+  "売上高": [
    {
-    "quote": "被爆2世たちが国連で訴え 核兵器禁止条約・再検討会議、決定文書案公表 被害者支援へ新制度と基金設立打ち出す",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "設立からずっと培ってきた「人と企業を大切にする姿勢」を続け、",
-    "url": "https://www.mateschugoku.co.jp/corporation/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "株式会社中国新聞社は、広島県広島市に本社を置く明治25年設立の歴史ある新聞社です",
-    "url": "https://studio.design/ja/customer-story/chugoku-np",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "求人は2144社3955人、1学年生徒数の約20倍 創立130年の広島県立の工業高校 就職7割、進学3割【高校進路指導の現在地】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "卒業生の7割進学 ビジネス探究が「特別選抜」で強み 創立127年の広島県立の商業高校 就職は2034社から求人【高校進路指導の現在地】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "卒業生の7割進学 ビジネス探究が「特別選抜」で強み 創立127年の広島県立の商業高校 就職は2034社から求人【高校進路指導の現在地】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "卒業生の7割進学 ビジネス探究が「特別選抜」で強み 創立127年の広島県立の商業高校 就職は2034社から求人【高校進路指導の現在地】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "光市長「体の一部はカンロ飴」 カンロ、創業の地へ35回目の菓子寄贈",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "光市長「体の一部はカンロ飴」 カンロ、創業の地へ35回目の菓子寄贈",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Mebiusが作詞作曲 東広島の志和中学校創立80周年記念テーマソング「志和（しあ）わせ」披露",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1930年創業",
-    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "創業者遺族、２８億円の申告漏れ",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "設立2年目を迎えた一般社団法人が10月から、市内3地区で新路線や既存路線の増便を3カ月間試行",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
-    "pass": 1
-   },
-   {
-    "quote": "創業／1892（明治25）年5月5日",
+    "label": "売上高",
+    "value": "198億円（2024年12月期）",
     "url": "https://job.career-tasu.jp/corp/00051970/",
     "pass": 3
    },
    {
-    "quote": "オリコミ広告とポスティング、WEB広告、保険などの営業を行う「中国新聞サービスセンター」は、中国新聞社と中国新聞販売所の出資により1962年に創業しました",
+    "label": "売上高",
+    "value": "198億円 ※2024年12月期",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "198億4911万6000円",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "198億4911万円",
+    "url": "https://syukatsu-kaigi.jp/companies/18431",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "19,800百万円 AI生成 info",
+    "url": "https://www.onecareer.jp/companies/7139",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "67億円（2025年3月実績）",
     "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "中四国最大の発行部数の中国新聞社と中国新聞販売所の出資により、1962年(昭和37年)に創業いたしました",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "中国新聞サービスセンターでは、創業60周年を機に「企業理念」と「行動指針」を定めました",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "●設立：1892年5月",
-    "url": "https://www.sateraito.jp/case_gw/17.html",
-    "pass": 3
-   },
-   {
-    "quote": "２００６年、ＮＰＯ法人「ＰＯＳＳＥ」設立",
-    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
     "pass": 3
    }
-  ],
+  ]
+ },
+ "evidence": {
   "SNS・note（note・本文）": [
    {
     "quote": "【新規事業】社員の提案が事業になるまで。中国新聞「新地場企業群像」に掲載されました📰｜シグマ株式会社",
@@ -429,119 +362,6 @@
    {
     "quote": "「家賃を払えずシェアハウスを追い出されてしまいました」「所持金も尽き、頼る人もおらず、どうしていいかわかりません」「もう自殺するしかないでしょうか」。これらは、コロナ不況で仕事を失った女性たちから聞いた声だ。",
     "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
-   }
-  ],
-  "株主構成": [
-   {
-    "quote": "(株)タウンニュース社【東証スタンダード上場】",
-    "url": "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "エヌバイテクノロジーズ(株)【TOKYO PRO Market上場】【旧社名：中山不動産(株)】",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "上場で最大１０兆円調達",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "上場で最大１０兆円調達",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "サカナＡＩ２７年秋にも上場",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【ロシア、ＪＴ子会社管理下に】事実上の接収、撤退企業も",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案を巡り、東区の町内会長たちが、再検討を求める陳情書を公社に届けた",
-    "url": "https://www.chugoku-np.co.jp/articles/-/903992",
-    "pass": 1,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "エヌバイテクノロジーズ(株)【TOKYO PRO Market上場】【旧社名：中山不動産(株)】",
-    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ＪＰＸ、新興企業に３億円出資",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案に対して、反対する声が一部で出ている",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1
-   },
-   {
-    "quote": "広島県と広島市が出資する広島高速道路公社（東区）は31日、広島高速全体の料金見直しに向けた有識者の調査会を中区で開き、新料金の公社案を示した",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1
-   },
-   {
-    "quote": "上場企業内定が6倍に、周南公立大学の1期生 今春卒業へ【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1
-   },
-   {
-    "quote": "子会社・関連会社",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3
-   },
-   {
-    "quote": "持ち株会社の掲載、またはグループ掲載(複数社合同掲載)している場合は、持ち株会社の連結子会社またはグループ掲載内で求人掲載している各事業会社が「業界別売上高ランキング」のコンテンツにランクインしている場合に該当業界のアイコンを表示しています",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3
-   },
-   {
-    "quote": "オリコミ広告とポスティング、WEB広告、保険などの営業を行う「中国新聞サービスセンター」は、中国新聞社と中国新聞販売所の出資により1962年に創業しました",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "中四国最大の発行部数の中国新聞社と中国新聞販売所の出資により、1962年(昭和37年)に創業いたしました",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "東亜道路工業(株)【東証プライム市場上場】",
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "pass": 3
-   },
-   {
-    "quote": "(株)毎日教育総合研究所【100％毎日新聞社出資会社】",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
     "pass": 3
    }
   ],
@@ -1635,24 +1455,1357 @@
     "pass": 3
    }
   ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
+  "SNS・note（Facebook・検索結果の抜粋）": [
    {
-    "quote": "Kyosuke Matsuura - 日本語人材 採用支援 / 中国 転職 / ヘッド ... Kyosuke Matsuura - 日本語人材 採用支援 / 中国 転職 / ヘッド ... LinkedIn https://cn.linkedin.com > ...",
-    "url": "https://cn.linkedin.com/in/kyosuke-matsuura-71497116b",
+    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) - Videos 中国新聞 （Chugoku Shimbun） (@chugokushimbun) - Videos Facebook https://www.facebook.com > chugokushimbun > videos",
+    "url": "https://www.facebook.com/chugokushimbun/videos/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) - About 中国新聞 （Chugoku Shimbun） (@chugokushimbun) - About Facebook https://www.facebook.com > chugokushimbun > about",
+    "url": "https://www.facebook.com/chugokushimbun/about/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) 中国新聞 （Chugoku Shimbun） (@chugokushimbun) Facebook https://www.facebook.com > ... > Newspaper",
+    "url": "https://www.facebook.com/chugokushimbun/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "中国新聞 求人ガイド 8/7号 - Facebook 中国新聞 求人ガイド 8/7号 - Facebook Facebook https://www.facebook.com > media > set",
+    "url": "https://www.facebook.com/media/set/?set=a.1105732289503778.1073741856.971648426245499&type=3",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) 中国新聞 （Chugoku Shimbun） (@chugokushimbun) Facebook https://www.facebook.com > ... > メディア > 本・雑誌 > 新聞",
+    "url": "https://www.facebook.com/chugokushimbun/?locale=ja_KS",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "中国新聞 デジタルに掲載されました 排出ガス規制の強化 ... 中国新聞 デジタルに掲載されました 排出ガス規制の強化 ... Facebook https://www.facebook.com > tsubame.etime > posts > 中...",
+    "url": "https://www.facebook.com/tsubame.etime/posts/%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E6%8E%92%E5%87%BA%E3%82%AC%E3%82%B9%E8%A6%8F%E5%88%B6%E3%81%AE%E5%BC%B7%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8A2025%E5%B9%B411%E6%9C%88%E3%81%AB%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%92%E5%8B%95%E5%8A%9B%E3%81%A8%E3%81%99%E3%82%8B%E7%B7%8F%E6%8E%92%E6%B0%97%E9%87%8F50cc%E4%BB%A5%E4%B8%8B%E3%81%AE%E5%8E%9F%E4%BB%981%E7%A8%AE%E3%81%AE%E7%94%9F%E7%94%A3%E3%81%8C%E7%B5%82%E4%BA%86%E3%81%99%E3%82%8B%E8%A6%8B%E8%BE%BC%E3%81%BF%E3%81%A8%E3%81%AA%E3%82%8A/1209356017867310/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "株主構成": [
+   {
+    "quote": "(株)タウンニュース社【東証スタンダード上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "エヌバイテクノロジーズ(株)【TOKYO PRO Market上場】【旧社名：中山不動産(株)】",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "上場で最大１０兆円調達",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "上場で最大１０兆円調達",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "サカナＡＩ２７年秋にも上場",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【ロシア、ＪＴ子会社管理下に】事実上の接収、撤退企業も",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案を巡り、東区の町内会長たちが、再検討を求める陳情書を公社に届けた",
+    "url": "https://www.chugoku-np.co.jp/articles/-/903992",
+    "pass": 1,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "エヌバイテクノロジーズ(株)【TOKYO PRO Market上場】【旧社名：中山不動産(株)】",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ＪＰＸ、新興企業に３億円出資",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "④マツダとトヨタが折半出資のアラバマ工場、深まる協業",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案に対して、反対する声が一部で出ている",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1
+   },
+   {
+    "quote": "広島県と広島市が出資する広島高速道路公社（東区）は31日、広島高速全体の料金見直しに向けた有識者の調査会を中区で開き、新料金の公社案を示した",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1
+   },
+   {
+    "quote": "上場企業内定が6倍に、周南公立大学の1期生 今春卒業へ【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/search?fulltext=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1
+   },
+   {
+    "quote": "子会社・関連会社",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "quote": "持ち株会社の掲載、またはグループ掲載(複数社合同掲載)している場合は、持ち株会社の連結子会社またはグループ掲載内で求人掲載している各事業会社が「業界別売上高ランキング」のコンテンツにランクインしている場合に該当業界のアイコンを表示しています",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "quote": "オリコミ広告とポスティング、WEB広告、保険などの営業を行う「中国新聞サービスセンター」は、中国新聞社と中国新聞販売所の出資により1962年に創業しました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "中四国最大の発行部数の中国新聞社と中国新聞販売所の出資により、1962年(昭和37年)に創業いたしました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "東亜道路工業(株)【東証プライム市場上場】",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)毎日教育総合研究所【100％毎日新聞社出資会社】",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
     "pass": 3
    }
   ],
-  "SNS・note（note・検索結果の抜粋）": [
+  "料金": [
    {
-    "quote": "【新規事業】社員の提案が事業になるまで。 中国新聞 「新地場 ... 【新規事業】社員の提案が事業になるまで。 中国新聞 「新地場 ... note https://note.com > ビジネス > ビジネス全般",
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/934401",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "通常、加入料金が11,000円（税込み）のところ、5,500円（税込み）と特別価格でお申し込みいただけます",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「たるポ」に対応した中国新聞のデジタル商品の閲読料金や提供内容等 | 中国新聞デジタル",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「たるポ」に対応した中国新聞のデジタル商品の閲読料金や提供内容等",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "デジタル閲読料金、主な提供内容および提供条件",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "広島高速の新料金案、全国標準の距離制に 不公平感なくし利用促進図る | 中国新聞デジタル",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "広島高速の新料金案、全国標準の距離制に 不公平感なくし利用促進図る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "広島高速道路公社が示した新料金案を確認する調査会の委員たち",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "広島高速道路公社（広島市）が示した新料金案は、利用距離に応じた料金体系に切り替える全国的な流れに沿った内容となった",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トンネルや高架といった整備コストを反映した現行の料金差を解消することで不公平感をなくし、利用促進につなげる狙いがある",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "広島高速、全区間の料金見直し 公社が新たな案公表【詳しい料金体系案あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "広島・遠藤、３５００万円増",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ＭＬＢ選手会３６００万円給付へ",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/934401",
+    "pass": 1,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "5,000万円",
+    "url": "https://job.mynavi.jp/28/pc/search/corp229982/outline.html",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "メンター制度、奨学金返済支援制度、入社支度金10万円など",
+    "url": "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【核禁止条約会議】高齢化や費用面で訪米断念",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "新料金案の再検討を求める上村会長（右から４人目）たち",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案に対して、反対する声が一部で出ている",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "東区を通る高速1号（6・5キロ）では普通車の料金が3・2倍になる区間があり、日常的に使う地元住民たちは「異常な上がり方だ」と再検討を求める陳情書を提出",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島高速、全区間の料金見直し 公社が新たな案公表【詳しい料金体系案あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「思ってたよりも良い評価」 カープ玉村昇悟、1300万円増の4600万円でサイン",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「異常な上がり方」広島高速の新料金案、地元住民に反対の声 公社が年内に出す結論は【ニュース深掘り】 | 中国新聞デジタル",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「異常な上がり方」広島高速の新料金案、地元住民に反対の声 公社が年内に出す結論は【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "400万円分食事券、サンフレとレジーナねぎらい贈呈 広島市中区の合人社グループ",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "8,000万円",
+    "url": "https://www.mateschugoku.co.jp/corporation/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "54億7000万円（2026年3月期）",
+    "url": "https://www.mateschugoku.co.jp/corporation/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新人王、巨人・竹丸４１００万円",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "楽天の宗山、５２００万円に増額",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「異常な上がり方」広島高速の新料金案、地元住民に反対の声 公社が年内に出す結論は【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「たるポ」に対応した中国新聞のデジタル商品の閲読料金や提供内容等",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島高速の新料金案、全国標準の距離制に 不公平感なくし利用促進図る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広島高速の新料金案「待った」 広島市東区の町内会長ら「生活道路の値上げに反対」",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/list/audionews",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/list/mynews",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】 | 中国新聞デジタル",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これまでの動きや費用負担にまつわる背景を追った",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注2：新聞購読料は、朝刊購読が月額3,900円（税込み）です",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（１）カーチカチ！（月額）",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島高速、全区間の料金見直し 公社が新たな案公表【詳しい料金体系案あり】 | 中国新聞デジタル",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島高速、全区間の料金見直し 公社が新たな案公表【詳しい料金体系案あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広島県と広島市が出資する広島高速道路公社（東区）は31日、広島高速全体の料金見直しに向けた有識者の調査会を中区で開き、新料金の公社案を示した",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "走行距離に沿った料金体系にし、普通車は23区間で40～230円値下げ、17区間で30～220円値上げする内容",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "料金幅は現行の100～730円を280～900円にする",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "建設中の高速5号の料金案も初めて公表した",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "育児サービス優遇年１０万円",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "難しければ、いつ終わってもおかしくない」 カープ大瀬良大地、5000万円減でサイン【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "育児サービス優遇年１０万円 | 中国新聞デジタル",
+    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "育児サービス優遇年１０万円",
+    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "利用額の２０％を所得税額から差し引ける仕組みとし、最大で年間１０万円の負担を減らす案を軸に調整",
+    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "上限額は年間５０万円とする案が有力となっている",
+    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そのため、WordPressの方は保守管理に時間と費用がかかり、静的ページの方もデザインやコーディングに工数がかかっている状況でした",
+    "url": "https://studio.design/ja/customer-story/chugoku-np",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞 求人ガイド掲載料金・特徴・プラン | ADSAKU（アドサク）| 株式会社内藤一水社",
+    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "初めて当社をご利用いただく場合、掲載費用は事前にお支払いをお願いしております",
+    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "※最低掲載費用：3万円（税別）",
+    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "— 社員が描く「なりたい姿」に沿って毎年の教育計画を立て、研修や資格取得の費用は原則として会社が全額負担",
     "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "中国新聞 連載「この働き方大丈夫？」が本に。刊行に寄せて 中国新聞 連載「この働き方大丈夫？」が本に。刊行に寄せて note https://note.com > キャリア > キャリア全般",
+    "quote": "通常、加入料金が11,000円（税込み）のところ、ちゅーピーくらぶ会員は5,500円（税込み）と特別価格でお申し込みいただけます",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "利用料は加入料金5,500円（税込み）、月額2,750円（税込み）です",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "駆けつけや要請によるご利用者の様子確認、通話などは別途料金が発生します",
+    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "学生なら、月額780円の利用料が無料に！学年・居住地を問わず利用できます",
+    "url": "https://chugoku-np.com/saiyou/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入社後3年以内かつ30歳以下の社員を対象に最大で年12万円を補助",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/recruiting_course27019828/recruiting_course.html?site_preference=pc",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "メンター制度、奨学金返済支援制度、入社支度金10万円など",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "奨学金返済支援制度:入社後3年以内かつ30歳以下の社員を対象に最大で年12万円補助",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "非正規の女性の平均年収は１５２万円（国税庁調べ）で、これでは貯金もままならないからだ",
     "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
+    "pass": 1,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
+    "pass": 1,
+    "first_seen": "2026-11-11"
    }
   ],
   "採用・人数": [
@@ -2533,7 +3686,62 @@
     "pass": 1
    }
   ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "中国新聞 U35 (@chugokunp_u35) / X 中国新聞 U35 (@chugokunp_u35) / X X https://x.com > chugokunp_u35",
+    "url": "https://x.com/chugokunp_u35",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "中国新聞 U35 - X 中国新聞 U35 - X X https://x.com > @chugokunp_u35",
+    "url": "https://x.com/chugokunp_u35/status/1630860531799306241",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり - X 鈴木淳司＠外国人材22年 採用支援 実績あり - X X https://x.com > @suzuki_asia",
+    "url": "https://x.com/suzuki_asia/status/2122335311409848321",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり - X 鈴木淳司＠外国人材22年 採用支援 実績あり - X X https://x.com > @suzuki_asia",
+    "url": "https://x.com/suzuki_asia/status/2125197933238948030",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国新聞社 様と共同で「中国地方の情報セキュリティ実態調査 ... 中国新聞社 様と共同で「中国地方の情報セキュリティ実態調査 ... X https://x.com > @hennge_pr",
+    "url": "https://x.com/hennge_pr/status/2118538867469152423",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり (@suzuki_asia) / X 鈴木淳司＠外国人材22年 採用支援 実績あり (@suzuki_asia) / X X https://x.com > suzuki_asia",
+    "url": "https://x.com/suzuki_asia",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "中国新聞 (@ChugokuShimbun) / X 中国新聞 (@ChugokuShimbun) / X X https://x.com > ChugokuShimbun",
+    "url": "https://x.com/ChugokuShimbun",
+    "pass": 3
+   }
+  ],
   "検索結果の抜粋": [
+   {
+    "quote": "株式会社 中国新聞社 - The Chugoku Shimbun Group — 株式会社 中国新聞社 - The Chugoku Shimbun Group 中国新聞デジタル https://group.chugoku-np.co.jp > groups > chugoku-np",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "株式会社 中国新聞社 - キャリぷら — 株式会社 中国新聞社 - キャリぷら career-platform.com https://career-platform.com > contents_6695",
+    "url": "https://career-platform.com/contents_6695.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "インタビュー 04 | 中国新聞 アド — インタビュー 04 | 中国新聞 アド 中国新聞アド https://chu-ad.com > interview04",
     "url": "https://chu-ad.com/interview04/",
@@ -3470,6 +4678,134 @@
     "pass": 3
    }
   ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kyosuke Matsuura - 日本語人材 採用支援 / 中国 転職 / ヘッド ... Kyosuke Matsuura - 日本語人材 採用支援 / 中国 転職 / ヘッド ... LinkedIn https://cn.linkedin.com > ...",
+    "url": "https://cn.linkedin.com/in/kyosuke-matsuura-71497116b",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "quote": "被爆2世たちが国連で訴え 核兵器禁止条約・再検討会議、決定文書案公表 被害者支援へ新制度と基金設立打ち出す",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "設立からずっと培ってきた「人と企業を大切にする姿勢」を続け、",
+    "url": "https://www.mateschugoku.co.jp/corporation/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "pass": 1,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】",
+    "url": "https://www.chugoku-np.co.jp/",
+    "pass": 1,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "株式会社中国新聞社は、広島県広島市に本社を置く明治25年設立の歴史ある新聞社です",
+    "url": "https://studio.design/ja/customer-story/chugoku-np",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "求人は2144社3955人、1学年生徒数の約20倍 創立130年の広島県立の工業高校 就職7割、進学3割【高校進路指導の現在地】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "卒業生の7割進学 ビジネス探究が「特別選抜」で強み 創立127年の広島県立の商業高校 就職は2034社から求人【高校進路指導の現在地】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "卒業生の7割進学 ビジネス探究が「特別選抜」で強み 創立127年の広島県立の商業高校 就職は2034社から求人【高校進路指導の現在地】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "卒業生の7割進学 ビジネス探究が「特別選抜」で強み 創立127年の広島県立の商業高校 就職は2034社から求人【高校進路指導の現在地】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
+    "pass": 1,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "光市長「体の一部はカンロ飴」 カンロ、創業の地へ35回目の菓子寄贈",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "光市長「体の一部はカンロ飴」 カンロ、創業の地へ35回目の菓子寄贈",
+    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
+    "pass": 1,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Mebiusが作詞作曲 東広島の志和中学校創立80周年記念テーマソング「志和（しあ）わせ」披露",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
+    "pass": 1,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1930年創業",
+    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "創業者遺族、２８億円の申告漏れ",
+    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
+    "pass": 1,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "設立2年目を迎えた一般社団法人が10月から、市内3地区で新路線や既存路線の増便を3カ月間試行",
+    "url": "https://www.chugoku-np.co.jp/articles/-/909307",
+    "pass": 1
+   },
+   {
+    "quote": "創業／1892（明治25）年5月5日",
+    "url": "https://job.career-tasu.jp/corp/00051970/",
+    "pass": 3
+   },
+   {
+    "quote": "オリコミ広告とポスティング、WEB広告、保険などの営業を行う「中国新聞サービスセンター」は、中国新聞社と中国新聞販売所の出資により1962年に創業しました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "中四国最大の発行部数の中国新聞社と中国新聞販売所の出資により、1962年(昭和37年)に創業いたしました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "中国新聞サービスセンターでは、創業60周年を機に「企業理念」と「行動指針」を定めました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "●設立：1892年5月",
+    "url": "https://www.sateraito.jp/case_gw/17.html",
+    "pass": 3
+   },
+   {
+    "quote": "２００６年、ＮＰＯ法人「ＰＯＳＳＥ」設立",
+    "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
+    "pass": 3
+   }
+  ],
   "売上・規模": [
    {
     "quote": "こだま～読者のエッセー「呼び名」 主婦・羽根五百子（80）＝ 広島県尾道市",
@@ -3487,6 +4823,18 @@
     "quote": "バレー男子、名古屋が１１勝目",
     "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
     "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "388名 ※2025年12月1日現在",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "現在は稟議書をはじめ、出張申請や名刺発注、休業申請、さらに経理部門が構築した電子経費精算システムなど、社内のほぼすべての申請業務をサテライトオフィス・ワークフローに集約しています",
+    "url": "https://www.sateraito.jp/case_gw/17.html",
+    "pass": 3,
     "first_seen": "2026-12-05"
    },
    {
@@ -4658,18 +6006,6 @@
     "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
     "pass": 1,
     "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "広島駅の切符販売収入、1日平均2億円突破 JR西日本管内で3年連続トップ 首位キープの理由は?",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "広島駅の切符販売収入、1日平均2億円突破 JR西日本管内で3年連続トップ 首位キープの理由は?",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-11-10"
    }
   ],
   "売り方": [
@@ -4783,6 +6119,60 @@
    },
    {
     "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "警備会社のセコムが提供する救急時対応サービス「セコムみまもりホン2」を紹介するサービス",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
     "url": "https://www.chugoku-np.co.jp/articles/-/385536",
     "pass": 1,
     "first_seen": "2026-12-05"
@@ -5793,1334 +7183,19 @@
     "quote": "その魅力を紹介する",
     "url": "https://www.chugoku-np.co.jp/stp/Ad/netz-hiroshima_whillmodelclite_202610/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
     "pass": 1
-   },
-   {
-    "quote": "毎月タウン情報誌Wink広島（ページ連載）・広島テレビ（ミニ番組放送）とコラボして、ちょっと脚を延ばせば出会える地域の「たからモノ」の数々を紹介",
-    "url": "https://www.chugoku-np.co.jp/stp/Ad/netz-hiroshima_whillmodelclite_202610/?utm_source=CND&utm_medium=display&utm_campaign=TPR",
-    "pass": 1
-   },
-   {
-    "quote": "会員証・提携会員証について",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1
-   },
-   {
-    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1
-   },
-   {
-    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1
-   },
-   {
-    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1
-   },
-   {
-    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1
-   },
-   {
-    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1
-   },
-   {
-    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1
-   },
-   {
-    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1
    }
   ],
-  "SNS・note（Facebook・検索結果の抜粋）": [
+  "SNS・note（note・検索結果の抜粋）": [
    {
-    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) - Videos 中国新聞 （Chugoku Shimbun） (@chugokushimbun) - Videos Facebook https://www.facebook.com > chugokushimbun > videos",
-    "url": "https://www.facebook.com/chugokushimbun/videos/",
-    "pass": 3,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) - About 中国新聞 （Chugoku Shimbun） (@chugokushimbun) - About Facebook https://www.facebook.com > chugokushimbun > about",
-    "url": "https://www.facebook.com/chugokushimbun/about/",
-    "pass": 3,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) 中国新聞 （Chugoku Shimbun） (@chugokushimbun) Facebook https://www.facebook.com > ... > Newspaper",
-    "url": "https://www.facebook.com/chugokushimbun/",
-    "pass": 3,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "中国新聞 求人ガイド 8/7号 - Facebook 中国新聞 求人ガイド 8/7号 - Facebook Facebook https://www.facebook.com > media > set",
-    "url": "https://www.facebook.com/media/set/?set=a.1105732289503778.1073741856.971648426245499&type=3",
-    "pass": 3,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) 中国新聞 （Chugoku Shimbun） (@chugokushimbun) Facebook https://www.facebook.com > ... > メディア > 本・雑誌 > 新聞",
-    "url": "https://www.facebook.com/chugokushimbun/?locale=ja_KS",
-    "pass": 3,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "中国新聞 デジタルに掲載されました 排出ガス規制の強化 ... 中国新聞 デジタルに掲載されました 排出ガス規制の強化 ... Facebook https://www.facebook.com > tsubame.etime > posts > 中...",
-    "url": "https://www.facebook.com/tsubame.etime/posts/%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%81%9E%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E6%8E%92%E5%87%BA%E3%82%AC%E3%82%B9%E8%A6%8F%E5%88%B6%E3%81%AE%E5%BC%B7%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8A2025%E5%B9%B411%E6%9C%88%E3%81%AB%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%92%E5%8B%95%E5%8A%9B%E3%81%A8%E3%81%99%E3%82%8B%E7%B7%8F%E6%8E%92%E6%B0%97%E9%87%8F50cc%E4%BB%A5%E4%B8%8B%E3%81%AE%E5%8E%9F%E4%BB%981%E7%A8%AE%E3%81%AE%E7%94%9F%E7%94%A3%E3%81%8C%E7%B5%82%E4%BA%86%E3%81%99%E3%82%8B%E8%A6%8B%E8%BE%BC%E3%81%BF%E3%81%A8%E3%81%AA%E3%82%8A/1209356017867310/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "SNS・note（X・検索結果の抜粋）": [
-   {
-    "quote": "中国新聞 U35 (@chugokunp_u35) / X 中国新聞 U35 (@chugokunp_u35) / X X https://x.com > chugokunp_u35",
-    "url": "https://x.com/chugokunp_u35",
-    "pass": 3,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "中国新聞 U35 - X 中国新聞 U35 - X X https://x.com > @chugokunp_u35",
-    "url": "https://x.com/chugokunp_u35/status/1630860531799306241",
-    "pass": 3,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり - X 鈴木淳司＠外国人材22年 採用支援 実績あり - X X https://x.com > @suzuki_asia",
-    "url": "https://x.com/suzuki_asia/status/2122335311409848321",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり - X 鈴木淳司＠外国人材22年 採用支援 実績あり - X X https://x.com > @suzuki_asia",
-    "url": "https://x.com/suzuki_asia/status/2125197933238948030",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞社 様と共同で「中国地方の情報セキュリティ実態調査 ... 中国新聞社 様と共同で「中国地方の情報セキュリティ実態調査 ... X https://x.com > @hennge_pr",
-    "url": "https://x.com/hennge_pr/status/2118538867469152423",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "鈴木淳司＠外国人材22年 採用支援 実績あり (@suzuki_asia) / X 鈴木淳司＠外国人材22年 採用支援 実績あり (@suzuki_asia) / X X https://x.com > suzuki_asia",
-    "url": "https://x.com/suzuki_asia",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "中国新聞 (@ChugokuShimbun) / X 中国新聞 (@ChugokuShimbun) / X X https://x.com > ChugokuShimbun",
-    "url": "https://x.com/ChugokuShimbun",
-    "pass": 3
-   }
-  ],
-  "料金": [
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/934401",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "広島・遠藤、３５００万円増",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "ＭＬＢ選手会３６００万円給付へ",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/934401",
-    "pass": 1,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "5,000万円",
-    "url": "https://job.mynavi.jp/28/pc/search/corp229982/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "メンター制度、奨学金返済支援制度、入社支度金10万円など",
-    "url": "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【核禁止条約会議】高齢化や費用面で訪米断念",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "新料金案の再検討を求める上村会長（右から４人目）たち",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島県と広島市が出資する広島高速道路公社（東区）が示した広島高速全体の新料金案に対して、反対する声が一部で出ている",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "東区を通る高速1号（6・5キロ）では普通車の料金が3・2倍になる区間があり、日常的に使う地元住民たちは「異常な上がり方だ」と再検討を求める陳情書を提出",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島高速、全区間の料金見直し 公社が新たな案公表【詳しい料金体系案あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "広島市中区の6800万円窃盗事件、新たに東京の20歳男ら2人逮捕 指示役か",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "「思ってたよりも良い評価」 カープ玉村昇悟、1300万円増の4600万円でサイン",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "「異常な上がり方」広島高速の新料金案、地元住民に反対の声 公社が年内に出す結論は【ニュース深掘り】 | 中国新聞デジタル",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "「異常な上がり方」広島高速の新料金案、地元住民に反対の声 公社が年内に出す結論は【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "【事件】病院副院長かたる特殊詐欺 防府の法人396万円詐欺被害",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "400万円分食事券、サンフレとレジーナねぎらい贈呈 広島市中区の合人社グループ",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "8,000万円",
-    "url": "https://www.mateschugoku.co.jp/corporation/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "54億7000万円（2026年3月期）",
-    "url": "https://www.mateschugoku.co.jp/corporation/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "新人王、巨人・竹丸４１００万円",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "楽天の宗山、５２００万円に増額",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/488706",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実力不足を痛感した1年だった」 カープ野間峻祥、6000万円でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/469434",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「異常な上がり方」広島高速の新料金案、地元住民に反対の声 公社が年内に出す結論は【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「たるポ」に対応した中国新聞のデジタル商品の閲読料金や提供内容等",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "広島高速の新料金案、全国標準の距離制に 不公平感なくし利用促進図る",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "広島高速の新料金案「待った」 広島市東区の町内会長ら「生活道路の値上げに反対」",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】 | 中国新聞デジタル",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "これまでの動きや費用負担にまつわる背景を追った",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/924931",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "注2：新聞購読料は、朝刊購読が月額3,900円（税込み）です",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（１）カーチカチ！（月額）",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島高速、全区間の料金見直し 公社が新たな案公表【詳しい料金体系案あり】 | 中国新聞デジタル",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島高速、全区間の料金見直し 公社が新たな案公表【詳しい料金体系案あり】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "広島県と広島市が出資する広島高速道路公社（東区）は31日、広島高速全体の料金見直しに向けた有識者の調査会を中区で開き、新料金の公社案を示した",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "走行距離に沿った料金体系にし、普通車は23区間で40～230円値下げ、17区間で30～220円値上げする内容",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "料金幅は現行の100～730円を280～900円にする",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "建設中の高速5号の料金案も初めて公表した",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「床田さんに負けないよう頑張る」 カープ栗林良吏、2000万円増でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どうなる文化ホールと博物館 広島市長、強い意欲も費用の壁 今なぜ「ハコモノ」？【ニュース深掘り】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "育児サービス優遇年１０万円",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "難しければ、いつ終わってもおかしくない」 カープ大瀬良大地、5000万円減でサイン【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "育児サービス優遇年１０万円 | 中国新聞デジタル",
-    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "育児サービス優遇年１０万円",
-    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "利用額の２０％を所得税額から差し引ける仕組みとし、最大で年間１０万円の負担を減らす案を軸に調整",
-    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "上限額は年間５０万円とする案が有力となっている",
-    "url": "https://www.chugoku-np.co.jp/articles/-/933050",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "そのため、WordPressの方は保守管理に時間と費用がかかり、静的ページの方もデザインやコーディングに工数がかかっている状況でした",
-    "url": "https://studio.design/ja/customer-story/chugoku-np",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中国新聞 求人ガイド掲載料金・特徴・プラン | ADSAKU（アドサク）| 株式会社内藤一水社",
-    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "初めて当社をご利用いただく場合、掲載費用は事前にお支払いをお願いしております",
-    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "※最低掲載費用：3万円（税別）",
-    "url": "https://www.naito.jp/adsaku/flyer/chugoku-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "— 社員が描く「なりたい姿」に沿って毎年の教育計画を立て、研修や資格取得の費用は原則として会社が全額負担",
+    "quote": "【新規事業】社員の提案が事業になるまで。 中国新聞 「新地場 ... 【新規事業】社員の提案が事業になるまで。 中国新聞 「新地場 ... note https://note.com > ビジネス > ビジネス全般",
     "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "通常、加入料金が11,000円（税込み）のところ、ちゅーピーくらぶ会員は5,500円（税込み）と特別価格でお申し込みいただけます",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "利用料は加入料金5,500円（税込み）、月額2,750円（税込み）です",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "駆けつけや要請によるご利用者の様子確認、通話などは別途料金が発生します",
-    "url": "https://www.chugoku-np.co.jp/articles/-/497859",
-    "pass": 1,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "学生なら、月額780円の利用料が無料に！学年・居住地を問わず利用できます",
-    "url": "https://chugoku-np.com/saiyou/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "入社後3年以内かつ30歳以下の社員を対象に最大で年12万円を補助",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/recruiting_course27019828/recruiting_course.html?site_preference=pc",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "メンター制度、奨学金返済支援制度、入社支度金10万円など",
-    "url": "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "奨学金返済支援制度:入社後3年以内かつ30歳以下の社員を対象に最大で年12万円補助",
-    "url": "https://job.career-tasu.jp/corp/00051970/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "非正規の女性の平均年収は１５２万円（国税庁調べ）で、これでは貯金もままならないからだ",
+    "quote": "中国新聞 連載「この働き方大丈夫？」が本に。刊行に寄せて 中国新聞 連載「この働き方大丈夫？」が本に。刊行に寄せて note https://note.com > キャリア > キャリア全般",
     "url": "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/922809",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/852035",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/912354",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/860476",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891660",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/891649",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/909252",
-    "pass": 1,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "カープ佐藤啓介、700万円増で更改「活躍すれば評価されると分かった」【一問一答】",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-11-11"
+    "pass": 3
    }
   ]
  },
@@ -7311,7 +7386,7 @@
     "method": "browser"
    },
    {
-    "url": "https://chugoku-np.com/saiyou/newgraduate/",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
     "status": "ok",
     "method": "http"
    },
@@ -7321,7 +7396,7 @@
     "method": "browser"
    },
    {
-    "url": "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
+    "url": "https://career-platform.com/contents_6695.html",
     "status": "ok",
     "method": "http"
    },
@@ -7331,14 +7406,14 @@
     "method": "http"
    },
    {
-    "url": "https://chugoku-np.com/saiyou/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://job.career-tasu.jp/corp/00051970/",
     "status": "ok",
     "method": "browser"
+   },
+   {
+    "url": "https://chugoku-np.com/saiyou/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://chugoku-np.com/saiyou/interview/",
@@ -7391,12 +7466,12 @@
     "method": ""
    },
    {
-    "url": "https://x.com/chugokunp_u35",
+    "url": "https://x.com/ChugokuShimbun",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://x.com/ChugokuShimbun",
+    "url": "https://x.com/hennge_pr/status/2118538867469152423",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -7406,12 +7481,12 @@
     "method": ""
    },
    {
-    "url": "https://www.facebook.com/chugokushimbun/videos/",
+    "url": "https://www.facebook.com/chugokushimbun/?locale=ja_KS",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.facebook.com/chugokushimbun/about/",
+    "url": "https://www.facebook.com/media/set/?set=a.1105732289503778.1073741856.971648426245499&type=3",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -7421,7 +7496,12 @@
     "method": "http"
    },
    {
-    "url": "https://x.com/ChugokuShimbun",
+    "url": "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/chugokunp_u35/status/1630860531799306241",
     "status": "robots_disallowed",
     "method": ""
    }
@@ -7435,58 +7515,58 @@
     "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
     "https://job.career-tasu.jp/corp/00051970/",
     "https://www.instagram.com/p/DVUiiNNkvy-/",
-    "https://chu-ad.com/recruit/",
+    "https://www.onecareer.jp/companies/7139",
     "https://www.mateschugoku.co.jp/corporation/",
+    "https://chu-ad.com/recruit/",
     "https://www.future.co.jp/press_room/PDF/PressRelease_ChugokuShimbun_FutureArchitect_20240216.pdf",
-    "https://www.onecareer.jp/experiences/companies/7139/middle_categories/prehire",
-    "https://ja.wikipedia.org/wiki/中国新聞社",
-    "https://ja.wikipedia.org/wiki/子会社"
+    "https://www.openwork.jp/a0910000000G1bX/job/",
+    "https://ja.wikipedia.org/wiki/中国新聞社"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "中国新聞社(採用支援) 設立 OR 創業",
    "results": [
-    "https://chugoku-np.com/saiyou/newgraduate/",
+    "https://group.chugoku-np.co.jp/groups/chugoku-np",
     "https://job.career-tasu.jp/corp/00051970/",
+    "https://career-platform.com/contents_6695.html",
+    "https://chugoku-np.com/company/history/",
     "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
-    "https://www.instagram.com/p/DVUiiNNkvy-/",
-    "https://chu-ad.com/recruit/",
-    "https://www.onecareer.jp/companies/7139",
-    "https://chugoku-np.com/saiyou/workstyle/",
     "https://syukatsu-kaigi.jp/companies/18431",
-    "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
-    "https://ja.m.wikipedia.org/wiki/中国新聞社"
+    "https://www.47news.jp/15332816.html",
+    "https://www.chugoku-np-sc.jp/company/message.html",
+    "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
+    "https://ja.wikipedia.org/wiki/中国新聞社"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "中国新聞社(採用支援) 売上高 OR 年商",
    "results": [
     "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "https://chugoku-np.com/saiyou/",
     "https://job.career-tasu.jp/corp/00051970/",
+    "https://chugoku-np.com/saiyou/",
     "https://syukatsu-kaigi.jp/companies/18431",
-    "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
     "https://chu-ad.com/recruit/",
+    "https://www.instagram.com/p/DVUiiNNkvy-/",
     "https://www.openwork.jp/a0910000000G1bX/job/",
-    "https://www.chugoku-np-sc.jp/company/profile.html",
-    "https://www.onecareer.jp/companies/7139",
-    "https://www.freee.co.jp/kb/kb-accounting/annual-sales/"
+    "https://job.mynavi.jp/28/pc/search/corp83036/outline.html",
+    "https://www.chugoku-np-sc.jp/company/recruit.html20230712",
+    "https://www.freee.co.jp/kb/kb-accounting/what-is-an-annual-sales/"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "中国新聞社(採用支援) 製造業 導入事例",
@@ -7498,8 +7578,8 @@
     "https://job.career-tasu.jp/corp/00051970/",
     "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=83036&recruitingCourseId=27019828",
     "https://www.instagram.com/p/DVUiiNNkvy-/",
-    "https://classmethod.jp/cases/chugoku-np/",
-    "https://note.com/leadstar/n/ne849b7ed0af6",
+    "https://www.onecareer.jp/companies/7139",
+    "https://syukatsu-kaigi.jp/companies/18431/screening",
     "https://directsourcing-lab.com/case/"
    ],
    "engines": [
@@ -7519,12 +7599,14 @@
     "https://www.instagram.com/p/DVUiiNNkvy-/",
     "https://chu-ad.com/recruit/",
     "https://syukatsu-kaigi.jp/companies/130358",
-    "https://www.shinbun-navi.com/chihou/cyugoku.html"
+    "https://www.onecareer.jp/companies/7139",
+    "https://chugoku-np.com/saiyou/workstyle/"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   },
   {
    "query": "中国新聞社(採用支援) 社長 インタビュー",
@@ -7532,16 +7614,16 @@
     "https://chugoku-np.com/saiyou/interview/",
     "https://chu-ad.com/interview05/",
     "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "https://job.career-tasu.jp/corp/00051970/",
     "https://www.pref.hiroshima.lg.jp/site/hiroshima-uij/r6supporter-14.html",
+    "https://job.career-tasu.jp/corp/00051970/",
     "https://www.instagram.com/p/De_DVM5AUNp/",
     "https://www.youtube.com/watch?v=PoaOXP1a9kA",
-    "https://syukatsu-kaigi.jp/companies/18431",
-    "https://ja.wikipedia.org/wiki/岡畠鉄也",
-    "https://chugoku-np.com/saiyou/"
+    "https://chugoku-np-yuso.co.jp/interview",
+    "https://chugoku-np.com/saiyou/",
+    "https://www.onecareer.jp/experiences/companies/7139/middle_categories/interview"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 14
@@ -7561,420 +7643,264 @@
     "https://note.com/takada188/n/n305d69caa63e"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "site:x.com 中国新聞社(採用支援)",
    "results": [
-    "https://x.com/HiroshimaCSMEAC/status/2116319245881548873",
     "https://x.com/chugokunp_u35/status/1630860531799306241",
-    "https://x.com/chugokunp_u35",
+    "https://x.com/HiroshimaCSMEAC/status/2116319245881548873",
     "https://x.com/ChugokuShimbun",
     "https://x.com/hennge_pr/status/2118538867469152423",
-    "https://x.com/uij_gohiroshima",
     "https://x.com/AsagumoNews52",
+    "https://x.com/uij_gohiroshima",
+    "https://x.com/CNS1952",
     "https://x.com/RS_lab_Osaka",
-    "https://x.com/chugoku_henshuA",
-    "https://note.com/nanimonokamaketa/n/ndff438a74da0"
+    "https://x.com/suzuki_asia/status/2125197933238948030",
+    "https://x.com/hochi_saiyou"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 15
   },
   {
    "query": "site:linkedin.com 中国新聞社(採用支援)",
    "results": [
-    "https://www.linkedin.com/in/junki-ono-92b5bb1a7",
-    "https://jp.linkedin.com/in/kokitsuruhisa",
-    "https://www.linkedin.com/in/suzukimasami",
-    "https://www.linkedin.com/help/linkedin/answer/a1463319?lang=ja-JP",
+    "https://jp.linkedin.com/in/%E6%AD%A3%E5%B7%B1-%E6%B5%9C%E5%B4%8E-51b80032/ja",
+    "https://jp.linkedin.com/company/nikkei/jobs",
+    "https://www.linkedin.com/posts/masaaki-shoka_%E5%A4%96%E5%9B%BD%E4%BA%BA%E3%81%A8%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%A4%E3%81%AA%E3%81%90%E3%82%B3%E3%83%AD%E3%83%8A%E5%BE%8C%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E5%BC%B7%E3%81%8Fnga173%E3%82%AB%E5%9B%BD%E3%81%A7%E6%B1%82%E4%BA%BA%E3%82%A2%E3%83%97%E3%83%AA%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%88%E3%82%A5%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-activity-7084742800646307840-Oc5h",
     "https://jp.linkedin.com/in/takeshi-kikui",
+    "https://jp.linkedin.com/in/hiroyasakamoto",
+    "https://jp.linkedin.com/in/mitsuaki-inoue/en",
+    "https://jp.linkedin.com/company/zookeep",
     "https://www.linkedin.com/pub/dir/Takayuki/Miyake",
-    "https://sg.linkedin.com/in/yuta-singapan",
-    "https://jp.linkedin.com/in/kazunori-edaki-303a3b40",
-    "https://jp.linkedin.com/in/yasuyukimatsumura",
-    "https://jp.linkedin.com/in/rikako-kanda"
+    "https://jp.linkedin.com/in/%E7%A5%90%E6%A8%B9-%E8%99%8E%E4%BA%95-2b729b189",
+    "https://jp.linkedin.com/in/kazuyamamoto"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 中国新聞社(採用支援)",
    "results": [
     "https://www.facebook.com/chugokushimbun/",
-    "https://www.facebook.com/chugokushimbun/videos/",
-    "https://www.facebook.com/ifsajob/",
-    "https://www.facebook.com/chugokushimbun/about/",
-    "https://www.facebook.com/chugokushimbun/mentions/",
+    "https://www.facebook.com/chugokushimbun/?locale=ja_KS",
     "https://www.facebook.com/media/set/?set=a.1105732289503778.1073741856.971648426245499&type=3",
-    "https://www.facebook.com/chugokushimbun/?locale=da_DK",
+    "https://www.facebook.com/ifsajob/",
+    "https://www.facebook.com/chugokushimbun/?locale=hr_HR",
     "https://www.facebook.com/prtimes.business/posts/1728956502571766/",
-    "https://www.facebook.com/chugokushimbun/photos/%E6%9C%9D%E5%88%8A%E9%80%A3%E8%BC%89%E4%BC%81%E7%94%BB%E5%9B%A3%E5%9C%B0%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%E3%83%96%E3%83%83%E3%82%AF%E6%8B%85%E5%BD%93%E3%81%AE%E9%BB%92%E7%A5%9E%E3%81%A7%E3%81%99-%E4%BB%8A%E6%97%A5%E3%81%AF%E5%9B%A3%E5%9C%B0%E5%8F%96%E6%9D%90%E7%8F%AD%E3%81%AE3%E4%BA%BA%E3%81%AE%E7%99%BB%E5%A0%B4%E3%81%A7%E3%81%99%E5%B7%A6%E3%81%8B%E3%82%89%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AE%E5%85%A5%E7%A4%BE15%E5%B9%B4%E7%9B%AE%E3%81%AE%E9%96%80%E8%84%87%E6%AD%A3%E6%A8%B9%E8%A8%98%E8%80%8510%E5%B9%B4%E7%9B%AE%E3%81%AE%E5%B1%B1%E6%9C%AC%E5%92%8C%E6%98%8E%E8%A8%98/128633500625820/",
-    "https://note.com/nanimonokamaketa/n/ndff438a74da0"
+    "https://www.facebook.com/careersupportproject/posts/career-cafe-connect%E6%97%A7%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AB%E3%83%95%E3%82%A7%E4%B8%AD%E5%9B%BD%E3%81%95%E3%82%93%E3%81%A8%E5%85%B1%E5%90%8C%E3%81%A7%E5%AE%9F%E6%96%BD%E3%81%AE%E5%85%B1%E5%83%8D%E3%81%8D%E6%99%82%E4%BB%A3%E3%81%AE%E9%A7%90%E5%9C%A8%E3%82%A2%E3%83%B3%E3%82%B1%E3%83%BC%E3%83%88%E7%B5%90%E6%9E%9C-%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%A7%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F/1142853361380429/",
+    "https://www.facebook.com/edashcarbonneutral/posts/%E7%AC%AC6%E5%9B%9E-%E8%84%B1%E7%82%AD%E7%B4%A0%E7%B5%8C%E5%96%B6expo%E9%96%A2%E8%A5%BF%E9%96%89%E5%B9%95-e-dash%E3%83%96%E3%83%BC%E3%82%B9%E3%81%B8%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E7%9A%86%E6%A7%98%E6%9C%AC%E5%BD%93%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E4%BD%95%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E3%81%B9%E3%81%8D%E3%81%8B%E8%A6%8B%E3%81%88%E3%81%9F%E8%87%AA%E6%B2%BB%E4%BD%93%E3%81%AE%E6%94%AF%E6%8F%B4%E7%AD%96%E3%82%92%E7%9F%A5%E3%82%8C%E3%81%A6%E3%82%88%E3%81%8B%E3%81%A3%E3%81%9F/1170891295895038/",
+    "https://www.facebook.com/61550854387672/posts/%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E5%B0%B1%E8%81%B7%E3%83%95%E3%82%A7%E3%82%A2-2026%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E6%97%A5%E6%99%822026%E5%B9%B410%E6%9C%8817%E6%97%A5%E5%9C%9F10301730%E4%BA%88%E5%AE%9A%E4%BC%9A%E5%A0%B4%E5%A4%A7%E6%AD%A3%E5%A4%A7%E5%AD%A6%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E4%B8%BB%E3%81%AA%E5%86%85%E5%AE%B9%E4%B8%AD%E5%9B%BD%E3%81%AE%E5%A4%A7%E5%AD%A6-%E4%B8%AD%E5%9B%BD%E3%81%AE%E5%A4%A7%E5%AD%A6%E6%97%A5%E6%9C%AC%E6%A0%A1%E3%81%AB%E3%82%88%E3%82%8B%E7%95%99%E5%AD%A6%E7%9B%B8/122330707970028479/",
+    "https://www.facebook.com/ChinaNewsService/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 15
   },
   {
    "query": "中国新聞社(採用支援) note 社長",
    "results": [
+    "https://howl.fenrir-inc.com/note/3",
     "https://note.com/chugokunp_u35/n/n142b8fc2d74e",
-    "https://note.com/matsumoto_nomal/n/nbcfedd70e39f",
-    "https://chugoku-np.com/saiyou/interview/",
-    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
-    "https://sigma-k.co.jp/news/kANVe4Xv",
+    "https://note.com/sigmakcojp/n/n24318f5d698a",
+    "https://chugoku-np.com/saiyou/",
     "https://www.future.co.jp/press_room/PDF/PressRelease_ChugokuShimbun_FutureArchitect_20240216.pdf",
+    "https://job.mynavi.jp/27/pc/search/corp229982/outline.html",
     "https://www.instagram.com/reel/CcCMTqzjm-m/",
-    "https://syukatsu-kaigi.jp/companies/130358",
+    "https://www.instagram.com/p/De_DVM5AUNp/",
     "https://ja.wikipedia.org/wiki/岡畠鉄也",
-    "https://ja.wikipedia.org/wiki/川本一之"
+    "https://ja.wikipedia.org/wiki/岡谷義則"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "中国新聞社(採用支援) X 投稿",
    "results": [
+    "https://x.com/chugokunp_u35/status/1630860531799306241",
     "https://chugoku-np.com/saiyou/",
-    "https://x.com/ChugokuShimbun",
-    "https://www.instagram.com/reel/CcCMTqzjm-m/",
-    "https://www.tracom.co.jp/tralog/sns-recruitment-2/",
-    "https://www.instagram.com/p/DVUiiNNkvy-/",
-    "https://chu-ad.com/recruit/",
-    "https://job.mynavi.jp/27/pc/search/corp83036/outline.html",
+    "https://www.chugoku-np.co.jp/articles/-/127927",
+    "https://www.yomiuri.co.jp/national/20240511-OYT1T50118/",
     "https://syukatsu-kaigi.jp/companies/18431/jobhunt_prompt_reports",
-    "https://www.sansokan.jp/mng/keiei-column/059/",
-    "https://www.chugoku-np.co.jp/stp/saiyou/"
+    "https://www.chugoku-np.co.jp/articles/-/2477",
+    "https://www.nagasaki-np.co.jp/kijis/?kijiid=5698115e98db4d4b8489aec89f5afb72",
+    "https://www.nikkei.com/article/DGXZQOCB034X00T01C26A2000000/",
+    "https://www.asahi.com/articles/DA3S16602558.html",
+    "https://chugoku-np.com/saiyou/career/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 15
   }
  ],
  "missing": {
-  "株主": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）",
-  "資本金": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）",
-  "従業員数": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）",
-  "売上高": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）",
-  "事業内容": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）",
-  "許認可": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）",
-  "代表者": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）"
+  "株主": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部27頁・検索12回）",
+  "許認可": "記載なし（3回確認済み：公式29頁／PDF・画像4件／外部27頁・検索12回）"
  },
  "new_this_run": {
-  "発言": [
-   {
-    "quote": "ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "田中希実Ｖ、世界陸上代表入り",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "出雲でトルシエ氏が語るワインとサッカー 日韓W杯「フラット3」の苦い記憶",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   }
-  ],
-  "売上・規模": [
-   {
-    "quote": "バレー男子、名古屋が１１勝目",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   }
-  ],
-  "売り方": [
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/934401",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "実家じまい、困らないためのポイントは? 広島市中区でセミナー 家財整理や備えの大切さ学ぶ",
-    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   }
-  ],
-  "SNS・note（Facebook・検索結果の抜粋）": [
-   {
-    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) - Videos 中国新聞 （Chugoku Shimbun） (@chugokushimbun) - Videos Facebook https://www.facebook.com > chugokushimbun > videos",
-    "url": "https://www.facebook.com/chugokushimbun/videos/",
-    "pass": 3,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "中国新聞 （Chugoku Shimbun） (@chugokushimbun) - About 中国新聞 （Chugoku Shimbun） (@chugokushimbun) - About Facebook https://www.facebook.com > chugokushimbun > about",
-    "url": "https://www.facebook.com/chugokushimbun/about/",
-    "pass": 3,
-    "first_seen": "2026-12-05"
-   }
-  ],
   "料金": [
    {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/list/audionews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/category/news-kyodo",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/feature/visualnews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/list/mynews",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/934401",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/783140",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/913482",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/880757",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/854640",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/931246",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
-    "pass": 1,
-    "first_seen": "2026-12-05"
-   },
-   {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "quote": "通常、加入料金が11,000円（税込み）のところ、5,500円（税込み）と特別価格でお申し込みいただけます",
     "url": "https://www.chugoku-np.co.jp/articles/-/783487",
     "pass": 1,
     "first_seen": "2026-12-05"
    },
    {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "quote": "「たるポ」に対応した中国新聞のデジタル商品の閲読料金や提供内容等 | 中国新聞デジタル",
     "url": "https://www.chugoku-np.co.jp/articles/-/385536",
     "pass": 1,
     "first_seen": "2026-12-05"
    },
    {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/887542",
+    "quote": "「たるポ」に対応した中国新聞のデジタル商品の閲読料金や提供内容等",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
     "pass": 1,
     "first_seen": "2026-12-05"
    },
    {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
+    "quote": "デジタル閲読料金、主な提供内容および提供条件",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "広島高速の新料金案、全国標準の距離制に 不公平感なくし利用促進図る | 中国新聞デジタル",
     "url": "https://www.chugoku-np.co.jp/articles/-/887878",
     "pass": 1,
     "first_seen": "2026-12-05"
    },
    {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/504462",
+    "quote": "広島高速の新料金案、全国標準の距離制に 不公平感なくし利用促進図る",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
     "pass": 1,
     "first_seen": "2026-12-05"
    },
    {
-    "quote": "福山で1本1500万円の機械式時計ブランド誕生 キャステムの22歳社員、独学で全部品設計 夢は世界一の独立時計師",
-    "url": "https://www.chugoku-np.co.jp/articles/-/479971",
+    "quote": "広島高速道路公社が示した新料金案を確認する調査会の委員たち",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "広島高速道路公社（広島市）が示した新料金案は、利用距離に応じた料金体系に切り替える全国的な流れに沿った内容となった",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トンネルや高架といった整備コストを反映した現行の料金差を解消することで不公平感をなくし、利用促進につなげる狙いがある",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "広島高速、全区間の料金見直し 公社が新たな案公表【詳しい料金体系案あり】",
+    "url": "https://www.chugoku-np.co.jp/articles/-/887878",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 中国新聞社 - The Chugoku Shimbun Group — 株式会社 中国新聞社 - The Chugoku Shimbun Group 中国新聞デジタル https://group.chugoku-np.co.jp > groups > chugoku-np",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "株式会社 中国新聞社 - キャリぷら — 株式会社 中国新聞社 - キャリぷら career-platform.com https://career-platform.com > contents_6695",
+    "url": "https://career-platform.com/contents_6695.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "売上・規模": [
+   {
+    "quote": "388名 ※2025年12月1日現在",
+    "url": "https://group.chugoku-np.co.jp/groups/chugoku-np",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "現在は稟議書をはじめ、出張申請や名刺発注、休業申請、さらに経理部門が構築した電子経費精算システムなど、社内のほぼすべての申請業務をサテライトオフィス・ワークフローに集約しています",
+    "url": "https://www.sateraito.jp/case_gw/17.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "売り方": [
+   {
+    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/subcategory/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6%E3%80%80%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "警備会社のセコムが提供する救急時対応サービス「セコムみまもりホン2」を紹介するサービス",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/783487",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "トヨタカローラ広島発！「ノア／ヴォクシー」改良モデルの魅力紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
+    "pass": 1,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "グループ各社が手掛ける企業、官公庁向けの広告商品、事業を網羅的に紹介",
+    "url": "https://www.chugoku-np.co.jp/articles/-/385536",
     "pass": 1,
     "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 30,
+ "runs": 31,
  "first_researched_at": "2026-11-04T15:01:55.501062+00:00"
 }

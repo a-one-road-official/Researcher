@@ -8,433 +8,117 @@
  ],
  "context": "失敗・落とし穴",
  "kind": "market",
- "researched_at": "2026-12-03T02:54:22.495284+00:00",
+ "researched_at": "2026-12-05T23:32:16.715164+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "Table 1. Worked example: choosing grey literature sources by question type",
-    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Example row: DRKS; registry search page; date; German and English condition and intervention terms; no limits; hits screened; searcher’s initials. One row per source documents a systematic literature search.",
-    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": ": A type of database or database function that enables searchers to analyze relationships between publications through citations, including what publications have cited, and which publications are citing the publication(s) you are interested in. Common examples include Science Citation Index, Scopus, and Google Scholar.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ": Within PRISMA-S, this refers to a literature database designed to search journal literature. Databases may be multidisciplinary or specialized. Many include specialized search features, subject headings, and structured data designed to facilitate easy and comprehensive searching. Examples include MEDLINE, EconLit, and PsycINFO.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ": Many database platforms offer more than one database on the same platform. Some platforms allow users to search these multiple databases at one time, for example using the Ovid platform to simultaneously search MEDLINE, Embase, and the Cochrane Database of Systematic Reviews.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ": Many databases are available on multiple different systems, each of which have their own specifications for how a search strategy can be constructed. The location or host system of the database is the platform. Platform is sometimes referred to as the interface or vendor. Common examples include Ovid, EBSCOhost, ProQuest, and Web of Science.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ": Many institutions or their affiliated libraries host online repository systems for their faculty, staff, and students. An example is the University of Michigan’s Deep Blue Data system (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "For an example of supplementary materials related to a systematic review search, see:",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In this example, the materials shared include a Read Me file to explain the files, EndNote (.enlx) files of screened references, the original files imported into EndNote, and the complete, reproducible search strategies for all information sources.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "). For example, the MEDLINE database is available through at least 10 different platforms, including Ovid, EBSCOhost, Web of Science, and PubMed. Each platform offers different ways of searching the databases, such as platform-specific",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "]). In these cases, authors may choose to include the web address of the database in the text or the bibliography to provide clarity for their readers.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "]. Government, non-profit organization, and pharmaceutical company websites, for example, contain a wealth of information not published elsewhere [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ")), by citing the websites in the bibliography, or by listing the website with corresponding web address in supplementary material, as shown in the examples above.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "). If the same database is used for both a topical search as well as citation searching, describe each use separately. For manually checking the reference lists for included articles, a simple statement as in the first example is sufficient.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "A thorough systematic review may utilize many additional methods of locating studies beyond database searching, many of which may not be reproducible methods. A key example is searching personal files. Another is using databases’ built in tools, such as PubMed’s Related Articles feature [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ". “Excluded publication types were comments, editorials, patient education handouts, newspaper articles, biographies, autobiographies, and case reports. All languages were included in the search result; non-English results were removed during the review process…. To improve specificity, the updated search was limited to human participants.” [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ") or inclusion criteria for the systematic review. For example, systematic review teams may choose to only include English-language randomized controlled trials. This can be done using limits, a combination of a filter (see Item 10) and screening, or screening alone. It should be clear to the reader which approach is used. For instance, in the “",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "献検索，または情報検索プロセスは， SR の結果に",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "追跡した結果，この比は年を追うごとに 1.0 に近づ",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "scoping review: 既存の研究結果をマッピングしまとめたレビュー;",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "レビュー ; mixed methods review: 定性的および定量的研究の結果を",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ナリシスや SR のデータを統合的に分析して結果をまとめたレ",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "研究の完了後に投稿された研究結果も含まれる場合がある",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "デルファイ調査の結果は，Medical Library Associa-",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ファイル検索として同時に行い，結果は Ovid 重複",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "のWeb サイトを検索すると管理できない数の結果が",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "自体が表示できる結果件数に限りがある（たとえば",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Googleは1,000 件の結果しか表示しない） ，あるいは",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "る結果件数の制限を事前に指定することがよくあ",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "レビューチームが限られた結果をレビューする",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "発表された研究の大部分は，とくに研究結果が統計",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "文献 DB には肯定的な結果を報告した英語の出版物",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Applying systematic review search methods to the grey literature: a case study examining guidelines for school-based breakfast programs in Canada - PMC",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Applying systematic review search methods to the grey literature: a case study examining guidelines for school-based breakfast programs in Canada",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "]. However, there is no ‘gold standard’ for rigorous systematic grey literature search methods and there are few resources on how to conduct this type of search. For example, the Cochrane Handbook, often cited as the gold standard for conducting systematic reviews, provides limited guidance and specificity for grey literature search methods [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The case study used for the development of the systematic grey literature search and review examined guidelines for the delivery of breakfast programs in Canadian schools. The review’s eligibility criteria were defined in the grey literature search plan and are shown in Table",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". These criteria demonstrate that the usual method of systematically searching academic journal databases is inappropriate for adequately addressing the case study review’s research questions.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Case study review eligibility criteria",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "In this case study, a wide variety of content experts (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "). The title and source organization of documents identified and deemed relevant from the four search techniques in the case study were entered into an Excel sheet, and duplicates were excluded using Excel’s remove duplicates function. Since abstracts are often unavailable in grey literature documents [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "). Following the screening process, 15 publications that met all eligibility criteria remained and were included in the case study systematic review [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "describes other characteristics of the included publications. Some of the publications did not explicitly state key information, such as date of publication and contributors. In such cases, this information was gathered from other sources, such as the organization’s website and/or publications.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The search strategies for identifying and screening publications for inclusion in the case study review were found to be manageable, comprehensive, and intuitive when applied in practice. All components of the methodological search plan were conducted in a 2-month period by the lead author (as shown in Fig.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Briscoe S. Web searching for systematic reviews: a case study of reporting standards in the UK health technology assessment programme. BMC Res Notes. 2015;8(1):153. doi: 10.1186/s13104-015-1079-y.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "IQWiG and G-BA documents; other national HTA agencies; domain-limited web searching such as site:.gov and filetype:pdf",
-    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Web pages change, so keep a dated copy or PDF.",
-    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The PRISMA-S checklist is available for download in Word and PDF formats from the PRISMA Statement web site [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "(142.2KB, pdf)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://www.york.ac.uk/media/crd/Systematic_Reviews.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://eunethta.eu/wp-content/uploads/2020/01/EUnetHTA_Guideline_Information_Retrieval_v2-0.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://www.equator-network.org/wp-content/uploads/2009/02/Protocol-PRISMA-S-Delphi.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://www.biorxiv.org/content/biorxiv/early/2018/08/27/401554.full.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://sti.cochrane.org/sites/sti.cochrane.org/files/public/uploads/Methodological%20standards%20for%20the%20conduct%20of%20Cochrane%20Intervention%20Reviews.PDF",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "http://www.ncbi.nlm.nih.gov/books/NBK44099/pdf/TOC.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "PDF (720.0 KB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "善したというエビデンスは統計的に有意でないもの",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "を採用しているため，研究レジストリはますます重",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "発表された研究の大部分は，とくに研究結果が統計",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Cochrane Reviews 119, 120）で採用された介入（実施戦",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "を採用する 135-138）",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "crd/Systematic_Reviews.pdf. Accessed 31 Jan, 2020.",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Retrieval_v2-0.pdf. Accessed 31 Jan, 2020.",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "情報源が採用されると，著者は新しいプロセスに対",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Webサイトから Wordおよび PDF 形式でダウンロー",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "普及させ，雑誌による採用を促進する予定である",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "uploads/2009/02/Protocol-PRISMA-S-Delphi.pdf. Accessed",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "2018/08/27/401554.full.pdf.",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "of%20Cochrane%20Intervention%20Reviews.PDF. Accessed",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "books/NBK44099/pdf/TOC.pdf. Accessed 1 Feb, 2020.",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDF (2.3 MB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "系統的レビューの分野では、検索の報告方法がガイドラインとして整理されています",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "項目16「重複除去の方法」",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "続けるためのコツを3つ挙げます",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "溶融押出成型法において、複数の素材を一度に押し出して重ねる手法",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ベーシックグレードのAX700シリーズはAX800/AX800Fシリーズにも採用されている「4Kファインリマスターエンジン」や「4Kフレームクリエーション」を搭載し、HDMI端子は将来の4K放送やコンテンツの充実化に対応するため、HDMI2.0準拠を3端子備え、4K試験放送や4Kソフトの視聴に必要なコンテンツ保護規格HDCP2.2にも対応",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "通院期間や実際の通院回数によって算出方法が異なり、通院を続けることで慰謝料が増額される仕組みです",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2024年3月までに在庫品限りで販売終了」へ切り替えると共に、同業他社がBDレコーダー一体型テレビの販売を相次いで終了したため、店舗・ ECサイト向け出荷を2021年9月限りで終え「三菱電機ストアーのみで販売",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2009年新型インフルエンザの影響により、メキシコでの公開は無期限延期となった",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本の「個人年金」に似た、保険会社などの民間会社が販売する、保険料を予め払い込んだ後、毎月一定額を有期契約期間または契約者が死亡するまで終身受け取る確定給付型の私的（個人）年金も存在し、アニュイティ（annuity）と呼ばれており、投資と保険の双方の特徴を兼ね備えている",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ふだん日経電子版の開発をしている社員が API やデータの利用方法についてサポートします",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "キャブオーバー型トラックだが、当時主流の三輪トラック（オート三輪）へ対抗した商品であり、あえて戦略的に低価格で販売したことで、トヨタ自動車始まって以来の成功を収めた",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本中央競馬会.中型免許とは？ 3D没入型、2Dウェブベース、ハイブリッド型など目的に応じて様々な形式を選択でき、アバターを通じて離れた場所の人々とリアルタイムでコミュニケーションが取れるほか、来場者の行動データを収集・",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本ペット少短「いぬとねこの保険」の解約方法は？日本ペット少短「いぬとねこの保険」の加入条件は？ また、日額制限や回数制限がないため高額な手術や長期の治療が必要となった場合でも制限を気にすることなく保険を利用することができます",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "編集・加工等および本情報を方法の如何を問わず第三者へ提供することは、禁止します",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、当該店舗以外の西鉄天神大牟田線の駅ナカ店舗は通常の「ローソン」業態あるいは小型の売店形式で出店している",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "他作品よりも機体内部のフレーム構造に踏み込んだ設定がなされており、規格化された各種フレームに装甲や武装を施すことで機体のバリエーションを生み出している",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "山田真吾版の百目の子供が原型だが、本作品の百目は見た目が緑色の犬のぬいぐるみのようで、体中目玉だらけのキャラクターデザインは一見グロテスクともとれそうだが、かわいらしく親しみやすいデフォルメが成されている",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "鏡、ガラス、ステンレス、家具、OA機器、大理石、車のボディーや車内、塗装面、ピアノなどの固い表面、ドアのフレーム、ハンドル、ラジエータ、ブラインド、椅子・",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "Step 1: Decide whether grey literature is needed",
     "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
@@ -798,6 +482,42 @@
   ],
   "突き合わせ・推定": [
    {
+    "quote": "サービス提供地域こそ日本国内のみだが、配信対象地域（放送対象地域と矛盾する）外にあるラジオ局の聴取は有料となる",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本郵政敗訴の際に、「過去の調査が適正だったかどうかを検証すべきでは」と記者に言われた際、「日本は三審制",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“広島カープの奇跡～弱小球団 30年目の革命”. アナザーストーリーズ 運命の分岐点.石井周一「昭和50年編 あの日を再検証 『プロ野球 赤ヘル大旋風と長嶋巨人惨敗』」『昭和40年男』第2010年春号号、クレタパブリッシング、2223頁",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フォーブスは今年、ニューマン氏の保有資産を41億ドル（約4400億円）と推定し、「世界の富豪リスト」に選んでいたが、この資産額を6億ドル（約650億円）に引き下げた",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“今後期待する機能”.定着」にどれだけ効果を生んでいるのか検証を-社保審・年初来、新NISAと円安、中国市場からの中国人の脱出で株価高騰したが、岸田政権の政治情勢も不安定だし、アベノミクスの終焉で新日銀総裁が金利を徐々に上げないとインフレが凄いことになるから、日経平均が40,000円超えた時点でインバース銘柄に鞍替えしたよ",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "If you would certainly like a more precise estimate, contact",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
     "quote": "McAuley L, Pham B, Tugwell P, Moher D. Does the inclusion of grey literature influence estimates of intervention effectiveness reported in meta-analyses? Lancet. 2000;356(9237):1228–1231. doi: 10.1016/S0140-6736(00)02786-0.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
     "pass": 3,
@@ -840,7 +560,719 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "シン、ヴィドヴダン憲法、移転登記 (不動産登記)、乾昭三、出口雅久、産繭処理統制法、糸価安定施設法、人造石油製造事業法、高木新二郎、ボブ・",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2008年7月18日 行政区画等審議会会長は、区割り案1-2（3区制）の採用を、加山市長へ正式に答申した",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ベーシックグレードのAX700シリーズはAX800/AX800Fシリーズにも採用されている「4Kファインリマスターエンジン」や「4Kフレームクリエーション」を搭載し、HDMI端子は将来の4K放送やコンテンツの充実化に対応するため、HDMI2.0準拠を3端子備え、4K試験放送や4Kソフトの視聴に必要なコンテンツ保護規格HDCP2.2にも対応",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“平成25年度版札幌の観光 -平成24年度観光の概要- 第2章 観光客の入込状況” (PDF).",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“カーフェリー「さんふらわあ だいせつ」 苫小牧沖での火災発生について(その 2)（プレスリリース）” (PDF).",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "齊藤久美子「ロシアにおける企業会計と現代の課題」（PDF）『第24回北東アジア学会全国大会予稿集』、立命館大学、2018年9月、1-5頁、2020年7月4日閲覧",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "『九州地銀10行によるATM利用手数料相互無料提携の開始日について』（PDF）（プレスリリース）株式会社福岡銀行、2009年1月23日",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "『当社子会社間（(株)福岡銀行および(株)熊本ファミリー銀行並びに(株)福岡銀行および(株)親和銀行）における事業再生事業等の会社分割に関するお知らせ』（PDF）（プレスリリース）株式会社ふくおかフィナンシャルグループ、2008年12月26日",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "『株式会社ダイエーとの店舗再編に関する検討開始について』（PDF）（プレスリリース）イオン九州株式会社",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "15e4befe653da59410e6760604d824561b2d3329a154.pdf 2021年12月31日閲覧",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "9b4b6f3fba6324728cb51471aa857a3561b9441830b1e.pdf 2021年12月31日閲覧",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "まずは、今年度の採用状況から見ていきましょう",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "作品のコンセプトとしては、平成以降の暴走族漫画に登場するヤンキー文化やチームのつながりという空気感を意味する「任侠」がスタッフ間で共有され、広島抗争をモチーフとした粛清などの要素が採用された",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "衆議院・参議院および各委員会議録『官報（号外）』.娘を大事に思うあまり病院を抜け出させた倉木に説教しながら厳しい態度で接したが、最終的に早希をチンピラから身を挺して守ったことを知り、倉木の努力を認める",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "厄祭戦時代のMSのコックピットに採用された有機デバイスシステム",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "IQWiG and G-BA documents; other national HTA agencies; domain-limited web searching such as site:.gov and filetype:pdf",
+    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Web pages change, so keep a dated copy or PDF.",
+    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The PRISMA-S checklist is available for download in Word and PDF formats from the PRISMA Statement web site [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "(142.2KB, pdf)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.york.ac.uk/media/crd/Systematic_Reviews.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://eunethta.eu/wp-content/uploads/2020/01/EUnetHTA_Guideline_Information_Retrieval_v2-0.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.equator-network.org/wp-content/uploads/2009/02/Protocol-PRISMA-S-Delphi.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.biorxiv.org/content/biorxiv/early/2018/08/27/401554.full.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://sti.cochrane.org/sites/sti.cochrane.org/files/public/uploads/Methodological%20standards%20for%20the%20conduct%20of%20Cochrane%20Intervention%20Reviews.PDF",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "http://www.ncbi.nlm.nih.gov/books/NBK44099/pdf/TOC.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "PDF (720.0 KB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "善したというエビデンスは統計的に有意でないもの",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "を採用しているため，研究レジストリはますます重",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "発表された研究の大部分は，とくに研究結果が統計",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Cochrane Reviews 119, 120）で採用された介入（実施戦",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "を採用する 135-138）",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "crd/Systematic_Reviews.pdf. Accessed 31 Jan, 2020.",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Retrieval_v2-0.pdf. Accessed 31 Jan, 2020.",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "情報源が採用されると，著者は新しいプロセスに対",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Webサイトから Wordおよび PDF 形式でダウンロー",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "普及させ，雑誌による採用を促進する予定である",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "uploads/2009/02/Protocol-PRISMA-S-Delphi.pdf. Accessed",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "2018/08/27/401554.full.pdf.",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "of%20Cochrane%20Intervention%20Reviews.PDF. Accessed",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "books/NBK44099/pdf/TOC.pdf. Accessed 1 Feb, 2020.",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDF (2.3 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "記録例の件数は、本サイトが2026年10月20日に PubMed で実行した検索の結果です",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば医学文献データベースの MEDLINE は、無料の PubMed からも、有料のプラットフォームからも検索できますが、検索式の書き方や件数は一致しません",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Some examples of how Sora could be used in the video industry:",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“第1部 札幌市のあゆみと将来像 1章 歴史・ “第9回「地域ブランド調査2014」調査結果 最も魅力的な市区町村は函館市",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第二次世界大戦後から2009年現在にいたるまで、アメリカ合衆国の経済を構成する産業の多様化と、政府の行政サービスの多様化の結果、GDPと連邦政府支出に対する軍事費の比率と、経済に対する軍需産業の比率は、単年度や数年間の増減はあっても、第二次世界大戦時をピークとして長期的には減少傾向が継続し、今後も継続すると予想されている",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、入院途中で手術などのために別の動物病院へ転院したケースにおいては、ペットが一度も自宅に戻らない場合は、継続的入院と見なされます",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "調査が地方分権研究会障害者支援プロジェクトチームに参加している市町村のみに対して行なわれたものであるため、この結果だけでは「行政の方向性を示している」とは言えませんが、「賛成」の理由として「財源の安定化が図られる」ということを挙げている市町村が過半数を超えており、やはり、支援費制度の財源不足は深刻な模様です",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "お金のかかる3DCGシーンなどがある度に急激に低下して資金難に陥ったことを示し、以降のシーンで突如品質が低下するといったジョークの伏線（例えば効果音がいい加減な音声になったり、背景や作画崩壊になる状態になる等）になる",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "結果的にバンドも解散し、ネット上で批判に遭い指名された",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "インターンの行動の内容と気付いたこと、結果、ネクストアクションを書き出してみましょう",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また長距インターンシップを通して企業で実務経験を積む事によって、結果として就職活動を勝ち抜くための武器を身につける事にもつながります",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば120万円を36ヶ月で借りた場合、銀行マイカーローンなら返済額は128万0,",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2015年4月8日 第21 – 38話 番外編1・当記事では、メタバースとはどのようなものかまとめるとともに、具体的な事例や2022年に開催されたメタバース展示会の詳細を説明しています",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2の高齢者に対する訪問介護、通所介護について、要支援と同様に市町村の総合事業へ移すべきで、例えば、ボランティアを主体にするなど、地域の実情に応じた多様な人材配置、報酬の下でサービスを運営できるスキームへ切り替えることで、給付費の抑制につなげるべき",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日米安全保障体制のもとで日本が自主外交に消極的であったことや、冷戦時代に起きたベトナム戦争やイラク戦争などにおいて、嘉手納基地や横田基地、横須賀基地などの日本国内のアメリカ軍基地が出撃基地として利用されてきたこと、日本国内のアメリカ軍基地周辺において在日米軍兵士による日本人に対する犯罪が発生しても、日米地位協定により日本側に被疑者の身柄の拘束を最初に行うことが拒否されるケースがあることなどから、日米関係に対する批判も存在する",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その結果借金が嵩み、下関を逃げるように出て来る事になりました",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "大学院生）を対象に、NPO／NGO等の民間非営利組織が実施する社会開発事業等におけるインターンシップ・経営状態がわかるポストにいる分、倒産のリスクを恐れて退職しているケースや、会社内の関係性や環境が著しく悪化している場合があります",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Table 1. Worked example: choosing grey literature sources by question type",
+    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Example row: DRKS; registry search page; date; German and English condition and intervention terms; no limits; hits screened; searcher’s initials. One row per source documents a systematic literature search.",
+    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ": A type of database or database function that enables searchers to analyze relationships between publications through citations, including what publications have cited, and which publications are citing the publication(s) you are interested in. Common examples include Science Citation Index, Scopus, and Google Scholar.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ": Within PRISMA-S, this refers to a literature database designed to search journal literature. Databases may be multidisciplinary or specialized. Many include specialized search features, subject headings, and structured data designed to facilitate easy and comprehensive searching. Examples include MEDLINE, EconLit, and PsycINFO.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ": Many database platforms offer more than one database on the same platform. Some platforms allow users to search these multiple databases at one time, for example using the Ovid platform to simultaneously search MEDLINE, Embase, and the Cochrane Database of Systematic Reviews.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ": Many databases are available on multiple different systems, each of which have their own specifications for how a search strategy can be constructed. The location or host system of the database is the platform. Platform is sometimes referred to as the interface or vendor. Common examples include Ovid, EBSCOhost, ProQuest, and Web of Science.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ": Many institutions or their affiliated libraries host online repository systems for their faculty, staff, and students. An example is the University of Michigan’s Deep Blue Data system (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "For an example of supplementary materials related to a systematic review search, see:",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In this example, the materials shared include a Read Me file to explain the files, EndNote (.enlx) files of screened references, the original files imported into EndNote, and the complete, reproducible search strategies for all information sources.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "). For example, the MEDLINE database is available through at least 10 different platforms, including Ovid, EBSCOhost, Web of Science, and PubMed. Each platform offers different ways of searching the databases, such as platform-specific",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "]). In these cases, authors may choose to include the web address of the database in the text or the bibliography to provide clarity for their readers.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "]. Government, non-profit organization, and pharmaceutical company websites, for example, contain a wealth of information not published elsewhere [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ")), by citing the websites in the bibliography, or by listing the website with corresponding web address in supplementary material, as shown in the examples above.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "). If the same database is used for both a topical search as well as citation searching, describe each use separately. For manually checking the reference lists for included articles, a simple statement as in the first example is sufficient.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "A thorough systematic review may utilize many additional methods of locating studies beyond database searching, many of which may not be reproducible methods. A key example is searching personal files. Another is using databases’ built in tools, such as PubMed’s Related Articles feature [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ". “Excluded publication types were comments, editorials, patient education handouts, newspaper articles, biographies, autobiographies, and case reports. All languages were included in the search result; non-English results were removed during the review process…. To improve specificity, the updated search was limited to human participants.” [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ") or inclusion criteria for the systematic review. For example, systematic review teams may choose to only include English-language randomized controlled trials. This can be done using limits, a combination of a filter (see Item 10) and screening, or screening alone. It should be clear to the reader which approach is used. For instance, in the “",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "献検索，または情報検索プロセスは， SR の結果に",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "追跡した結果，この比は年を追うごとに 1.0 に近づ",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "scoping review: 既存の研究結果をマッピングしまとめたレビュー;",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "レビュー ; mixed methods review: 定性的および定量的研究の結果を",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ナリシスや SR のデータを統合的に分析して結果をまとめたレ",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "研究の完了後に投稿された研究結果も含まれる場合がある",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "デルファイ調査の結果は，Medical Library Associa-",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ファイル検索として同時に行い，結果は Ovid 重複",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "のWeb サイトを検索すると管理できない数の結果が",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "自体が表示できる結果件数に限りがある（たとえば",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Googleは1,000 件の結果しか表示しない） ，あるいは",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "る結果件数の制限を事前に指定することがよくあ",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "レビューチームが限られた結果をレビューする",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "発表された研究の大部分は，とくに研究結果が統計",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "文献 DB には肯定的な結果を報告した英語の出版物",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Applying systematic review search methods to the grey literature: a case study examining guidelines for school-based breakfast programs in Canada - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Applying systematic review search methods to the grey literature: a case study examining guidelines for school-based breakfast programs in Canada",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "]. However, there is no ‘gold standard’ for rigorous systematic grey literature search methods and there are few resources on how to conduct this type of search. For example, the Cochrane Handbook, often cited as the gold standard for conducting systematic reviews, provides limited guidance and specificity for grey literature search methods [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The case study used for the development of the systematic grey literature search and review examined guidelines for the delivery of breakfast programs in Canadian schools. The review’s eligibility criteria were defined in the grey literature search plan and are shown in Table",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". These criteria demonstrate that the usual method of systematically searching academic journal databases is inappropriate for adequately addressing the case study review’s research questions.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Case study review eligibility criteria",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "In this case study, a wide variety of content experts (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "). The title and source organization of documents identified and deemed relevant from the four search techniques in the case study were entered into an Excel sheet, and duplicates were excluded using Excel’s remove duplicates function. Since abstracts are often unavailable in grey literature documents [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "). Following the screening process, 15 publications that met all eligibility criteria remained and were included in the case study systematic review [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "describes other characteristics of the included publications. Some of the publications did not explicitly state key information, such as date of publication and contributors. In such cases, this information was gathered from other sources, such as the organization’s website and/or publications.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The search strategies for identifying and screening publications for inclusion in the case study review were found to be manageable, comprehensive, and intuitive when applied in practice. All components of the methodological search plan were conducted in a 2-month period by the lead author (as shown in Fig.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Briscoe S. Web searching for systematic reviews: a case study of reporting standards in the UK health technology assessment programme. BMC Res Notes. 2015;8(1):153. doi: 10.1186/s13104-015-1079-y.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "失敗・落とし穴": [
+   {
+    "quote": "どう修正したかの記録は、次の調査で同じ失敗を避ける助けになります",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“元号懇候補 司馬遼太郎氏ら 昭和５９年 政府が有識者２１人選定”.第2シリーズから山口商事のテナントビル内に開業するも、政子の事業失敗と葉子の機転で岡倉家に移店する",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "重要なポストについている人の退職が相次ぐ場合も注意が必要です",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "※ご契約は１イベント毎となりますので、ご注意願います",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国際競争力を高めるため、消費者の求める安心・平成14年度予算と平成13年度第二次補正予算とを切れ目なく執行し、改革を断行する一方で、デフレスパイラルに陥ることを回避するために細心の注意を払います",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "純と雪子が吹雪で遭難しかけたときには自分の馬で救出に出かける、北電に黒板家の電気設営をお願いする、螢が可愛がっていたキツネが杵次の仕掛けた罠にかかってしまった時には素直に螢に謝罪する、螢と一緒にいっしょにお手玉をして遊ぶ、正吉に木の上の小屋を作ってあげるなど根は決して悪くはない",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "野党第一党にも変化が起きており、立憲民主党の枝野幸男は党首として臨んだ2021年の衆議院選挙で掲げた消費税減税はポピュリズムであり、2022年に間違いであったと振り返った",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "カタクロットやバイアスピリンといった抗血小板薬は未破裂動脈瘤の出血率を上昇させないというエビデンスがあるため、血圧を正常からやや低めに保ち抗血小板療法を行う",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その後は登場しないが「時代」では完次が逆に有機農法に失敗し「(親父はどうした)親父は勘弁してください」「俺の土地は全部諦めていいです",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "斯（こ）の草屋はお志保の生れた場処で無いまでも、蓮華寺へ貰はれて行く前、敬之進の言葉によれば十三の春まで、斯の土壁の内に育てられたといふことが、酷（ひど）く丑松の注意を引いた",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その一方で、幕府政所、問注所、及びこれに関係する者たちの日記、記録、文書、及び京都公家の日記などの資料によって編纂した部分が大部分を占め、その編纂も幼稚で余り「斧削」を加えていない、従って曲筆、偽文書、意図的な顕彰を注意深く取り除けば、鎌倉時代の根本資料として恐らくはこれに匹敵するものはあるまいとする",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "停止以外における制限速度のみ（「注意65」「減速85」など）を喚呼するが、豊橋 –",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "なお、インターネット割引は初年度契約の保険料が10％割引されますが、多頭割引とは併用できない点に注意しましょう",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "デルタ宇宙域に移動させられた際の船体ダメージで正規の医療主任が死亡したために緊急時用のホロドクターが医療主任を任されることになった",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "読経も一きりになつた頃、僧の注意で、年老いた牧夫の見納めの為に、かはる／″＼棺の前に立つた",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "しかし、過去の失敗からの学びと、投資家や市場の信頼を再構築することが、成功への鍵となるでしょう",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "What the evidence says about publication bias",
     "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
@@ -1015,42 +1447,132 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/pastel_yama/n/nab048e3b83c1",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://about.ebsco.com/ja-jp/blogs/ebscopost/ebsco-discovery-servicetm-equitable-searchtushuguanliyongzhenotamenofanyi-tsuru",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/pingue7/n/neccf547aaaaf",
+    "url": "https://paperguide.ai/ja/blog/prisma-guidelines/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fast_cosmos9357/n/ned4ffe5b76c7",
+    "url": "https://www.greynet.org/images/Pisa_Declaration_14,_Japanese.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://login.microsoftonline.com/b3865172-9887-4b3a-89ff-95a35b92f4c3/saml2?SAMLRequest=hVLLbtswEPwVgneJEmnJImE5cGMUNZA2RqT00EtB0auYBUWqJJW0f1%2FFjyK9pFdydmZnZlc3vwaDnsEH7WyN8zTDCKxyB22favzYfkwqfLNeBTkYOorNFI%2F2AX5OECKaB20Q558aT94KJ4MOwsoBgohKNJvPd4KmmRi9i045g9EmBPBxlrp1NkwD%2BAb8s1bw%2BHBX42OMYxCEaKkPY6pl%2BiIDHGT6YyTzA5lZem2AnJYgr%2BSU7O%2BbljTNPUbbeSVtZTzZuDIZ96RtOmjlXXB9dNZoC6lyA%2BlYVRb5kia8qpbJomMyqXjfJ7yQrOg47ReKkZM3jHbbGn8vF50sZLmQJe0Oyxx4li8LzhXPVMbzgs2wECbY2RCljTWmGS2TnCZZ0VImGBUsS0uWfcNof0njg7bnlN%2BLrjuDgvjUtvvk1S5GX69tzQB86Uac1P3bUt4nltcm8Po%2FuYej7jpnIB5X5K3W36v4MpPvtntntPqNNsa4l1sPMkKNo58Ak%2FVl7t%2F7Wf8B&RelayState=e1s1",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ggfwzs.net/articles/search-log/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hello_base/n/n062bb786b7d5",
+    "url": "https://guides.lib.kyushu-u.ac.jp/c.php?g=774975&p=5559508",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_tool_media/n/n72e7b90cda8f",
+    "url": "https://www.foreignsearch2.jpo.go.jp/help/help-scr-tm.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/koh_note_tejun/n/n87f15dfb4b22",
+    "url": "https://opac901.libcloud.jp/komae_library/item-details",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://shop.seminoles.com/florida-state-seminoles/drinkware/t-23617465+d-08557676+z-83-4186281810",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shop.seminoles.com/florida-state-seminoles/colosseum/t-12388543+br-805982+z-9070-3438422391",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://seminoles.com/sports/softball/schedule/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sciencedirect.com/science/article/pii/S0895435626000971",
+    "url": "https://github.com/pfnet-research/pfgen-bench/blob/main/result/line-corporation/japanese-large-lm-3.6b/35ef4d4/README.md",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nedo.go.jp/content/100935449.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://huggingface.co/nlp-waseda/roberta-base-japanese-with-auto-jumanpp/raw/00d40f3d2436822719699f0082a55fb9f36aca58/vocab.txt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmd.ac.jp/artsci/Gaisan/yomikaki/tokuron09.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crm.nihon-u.ac.jp/media/202003.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://waseda-jp.libguides.com/research-navi/find_translated-works",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dialog-info.g-search.jp/2648",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dwc.doshisha.ac.jp/current/library/academic_search/database/database21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ndlsearch.ndl.go.jp/rnavi/humanities/post_209",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fema.gov/ja/about/website-information/archive",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.prisma-statement.org/prisma-search",
+    "url": "https://www.lib.pref.saitama.jp/collection/mcult/how-to-search-for-foreign-language-books.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
     "status": "ok",
     "method": "http"
    },
@@ -1060,18 +1582,18 @@
     "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "url": "https://libraryguides.binghamton.edu/scopingreview/search",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jclinepi.com/article/S0895-4356(20)31238-5/fulltext",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0895435626000971",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.researchgate.net/publication/348199202_Monolingual_searches_can_limit_and_bias_results_in_global_literature_reviews",
-    "status": "http_403",
+    "url": "https://guides.lib.unc.edu/grey-literature/systematic-reviews",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -1080,148 +1602,684 @@
   {
    "query": "調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方） site:note.com",
    "results": [
-    "https://note.com/pastel_yama/n/nab048e3b83c1",
-    "https://note.com/pingue7/n/neccf547aaaaf",
-    "https://note.com/fast_cosmos9357/n/ned4ffe5b76c7",
-    "https://note.com/hello_base/n/n062bb786b7d5",
-    "https://note.com/ai_tool_media/n/n72e7b90cda8f",
-    "https://note.com/koh_note_tejun/n/n87f15dfb4b22",
-    "https://note.com/ai_tool_media/n/ne79530a40fa6"
+    "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "https://about.ebsco.com/ja-jp/blogs/ebscopost/ebsco-discovery-servicetm-equitable-searchtushuguanliyongzhenotamenofanyi-tsuru",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
+    "https://www.greynet.org/images/Pisa_Declaration_14,_Japanese.pdf",
+    "https://waseda-jp.libguides.com/47316939",
+    "https://www.ggfwzs.net/articles/search-log/",
+    "https://guides.lib.kyushu-u.ac.jp/c.php?g=774975&p=5559508",
+    "https://www.blueprism.com/japan/resources/blog/?selected-locale=Japanese/",
+    "https://www.foreignsearch2.jpo.go.jp/help/help-scr-tm.html",
+    "https://www.channelnewsasia.com/business/qualcomm-says-uk-lawsuit-over-smartphone-chip-royalties-will-be-withdrawn-5935796"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 35
   },
   {
    "query": "調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "https://about.ebsco.com/ja-jp/blogs/ebscopost/ebsco-discovery-servicetm-equitable-searchtushuguanliyongzhenotamenofanyi-tsuru",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
+    "https://www.greynet.org/images/Pisa_Declaration_14,_Japanese.pdf",
+    "https://waseda-jp.libguides.com/47316939",
+    "https://www.ggfwzs.net/articles/search-log/",
+    "https://guides.lib.kyushu-u.ac.jp/c.php?g=774975&p=5559508",
+    "https://www.foreignsearch2.jpo.go.jp/help/help-scr-tm.html",
+    "https://opac901.libcloud.jp/komae_library/item-details",
+    "https://www.amazon.com/amazonprime"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
   },
   {
    "query": "調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://github.com/pfnet-research/pfgen-bench/blob/main/result/line-corporation/japanese-large-lm-3.6b/35ef4d4/README.md",
+    "https://www.nedo.go.jp/content/100935449.pdf",
+    "https://huggingface.co/nlp-waseda/roberta-base-japanese-with-auto-jumanpp/raw/00d40f3d2436822719699f0082a55fb9f36aca58/vocab.txt",
+    "http://www.tmd.ac.jp/artsci/Gaisan/yomikaki/tokuron09.pdf",
+    "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "https://www.crm.nihon-u.ac.jp/media/202003.pdf",
+    "https://jcmanet.or.jp/bunken/wp-content/uploads/2019/2019-09.pdf",
+    "https://www.scribd.com/document/829017470/NLT1-40-Freq-List",
+    "https://www.jpo.go.jp/resources/report/sonota/document/zaisanken-seidomondai/2023_01_zentai.pdf",
+    "https://www.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 30
   },
   {
    "query": "調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "https://waseda-jp.libguides.com/research-navi/find_translated-works",
+    "https://dialog-info.g-search.jp/2648",
+    "https://www.dwc.doshisha.ac.jp/current/library/academic_search/database/database21",
+    "https://ndlsearch.ndl.go.jp/rnavi/humanities/post_209",
+    "https://www.fema.gov/ja/about/website-information/archive",
+    "https://www.lib.pref.saitama.jp/collection/mcult/how-to-search-for-foreign-language-books.html",
+    "http://www.dl.is.ritsumei.ac.jp/clir.html",
+    "https://www.lib.nerima.tokyo.jp/opw/OPS/OPSBOOK1.CSP",
+    "https://forums.thesims.com/fr_FR/discussion/283047/acces-vip-les-premieres-impressions"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
   },
   {
    "query": "language bias search limits grey literature government websites search reporting PRISMA-S",
    "results": [
-    "https://www.sciencedirect.com/science/article/pii/S0895435626000971",
-    "https://www.prisma-statement.org/prisma-search",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/",
+    "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
     "https://casrai.org/guides/searching-grey-literature-for-a-systematic-review",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "https://www.jclinepi.com/article/S0895-4356(20)31238-5/fulltext",
-    "https://www.researchgate.net/publication/348199202_Monolingual_searches_can_limit_and_bias_results_in_global_literature_reviews",
-    "https://www.sciencedirect.com/science/article/pii/S0895435621001347"
+    "https://libraryguides.binghamton.edu/scopingreview/search",
+    "https://www.sciencedirect.com/science/article/pii/S0895435626000971",
+    "https://guides.lib.unc.edu/grey-literature/systematic-reviews",
+    "https://www.jclinepi.com/article/S0895-4356(26)00097-1/pdf",
+    "https://equator-network.org/reporting-guidelines/prisma-s/",
+    "https://library-guides.imperial.ac.uk/systematic-review/using_greyliterature",
+    "https://en.wikipedia.org/wiki/Language"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "site:note.com 調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方）",
-   "results": [
-    "https://note.com/pastel_yama/n/nab048e3b83c1",
-    "https://note.com/pingue7/n/neccf547aaaaf",
-    "https://note.com/yasashii_aizukan/n/n4bc73c8aea3c",
-    "https://note.com/fast_cosmos9357/n/ned4ffe5b76c7",
-    "https://note.com/aikaorun/n/n94b4cca76fd6",
-    "https://note.com/ai_tool_media/n/n72e7b90cda8f",
-    "https://note.com/ai_tool_media/n/ne79530a40fa6"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:x.com 調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方）",
    "results": [
-    "https://x.com/atvw01/status/1589907522181533696",
-    "https://x.com/TensyokuRmla/status/2084027582467756261",
-    "https://help.x.com/ja/managing-your-account/how-to-change-language-settings",
-    "https://help.x.com/ja/using-x/x-search",
-    "https://x.com/piske_cc/status/2103256735477895571",
-    "https://x.com/lalalalack/status/2068548853880738279",
-    "https://x.com/kbysms/status/2092657046646833330"
+    "https://www.reddit.com/r/PokemonTCG/comments/17aych4/have_you_ever_bought_pokémon_cards_off_of_amazon/",
+    "https://www.reddit.com/r/buildapc/comments/w2zf40/is_it_safe_to_buy_a_gpu_from_amazon/",
+    "https://www.reddit.com/r/amazon/comments/4y3voj/returning_amazon_shoes_worn_for_4_hours/",
+    "https://www.reddit.com/r/AmazonAU/",
+    "https://www.reddit.com/r/funny/comments/1n70k0/review_on_amazon_of_veet_hair_removal_cream/",
+    "https://www.reddit.com/r/amazon/comments/6f4wqy/lpt_when_searching_for_items_paste/",
+    "https://www.reddit.com/r/amazon/comments/4p4rxa/unknown_gift_card_applied_to_my_account/",
+    "https://www.reddit.com/r/AmazonMusic/comments/yszabd/how_do_i_play_an_album_in_order_on_amazon_prime/",
+    "https://www.reddit.com/r/amazonprime/comments/17ef4ug/amazon_keeps_cancelling_all_orders/",
+    "https://www.reddit.com/r/amazonemployees/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "site:linkedin.com 調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方）",
    "results": [
-    "https://be.linkedin.com/in/frederiek-balliere-3185224",
-    "https://jp.linkedin.com/pulse/using-prisma-guidelines-strengthen-systematic-reviews-aderla-la3oc?tl=ja",
-    "https://jp.linkedin.com/pulse/full-fuzzy-text-search-postgres-prisma-tomás-garcía-gobet?tl=ja",
-    "https://www.linkedin.com/jobs/view/content-reviewer-evaluator-remote-at-crossing-hurdles-4415026814?pageNum=0",
-    "https://jp.linkedin.com/pulse/アナ雪とヤマトが明らかにする日本語の致命的な情報量の少なさ-akito-sato",
-    "https://www.linkedin.com/posts/hema-thakur-281a745a_turnerandtownsend-greatplacetowork-sports-share-7528427922597269505-DwgI",
-    "https://jp.linkedin.com/pulse/英語ペラペラの定義と見えない変数を探す旅-minako-ito-edwme"
+    "https://www.foodnetwork.com/recipes/roasted-pork-tenderloin-recipe0-3381265",
+    "https://www.foodnetwork.com/recipes/ina-garten/roasted-capon-1-5510848",
+    "https://www.espn.com/college-football/game/_/gameId/401778321/north-texas-san-diego-st",
+    "https://www.espn.com/college-football/boxscore/_/gameId/401778321",
+    "https://www.cbssports.com/college-football/gametracker/live/NCAAF_20251227_NTEXAS@SDGST/",
+    "https://timesofsandiego.com/sports/2025/12/27/sdsu-aztecs-north-texas-new-mexico-bowl/",
+    "https://sportsdata.usatoday.com/football/ncaaf/summary/2935681",
+    "https://goaztecs.com/news/2025/12/27/aztecs-late-rally-falls-short-against-no-25-north-texas-47-49",
+    "https://www.cbssports.com/college-football/gametracker/recap/NCAAF_20251227_NTEXAS@SDGST/",
+    "https://www.teamrankings.com/college-football/matchup/2025-new-mexico-bowl-north-texas-san-diego-state/box-score"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:google",
     "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 22
   },
   {
    "query": "site:facebook.com 調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方）",
    "results": [
-    "https://www.facebook.com/people/PLURI-ぷるり-複言語文化協会/61567258145805/",
-    "https://www.facebook.com/mr.fuji0t0/videos/外国人日本語だけの特徴じゃない-海外の反応-日本語-難しい/2112492089570750/",
-    "https://www.facebook.com/groups/307950910556574/",
-    "https://www.facebook.com/sonicjpn/posts/日語字彙解說日文動詞探すさがす和探るさぐる長得很像經常有人用錯另外さがす可以寫成捜す探す用法又有什麼不同呢今天我們就來徹底解說這三項字彙的差別①-捜す②-探す③/1078329257666517/",
-    "https://www.facebook.com/koichiro.miho/posts/書き物調べ物講義の準備に追われているので投稿は少なめです/29587767537574492/",
-    "https://www.facebook.com/kikosenglishplayroom/videos/勉強するstudyと思っていませんか実は小学生がよく間違えやすい落とし穴があるんです机に向かってガリガリ書くのがstudy一方で自分で調べたり経験したりして自発/2855887298124138/",
-    "https://www.facebook.com/gizmodojp/posts/904397954577482/"
+    "https://www.facebook.com/nihongo.teachers.nagoya/posts/%E7%AC%AC%E4%B8%80%E9%87%91%E6%9B%9C%E6%97%A5%E3%81%AA%E3%81%AE%E3%81%A7podcast%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%95%99%E5%B8%AB%E3%81%AE%E8%87%AA%E7%BF%92%E5%AE%A4%E6%96%B0%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E3%82%92%E3%82%A2%E3%83%83%E3%83%97%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AF%E3%83%9A%E3%83%B3%E3%82%B7%E3%83%AB%E3%83%99%E3%83%8B%E3%82%A2%E5%A4%A7%E5%AD%A6%E3%81%AE%E9%AB%98%E8%A6%8B%E6%99%BA%E5%AD%90%E3%81%95%E3%82%93%E5%85%88%E6%97%A5cheers-%E3%81%A7%E8%AC%9B%E5%BA%A7%E3%82%92%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E6%97%A5/1274158621427171/",
+    "https://www.facebook.com/groups/806507755633540/posts/1158479093769736/",
+    "https://partners.openai.com/login",
+    "https://learn.chatgpt.com/docs/sign-in-with-chatgpt",
+    "https://learn.chatgpt.com/docs/web",
+    "https://chatgpt.com/auth/login",
+    "https://chatgpt.com/",
+    "https://chatgpt.com/auth/login_with",
+    "https://openai.com/login/",
+    "https://developers.openai.com/siwc"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 22
   },
   {
    "query": "調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "https://dialog-info.g-search.jp/2648",
+    "https://waseda-jp.libguides.com/research-navi/find_translated-works",
+    "https://www.dwc.doshisha.ac.jp/current/library/academic_search/database/database21",
+    "https://ndlsearch.ndl.go.jp/rnavi/humanities/post_209",
+    "https://www.fema.gov/ja/about/website-information/archive",
+    "https://www.lib.nerima.tokyo.jp/opw/OPS/OPSBOOK1.CSP",
+    "https://www.library.ferris.ac.jp/database/",
+    "https://www.meguro-library.jp/opw/OPS/OPSBOOK1.CSP",
+    "https://giftlist.com/gift-guides/christmas-gifts-for-husband"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
   },
   {
    "query": "調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "https://about.ebsco.com/ja-jp/blogs/ebscopost/ebsco-discovery-servicetm-equitable-searchtushuguanliyongzhenotamenofanyi-tsuru",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
+    "https://www.greynet.org/images/Pisa_Declaration_14,_Japanese.pdf",
+    "https://waseda-jp.libguides.com/47316939",
+    "https://www.ggfwzs.net/articles/search-log/",
+    "https://guides.lib.kyushu-u.ac.jp/c.php?g=774975&p=5559508",
+    "https://www.foreignsearch2.jpo.go.jp/help/help-scr-tm.html",
+    "https://opac901.libcloud.jp/komae_library/item-details",
+    "https://www.reddit.com/r/tmobile/comments/1phtrwc/disney_addon_for_hulu_going_away/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
   },
   {
    "query": "language bias search limits grey literature government websites search reporting PRISMA-S site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/paulfentonvillar_barriers-to-searching-for-grey-literature-activity-7462492456257949696-7uV6",
-    "https://www.linkedin.com/posts/madhukar-pai_language-and-geographical-bias-limits-global-activity-7435897928113831936-hq5g",
-    "https://www.linkedin.com/posts/openpolicy_librarians-and-researchers-undergoing-evidence-activity-7486076415923187713-JGXw",
-    "https://www.linkedin.com/pulse/enhancing-literature-reviews-tackling-bias-overcoming-alaleh-alizadeh-dmwhf",
-    "https://www.linkedin.com/posts/mars-medical-agency-for-research-and-statistics_publicationbias-greyliterature-researchethics-activity-7441829415887691776-Ieys",
-    "https://www.linkedin.com/pulse/using-prisma-guidelines-strengthen-systematic-reviews-aderla-la3oc",
-    "https://kr.linkedin.com/pulse/when-your-ai-judge-secretly-payroll-watermarks-bias-limits-al-bittar-0qgkf?tl=ko"
+    "https://www.linkedin.com/posts/suryanandan_systematicreview-literaturereview-researchmethods-activity-7517477204512145408-HHZm",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_systematicreview-phd-masters-activity-7484245329698099200-ZFux",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%9F%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%97%A5%F0%9D%97%B2%F0%9D%98%83%F0%9D%97%B6%F0%9D%97%B2%F0%9D%98%84-%F0%9D%97%A5%F0%9D%97%BC%F0%9D%97%AE%F0%9D%97%B1%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BD-activity-7462735192626167808-eHPt",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%9F%AD%F0%9D%9F%AC-%F0%9D%97%A7%F0%9D%98%86%F0%9D%97%BD%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%BC%F0%9D%97%B3-%F0%9D%97%9F%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%B2-activity-7518942543242477568-mY1n",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_scopingreview-phd-thesis-activity-7491476908157837313-yCYv",
+    "https://www.linkedin.com/in/alicia-livinski-15115b134",
+    "https://www.linkedin.com/posts/jbiebhc_jbimethodology-jbiebhc-jbiscoping-activity-7418132508304887808-7BY2",
+    "https://www.linkedin.com/pulse/impact-language-restrictions-public-health-research-jeffrey-shrae",
+    "https://www.linkedin.com/posts/smgasser_apparently-we-can-no-longer-trust-the-nih-activity-7302516836560977920-yPuN",
+    "https://www.linkedin.com/posts/caitlinagrady_librarians-librariestransform-datapreservation-activity-7370805412259975168-z7b7"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 20
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 8,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "系統的レビューの分野では、検索の報告方法がガイドラインとして整理されています",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "項目16「重複除去の方法」",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "続けるためのコツを3つ挙げます",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "溶融押出成型法において、複数の素材を一度に押し出して重ねる手法",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ベーシックグレードのAX700シリーズはAX800/AX800Fシリーズにも採用されている「4Kファインリマスターエンジン」や「4Kフレームクリエーション」を搭載し、HDMI端子は将来の4K放送やコンテンツの充実化に対応するため、HDMI2.0準拠を3端子備え、4K試験放送や4Kソフトの視聴に必要なコンテンツ保護規格HDCP2.2にも対応",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "通院期間や実際の通院回数によって算出方法が異なり、通院を続けることで慰謝料が増額される仕組みです",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2024年3月までに在庫品限りで販売終了」へ切り替えると共に、同業他社がBDレコーダー一体型テレビの販売を相次いで終了したため、店舗・ ECサイト向け出荷を2021年9月限りで終え「三菱電機ストアーのみで販売",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2009年新型インフルエンザの影響により、メキシコでの公開は無期限延期となった",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本の「個人年金」に似た、保険会社などの民間会社が販売する、保険料を予め払い込んだ後、毎月一定額を有期契約期間または契約者が死亡するまで終身受け取る確定給付型の私的（個人）年金も存在し、アニュイティ（annuity）と呼ばれており、投資と保険の双方の特徴を兼ね備えている",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ふだん日経電子版の開発をしている社員が API やデータの利用方法についてサポートします",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "キャブオーバー型トラックだが、当時主流の三輪トラック（オート三輪）へ対抗した商品であり、あえて戦略的に低価格で販売したことで、トヨタ自動車始まって以来の成功を収めた",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本中央競馬会.中型免許とは？ 3D没入型、2Dウェブベース、ハイブリッド型など目的に応じて様々な形式を選択でき、アバターを通じて離れた場所の人々とリアルタイムでコミュニケーションが取れるほか、来場者の行動データを収集・",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本ペット少短「いぬとねこの保険」の解約方法は？日本ペット少短「いぬとねこの保険」の加入条件は？ また、日額制限や回数制限がないため高額な手術や長期の治療が必要となった場合でも制限を気にすることなく保険を利用することができます",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "編集・加工等および本情報を方法の如何を問わず第三者へ提供することは、禁止します",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、当該店舗以外の西鉄天神大牟田線の駅ナカ店舗は通常の「ローソン」業態あるいは小型の売店形式で出店している",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "他作品よりも機体内部のフレーム構造に踏み込んだ設定がなされており、規格化された各種フレームに装甲や武装を施すことで機体のバリエーションを生み出している",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "山田真吾版の百目の子供が原型だが、本作品の百目は見た目が緑色の犬のぬいぐるみのようで、体中目玉だらけのキャラクターデザインは一見グロテスクともとれそうだが、かわいらしく親しみやすいデフォルメが成されている",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "鏡、ガラス、ステンレス、家具、OA機器、大理石、車のボディーや車内、塗装面、ピアノなどの固い表面、ドアのフレーム、ハンドル、ラジエータ、ブラインド、椅子・",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "サービス提供地域こそ日本国内のみだが、配信対象地域（放送対象地域と矛盾する）外にあるラジオ局の聴取は有料となる",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本郵政敗訴の際に、「過去の調査が適正だったかどうかを検証すべきでは」と記者に言われた際、「日本は三審制",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“広島カープの奇跡～弱小球団 30年目の革命”. アナザーストーリーズ 運命の分岐点.石井周一「昭和50年編 あの日を再検証 『プロ野球 赤ヘル大旋風と長嶋巨人惨敗』」『昭和40年男』第2010年春号号、クレタパブリッシング、2223頁",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フォーブスは今年、ニューマン氏の保有資産を41億ドル（約4400億円）と推定し、「世界の富豪リスト」に選んでいたが、この資産額を6億ドル（約650億円）に引き下げた",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“今後期待する機能”.定着」にどれだけ効果を生んでいるのか検証を-社保審・年初来、新NISAと円安、中国市場からの中国人の脱出で株価高騰したが、岸田政権の政治情勢も不安定だし、アベノミクスの終焉で新日銀総裁が金利を徐々に上げないとインフレが凄いことになるから、日経平均が40,000円超えた時点でインバース銘柄に鞍替えしたよ",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "If you would certainly like a more precise estimate, contact",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "シン、ヴィドヴダン憲法、移転登記 (不動産登記)、乾昭三、出口雅久、産繭処理統制法、糸価安定施設法、人造石油製造事業法、高木新二郎、ボブ・",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2008年7月18日 行政区画等審議会会長は、区割り案1-2（3区制）の採用を、加山市長へ正式に答申した",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ベーシックグレードのAX700シリーズはAX800/AX800Fシリーズにも採用されている「4Kファインリマスターエンジン」や「4Kフレームクリエーション」を搭載し、HDMI端子は将来の4K放送やコンテンツの充実化に対応するため、HDMI2.0準拠を3端子備え、4K試験放送や4Kソフトの視聴に必要なコンテンツ保護規格HDCP2.2にも対応",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“平成25年度版札幌の観光 -平成24年度観光の概要- 第2章 観光客の入込状況” (PDF).",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“カーフェリー「さんふらわあ だいせつ」 苫小牧沖での火災発生について(その 2)（プレスリリース）” (PDF).",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "齊藤久美子「ロシアにおける企業会計と現代の課題」（PDF）『第24回北東アジア学会全国大会予稿集』、立命館大学、2018年9月、1-5頁、2020年7月4日閲覧",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "『九州地銀10行によるATM利用手数料相互無料提携の開始日について』（PDF）（プレスリリース）株式会社福岡銀行、2009年1月23日",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "『当社子会社間（(株)福岡銀行および(株)熊本ファミリー銀行並びに(株)福岡銀行および(株)親和銀行）における事業再生事業等の会社分割に関するお知らせ』（PDF）（プレスリリース）株式会社ふくおかフィナンシャルグループ、2008年12月26日",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "『株式会社ダイエーとの店舗再編に関する検討開始について』（PDF）（プレスリリース）イオン九州株式会社",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "15e4befe653da59410e6760604d824561b2d3329a154.pdf 2021年12月31日閲覧",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "9b4b6f3fba6324728cb51471aa857a3561b9441830b1e.pdf 2021年12月31日閲覧",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "まずは、今年度の採用状況から見ていきましょう",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "作品のコンセプトとしては、平成以降の暴走族漫画に登場するヤンキー文化やチームのつながりという空気感を意味する「任侠」がスタッフ間で共有され、広島抗争をモチーフとした粛清などの要素が採用された",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "衆議院・参議院および各委員会議録『官報（号外）』.娘を大事に思うあまり病院を抜け出させた倉木に説教しながら厳しい態度で接したが、最終的に早希をチンピラから身を挺して守ったことを知り、倉木の努力を認める",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "厄祭戦時代のMSのコックピットに採用された有機デバイスシステム",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "記録例の件数は、本サイトが2026年10月20日に PubMed で実行した検索の結果です",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば医学文献データベースの MEDLINE は、無料の PubMed からも、有料のプラットフォームからも検索できますが、検索式の書き方や件数は一致しません",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Some examples of how Sora could be used in the video industry:",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“第1部 札幌市のあゆみと将来像 1章 歴史・ “第9回「地域ブランド調査2014」調査結果 最も魅力的な市区町村は函館市",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第二次世界大戦後から2009年現在にいたるまで、アメリカ合衆国の経済を構成する産業の多様化と、政府の行政サービスの多様化の結果、GDPと連邦政府支出に対する軍事費の比率と、経済に対する軍需産業の比率は、単年度や数年間の増減はあっても、第二次世界大戦時をピークとして長期的には減少傾向が継続し、今後も継続すると予想されている",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、入院途中で手術などのために別の動物病院へ転院したケースにおいては、ペットが一度も自宅に戻らない場合は、継続的入院と見なされます",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "調査が地方分権研究会障害者支援プロジェクトチームに参加している市町村のみに対して行なわれたものであるため、この結果だけでは「行政の方向性を示している」とは言えませんが、「賛成」の理由として「財源の安定化が図られる」ということを挙げている市町村が過半数を超えており、やはり、支援費制度の財源不足は深刻な模様です",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "お金のかかる3DCGシーンなどがある度に急激に低下して資金難に陥ったことを示し、以降のシーンで突如品質が低下するといったジョークの伏線（例えば効果音がいい加減な音声になったり、背景や作画崩壊になる状態になる等）になる",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "結果的にバンドも解散し、ネット上で批判に遭い指名された",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "インターンの行動の内容と気付いたこと、結果、ネクストアクションを書き出してみましょう",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また長距インターンシップを通して企業で実務経験を積む事によって、結果として就職活動を勝ち抜くための武器を身につける事にもつながります",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば120万円を36ヶ月で借りた場合、銀行マイカーローンなら返済額は128万0,",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2015年4月8日 第21 – 38話 番外編1・当記事では、メタバースとはどのようなものかまとめるとともに、具体的な事例や2022年に開催されたメタバース展示会の詳細を説明しています",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2の高齢者に対する訪問介護、通所介護について、要支援と同様に市町村の総合事業へ移すべきで、例えば、ボランティアを主体にするなど、地域の実情に応じた多様な人材配置、報酬の下でサービスを運営できるスキームへ切り替えることで、給付費の抑制につなげるべき",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日米安全保障体制のもとで日本が自主外交に消極的であったことや、冷戦時代に起きたベトナム戦争やイラク戦争などにおいて、嘉手納基地や横田基地、横須賀基地などの日本国内のアメリカ軍基地が出撃基地として利用されてきたこと、日本国内のアメリカ軍基地周辺において在日米軍兵士による日本人に対する犯罪が発生しても、日米地位協定により日本側に被疑者の身柄の拘束を最初に行うことが拒否されるケースがあることなどから、日米関係に対する批判も存在する",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その結果借金が嵩み、下関を逃げるように出て来る事になりました",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "大学院生）を対象に、NPO／NGO等の民間非営利組織が実施する社会開発事業等におけるインターンシップ・経営状態がわかるポストにいる分、倒産のリスクを恐れて退職しているケースや、会社内の関係性や環境が著しく悪化している場合があります",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "どう修正したかの記録は、次の調査で同じ失敗を避ける助けになります",
+    "url": "https://www.ggfwzs.net/articles/search-log/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "“元号懇候補 司馬遼太郎氏ら 昭和５９年 政府が有識者２１人選定”.第2シリーズから山口商事のテナントビル内に開業するも、政子の事業失敗と葉子の機転で岡倉家に移店する",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "重要なポストについている人の退職が相次ぐ場合も注意が必要です",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "※ご契約は１イベント毎となりますので、ご注意願います",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国際競争力を高めるため、消費者の求める安心・平成14年度予算と平成13年度第二次補正予算とを切れ目なく執行し、改革を断行する一方で、デフレスパイラルに陥ることを回避するために細心の注意を払います",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "純と雪子が吹雪で遭難しかけたときには自分の馬で救出に出かける、北電に黒板家の電気設営をお願いする、螢が可愛がっていたキツネが杵次の仕掛けた罠にかかってしまった時には素直に螢に謝罪する、螢と一緒にいっしょにお手玉をして遊ぶ、正吉に木の上の小屋を作ってあげるなど根は決して悪くはない",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "野党第一党にも変化が起きており、立憲民主党の枝野幸男は党首として臨んだ2021年の衆議院選挙で掲げた消費税減税はポピュリズムであり、2022年に間違いであったと振り返った",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "カタクロットやバイアスピリンといった抗血小板薬は未破裂動脈瘤の出血率を上昇させないというエビデンスがあるため、血圧を正常からやや低めに保ち抗血小板療法を行う",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その後は登場しないが「時代」では完次が逆に有機農法に失敗し「(親父はどうした)親父は勘弁してください」「俺の土地は全部諦めていいです",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "斯（こ）の草屋はお志保の生れた場処で無いまでも、蓮華寺へ貰はれて行く前、敬之進の言葉によれば十三の春まで、斯の土壁の内に育てられたといふことが、酷（ひど）く丑松の注意を引いた",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その一方で、幕府政所、問注所、及びこれに関係する者たちの日記、記録、文書、及び京都公家の日記などの資料によって編纂した部分が大部分を占め、その編纂も幼稚で余り「斧削」を加えていない、従って曲筆、偽文書、意図的な顕彰を注意深く取り除けば、鎌倉時代の根本資料として恐らくはこれに匹敵するものはあるまいとする",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "停止以外における制限速度のみ（「注意65」「減速85」など）を喚呼するが、豊橋 –",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "なお、インターネット割引は初年度契約の保険料が10％割引されますが、多頭割引とは併用できない点に注意しましょう",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "デルタ宇宙域に移動させられた際の船体ダメージで正規の医療主任が死亡したために緊急時用のホロドクターが医療主任を任されることになった",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "読経も一きりになつた頃、僧の注意で、年老いた牧夫の見納めの為に、かはる／″＼棺の前に立つた",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "しかし、過去の失敗からの学びと、投資家や市場の信頼を再構築することが、成功への鍵となるでしょう",
+    "url": "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ]
+ },
+ "runs": 9,
  "first_researched_at": "2026-11-07T22:59:36.710946+00:00"
 }

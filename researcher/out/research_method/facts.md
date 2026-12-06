@@ -424,21 +424,21 @@
 ## 業界分析・業界構造の調べ方（一次情報から）（industry analysis primary sources method）
 - 文脈：業界
 - 手順・やり方：
+  - 「業界研究のやり方｜進め方・情報収集のコツを徹底解説【2026年最新】 - 働き方戦略ラボ」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「「業界研究って何をすればいいのか分からない」「そもそも進め方の正解が知りたい」——就活の中でも、業界研究は取っかかりがつかみにくく後回しにされがちなステップです」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「この記事では、業界研究のやり方と情報収集のコツを、2026年の就活事情を踏まえて具体的に解説します」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「業界研究の3ステップ」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「「俯瞰→絞る→深掘り」の3ステップ」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「最初のステップである俯瞰には、」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「着目したいのは、ビジネスモデル（どう収益を上げているか）、市場の成長性、働き方や仕事の進め方、求められる人物像、そして自分の価値観との相性です」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「特別なツールを揃える必要はなく、自分が続けやすい方法で情報を蓄積していくことが、無理なく研究を深めるコツです」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「グループディスカッション対策｜進め方・役割・評価されるコツを徹底解説」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「業界研究は「俯瞰→絞る→深掘り」の3ステップで進めるのが効率的で、目的は知識を集めることではなく」（https://work-strategy.com/gyoukai-kenkyu/）
   - 「3．業界研究の整理表を作る3ステップ」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「STEP 1｜調べたい業界と情報源を決める」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「・検索方法：業界名や産業分類を調べ、対象となる統計表を探す」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「・検索方法：サイト内で「経済構造実態調査」や関連する業界名を検索する」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「・検索方法：企業名から書類を探し、「事業の内容」「事業等のリスク」などを確認する」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「・検索方法：法律名やキーワードから該当する法令を探す」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「・検索方法：「統計・資料」から必要な統計を探す」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「STEP 2｜ChatGPTで資料を整理する」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「使い方は大きく2つです」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「方法A：ChatGPTでWeb検索・閲覧が使える場合」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「STEP 3｜出典を確認して、業界同士を比較する」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「整理表の使い方をイメージできるよう、2つの架空業界を比較します」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「それが、今回の業界研究の整理表で目指した使い方です」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ｜日本個別株デューデリジェンスセンター」（https://note.com/tatsuya_sabato/n/na08c7463d0fc）
-  - 「この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ」（https://note.com/tatsuya_sabato/n/na08c7463d0fc）
 - 突き合わせ・推定：
   - 「情報収集では、複数の情報源を突き合わせて偏りを避けることも大切です」（https://work-strategy.com/gyoukai-kenkyu/）
   - 「複数の視点を突き合わせ、自分の目で判断する姿勢が欠かせません」（https://work-strategy.com/gyoukai-kenkyu/）
@@ -456,6 +456,14 @@
   - 「経営方針や事業内容、社風など企業により様々な特徴がありますが、企業選びの軸を明確にすることでブレや矛盾がなく説得力のある志望動機を書くことができます」（https://unistyleinc.com/techniques/1404）
   - 「論理矛盾が起こらない志望動機を書くためには、必ず大枠の論理、志望動機で言えば「どんな仕事をしたいのか」という大きな枠から整理して、徐々に「この業界・この企業で働きたい」という小さな枠に落とし込むことが重要になります」（https://unistyleinc.com/techniques/1404）
 - 一次情報の探し方：
+  - 「書籍やネット記事は全体像をつかむのに向き、企業の採用サイトやIR資料はより詳しい実態を教えてくれます」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「そして最も価値が高いのが、説明会やインターン、OB・OG訪問で得られる一次情報です」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「ネットの情報だけで完結させず、必ず一次情報に触れることが説得力の差を生みます」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「エージェントは数多くの求人と業界動向を把握しており、あなたの適性を踏まえて意外な業界を提案してくれることもあります」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「求人紹介と合わせて業界のリアルな事情も教えてもらえるため、研究のスピードと精度が上がります」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「研究の過程で得た一次情報や、自分なりに考えた業界の課題・将来像は、他の学生と差をつける説得材料になります」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「A. 全体像はネットで十分つかめますが、リアルな実態は説明会やOB訪問などの一次情報でしか分かりません」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「ネットや書籍で全体像をつかみ、説明会やOB訪問の一次情報で実態を確かめ、集めた内容をESや面接で語れる形にまとめましょう」（https://work-strategy.com/gyoukai-kenkyu/）
   - 「それぞれ「業界名＋統計」「業界名＋市場動向」などで検索する」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「官公庁や業界団体の公式資料を1つずつ探す」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「ここで使いたいのが、官公庁・業界団体・企業が直接公表している「一次情報」です」（https://note.com/clean_hound9453/n/n810825ede847）
@@ -463,14 +471,6 @@
   - 「・検索方法：業界名や産業分類を調べ、対象となる統計表を探す」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「⑤ 業界団体の統計（例：日本自動車工業会）」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「・資料例：四輪車・二輪車の生産、販売、輸出に関する統計」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「・検索方法：「統計・資料」から必要な統計を探す」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「※業界団体の統計は、調査対象や集計範囲を確認してください」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「業界名と調べたい項目を指定して、一次情報源の候補を探してもらいます」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「公式サイトから入手したPDFや文章をChatGPTに渡し、指定した項目に整理してもらいます」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「官公庁統計、業界団体の統計、」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「有価証券報告書、企業IRを優先してください」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「5. 異なる統計分類を比較していないか」（https://note.com/clean_hound9453/n/n810825ede847）
-  - 「以下の設定はすべて創作であり、実在する統計・市場予測・企業情報ではありません」（https://note.com/clean_hound9453/n/n810825ede847）
 - 失敗・落とし穴：
   - 「一つの意見を鵜呑みにせず、良い面と悪い面の両方を見る癖をつけましょう」（https://work-strategy.com/gyoukai-kenkyu/）
   - 「華やかなイメージや知名度だけで判断すると、入社後のギャップにつながりやすいので注意が必要です」（https://work-strategy.com/gyoukai-kenkyu/）
@@ -11178,11 +11178,11 @@
 
 ## AIや他人が示した番号・統計・引用を原本で1件ずつ照合する手順（存在しない統計・番号は実在するが中身が違う・調べた範囲の記録）-求人 -就活（verify AI cited statistics identifiers against original source checklist scope record）
 - 文脈：検証
-- 手順・やり方：記載なし（読んだ19頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
-- 実例：記載なし（読んだ19頁・検索12回）
+- 手順・やり方：記載なし（読んだ6頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ6頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ6頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ6頁・検索12回）
+- 実例：記載なし（読んだ6頁・検索12回）
 
 ## 名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活（entity resolution standardization before matching variant kanji normalization establishment vs legal entity granularity）
 - 文脈：名寄せ
@@ -13640,22 +13640,28 @@
 ## 調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方）（language bias search limits grey literature government websites search reporting PRISMA-S）
 - 文脈：失敗・落とし穴
 - 手順・やり方：
-  - 「Step 1: Decide whether grey literature is needed」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Step 2: Choose sources by review question type」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Step 3: Run and log every grey literature search」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Step 4: Screen and appraise grey sources」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Step 5: Report it so PRISMA 2020 and PRISMA-S are satisfied」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Appraise grey items, link duplicate reports, and report them in the flow diagram's other-methods column.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「A Cochrane methodology review of five studies found that published trials showed on average a 9% greater treatment effect than trials in the grey literature (ratio of odds ratios 1.09, 95% CI 1.03 to 1.16). The most common grey types were abstracts (55%) and unpublished data (30%)」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Pubrica’s systematic review team supports methodology, searching, screening, synthesis and editing. Authors remain accountable for the content and conclusions of their review, writing assistance is acknowledged in line with the ICMJE recommendations and GPP 2022, and Pubrica does not guarantee acceptance by any journal.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「PRISMA 2020 does not make grey literature searching compulsory. It asks you to report every information source and the search strategy (items 6 and 7) and to show records from databases and registers separately from those found by other methods in the」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Other methods (item 7), full strategies (item 8), dates of searches (item 13) and total records (item 15)」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Search methods, sources to search and documentation expectations」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「IQWiG General Methods」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「How to cite this article」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Dr. Charlie. (2026, November 3). Grey Literature in Systematic Reviews: What Counts, Where to Search and How to Report It (PRISMA 2020 / PRISMA-S). Pubrica. https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「PRISMA 2020 Flow Diagram Explained Box by Box: How to Report Study Selection in Your Systematic Review」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
+  - 「系統的レビューの分野では、検索の報告方法がガイドラインとして整理されています」（https://www.ggfwzs.net/articles/search-log/）
+  - 「項目16「重複除去の方法」」（https://www.ggfwzs.net/articles/search-log/）
+  - 「続けるためのコツを3つ挙げます」（https://www.ggfwzs.net/articles/search-log/）
+  - 「溶融押出成型法において、複数の素材を一度に押し出して重ねる手法」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「ベーシックグレードのAX700シリーズはAX800/AX800Fシリーズにも採用されている「4Kファインリマスターエンジン」や「4Kフレームクリエーション」を搭載し、HDMI端子は将来の4K放送やコンテンツの充実化に対応するため、HDMI2.0準拠を3端子備え、4K試験放送や4Kソフトの視聴に必要なコンテンツ保護規格HDCP2.2にも対応」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「通院期間や実際の通院回数によって算出方法が異なり、通院を続けることで慰謝料が増額される仕組みです」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「2024年3月までに在庫品限りで販売終了」へ切り替えると共に、同業他社がBDレコーダー一体型テレビの販売を相次いで終了したため、店舗・ ECサイト向け出荷を2021年9月限りで終え「三菱電機ストアーのみで販売」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「2009年新型インフルエンザの影響により、メキシコでの公開は無期限延期となった」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「日本の「個人年金」に似た、保険会社などの民間会社が販売する、保険料を予め払い込んだ後、毎月一定額を有期契約期間または契約者が死亡するまで終身受け取る確定給付型の私的（個人）年金も存在し、アニュイティ（annuity）と呼ばれており、投資と保険の双方の特徴を兼ね備えている」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「ふだん日経電子版の開発をしている社員が API やデータの利用方法についてサポートします」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「キャブオーバー型トラックだが、当時主流の三輪トラック（オート三輪）へ対抗した商品であり、あえて戦略的に低価格で販売したことで、トヨタ自動車始まって以来の成功を収めた」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「日本中央競馬会.中型免許とは？ 3D没入型、2Dウェブベース、ハイブリッド型など目的に応じて様々な形式を選択でき、アバターを通じて離れた場所の人々とリアルタイムでコミュニケーションが取れるほか、来場者の行動データを収集・」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「日本ペット少短「いぬとねこの保険」の解約方法は？日本ペット少短「いぬとねこの保険」の加入条件は？ また、日額制限や回数制限がないため高額な手術や長期の治療が必要となった場合でも制限を気にすることなく保険を利用することができます」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「編集・加工等および本情報を方法の如何を問わず第三者へ提供することは、禁止します」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「また、当該店舗以外の西鉄天神大牟田線の駅ナカ店舗は通常の「ローソン」業態あるいは小型の売店形式で出店している」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
 - 突き合わせ・推定：
+  - 「サービス提供地域こそ日本国内のみだが、配信対象地域（放送対象地域と矛盾する）外にあるラジオ局の聴取は有料となる」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「日本郵政敗訴の際に、「過去の調査が適正だったかどうかを検証すべきでは」と記者に言われた際、「日本は三審制」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「“広島カープの奇跡～弱小球団 30年目の革命”. アナザーストーリーズ 運命の分岐点.石井周一「昭和50年編 あの日を再検証 『プロ野球 赤ヘル大旋風と長嶋巨人惨敗』」『昭和40年男』第2010年春号号、クレタパブリッシング、2223頁」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「フォーブスは今年、ニューマン氏の保有資産を41億ドル（約4400億円）と推定し、「世界の富豪リスト」に選んでいたが、この資産額を6億ドル（約650億円）に引き下げた」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「“今後期待する機能”.定着」にどれだけ効果を生んでいるのか検証を-社保審・年初来、新NISAと円安、中国市場からの中国人の脱出で株価高騰したが、岸田政権の政治情勢も不安定だし、アベノミクスの終焉で新日銀総裁が金利を徐々に上げないとインフレが凄いことになるから、日経平均が40,000円超えた時点でインバース銘柄に鞍替えしたよ」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「If you would certainly like a more precise estimate, contact」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
   - 「McAuley L, Pham B, Tugwell P, Moher D. Does the inclusion of grey literature influence estimates of intervention effectiveness reported in meta-analyses? Lancet. 2000;356(9237):1228–1231. doi: 10.1016/S0140-6736(00)02786-0.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
   - 「ファベット学習 ABC の A」に相当し，ここで仮説」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
   - 「検証のために必要な研究を見逃した場合，すでにそ」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
@@ -13664,53 +13670,53 @@
   - 「of grey literature influence estimates of intervention」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
   - 「]. For reviews of intervention studies, failure to include grey literature may artificially amplify estimates of treatment effects, given the effects of publication bias [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC4619264/）
 - 一次情報の探し方：
-  - 「IQWiG and G-BA documents; other national HTA agencies; domain-limited web searching such as site:.gov and filetype:pdf」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Web pages change, so keep a dated copy or PDF.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「The PRISMA-S checklist is available for download in Word and PDF formats from the PRISMA Statement web site [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「(142.2KB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「https://www.york.ac.uk/media/crd/Systematic_Reviews.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「https://eunethta.eu/wp-content/uploads/2020/01/EUnetHTA_Guideline_Information_Retrieval_v2-0.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「https://www.equator-network.org/wp-content/uploads/2009/02/Protocol-PRISMA-S-Delphi.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「https://www.biorxiv.org/content/biorxiv/early/2018/08/27/401554.full.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「https://sti.cochrane.org/sites/sti.cochrane.org/files/public/uploads/Methodological%20standards%20for%20the%20conduct%20of%20Cochrane%20Intervention%20Reviews.PDF」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「http://www.ncbi.nlm.nih.gov/books/NBK44099/pdf/TOC.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「PDF (720.0 KB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「善したというエビデンスは統計的に有意でないもの」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「を採用しているため，研究レジストリはますます重」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「発表された研究の大部分は，とくに研究結果が統計」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「Cochrane Reviews 119, 120）で採用された介入（実施戦」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
+  - 「シン、ヴィドヴダン憲法、移転登記 (不動産登記)、乾昭三、出口雅久、産繭処理統制法、糸価安定施設法、人造石油製造事業法、高木新二郎、ボブ・」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「2008年7月18日 行政区画等審議会会長は、区割り案1-2（3区制）の採用を、加山市長へ正式に答申した」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「ベーシックグレードのAX700シリーズはAX800/AX800Fシリーズにも採用されている「4Kファインリマスターエンジン」や「4Kフレームクリエーション」を搭載し、HDMI端子は将来の4K放送やコンテンツの充実化に対応するため、HDMI2.0準拠を3端子備え、4K試験放送や4Kソフトの視聴に必要なコンテンツ保護規格HDCP2.2にも対応」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「“平成25年度版札幌の観光 -平成24年度観光の概要- 第2章 観光客の入込状況” (PDF).」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「“カーフェリー「さんふらわあ だいせつ」 苫小牧沖での火災発生について(その 2)（プレスリリース）” (PDF).」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「齊藤久美子「ロシアにおける企業会計と現代の課題」（PDF）『第24回北東アジア学会全国大会予稿集』、立命館大学、2018年9月、1-5頁、2020年7月4日閲覧」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「『九州地銀10行によるATM利用手数料相互無料提携の開始日について』（PDF）（プレスリリース）株式会社福岡銀行、2009年1月23日」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「『当社子会社間（(株)福岡銀行および(株)熊本ファミリー銀行並びに(株)福岡銀行および(株)親和銀行）における事業再生事業等の会社分割に関するお知らせ』（PDF）（プレスリリース）株式会社ふくおかフィナンシャルグループ、2008年12月26日」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「『株式会社ダイエーとの店舗再編に関する検討開始について』（PDF）（プレスリリース）イオン九州株式会社」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「15e4befe653da59410e6760604d824561b2d3329a154.pdf 2021年12月31日閲覧」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「9b4b6f3fba6324728cb51471aa857a3561b9441830b1e.pdf 2021年12月31日閲覧」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「まずは、今年度の採用状況から見ていきましょう」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「作品のコンセプトとしては、平成以降の暴走族漫画に登場するヤンキー文化やチームのつながりという空気感を意味する「任侠」がスタッフ間で共有され、広島抗争をモチーフとした粛清などの要素が採用された」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「衆議院・参議院および各委員会議録『官報（号外）』.娘を大事に思うあまり病院を抜け出させた倉木に説教しながら厳しい態度で接したが、最終的に早希をチンピラから身を挺して守ったことを知り、倉木の努力を認める」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「厄祭戦時代のMSのコックピットに採用された有機デバイスシステム」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
 - 失敗・落とし穴：
-  - 「What the evidence says about publication bias」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「, so it needs appraisal. Cochrane states that a search of MEDLINE alone is not adequate and warns that restricted searches introduce publication and language bias」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「“Publication bias has not been addressed.”」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Use German search terms as well as English ones, because restricting by language can introduce bias.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Grey literature protects an evidence synthesis from publication bias only if it is planned in the protocol, logged to PRISMA-S and appraised like any other source.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Song F, Parekh S, Hooper L, et al. Dissemination and publication of research findings: an updated review of related biases. Health Technol Assess. 2010;14(8):1-193.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Systematic reviews were developed to remove as much bias as possible from the literature review process. One of the most important ways they achieve this reduction in bias is by searching beyond literature databases, which are skewed towards English-language publications with positive results [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]. Though searching a general search engine like Google or using a general search engine to search a specific website may introduce some bias into the search methodology through the personalization algorithms inherent in many of these tools [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]. Conference proceedings are often the only way to locate these studies. Including conference proceedings in a systematic review search helps minimize bias [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「It is important for transparency and reproducibility that any database limits applied when running the search are reported accurately, as their use has high potential for introducing bias into a search [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「Song F, Parekh-Bhurke S, Hooper L, et al. Extent of publication bias in different categories of research cohorts: a meta-analysis of empirical studies. BMC Med Res Methodol. 2009;9:79. doi: 10.1186/1471-2288-9-79.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「Egger M, Zellweger-Zahner T, Schneider M, Junker C, Lengeler C, Antes G. Language bias in randomised controlled trials published in English and German. Lancet. 1997;350(9074):326–329. doi: 10.1016/S0140-6736(97)02419-7.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「Kirkham JJ, Dwan KM, Altman DG, et al. The impact of outcome reporting bias in randomised controlled trials on a cohort of systematic reviews. BMJ. 2010;340:c365. doi: 10.1136/bmj.c365.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「バイアスを最小限に抑えるよう，頑健かつ再現性が」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「いことを理由として，そのレビューにはバイアスが」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
+  - 「どう修正したかの記録は、次の調査で同じ失敗を避ける助けになります」（https://www.ggfwzs.net/articles/search-log/）
+  - 「“元号懇候補 司馬遼太郎氏ら 昭和５９年 政府が有識者２１人選定”.第2シリーズから山口商事のテナントビル内に開業するも、政子の事業失敗と葉子の機転で岡倉家に移店する」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「重要なポストについている人の退職が相次ぐ場合も注意が必要です」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「※ご契約は１イベント毎となりますので、ご注意願います」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「国際競争力を高めるため、消費者の求める安心・平成14年度予算と平成13年度第二次補正予算とを切れ目なく執行し、改革を断行する一方で、デフレスパイラルに陥ることを回避するために細心の注意を払います」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「純と雪子が吹雪で遭難しかけたときには自分の馬で救出に出かける、北電に黒板家の電気設営をお願いする、螢が可愛がっていたキツネが杵次の仕掛けた罠にかかってしまった時には素直に螢に謝罪する、螢と一緒にいっしょにお手玉をして遊ぶ、正吉に木の上の小屋を作ってあげるなど根は決して悪くはない」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「野党第一党にも変化が起きており、立憲民主党の枝野幸男は党首として臨んだ2021年の衆議院選挙で掲げた消費税減税はポピュリズムであり、2022年に間違いであったと振り返った」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「カタクロットやバイアスピリンといった抗血小板薬は未破裂動脈瘤の出血率を上昇させないというエビデンスがあるため、血圧を正常からやや低めに保ち抗血小板療法を行う」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「その後は登場しないが「時代」では完次が逆に有機農法に失敗し「(親父はどうした)親父は勘弁してください」「俺の土地は全部諦めていいです」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「斯（こ）の草屋はお志保の生れた場処で無いまでも、蓮華寺へ貰はれて行く前、敬之進の言葉によれば十三の春まで、斯の土壁の内に育てられたといふことが、酷（ひど）く丑松の注意を引いた」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「その一方で、幕府政所、問注所、及びこれに関係する者たちの日記、記録、文書、及び京都公家の日記などの資料によって編纂した部分が大部分を占め、その編纂も幼稚で余り「斧削」を加えていない、従って曲筆、偽文書、意図的な顕彰を注意深く取り除けば、鎌倉時代の根本資料として恐らくはこれに匹敵するものはあるまいとする」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「停止以外における制限速度のみ（「注意65」「減速85」など）を喚呼するが、豊橋 –」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「なお、インターネット割引は初年度契約の保険料が10％割引されますが、多頭割引とは併用できない点に注意しましょう」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「デルタ宇宙域に移動させられた際の船体ダメージで正規の医療主任が死亡したために緊急時用のホロドクターが医療主任を任されることになった」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「読経も一きりになつた頃、僧の注意で、年老いた牧夫の見納めの為に、かはる／″＼棺の前に立つた」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
 - 実例：
-  - 「Table 1. Worked example: choosing grey literature sources by question type」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「Example row: DRKS; registry search page; date; German and English condition and intervention terms; no limits; hits screened; searcher’s initials. One row per source documents a systematic literature search.」（https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/）
-  - 「: A type of database or database function that enables searchers to analyze relationships between publications through citations, including what publications have cited, and which publications are citing the publication(s) you are interested in. Common examples include Science Citation Index, Scopus, and Google Scholar.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「: Within PRISMA-S, this refers to a literature database designed to search journal literature. Databases may be multidisciplinary or specialized. Many include specialized search features, subject headings, and structured data designed to facilitate easy and comprehensive searching. Examples include MEDLINE, EconLit, and PsycINFO.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「: Many database platforms offer more than one database on the same platform. Some platforms allow users to search these multiple databases at one time, for example using the Ovid platform to simultaneously search MEDLINE, Embase, and the Cochrane Database of Systematic Reviews.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「: Many databases are available on multiple different systems, each of which have their own specifications for how a search strategy can be constructed. The location or host system of the database is the platform. Platform is sometimes referred to as the interface or vendor. Common examples include Ovid, EBSCOhost, ProQuest, and Web of Science.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「: Many institutions or their affiliated libraries host online repository systems for their faculty, staff, and students. An example is the University of Michigan’s Deep Blue Data system (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「For an example of supplementary materials related to a systematic review search, see:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「In this example, the materials shared include a Read Me file to explain the files, EndNote (.enlx) files of screened references, the original files imported into EndNote, and the complete, reproducible search strategies for all information sources.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「). For example, the MEDLINE database is available through at least 10 different platforms, including Ovid, EBSCOhost, Web of Science, and PubMed. Each platform offers different ways of searching the databases, such as platform-specific」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]). In these cases, authors may choose to include the web address of the database in the text or the bibliography to provide clarity for their readers.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「]. Government, non-profit organization, and pharmaceutical company websites, for example, contain a wealth of information not published elsewhere [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「)), by citing the websites in the bibliography, or by listing the website with corresponding web address in supplementary material, as shown in the examples above.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「). If the same database is used for both a topical search as well as citation searching, describe each use separately. For manually checking the reference lists for included articles, a simple statement as in the first example is sufficient.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
-  - 「A thorough systematic review may utilize many additional methods of locating studies beyond database searching, many of which may not be reproducible methods. A key example is searching personal files. Another is using databases’ built in tools, such as PubMed’s Related Articles feature [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/）
+  - 「記録例の件数は、本サイトが2026年10月20日に PubMed で実行した検索の結果です」（https://www.ggfwzs.net/articles/search-log/）
+  - 「例えば医学文献データベースの MEDLINE は、無料の PubMed からも、有料のプラットフォームからも検索できますが、検索式の書き方や件数は一致しません」（https://www.ggfwzs.net/articles/search-log/）
+  - 「Some examples of how Sora could be used in the video industry:」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「“第1部 札幌市のあゆみと将来像 1章 歴史・ “第9回「地域ブランド調査2014」調査結果 最も魅力的な市区町村は函館市」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「第二次世界大戦後から2009年現在にいたるまで、アメリカ合衆国の経済を構成する産業の多様化と、政府の行政サービスの多様化の結果、GDPと連邦政府支出に対する軍事費の比率と、経済に対する軍需産業の比率は、単年度や数年間の増減はあっても、第二次世界大戦時をピークとして長期的には減少傾向が継続し、今後も継続すると予想されている」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「また、入院途中で手術などのために別の動物病院へ転院したケースにおいては、ペットが一度も自宅に戻らない場合は、継続的入院と見なされます」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「調査が地方分権研究会障害者支援プロジェクトチームに参加している市町村のみに対して行なわれたものであるため、この結果だけでは「行政の方向性を示している」とは言えませんが、「賛成」の理由として「財源の安定化が図られる」ということを挙げている市町村が過半数を超えており、やはり、支援費制度の財源不足は深刻な模様です」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「お金のかかる3DCGシーンなどがある度に急激に低下して資金難に陥ったことを示し、以降のシーンで突如品質が低下するといったジョークの伏線（例えば効果音がいい加減な音声になったり、背景や作画崩壊になる状態になる等）になる」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「結果的にバンドも解散し、ネット上で批判に遭い指名された」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「インターンの行動の内容と気付いたこと、結果、ネクストアクションを書き出してみましょう」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「また長距インターンシップを通して企業で実務経験を積む事によって、結果として就職活動を勝ち抜くための武器を身につける事にもつながります」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「例えば120万円を36ヶ月で借りた場合、銀行マイカーローンなら返済額は128万0,」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「2015年4月8日 第21 – 38話 番外編1・当記事では、メタバースとはどのようなものかまとめるとともに、具体的な事例や2022年に開催されたメタバース展示会の詳細を説明しています」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「2の高齢者に対する訪問介護、通所介護について、要支援と同様に市町村の総合事業へ移すべきで、例えば、ボランティアを主体にするなど、地域の実情に応じた多様な人材配置、報酬の下でサービスを運営できるスキームへ切り替えることで、給付費の抑制につなげるべき」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
+  - 「日米安全保障体制のもとで日本が自主外交に消極的であったことや、冷戦時代に起きたベトナム戦争やイラク戦争などにおいて、嘉手納基地や横田基地、横須賀基地などの日本国内のアメリカ軍基地が出撃基地として利用されてきたこと、日本国内のアメリカ軍基地周辺において在日米軍兵士による日本人に対する犯罪が発生しても、日米地位協定により日本側に被疑者の身柄の拘束を最初に行うことが拒否されるケースがあることなどから、日米関係に対する批判も存在する」（https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/）
 
 ## 統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ）（charts copyright citing statistics redraw figure data journalism）
 - 文脈：失敗・落とし穴
@@ -15475,7 +15481,7 @@
   - 「The defaults below are editable examples, not vendor prices or measured performance. “Usable” means a company was matched and all fields required by your workflow were present. No input is sent to a server by this calculator.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「Example monthly model:」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「Prepare a representative sample, ideally 50–100 companies across your actual countries and entity types. This is a practical starting point, not a statistically conclusive benchmark. Include difficult cases as well as easy ones: similar names, branches, inactive companies, holding structures and businesses with limited public filings.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
-- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ26頁・検索12回）
 
 ## 統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目）（Statistics Commission Japan consultation report survey change discontinuation sampling frame）
 - 文脈：統計の読み方

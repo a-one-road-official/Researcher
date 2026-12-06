@@ -1,0 +1,1388 @@
+{
+ "name": "Weinig",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T23:42:00.252349+00:00",
+ "official_url": "https://www.weinig.de/de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Einstiegslösungen zum Hobeln und Profilieren",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Performancelösungen zum Hobeln und Profilieren",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Teileproduktion über 50 Stück",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Teileproduktion unter 150 Stück",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Teileproduktion über 150 Stück",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Teileproduktion über 350 Stück",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Teileproduktion über 500 Stück",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro-Scanner SOLID SCAN 3000",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Leit- und Produktionsrechner WEINIG Control Suite",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Holzbearbeitungsmaschinen und Anlagen für Ihre Produktion.",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ob BSH oder Hobellinie – wir bieten Ihnen individuelle Lösungen für Ihre Produktion. Ganzheitlich. Schlüsselfertig. Von A-Z.",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Vernetzte Produktion als Baustein nachhaltiger…",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatisierte Fensterproduktion",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Vernetzte Prozesse als Antwort auf neue Marktanforderungen",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "LASSEN SIE UNS SPRECHEN.",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "ヴァイニッヒグループ （Weinig Group) - All Products | DKSH Technology",
+    "url": "https://technology-products.dksh.jp/brand/weinig-group/",
+    "pass": 3
+   },
+   {
+    "quote": "特設サイト - 製品・サービス詳細 - https://pr.mono.ipros.com/okuda-kikai/product/",
+    "url": "https://mono.ipros.com/product/detail/2000385503/",
+    "pass": 3
+   },
+   {
+    "quote": "High-performance optimizing cross-cut saws for maximum productivity in industry and trade.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "The SOLID CUT PF 900 - series from WEINIG combines practical machine design with maximum flexibility – individually configurable, retrofittable at any time and perfectly tailored to your cutting processes.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Cross-cutting is one of the most important processes in solid wood processing. This process determines the yield and consequently the amount of material available later. The PF 900 - series impresses with cutting accuracy, flexibility and the highest level of safety.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "board packages. The lifting capacity and the required buffer positions beneath the gantry can, of course, be individually adapted to each company’s process.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Each model can be equipped with a suitable sorting system. Individually controllable ejectors allow the workpieces to be discharged at any number of stations according to quality, length or customer order. Automatic sorting saves a significant amount of time throughout the process, as manual sorting of the individual workpieces is eliminated.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "To complement the SOLID CUT PF 900 series, WEINIG offers smart automation solutions for optimising the production process in the outfeed. The automatic SOLID CUT STACK stacks preferred lengths in various dimensional configurations.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Expandable with various precision saw units",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Side guides and side pressure roller included as standard",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Improved dust extraction",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Servo side pressure devices before and after the saw blade",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Would you like to see prices, do you have questions about the equipment, or would you like to arrange a live demonstration in our showroom? Please feel free to contact us!",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "For clear part identification, WEINIG offers integrated label and inkjet printers. Automatic labelling includes data such as length, quality or order numbers and allows individual designs, including barcodes or QR codes.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "PRESSURE FOR EVERY PRODUCT",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Only perfect pressure guarantees perfect squareness and a clean cut. To ensure that the right pressure can be used for every application, a wide range of pressure rolls is available for the PF 900 - series. These can be used from above or from the side, both before and after the saw cut.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "CONVEYING OFFCUTS SAFELY OUT OF THE PROCESS",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "DRILLING FOR A SEAMLESS PROCESS",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "The additional drilling unit is specially designed for mounting and through-holes with diameters of 4–10 mm. It is therefore the ideal supplement for processing workpieces that need to be pre-drilled and cut to length before final assembly. For processing larger cross-sections, the unit can also be combined with the SOLID CUT PF 900 XL.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "With the automation solutions from the SOLID CUT PF 900 - SERIES, you optimize your production efficiently and sustainably. Thanks to single-operator control, you actively counter the shortage of skilled workers, relieve your team of monotonous, physically demanding work and deploy your employees specifically for value-adding tasks.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "You have very limited space available but do not want to compromise on performance and precision?",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Do you regularly process a high volume of raw material and require direct length- or customer-specific sorting?",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Do you regularly process large dimensions, such as beams or large packs of boards?",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Do precision, squareness and clean cut surfaces matter to you during processing?",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Do you process not only solid wood, but also use your cross-cutting system to cut sensitive materials such as wrapped MDF or chipboard strips?",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "With its large saw unit and powerful pusher motor, the SOLID CUT PF 900 XL offers the perfect equipment for this task. Adding suitable automation, such as a vacuum gantry in the infeed and a package stacker or robot in the outfeed, upgrades the saw for high production volumes. In addition, the system can be operated with minimal personnel.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "The SOLID CUT PF 900 E with a precision saw unit meets these requirements exactly. Additional options enable cutting without any tear-out.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Learn More About Our Bulk Pricing",
+    "url": "https://tooling.weinigusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG HOLZ-HER USA is the industry leader in solid wood and panel processing technology and equipment. We offer an array of equipment including moulders, cross-cut saws, rip saws, finger jointers, gluing presses, scanners, CNC machining centers, edge banders, beam saws, vertical saws, material handling equipment, along with fully integrated software solutions that manage and optimize production.",
+    "url": "https://tooling.weinigusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Project - AI and data transformation, with Hitachi Solutions as Data & AI partner",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "The WEINIG Group, headquartered in Tauberbischofsheim, is a global leader in the manufacture of machines and systems for solid wood processing. With over 2,500 employees and 17 locations worldwide, the company offers a comprehensive portfolio, from stand-alone machines through to fully automated production solutions, for both trade and industry.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "It is a business with deep engineering heritage and a global footprint, serving customers who depend on precision, reliability and uptime. That combination of scale and complexity is exactly why digital efficiency matters: small improvements in how knowledge and processes flow across 17 locations add up quickly.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG recognised early on the potential of artificial intelligence to redesign internal processes and drive digital transformation. Faced with real cost pressure, it set out to use AI in a targeted, pragmatic way, and looked for a partner who could take it from strategy through to working solutions.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG recognised early on the potential of AI to redesign internal processes and drive digital transformation within the company. Faced with significant cost pressure, the business sought ways to both reduce costs and increase efficiency, while at the same time increasing its flexibility and responsiveness to customer requests.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "In a joint workshop with Hitachi Solutions, the key challenges were identified, concrete potential was recognised, and initial solutions were developed, always with the goal of a pragmatic, agile implementation. The specific challenges to be addressed were:",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Cost pressure: finding ways to reduce costs and increase efficiency",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Hitachi Solutions developed an AI-based “Customer Lifetime Service Agent” built on Azure OpenAI Service. The agent provides employees with relevant knowledge across all locations, quickly, securely and in context.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "To optimise administrative processes, an AI-supported solution for document recognition and processing was implemented.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Automatic extraction, verification and delivery of relevant content to downstream systems",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "The implementation followed a structured, iterative process that ensured results were delivered quickly and efficiently:",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Envisioning Workshop: joint identification and prioritisation of relevant use cases",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Prototyping: technical validation and feasibility analysis",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Change management and training: supporting employees in adopting the new technologies and methods",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Working with Hitachi Solutions allows us to implement our AI strategy in a targeted manner. The close cooperation and in-depth understanding of our requirements have contributed significantly to the project’s success.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Higher productivity through automation of repetitive tasks",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Karriere bei der WEINIG Gruppe",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "KARRIERE BEI DER WEINIG GRUPPE.",
+    "url": "https://www.weinig.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Would you like to see prices, do you have questions about the equipment, or would you like to arrange a live demonstration in our showroom? Please feel free to contact us!",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "With the automation solutions from the SOLID CUT PF 900 - SERIES, you optimize your production efficiently and sustainably. Thanks to single-operator control, you actively counter the shortage of skilled workers, relieve your team of monotonous, physically demanding work and deploy your employees specifically for value-adding tasks.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG HOLZ-HER USA is the industry leader in solid wood and panel processing technology and equipment. We offer an array of equipment including moulders, cross-cut saws, rip saws, finger jointers, gluing presses, scanners, CNC machining centers, edge banders, beam saws, vertical saws, material handling equipment, along with fully integrated software solutions that manage and optimize production.",
+    "url": "https://tooling.weinigusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG was founded in 1905 in Germany, and began focusing on moulders and planers in the 1950’s. It’s North American operation, WEINIG USA began in 1975 and has expanded to its current level of over 180 employees and $100 million in sales.",
+    "url": "https://tooling.weinigusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Size - 2,500+ employees",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "The WEINIG Group, headquartered in Tauberbischofsheim, is a global leader in the manufacture of machines and systems for solid wood processing. With over 2,500 employees and 17 locations worldwide, the company offers a comprehensive portfolio, from stand-alone machines through to fully automated production solutions, for both trade and industry.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Hitachi Solutions developed an AI-based “Customer Lifetime Service Agent” built on Azure OpenAI Service. The agent provides employees with relevant knowledge across all locations, quickly, securely and in context.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Change management and training: supporting employees in adopting the new technologies and methods",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Aluxa Bútorstúdió Kft. manufactures customized furniture and carries out comprehensive interior fitting projects. The company…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Emipack Logistic is part of the Emiliana Imballaggi Group, which has been manufacturing standard and custom packaging since 1967.…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Since founding our joinery, we have carried out panel cutting on a vertical panel saw from HOLZ-HER. However, quality requirements…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Less & Timber is a leading wood-processing company in the Czech Republic with around 300 employees. In addition to two sawmills,…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "New acquisition with the EVOLUTION",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Ebner Raumideen – a joinery with dedication and passion. This is reflected not only in the motivation of its employees, but…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "As an important part of the strategy to modernize and digitalize window production at NorDan’s factories in Sweden, the company…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "The new horizontal finger-jointing line at the Holz Schiller plant in Cheb, Czech Republic, was acquired last year to optimally…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Launch your career and become part of the WEINIG Group.",
+    "url": "https://www.weinig.com/en/company/company/weinig-group",
+    "pass": 3
+   },
+   {
+    "quote": "Its listed product areas include CNC machining and general machining for wood and panel processing, and it provides sales, spare parts support, and on-site diagnostics.",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "It is a privately held subsidiary of the German WEINIG Group, and in March 2026 the parent group was reported to have consolidated German production following a EUR 120 million investment program.",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "It is a privately held subsidiary of the German WEINIG Group, and in March 2026 the parent group was reported to have consolidated German production following a EUR 120 million investment program. Weinig USA was founded in 1976, has an estimated 100-200 employees, and is headquartered in Mooresville, North Carolina.",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Weinig USA has an estimated 100-200 employees, with revenue in the $50-100M range (estimated).",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ここで紹介するフレキシリップは、今まで日本になかった全く新しいコンセプトを持つ機械です",
+    "url": "https://technology-products.dksh.jp/brand/weinig-group/",
+    "pass": 3
+   },
+   {
+    "quote": "木工用 高精度自動クロスカットソー《導入事例集あり》 奥田機械 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000385503/",
+    "pass": 3
+   },
+   {
+    "quote": "木工用 高精度自動クロスカットソー《導入事例集あり》",
+    "url": "https://mono.ipros.com/product/detail/2000385503/",
+    "pass": 3
+   },
+   {
+    "quote": "※導入事例集はPDFをダウンロードしていただくか、商品についてはお気軽にお問合せください",
+    "url": "https://mono.ipros.com/product/detail/2000385503/",
+    "pass": 3
+   },
+   {
+    "quote": "【木工用】梱包業界の課題とオプティカットの導入効果【導入事例集】",
+    "url": "https://mono.ipros.com/product/detail/2000385503/",
+    "pass": 3
+   },
+   {
+    "quote": "奥田機械株式会社は、昭和１５年創業者奥田吉治が木工機械の販売をはじめて以来70余年、皆様とともに成長し、発展してまいりました",
+    "url": "https://mono.ipros.com/product/detail/2000385503/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士機工 本社、大阪営業所、名古屋営業所",
+    "url": "https://mono.ipros.com/product/detail/2000385503/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツ：ヴァイニッヒ、フンデガー代理店",
+    "url": "https://taiei-sangyou.co.jp/machine.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内外の一流メーカーの代理店として、各種製材・木工機械を取り扱っております",
+    "url": "https://taiei-sangyou.co.jp/machine.html",
+    "pass": 3
+   },
+   {
+    "quote": "国外メーカーにあっては、ドイツ：ヴァイニッヒ（DKSHジャパン株式会社）、フンデガー（フンデガー株式会社）の代理店も担っております",
+    "url": "https://taiei-sangyou.co.jp/machine.html",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG has four manufacturing facilities in Germany, one in Sweden, one in Switzerland, one in China, and two in the USA. Additionally, sales and service subsidiaries are in North America, Great Britain, Australia, Singapore and Japan – for a truly global reach.",
+    "url": "https://tooling.weinigusa.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ヴァイニッヒグループ （ Weinig Group) - All Products — ヴァイニッヒグループ （ Weinig Group) - All Products DKSH https://technology-products.dksh.jp > brand > weinig-group",
+    "url": "https://technology-products.dksh.jp/brand/weinig-group/",
+    "pass": 3
+   },
+   {
+    "quote": "ヴァイニッヒ（ Weinig ）社製モルダー 「ユニマート318」 を ... — ヴァイニッヒ（ Weinig ）社製モルダー 「ユニマート318」 を ... Instagram https://www.instagram.com > ...",
+    "url": "https://www.instagram.com/p/DUkLF2NEk-G/",
+    "pass": 3
+   },
+   {
+    "quote": "SCM WEINIG in Japan (DKSHマーケットエクスパンション ... — SCM WEINIG in Japan (DKSHマーケットエクスパンション ... Instagram https://www.instagram.com > scm_weinig_in_japan",
+    "url": "https://www.instagram.com/scm_weinig_in_japan/",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG （ヴァイニッヒ）モルダー ユニマート800 - Metoree — WEINIG （ヴァイニッヒ）モルダー ユニマート800 - Metoree Metoree https://metoree.com > catalogs",
+    "url": "https://metoree.com/catalogs/GD0tFTkdq5/",
+    "pass": 3
+   },
+   {
+    "quote": "SOLID CUT PF 900 - WEINIG — SOLID CUT PF 900 - WEINIG WEINIG Group https://www.weinig.com > solid-wood",
+    "url": "https://www.weinig.com/en/solid-wood/optimizing-cross-cut-saws-with-positioning-pusher/solid-cut-pf-900-series/solid-cut-pf-900.html",
+    "pass": 3
+   },
+   {
+    "quote": "the weinig parts & tooling webstore — the weinig parts & tooling webstore tooling.weinigusa.com https://tooling.weinigusa.com",
+    "url": "https://tooling.weinigusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Michael WEINIG AG company profile — Michael WEINIG AG company profile processing-wood.com https://processing-wood.com > weinig",
+    "url": "https://processing-wood.com/manufacturers/weinig",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG - Hitachi Solutions — WEINIG - Hitachi Solutions Hitachi Solutions https://global.hitachi-solutions.com > ...",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "References - WEINIG — References - WEINIG WEINIG Gruppe https://www.weinig.com > references",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Weinig - why flexibility is becoming the key to productive ... — Weinig - why flexibility is becoming the key to productive ... Panel & Joinery Production https://p-j-production.com > News",
+    "url": "https://p-j-production.com/weinig-why-flexibility-is-becoming-the-key-to-productive-moulding/",
+    "pass": 3
+   },
+   {
+    "quote": "Facts, Figueres, Data – WEINIG — Facts, Figueres, Data – WEINIG WEINIG https://www.weinig.com > facts-figur...",
+    "url": "https://www.weinig.com/en/weinig-group/the-weinig-group-in-profile/facts-figures-data.html",
+    "pass": 3
+   },
+   {
+    "quote": "Weinig USA — Electronics & Software, Mooresville, North ... — Weinig USA — Electronics & Software, Mooresville, North ... LightSource https://lightsource.ai > weinig-usa",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Weinig 2026 Company Profile: Valuation, Funding & Investors — Weinig 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/185375-98",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG Group — WEINIG Group 百度百科 https://baike.baidu.com > item > WEI...",
+    "url": "https://baike.baidu.com/en/item/WEINIG%20Group/8180674",
+    "pass": 3
+   },
+   {
+    "quote": "Weinig Holz-Her USA: Revenue , Competitors, Alternatives — Weinig Holz-Her USA: Revenue , Competitors, Alternatives Growjo https://growjo.com > company > Wei...",
+    "url": "https://growjo.com/company/Weinig_Holz-Her_USA",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Would you like to see prices, do you have questions about the equipment, or would you like to arrange a live demonstration in our showroom? Please feel free to contact us!",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have any questions or would you like to request further information? Please contact us using the following form.",
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us and Talk to an Expert",
+    "url": "https://tooling.weinigusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Direct connection to existing systems such as SAP, as well as to documents from emails and other sources",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have any questions or would you like to request further information? Please contact us using the following form.",
+    "url": "https://www.weinig.com/en/company/company/weinig-group",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "WEINIG has four manufacturing facilities in Germany, one in Sweden, one in Switzerland, one in China, and two in the USA. Additionally, sales and service subsidiaries are in North America, Great Britain, Australia, Singapore and Japan – for a truly global reach.",
+    "url": "https://tooling.weinigusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industry - Manufacturing",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Hitachi Solutions remains a key partner in WEINIG’s digital transformation, with a focus on innovation, manufacturing know-how, Microsoft expertise and people at the centre.",
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "pass": 3
+   },
+   {
+    "quote": "Satisfied customers are the best proof of quality and innovative strength. As a leading manufacturer of woodworking machinery, WEINIG stands for precision, efficiency and future-proof solutions worldwide. Our customer references show how companies in the skilled trades and industry increase their productivity, optimise processes and achieve sustainable growth with state-of-the-art technology.",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Find out first-hand what experiences companies have had with WEINIG machines – from solid wood processing to fully automated production lines. Authentic reports from the field, measurable results and genuine success stories demonstrate why WEINIG is the strong partner for high-performance woodworking machinery.",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Now a KVH manufacturer instead of a sawmill and…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Emipack Logistic is part of the Emiliana Imballaggi Group, which has been manufacturing standard and custom packaging since 1967.…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Automated production line for Mega Drvo in Croatia",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Highly efficient production line for panels and…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Our Brazilian customer Matisa produces panels and shelf boards from pine (Pino) and supplies them to furniture manufacturers in…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "The production line consists of…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Profitable cross-cutting at furniture manufacturer…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "A few months ago, a new WEINIG cross-cutting line was successfully commissioned at furniture manufacturer Kristensen & Kristensen.…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Fully automated furniture production line for a…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Growth despite limited space – a challenge faced by many joinery businesses. Experience, teamwork and digital manufacturing keep…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Window manufacturing with precision – enthusiasm…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing workshop for innovative traditional craftsmanship – this is how the Endl joinery in Winzer, Lower Bavaria, describes…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Three years ago, ante-holz in Allendorf Somplar/DE substantially renewed its KVH production line. Due to the successful…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "New finger-jointing plant for Hutter in Lungau",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Hutter Holzindustrie in St. Michael im Lungau has completely renewed its finger-jointing plant. The equipment supplier Weinig was…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Future-proof with a new CNC machine and warehouse…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial planer in operation",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "In-house production line for the highest quality",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Investment in a new WEINIG production line",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "With over 40 years of experience in furniture manufacturing, professional craftsmanship, quality and individuality are our top…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "The restart of a supplier and manufacturing…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "After the Gesa GmbH building had burned down completely, the supplier and manufacturing specialist achieved an impressive new…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "For the past few months, the second glulam plant has been in operation at Holz Hahn in Rappottenstein, Lower Austria. When…",
+    "url": "https://www.weinig.com/en/company/references",
+    "pass": 3
+   },
+   {
+    "quote": "Partner to the woodworking industry since 1905: For over 120 years, the WEINIG Group has stood for innovation, precision and reliability in mechanical engineering. As the world’s leading supplier of machines and system solutions for woodworking, we deliver sustainable technology standards – from standalone machines to fully automated production lines.",
+    "url": "https://www.weinig.com/en/company/company/weinig-group",
+    "pass": 3
+   },
+   {
+    "quote": "Intelligent automation at WEINIG increases efficiency, transparency and resource conservation in timber window manufacturing",
+    "url": "https://www.weinig.com/en/company/company/weinig-group",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Electric motors/Appliances, Rubber",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Iron/Steel products, Rubber",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Cameras/Precision instruments, Electric motors/Appliances",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Rubber",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "CNH Industrial America",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Furnitures",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Cameras/Precision instruments",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Electric motors/Appliances",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Plastics",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Electric motors/Appliances, Iron/Steel products",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Electric motors/Appliances, Plastics",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Iron/Steel products",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Cooper Standard Automotive",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Other",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "S Riko Automotive Hose Tecalon",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Other, Rubber",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Electric motors/Appliances",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Plastics",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Toys",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Metal tools/cutlery",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Boilers/machinery, Industrial stone products",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Aluminum, Automotive, Electric motors/Appliances",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Jiangsu Favour Automotive New Stuff",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Apparel - knitted, Automotive, Iron/Steel products",
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Noah Weinig (@noahweinig35) / X Noah Weinig (@noahweinig35) / X X https://x.com > noahweinig35",
+    "url": "https://x.com/noahweinig35",
+    "pass": 3
+   },
+   {
+    "quote": "Geert Bourgeois on X: \"Ik las bitter weinig tot niets over hem in ... Geert Bourgeois on X: \"Ik las bitter weinig tot niets over hem in ... X https://x.com > @GeertBourgeois",
+    "url": "https://x.com/GeertBourgeois/status/2127445268786282749",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "WEINIG Group | LinkedIn WEINIG Group | LinkedIn LinkedIn https://www.linkedin.com > weinig-ag",
+    "url": "https://www.linkedin.com/company/weinig-ag",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG USA | LinkedIn WEINIG USA | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/michael-weinig-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG USA - LinkedIn WEINIG USA - LinkedIn LinkedIn https://www.linkedin.com > posts > m...",
+    "url": "https://www.linkedin.com/posts/michael-weinig-inc._weinig-activity-7534257692802977792-qIEr",
+    "pass": 3
+   },
+   {
+    "quote": "William Weinig - Associate, Deputy Assistant Secretary ... William Weinig - Associate, Deputy Assistant Secretary ... LinkedIn https://www.linkedin.com > william-...",
+    "url": "https://www.linkedin.com/in/william-weinig-b738231b7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Weinig | Tauberbischofsheim - Facebook Weinig | Tauberbischofsheim - Facebook Facebook https://www.facebook.com > weinig",
+    "url": "https://www.facebook.com/weinig.ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Weinig - Facebook Weinig - Facebook Facebook https://www.facebook.com > weinig.ag > posts > 1️⃣-weini...",
+    "url": "https://www.facebook.com/weinig.ag/posts/1%EF%B8%8F%E2%83%A3-weinigmasthe-great-history-of-the-current-weinig-group-began-on-may-2-1905-w/1701448474365226/",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG News Flash! 1️⃣ FIMMA 2️⃣ Window ... - Facebook WEINIG News Flash! 1️⃣ FIMMA 2️⃣ Window ... - Facebook Facebook https://www.facebook.com > weinig.ag > posts > weinig-n...",
+    "url": "https://www.facebook.com/weinig.ag/posts/weinig-news-flash-1-fimma-2-window-cnc-summit-weinig-news-newsflash/2019974522512618/",
+    "pass": 3
+   },
+   {
+    "quote": "WEINIG Solid Profile P 500 Series: Precision Planing and ... WEINIG Solid Profile P 500 Series: Precision Planing and ... Facebook https://www.facebook.com > ... > Nukor Group > Videos",
+    "url": "https://www.facebook.com/NukorSawmilling/videos/precision-meets-productivity-the-weinig-solid-profile-p-500-series-isnt-just-a-p/1630451121507934/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.weinig.com/de/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.weinig.com/fileadmin/Logos/Logo_Weinig_900x900.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.weinig.com/fileadmin/Logos/Logo_Essetre_900x900.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.weinig.com/fileadmin/Logos/Logo_HIT_900x900.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.weinig.com/fileadmin/Logos/Logo_Holzher_900x900.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://technology-products.dksh.jp/brand/weinig-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000385503/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DUkLF2NEk-G/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://honken.co.jp/wp-content/uploads/2020/11/DKSH-Japan-Weinig-Unimat%E3%83%A2%E3%83%AB%E3%83%80%E3%83%BC.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://taiei-sangyou.co.jp/machine.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kgk-j.co.jp/solution/solution-import/solution-imp-factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://technology-products.dksh.jp/brand/weinig-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/scm_weinig_in_japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/scm_weinig_in_japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.weinig.com/en/products/optimizing-cross-cut-saws-with-positioning-pusher/high-performance-solutions-for-cross-cutting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tooling.weinigusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://technology-products.dksh.jp/brand/weinig-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weinig.com/en/company/references",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://p-j-production.com/weinig-why-flexibility-is-becoming-the-key-to-productive-moulding/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://scarlettinc.com/case-studies?srsltid=AY6E963bX-bcr6lZh3EHc1r8gnJhppxIIrkREkITIf2gDuFzQzsXUJA5",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/GrowthHacking/comments/1rxruln/using_a_whitelabel_or_reseller_program_to/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.weinig.com/en/company/company/weinig-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/weinig-usa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/185375-98",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/en/item/WEINIG%20Group/8180674",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/noahweinig35",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GeertBourgeois/status/2127445268786282749",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/weinig-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/michael-weinig-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/michael-weinig-inc._weinig-activity-7534257692802977792-qIEr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/william-weinig-b738231b7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/weinig.ag/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/weinig.ag/posts/1%EF%B8%8F%E2%83%A3-weinigmasthe-great-history-of-the-current-weinig-group-began-on-may-2-1905-w/1701448474365226/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/weinig.ag/posts/weinig-news-flash-1-fimma-2-window-cnc-summit-weinig-news-newsflash/2019974522512618/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NukorSawmilling/videos/precision-meets-productivity-the-weinig-solid-profile-p-500-series-isnt-just-a-p/1630451121507934/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/weinig.ag/posts/1%EF%B8%8F%E2%83%A3-weinigmasthe-great-history-of-the-current-weinig-group-began-on-may-2-1905-w/1701448474365226/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Weinig 日本 導入",
+   "results": [
+    "https://technology-products.dksh.jp/brand/weinig-group/",
+    "https://mono.ipros.com/product/detail/2000385503/",
+    "https://www.instagram.com/p/DUkLF2NEk-G/",
+    "https://honken.co.jp/wp-content/uploads/2020/11/DKSH-Japan-Weinig-Unimat%E3%83%A2%E3%83%AB%E3%83%80%E3%83%BC.pdf",
+    "https://taiei-sangyou.co.jp/machine.html",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%A6%E3%83%83%E3%83%89%E3%82%A8%E3%83%83%E3%82%B8%E3%83%90%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%B7%E3%83%B3%E5%B8%82%E5%A0%B4%E3%81%A8%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD-nutrient-nodes-ki78e",
+    "https://www.instagram.com/scm_weinig_in_japan/",
+    "http://lli-publishing.com/tatiyomi/mc12-05.pdf",
+    "https://www.atpress.ne.jp/news/5823262",
+    "https://www.weinig.com/jp/ja/製品/工具の研削測定/工具研削盤"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Weinig 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://taiei-sangyou.co.jp/machine.html",
+    "https://www.kgk-j.co.jp/solution/solution-import/solution-imp-factory/",
+    "https://technology-products.dksh.jp/brand/weinig-group/",
+    "https://www.instagram.com/scm_weinig_in_japan/",
+    "https://metoree.com/catalogs/GD0tFTkdq5/",
+    "https://bbguide.jp/shop/",
+    "https://www.winckler.co.jp/%E6%96%B0%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+    "http://lli-publishing.com/tatiyomi/mc12-05.pdf",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Weinig Japan",
+   "results": [
+    "https://www.instagram.com/scm_weinig_in_japan/",
+    "https://www.weinig.com/en/solid-wood/optimizing-cross-cut-saws-with-positioning-pusher/solid-cut-pf-900-series/solid-cut-pf-900.html",
+    "https://tooling.weinigusa.com/",
+    "https://technology-products.dksh.jp/brand/weinig-group/",
+    "https://processing-wood.com/manufacturers/weinig",
+    "https://wtp.hoechsmann.com/en/lexikon/12634/weinig",
+    "https://www.youtube.com/watch?v=yUW7615MOrk",
+    "https://m.weinigasia.com/en/products/tool-grinders/weinig-system-plus/weinig-system-plus.html",
+    "https://www.machines4u.com.au/brand/weinig/",
+    "https://www.weinig.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Weinig manufacturing customer case study",
+   "results": [
+    "https://global.hitachi-solutions.com/customer-stories/weinig/",
+    "https://www.weinig.com/en/company/references",
+    "https://p-j-production.com/weinig-why-flexibility-is-becoming-the-key-to-productive-moulding/",
+    "https://scarlettinc.com/case-studies?srsltid=AY6E963bX-bcr6lZh3EHc1r8gnJhppxIIrkREkITIf2gDuFzQzsXUJA5",
+    "https://njmwoodmachinery.com/blogs/case-study-my-experience-using-the-cube-3-2/",
+    "https://www.facebook.com/weinig.ag/posts/success-story-boardsmith-at-boardsmith-quality-always-comes-first-with-a-strong-/1866296957880376/",
+    "https://m.holzher.co.uk/en/holz-her-nextec/news/detail-page.html?no_cache=1&tx_news_pi1%5Bnews%5D=3392",
+    "https://www.pressebox.com/pressrelease/keck-gmbh/step-by-step-into-the-future-with-the-weinig-group/boxid/965626",
+    "https://www.tigerstop.com/blog/millwork-360-superior-manufacturing-works/",
+    "https://www.casestudies.com/company/signable/case-study/weinig-holz-her-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Weinig white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.reddit.com/r/GrowthHacking/comments/1rxruln/using_a_whitelabel_or_reseller_program_to/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://kannect.co/partner/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Weinig founded funding employees revenue",
+   "results": [
+    "https://www.weinig.com/en/weinig-group/the-weinig-group-in-profile/facts-figures-data.html",
+    "https://lightsource.ai/m/suppliers/weinig-usa",
+    "https://pitchbook.com/profiles/company/185375-98",
+    "https://baike.baidu.com/en/item/WEINIG%20Group/8180674",
+    "https://growjo.com/company/Weinig_Holz-Her_USA",
+    "https://rocketreach.co/michael-weinig-ag-profile_b5e93db7f42e81fc",
+    "https://www.linkedin.com/company/weinig-ag",
+    "https://www.zoominfo.com/c/weinig-ag/343450009",
+    "https://bullfincher.io/",
+    "https://compworth.com/company/weinig-holz-her-usa"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Weinig",
+   "results": [
+    "https://note.com/kagawatomo/n/n1545ad1c04da",
+    "https://note.com/kagawatomo/n/n7fd81b60fd0e",
+    "https://note.com/nagayo168/n/n6da7aa186c8c",
+    "https://note.com/trinity705/n/ne78284665e5a",
+    "https://note.com/oltmk/n/nd582597282ca",
+    "https://note.com/kenohzu/n/n5e74dcf5b114",
+    "https://note.com/_takumi_inoue_/n/n26a031b8008a",
+    "https://note.com/takuyafutaesaku/n/ne14f52ef21e7",
+    "https://note.com/spiderman886/n/n6dd571450cc5",
+    "https://note.com/seigo77"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Weinig",
+   "results": [
+    "https://x.com/noahweinig35",
+    "https://x.com/woodwebcom/status/2114809836202266753/photo/1",
+    "https://x.com/BM_Visser/status/2128035186822779093",
+    "https://x.com/GeertBourgeois/status/2127445268786282749",
+    "https://x.com/mvvmaastricht/status/2121971251077960112",
+    "https://x.com/BM_Visser/status/2128104738063352040",
+    "https://x.com/mvvmaastricht/status/2116557645070913588",
+    "https://x.com/fcdalfsen/status/2129216262823702918",
+    "https://x.com/vrtnws/status/2128861863438090321",
+    "https://x.com/weinigusa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Weinig",
+   "results": [
+    "https://www.linkedin.com/company/weinig-ag",
+    "https://www.linkedin.com/company/michael-weinig-inc.",
+    "https://www.linkedin.com/posts/michael-weinig-inc._weinig-activity-7534257692802977792-qIEr",
+    "https://www.linkedin.com/in/william-weinig-b738231b7",
+    "https://www.linkedin.com/posts/weinig-ag_ligna-weinig-activity-7505241463195357184-OGId",
+    "https://cl.linkedin.com/company/luxscan-weinig-group",
+    "https://www.linkedin.com/in/christian-smedberg-1a617a15",
+    "https://de.linkedin.com/in/sebastian-weinig-b19631b4",
+    "https://www.linkedin.com/in/jake-weinig-ab055a1",
+    "https://ca.linkedin.com/company/weinig-ag"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Weinig",
+   "results": [
+    "https://www.facebook.com/weinig.ag/",
+    "https://www.facebook.com/weinig.ag/posts/1%EF%B8%8F%E2%83%A3-weinigmasthe-great-history-of-the-current-weinig-group-began-on-may-2-1905-w/1701448474365226/",
+    "https://www.facebook.com/weinig.ag/posts/weinig-news-flash-1-fimma-2-window-cnc-summit-weinig-news-newsflash/2019974522512618/",
+    "https://www.facebook.com/NukorSawmilling/videos/precision-meets-productivity-the-weinig-solid-profile-p-500-series-isnt-just-a-p/1630451121507934/",
+    "https://www.facebook.com/WeinigUkraine/",
+    "https://www.facebook.com/weinig.ag/videos/solid-cnc-gr-100/2353016018802227/",
+    "https://www.facebook.com/MichaelWeinigUK/",
+    "https://www.facebook.com/WeinigAsia/",
+    "https://www.facebook.com/weinig.ag/posts/success-story-boardsmith-at-boardsmith-quality-always-comes-first-with-a-strong-/1866296957880376/",
+    "https://www.facebook.com/weinignorthamerica/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Weinig note 社長",
+   "results": [
+    "https://m.weinig.com/en/weinig-group/press-portal/press-releases/details.html?no_cache=1&tx_news_pi1%5Bnews%5D=4026",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.facebook.com/weinig.ag/posts/1%EF%B8%8F%E2%83%A3-weinigmasthe-great-history-of-the-current-weinig-group-began-on-may-2-1905-w/1701448474365226/",
+    "https://m.weinigusa.com/us/company-overview/news-press/latest-news/details.html?no_cache=1&tx_news_pi1%5Bnews%5D=3601",
+    "https://note.makers-corp.jp/m/m00baf4fad167",
+    "https://x.com/sadaaki",
+    "https://renasunocpa.com/archives/information/note%E3%81%A7%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E8%A8%98%E4%BA%8B%E3%81%AE%E5%9F%B7%E7%AD%86%E3%82%92%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F",
+    "https://diamond.jp/articles/-/388572",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Weinig X 投稿",
+   "results": [
+    "https://m.weinigusa.com/us/service/general-service-information/safety-information.html",
+    "https://www.weinig.com/en/weinig-group/the-weinig-group-in-profile/locations/location-pages/usa.html",
+    "https://m.holzherusa.com/us/company-overview/news-press/latest-news.html",
+    "https://www.youtube.com/c/WeinigHolzHerUSA",
+    "https://www.youtube.com/watch?v=x352BIm9pZE",
+    "https://m.weinigusa.com/us/service/general-service-information/weinig-holz-her-training-center.html",
+    "https://www.linkedin.com/company/michael-weinig-inc.",
+    "https://www.youtube.com/watch?v=7QooKl3rfy8",
+    "https://iwfatlanta.com/attend-iwf/exhibitor/2498-weinig-usa/",
+    "https://x.com/Weinig_AG"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）"
+ }
+}

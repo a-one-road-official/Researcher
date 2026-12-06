@@ -4220,6 +4220,11 @@
 - 「Japan Cutting & Wear-resistant Tool Association」（https://www.kreuz.jp/en/）
 - 「We will be exhibiting at Mechatronics Technology Japan (MECT 2023).」（https://www.kreuz.jp/en/company/）
 
+## PRIORITY COMPANY（）
+- 「【🇬🇧】How to qualify for O2 Priority while in Japan【UK / Ticketing】｜おたくの備忘録」（https://note.com/otaku_bibolog/n/n3b1ff8509be1?hl=en）
+- 「【🇬🇧】How to qualify for O2 Priority while in Japan【UK / Ticketing】」（https://note.com/otaku_bibolog/n/n3b1ff8509be1?hl=en）
+- 「I have found a way to participate in the O2 Priority Presale for the UK telecommunications company O2 while still in Japan.」（https://note.com/otaku_bibolog/n/n3b1ff8509be1?hl=en）
+
 ## RENISHAW K.K.（https://www.renishaw.com/）
 - 「Renishawは工作機械のための最初オン機械超音波厚さの測定の調査を導入します | Metalworking 日本」（https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99）
 - 「日本のCNC製造向けロボットマシンテンディングの導入」（https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99）
@@ -4301,6 +4306,12 @@
 - 「With roots dating back to 1947, Caldic Japan brings over 70 years of chemical distribution excellence to the Japanese market. Our team of more than 30 dedicated professionals combines deep local knowledge with global expertise to deliver specialized solutions tailored to Japan’s high standards and i」（https://www.caldic.com/en-jp）
 - 「Welcome to Caldic in Japan」（https://www.caldic.com/en-jp）
 
+## J. Wagner（https://www.wagnergroup.com/global/en/）
+- 「Wagner Spraytech Japan ltd.」（https://www.wagner-group.com/jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/）
+- 「Daito, Osaka, Japan」（https://www.wagner-group.com/jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/）
+- 「Wagner Spraytech Japan ltd.」（https://www.wagner-group.com/en/our-company/）
+- 「It is privately held as a subsidiary of Wagner International AG, and no named customers are reported in the available record.」（https://lightsource.ai/m/suppliers/wagner）
+
 ## Pfaudler Germany（https://www.gmmpfaudler.com/）
 - 「※グラスライニング本来の機能である耐食性以外の機能を有したグラス（機能性グラス）を製品化している日本、欧州のグラスライニングメーカーのホームページ情報に基づく神鋼環境ソリューション調べ」（https://www.kobelco-eco.co.jp/product/process/glasslining/）
 
@@ -4369,6 +4380,10 @@
 ## IntVeen Tank Container Repair B.V.（）
 - 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/intveen-tank-container-repair-bv-nl01356882）
 - 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/intveen-tank-container-repair-bv-nl01356882）
+
+## Technisch Buro Kortlever B.V.（https://kortlever.nl/）
+- 「（中国、日本、韓国、インド、東南アジア）」（https://note.com/nimmy8664/n/nf010d29fe576）
+- 「- 会社の主要な場所と子会社のリストと連絡先の詳細」（https://note.com/nimmy8664/n/nf010d29fe576）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

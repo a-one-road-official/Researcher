@@ -1,0 +1,1436 @@
+{
+ "name": "Lewa",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T23:27:54.224233+00:00",
+ "official_url": "https://www.lewa.com/de-DE/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "triplex hygienic Pumpen: für sensible Prozesse",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "ecoflow Prozess-Membranpumpe",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "Die neue LEWA triplex G3E Prozess-Membranpumpe.",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "Propulsion & Future Fuels",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "priorisierter Auslieferung",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "Erhalten Sie Einblicke in unsere Produkte und Anwendungen für die Flüssigkeitsdosierung. Darüber hinaus erhalten Sie sämtliche Neuigkeiten über LEWA sowie Einladungen zu unseren exklusiven Veranstaltungen.",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "São Tomé und Príncipe",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "Ich habe die Datenschutzerklärung gelesen. Ich stimme der Verarbeitung meiner Daten für Marketingzwecke zu. Dazu gehören der Versand unseres Newsletters sowie weiterer Informationen über neue Produkte, Neuigkeiten des Unternehmens, Werbeaktionen, Einladungen zu Veranstaltungen oder entsprechenden anderen Events.",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "Finden Sie bequem und schnell die passende Produktserie in unserem Pumpen-Navigator.",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "triplex hygienic Pumpen: für sensible Prozesse",
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "pass": 1
+   },
+   {
+    "quote": "ecoflow Prozess-Membranpumpe",
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "pass": 1
+   },
+   {
+    "quote": "São Tomé und Príncipe",
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "pass": 1
+   },
+   {
+    "quote": "Ich stimme der Verarbeitung meiner Daten für Marketingzwecke zu. Dazu gehören unter anderem der Versand unseres Newsletters sowie weiterer Informationen über neue Produkte, Neuigkeiten des Unternehmens, Werbeaktionen, Einladungen zu Veranstaltungen oder entsprechenden anderen Events.",
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "pass": 1
+   },
+   {
+    "quote": "Erhalten Sie Einblicke in unsere Produkte und Anwendungen für die Flüssigkeitsdosierung. Darüber hinaus erhalten Sie sämtliche Neuigkeiten über LEWA sowie Einladungen zu unseren exklusiven Veranstaltungen.",
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "pass": 1
+   },
+   {
+    "quote": "Ich habe die Datenschutzerklärung gelesen. Ich stimme der Verarbeitung meiner Daten für Marketingzwecke zu. Dazu gehören der Versand unseres Newsletters sowie weiterer Informationen über neue Produkte, Neuigkeiten des Unternehmens, Werbeaktionen, Einladungen zu Veranstaltungen oder entsprechenden anderen Events.",
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "pass": 1
+   },
+   {
+    "quote": "Finden Sie bequem und schnell die passende Produktserie in unserem Pumpen-Navigator.",
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "pass": 1
+   },
+   {
+    "quote": "and process diaphragm pumps",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA ecoflow i ina proven modular system",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "high-pressure processes.",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The proven modular system",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "series is based on a proven modular",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "developed diaphragm pump heads of",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "viscous fluids in the production of",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "quality at a price geared to the market.",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA ecoflow provides the most",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "for both production and the environ-",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ment, primarily through the unique",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "DPS (diaphragm protection system).",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A crucial advance for your process",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "for polymerization processes in the manufacture",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "are closing the loop to LEWA process diaphragm pumps.",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The construction principle ensures",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "DPS (diaphragm protection system)",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "protection system), a long diaphragm",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "application. Profit from our decades of",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the production process can be finished",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "using a pressure switch, pressure",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "gauge or contact pressure gauge.",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Pressure limiting valve",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A pressure limiting valve prevents",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The metering pumps provide high",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA株式会社のプレスリリース｜PR TIMES",
+    "url": "https://prtimes.jp/main/html/searchrlp/company_id/65713",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA America, Inc Corporate Profile",
+    "url": "https://www.pumps.org/members/lewa-nikkiso-america-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Reciprocating Pumps: Controlled volume metering",
+    "url": "https://www.pumps.org/members/lewa-nikkiso-america-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Reciprocating Pumps: Horizontal power",
+    "url": "https://www.pumps.org/members/lewa-nikkiso-america-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Reciprocating Pumps: Vertical power",
+    "url": "https://www.pumps.org/members/lewa-nikkiso-america-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA GmbH: Automation of complex processes in quality control",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Focus: Production & Manufacturing",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA GmbH: With Ideagen Quality Control (formerly InspectionXpert), complex processes in quality control could be automated",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Test drawings were previously stamped by hand, with",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "the effort for preparation was reduced by about 70%.",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Streamlining processes and more reliable data",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Streamlining processes, avoiding errors, and clean standardization were the declared goals of software-supported process automation.",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Today, part drawings at LEWA are ballooned digitally, i.e. provided with inspection symbols, using the",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "The parts are then measured on one of the Zeiss measuring machines. The measurement results are transferred to the AfM Result Saver, which processes the results from CALYPSO for SAP. The AfM Result Saver then calls another SAP function module that transfers the measurement results to the inspection lot associated with the measurement.",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "The printing of the measuring cards with the production documents is done automatically. All measurement results are centrally archived and can be flexibly evaluated at any time.",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Consistency even with drawing revisions - automated inspection plan and measuring program",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "\"In the past, we ballooned our part drawings by hand. With help of the FAIR Software InspectionXpert, the time and effort for this could be reduced by about 70%,\" says Peter Haaf, metrology engineer at LEWA GmbH. \"Using the output feature file, CNC programs are now automatically generated for our 3D coordinate measuring machines and inspection plans are created in SAP.\"",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Free training & support",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Software for Enterprises",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Smart Factory Enablement",
+    "url": "https://www.lewa.com/de-DE/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Factory Enablement",
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "pass": 1
+   },
+   {
+    "quote": "Cryogenic Industriesグループ（アメリカ）の組織改編（Clean Energy＆Industrial Gasesグループに改称、Nikkiso Cryo, Inc.（アメリカ）を同グループ傘下に編入）",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Clean Energy＆Industrial Gasesグループが米国カリフォルニア州の水素事業会社FirstElement Fuel, Incに出資",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Focus: Production & Manufacturing",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "CAQ System: 1factory",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "1factory | Trial Version",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "The Executive Case for Connected Manufacturing",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Real-time visibility and action across your plant — powered by Execution AI",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Intelligence",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Shop Floor Connectivity",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Plant performance improves when manufacturers fix issues in the right sequence. Our methodology has proved it across hundreds of deployments...",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How manufacturing leaders get results",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "TRANSFORM MANUFACTURING OPERATIONS",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Factory implementation.",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "“We put new knowledge out there on the shop floor in an accessible way, and we have the technology that facilitates the step-by-step instructions to guide people in their way of working.”",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Heineken can get new employees up to speed faster by making sure they can access the information they need quickly from the shop floor.",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "L2L has changed that paradigm by collecting and displaying plant metrics in real time from both operators and machines. The system makes it easy to tell if each line is winning or losing throughout the day. Now we’re more productive, reacting faster to downtime, figuring out where our bottlenecks are more quickly, and we’ve been able to improve in every area of production.",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "We have achieved real-time visibility of critical metrics and enabled fast and accurate responses, increasing efficiency throughout our plants. L2L will continue to be a strategic partner, and the system will continue to play a big role as we strive for operational excellence.",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Plant General Manager",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "“­We have achieved real-time visibility of critical metrics and enabled fast and accurate responses, increasing efficiency throughout our plants. L2L is a strategic partner and plays a big role as we strive for operational excellence.”",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Sr. Manager Plant Operations",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "L2L is the Connected Manufacturing Operations Platform that eliminates downtime and increases productivity. Our platform delivers real-time guidance to frontline teams, unified control for operations leaders, and measurable insights for global executives.",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "API 674 â€¢ API 675 â€¢ 94/9 EC (ATEX) â€¢ CSA â€¢ Certified for nuclear plants in accordance with KTA 1401",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   },
+   {
+    "quote": "Nacka, Sweden, August 1, 2022: Atlas Copco has completed the acquisition of LEWA GmbH and subsidiaries, and Geveke B.V. and subsidiaries for a combined enterprise value of MEUR 670 (BSEK 7.15*). LEWA is a leading manufacturer of diaphragm metering pumps, process pumps and complete metering systems. Geveke distributes compressors and engineers advanced and complex process pump installations.",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "Great ideas accelerate innovation. At Atlas Copco we have been turning industrial ideas into business-critical benefits since 1873. By listening to our customers and knowing their needs, we deliver value and innovate with the future in mind. In 2021, Atlas Copco had revenues of BSEK111 and at year end about 43 000 employees.",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日機装の歩み | 企業情報 | 日機装株式会社",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "米国ミルトン・ロイ社の総代理店として、ミルトン・ロイポンプ（制御容量ポンプ）の販売開始",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "米国ケミポンプ社の総代理店となり、ケミポンプ（キャンドモータポンプ）の販売開始",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "日本で最初の人工心臓を東京大学木本外科に提供",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所市場第2部に株式を上場",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都渋谷区恵比寿3丁目43番2号に本社移転",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "東京および大阪証券取引所市場第1部に株式を上場",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "汎用小型ポンプ、ろ過器などの製造販売を目的として、日機装エイコー株式会社設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "米国サンドストランド社との合弁により、アジア、オセアニア地域におけるサンダインポンプ・コンプレッサーなどの製造販売を目的として、日機装サンドストランド株式会社（サンダイン日機装株式会社に2007年4月社名変更）を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "米国イエロー・スプリングス・インスツルメント社（現MEAS EUROPE社）との合弁により、精密級サーミスタなどの製造販売を目的として、日機装ワイエスアイ株式会社（日機装サーモ株式会社に2007年6月社名変更）を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "東北地区における当社医療機器事業部製品の販売およびサービスを目的として、日機装東北医工株式会社を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "当社ポンプ・コンプレッサーのサービスを目的として、日機装リューキテクノ株式会社を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "当社医療部門製品のサービスを目的として、日機装M.E.S.株式会社を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "当社火力・原子力発電所向け製品および各種産業向け製品のメンテナンス、サービスおよび工事を目的として、日機装テクニカ株式会社を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "紫外線発光ダイオードの研究開発、製造、販売を目的として、合弁会社、創光科学株式会社を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "日機装グループにおける製品および製造技術の研究開発を目的として、株式会社日機装技術研究所（白山技研株式会社に2023年1月社名変更）を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "粉粒体測定分野におけるソリューションビジネス強化を目的に、東日コンピュータアプリケーションズ株式会社の全事業を譲受",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA社往復動ポンプ・システム全製品の日本における正式販売を開始",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "人工透析関連ビジネスの強化を目的に、フレゼニウスメディカルケアジャパン社の日本における透析関連製品の販売事業を譲受",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "粉粒体物性評価分野におけるトータル・ソリューション・サプライヤーとしての地位強化を目的に、日本ベル株式会社の株式を取得",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "粒子計測機器部と日本ベル株式会社を事業統合し、マイクロトラック・ベル株式会社を発足",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "宮崎日機装株式会社 管理棟・航空宇宙工場完成",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "粉体計測機器を扱うマイクロトラック・ベル株式会社および Microtrac, Inc.（100%子会社）の全株式を譲渡",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "宮崎日機装株式会社 インダストリアル工場完成",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "加えて同社は，遠心ポンプの分野で世界トップクラスの技術を持ち，日本やアジアを中心とする地域の顧客向けに事業を展開している",
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボ研究の権威・金出武雄氏が提言「日本のフィジカルAI、大学に希望あり」",
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "pass": 3
+   },
+   {
+    "quote": "見えた再使用ロケットの頻出課題、特許643件から探る日本参入の手掛かり",
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "pass": 3
+   },
+   {
+    "quote": "パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ",
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接不良2.8万カ所のカナデビアを提訴、再製作費52億円求める 日本橋梁",
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "pass": 3
+   },
+   {
+    "quote": "〒111-0041 東京都台東区元浅草1-5-7 1F・2F",
+    "url": "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA 株式会社 (リワ株式会社) 設立",
+    "url": "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "pass": 3
+   },
+   {
+    "quote": "中国市場販売に特化した中国総代理店と契約締結",
+    "url": "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社佐藤園と共同開発 青汁「Mulberry Leaf Green (マルベリーリーフグリーン)」発売",
+    "url": "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "pass": 3
+   },
+   {
+    "quote": "Beautyworld Japan OSAKA 出展",
+    "url": "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "pass": 3
+   },
+   {
+    "quote": "Beautyworld Japan TOKYO 出展",
+    "url": "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "pass": 3
+   },
+   {
+    "quote": "東京・新御徒町にLUARA Shopオープン",
+    "url": "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA株式会社のプレスリリース｜PR TIMES",
+    "url": "https://prtimes.jp/main/html/searchrlp/company_id/65713",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "東京証券取引所市場第2部に株式を上場",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "東京および大阪証券取引所市場第1部に株式を上場",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "ノンシールポンプの製造、販売およびサービスを目的として、中国石化上海金山実業公司との合弁会社（現100%子会社）、上海日機装ノンシールポンプ有限公司を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "中国国内市場を対象とした透析装置の販売および修理を目的として、上海医療器械廠との合弁会社（現100%子会社）、上海日機装医療器械貿易有限公司 （上海日機装貿易有限公司に2009年9月社名変更）を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "北米子会社の事業推進および統括を目的として、アメリカにNikkiso America, Inc.を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "中国における統括管理会社として、子会社の事業推進、投資管理、経営コンサルティングを目的に、日機装（上海）投資管理咨詢有限公司を設立",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "韓国における当社の透析関連製品販売会社、Nikkiso Medical Korea Co., Ltd.（100％子会社）の全株式を、ドイツのフレゼニウスメディカルケア社に譲渡",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "粉体計測機器を扱うマイクロトラック・ベル株式会社および Microtrac, Inc.（100%子会社）の全株式を譲渡",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "M.E.Nikkiso Vietnam Co.,Ltd.をベトナムに設立（連結子会社）",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Nikkiso Europe GmbH（ドイツ）を分割会社とする新設分割により、NIKKISO Medical Europe GmbHをドイツに設立（連結子会社）",
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "2009年8月上～中旬に，日機装の連結子会社である独Nikkiso Pumps Europe社を通じてレーバグループの出資持分を取得する予定だ",
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "pass": 3
+   },
+   {
+    "quote": "an additional protective barrier, so it",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "can be carried out easily.",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1,200 employees",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "Frontline employees have access to digital standards and job aids that make it simple to access the correct operational knowledge in the moment of need.",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Heineken can get new employees up to speed faster by making sure they can access the information they need quickly from the shop floor.",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Data allows employees to quickly identify trends and areas of improvement and see the impact of changes made.",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cut onboarding time of seasonal employees by 50%",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA-Nikkiso America: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   },
+   {
+    "quote": "Atlas Copco completes acquisition of Lewa and Geveke",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "Nacka, Sweden, August 1, 2022: Atlas Copco has completed the acquisition of LEWA GmbH and subsidiaries, and Geveke B.V. and subsidiaries for a combined enterprise value of MEUR 670 (BSEK 7.15*). LEWA is a leading manufacturer of diaphragm metering pumps, process pumps and complete metering systems. Geveke distributes compressors and engineers advanced and complex process pump installations.",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA was founded in 1952 and is based in Germany. The company has around 1200 employees and in 2021 they had revenues of MEUR 233 (BSEK 2.4*). LEWA offers industry-specific high-quality pump solutions for a wide range of industries.",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "Geveke was founded in 1874 and is headquartered in Amsterdam in the Netherlands. The company has 173 employees and in 2021 they had revenues of approximately MEUR 61 (MSEK 648*).",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition is an all-cash transaction utilizing Atlas Copco’s funds.",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "The main part of the acquired businesses has its base in the Power and Flow division within Atlas Copco’s Power Technique Business Area and a smaller part in the Service division within the Compressor Technique Business Area.",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "Great ideas accelerate innovation. At Atlas Copco we have been turning industrial ideas into business-critical benefits since 1873. By listening to our customers and knowing their needs, we deliver value and innovate with the future in mind. In 2021, Atlas Copco had revenues of BSEK111 and at year end about 43 000 employees.",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "20220801 Atlas Copco completes acquisition of Lewa and Geveke",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "20220801_Atlas_Copco_completes_acquisition_of_Lewa_and_Geveke.pdf",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LEWA - Westpower — LEWA - Westpower westpowergroup.com PDF https://westpowergroup.com > uploads > 2016/08",
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA 株式会社のプレスリリース - PR TIMES — LEWA 株式会社のプレスリリース - PR TIMES PR TIMES https://prtimes.jp > main > html > searchrlp > company_id",
+    "url": "https://prtimes.jp/main/html/searchrlp/company_id/65713",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA 株式会社（東京都）の会社概要・役員 | Compalyze — LEWA 株式会社（東京都）の会社概要・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 日用品・化粧品",
+    "url": "https://compalyze.co.jp/company/4010501037453",
+    "pass": 3
+   },
+   {
+    "quote": "The LEWA Group — The LEWA Group lewa.com https://www.lewa.com > discover-lewa",
+    "url": "https://www.lewa.com/en/discover-lewa",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA - Wikipedia — LEWA - Wikipedia Wikipedia https://en.wikipedia.org > LEWA",
+    "url": "https://en.wikipedia.org/wiki/LEWA",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA - LinkedIn — LEWA - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/lewa-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA America, Inc - Pumps.org — LEWA America, Inc - Pumps.org Pumps.org https://www.pumps.org > members",
+    "url": "https://www.pumps.org/members/lewa-nikkiso-america-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA - Atlas Copco Group — LEWA - Atlas Copco Group atlascopcogroup https://www.atlascopcogroup.com > l...",
+    "url": "https://www.atlascopcogroup.com/en/about-us/brands/lewa",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA GmbH: Automation of complex processes in quality ... — LEWA GmbH: Automation of complex processes in quality ... KeyToData https://keytodata.com > case-studies",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA - Overview, News & Similar companies | ZoomInfo.com — LEWA - Overview, News & Similar companies | ZoomInfo.com ZoomInfo https://www.zoominfo.com > lewa-g...",
+    "url": "https://www.zoominfo.com/c/lewa-gmbh/1268950754",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA -Nikkiso America Revenue and Competitors - Growjo — LEWA -Nikkiso America Revenue and Competitors - Growjo Growjo https://growjo.com > company > LE...",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   },
+   {
+    "quote": "Atlas Copco completes acquisition of Lewa and Geveke — Atlas Copco completes acquisition of Lewa and Geveke atlascopcogroup https://www.atlascopcogroup.com > 2...",
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "pass": 3
+   },
+   {
+    "quote": "Company Information - LEWA — Company Information - LEWA lewa.com https://www.lewa.com > lewa-group",
+    "url": "https://www.lewa.com/en-US/lewa-group/company-information",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail: info@keytodata.com",
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@l2l.com",
+    "url": "https://www.l2l.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "lewa ｜note lewa ｜note note https://note.com > nice_peony266",
+    "url": "https://note.com/nice_peony266",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[フィジー高校留学🇫🇯]中学2年生から8ヶ月のフィジー留学振り返りpart2",
+    "url": "https://note.com/nice_peony266",
+    "pass": 3
+   },
+   {
+    "quote": "[フィジー高校留学🇫🇯]中学2年生から8ヶ月のフィジー留学振り返りpart1",
+    "url": "https://note.com/nice_peony266",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Lewa (@LewaFn) / X Lewa (@LewaFn) / X X https://x.com > LewaFn",
+    "url": "https://x.com/LewaFn",
+    "pass": 3
+   },
+   {
+    "quote": "Lewa Wildlife Conservancy (@LewaConservancy) / X Lewa Wildlife Conservancy (@LewaConservancy) / X X https://x.com > LewaConservancy",
+    "url": "https://x.com/LewaConservancy",
+    "pass": 3
+   },
+   {
+    "quote": "# Lewa - Search / X # Lewa - Search / X X https://x.com > Search",
+    "url": "https://x.com/hashtag/Lewa",
+    "pass": 3
+   },
+   {
+    "quote": "Lewa Wildlife Conservancy on X Lewa Wildlife Conservancy on X X https://x.com > status",
+    "url": "https://x.com/LewaConservancy/status/2125277032577937552",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "LEWA - LinkedIn LEWA - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/lewa-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA - LinkedIn LEWA - LinkedIn LinkedIn https://kr.linkedin.com > company > l...",
+    "url": "https://kr.linkedin.com/company/lewa-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "LEWA Automation USA, LLC - LinkedIn LEWA Automation USA, LLC - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/lewa-automation-usa",
+    "pass": 3
+   },
+   {
+    "quote": "The Lewa Wildlife Conservancy - LinkedIn The Lewa Wildlife Conservancy - LinkedIn LinkedIn Kenya https://ke.linkedin.com > company > t...",
+    "url": "https://ke.linkedin.com/company/the-lewa-wildlife-conservancy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Lewa Wildlife Conservancy | Isiolo - Facebook Lewa Wildlife Conservancy | Isiolo - Facebook Facebook https://www.facebook.com > ... > Zoo > Wildlife Sanctuary",
+    "url": "https://www.facebook.com/LewaWildlifeConservancy/",
+    "pass": 3
+   },
+   {
+    "quote": "A day spent with the Lewa Wildlife Conservancy rhino ... A day spent with the Lewa Wildlife Conservancy rhino ... Facebook https://www.facebook.com > tusk.org > posts > a-day-spe...",
+    "url": "https://www.facebook.com/tusk.org/posts/a-day-spent-with-the-lewa-wildlife-conservancy-rhino-monitoring-team-in-kenya-mo/1554626930026579/",
+    "pass": 3
+   },
+   {
+    "quote": "If Kenya is on your list, Lewa is a must-visit. Come for the ... If Kenya is on your list, Lewa is a must-visit. Come for the ... Facebook https://www.facebook.com > posts > if-kenya-is-on-your-l...",
+    "url": "https://www.facebook.com/LewaWildlifeConservancy/posts/if-kenya-is-on-your-list-lewa-is-a-must-visit-come-for-the-wildlife-leave-with-a/1513030110872900/",
+    "pass": 3
+   },
+   {
+    "quote": "Lewa safari marathon in Kenya (May 2027) - Facebook Lewa safari marathon in Kenya (May 2027) - Facebook Facebook https://www.facebook.com > tusk.org > posts > save-the-d...",
+    "url": "https://www.facebook.com/tusk.org/posts/save-the-date-the-lewa-safari-marathon-returns-on-saturday-15-may-2027-organised/1560952842727321/",
+    "pass": 3
+   },
+   {
+    "quote": "X - Lewa - Facebook X - Lewa - Facebook Facebook https://www.facebook.com > Pages > Other > Just for fun",
+    "url": "https://www.facebook.com/p/X-Lewa-100081161371869/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.lewa.com/de-DE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lewa.com/de-DE/kontaktformular",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jsme.or.jp/kaisi/1226-34/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkiso-eiko.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkiso.co.jp/company/history/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/searchrlp/company_id/65713",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/LEWA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/lewa-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.pumps.org/members/lewa-nikkiso-america-inc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.l2l.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://leena.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/lewa-gmbh/1268950754",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/LEWA-Nikkiso_America",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/leiainc.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nice_peony266",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/LewaFn",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LewaConservancy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Lewa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LewaConservancy/status/2125277032577937552",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/lewa-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/company/lewa-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/lewa-automation-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ke.linkedin.com/company/the-lewa-wildlife-conservancy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LewaWildlifeConservancy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tusk.org/posts/a-day-spent-with-the-lewa-wildlife-conservancy-rhino-monitoring-team-in-kenya-mo/1554626930026579/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LewaWildlifeConservancy/posts/if-kenya-is-on-your-list-lewa-is-a-must-visit-come-for-the-wildlife-leave-with-a/1513030110872900/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tusk.org/posts/save-the-date-the-lewa-safari-marathon-returns-on-saturday-15-may-2027-organised/1560952842727321/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LewaFn",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/X-Lewa-100081161371869/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Lewa 日本 導入",
+   "results": [
+    "https://www.nikkiso.co.jp/company/history/",
+    "https://www.jsme.or.jp/kaisi/1226-34/",
+    "https://www.nikkiso-eiko.co.jp/products.html",
+    "https://xtech.nikkei.com/dm/article/NEWS/20090707/172678/",
+    "https://bright.nikkiso.co.jp/article/culture/abroad",
+    "https://modula.asia/ja/%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B/",
+    "https://www.jetro.go.jp/biznews/2026/09/97d2ac5c61772de7.html",
+    "https://www.shiev.shi.co.jp/index.html",
+    "https://prtimes.jp/main/html/rd/p/000000010.000017014.html",
+    "https://en.wikipedia.org/wiki/Lewa"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Lewa 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nikkiso.co.jp/company/history/",
+    "https://luara.co.jp/?mode=f1&srsltid=AY6E960MWk2O1-VwlhoRcycpfKBJmOwY7CNptd1CGL-ScnZ_6iJxrQu7",
+    "https://westpowergroup.com/wp-content/uploads/2016/08/diaphragm-metering_process-diaphram-pumps_web.pdf",
+    "https://prtimes.jp/main/html/searchrlp/company_id/65713",
+    "https://compalyze.co.jp/company/4010501037453",
+    "https://www.ma-cp.com/news/1088/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10156278524/",
+    "https://maonline.jp/news/20211220d",
+    "https://hoctime.com/law/",
+    "https://en.wikipedia.org/wiki/Lewa"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Lewa Japan",
+   "results": [
+    "https://www.lewa.com/en/discover-lewa",
+    "https://en.wikipedia.org/wiki/LEWA",
+    "https://www.linkedin.com/company/lewa-worldwide",
+    "https://www.pumps.org/members/lewa-nikkiso-america-inc/",
+    "https://www.atlascopcogroup.com/en/about-us/brands/lewa",
+    "https://www.lewa.com/",
+    "https://www.lewa-karriere.de/en/",
+    "https://en.namu.wiki/w/LEWA",
+    "https://en.wikipedia.org/wiki/Lewa",
+    "https://www.lewa.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Lewa manufacturing customer case study",
+   "results": [
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://keytodata.com/en/case-studies/lewa-automation-qc/",
+    "https://www.l2l.com/case-studies",
+    "https://leena.ai/case-studies",
+    "https://www.ivalua.com/ivalua-customer-case-studies/",
+    "https://www.lewa.com/",
+    "https://www.leandna.com/resource-type/case-study/",
+    "https://flevy.com/download/50-case-studies-on-lean-manufacturing-249?srsltid=AY6E960Ax3gyGOgbqt5OeQqWiFePcFqQ1e6-jdw1KAP_sEhruxFbbU8G",
+    "https://www.linkedin.com/top-content/business-strategy/lean-business-practices/real-world-case-study-on-lean-manufacturing/",
+    "https://en.wikipedia.org/wiki/Lewa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Lewa white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://www.lingapos.com/partners",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://en.wikipedia.org/wiki/Lewa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Lewa founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/lewa-gmbh/1268950754",
+    "https://growjo.com/company/LEWA-Nikkiso_America",
+    "https://www.atlascopcogroup.com/en/media/press-releases/2022/20220801-lewa-geveke-closing",
+    "https://getlatka.com/companies/leiainc.com",
+    "https://www.lewa.com/en-US/lewa-group/company-information",
+    "https://en.wikipedia.org/wiki/LEWA",
+    "https://leadmagic.io/funded-startups/11-to-50-employees",
+    "https://www.reveliolabs.com/companies/evolution-funding/employees",
+    "https://www.linkedin.com/company/lewa-worldwide",
+    "https://en.wikipedia.org/wiki/Lewa"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com Lewa",
+   "results": [
+    "https://note.com/nice_peony266",
+    "https://note.com/hawaii_kumulipo/n/n97f0acd6ac6d",
+    "https://note.com/lapuankankurit/n/nc786d25d7e23",
+    "https://note.com/kuwa589/n/n34f3a3b86a17",
+    "https://note.com/tag/%E3%83%95%E3%82%A3%E3%82%B8%E3%83%BC%E7%95%99%E5%AD%A6",
+    "https://note.com/hkyamane/n/n3e4503209f7e",
+    "https://note.com/shado/n/n1b7bfcc17c17",
+    "https://note.com/nice_peony266/n/ne5d575fa71a2",
+    "https://note.com/shine_bright/n/n50c3cbec1658",
+    "https://en.wikipedia.org/wiki/Lewa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:x.com Lewa",
+   "results": [
+    "https://x.com/LewaFn",
+    "https://x.com/LewaConservancy",
+    "https://x.com/hashtag/Lewa",
+    "https://x.com/LewaConservancy/status/2125277032577937552",
+    "https://x.com/LewaConservancy/status/2120536459275075855",
+    "https://x.com/iwalewa_x",
+    "https://x.com/LewaConservancy/reposts",
+    "https://x.com/LewaConservancy/status/2119398788238311619",
+    "https://x.com/LewaConservancy/status/2117888664009109553",
+    "https://en.wikipedia.org/wiki/Lewa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com Lewa",
+   "results": [
+    "https://www.linkedin.com/company/lewa-worldwide",
+    "https://kr.linkedin.com/company/lewa-worldwide",
+    "https://www.linkedin.com/company/lewa-automation-usa",
+    "https://ke.linkedin.com/company/the-lewa-wildlife-conservancy",
+    "https://www.linkedin.com/in/peter-kyriacopoulos-92603314",
+    "https://www.linkedin.com/company/lewa-accounting",
+    "https://www.linkedin.com/pub/dir/+/Lewa",
+    "https://www.linkedin.com/company/lewa-ltd",
+    "https://www.linkedin.com/in/prof-peter-lewa-229861118",
+    "https://en.wikipedia.org/wiki/Lewa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:facebook.com Lewa",
+   "results": [
+    "https://www.facebook.com/LewaWildlifeConservancy/",
+    "https://www.facebook.com/tusk.org/posts/a-day-spent-with-the-lewa-wildlife-conservancy-rhino-monitoring-team-in-kenya-mo/1554626930026579/",
+    "https://www.facebook.com/LewaWildlifeConservancy/posts/if-kenya-is-on-your-list-lewa-is-a-must-visit-come-for-the-wildlife-leave-with-a/1513030110872900/",
+    "https://www.facebook.com/tusk.org/posts/save-the-date-the-lewa-safari-marathon-returns-on-saturday-15-may-2027-organised/1560952842727321/",
+    "https://www.facebook.com/LewaWildlifeConservancy/posts/lewa-where-the-rugged-spirit-of-northern-kenya-meets-world-class-conservation-lo/1301526505356596/",
+    "https://www.facebook.com/lewaautomationusa/",
+    "https://www.facebook.com/LewaWildlifeConservancy/posts/the-ultimate-proof-of-lewas-impact-is-simple-our-landscape-is-now-thriving-with/1292382076271039/",
+    "https://en.wikipedia.org/wiki/Lewa",
+    "https://www.lewa.com/en/",
+    "https://www.lewa.com/en-US/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Lewa note 社長",
+   "results": [
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/leafworks_touch/m/m2b20fbb62728",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://www.facebook.com/leafworksjp/posts/%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%AF%86%E7%9D%80%E5%9E%8Bnotetouch%E3%82%88%E3%82%8A%E3%81%94%E7%B4%B9%E4%BB%8B2026%E5%B9%B43%E6%9C%8826%E6%97%A5%E3%81%AB%E5%85%AC%E9%96%8B%E3%81%97%E3%81%9F%E7%A4%BE%E9%95%B7%E3%81%AB%E8%A8%8A%E3%81%8F%E7%AC%AC2%E5%BC%BE%E3%81%AF%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B4%E3%82%A1%E5%AE%AE%EF%A8%91%E7%A4%BE%E9%95%B7%E3%81%A8%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9%E6%BE%A4%E7%A4%BE%E9%95%B7%E3%81%AE%E5%AF%BE%E8%AB%87%E3%81%A7%E3%81%99%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%B8%E3%81%AE%E3%81%93%E3%81%A0%E3%82%8F/1717041467096375/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.com/leango_official",
+    "https://www.lewa.com/",
+    "https://en.wikipedia.org/wiki/Lewa",
+    "https://www.lewa.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Lewa X 投稿",
+   "results": [
+    "https://x.com/LewaFn",
+    "https://www.instagram.com/lewa.officieell/",
+    "https://www.lewa.com/",
+    "https://www.facebook.com/p/X-Lewa-100081161371869/",
+    "https://www.youtube.com/user/LEWAGmbH",
+    "https://lewatheartist.com/socials",
+    "https://x.com/hashtag/Lewa",
+    "https://www.linkedin.com/company/lewa-worldwide",
+    "https://en.wikipedia.org/wiki/Lewa",
+    "https://www.lewa.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部38頁・検索12回）"
+ }
+}

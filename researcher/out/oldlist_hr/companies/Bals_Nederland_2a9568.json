@@ -1,0 +1,459 @@
+{
+ "name": "Bals Nederland",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T23:22:14.960974+00:00",
+ "official_url": "https://bals.nl/",
+ "identified_by": "search:yahoo_jp:Bals Nederland",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bals producten onderscheiden zich door gebruiksgemak, robuuste kwaliteit en duurzaamheid. Met Bals ben je Simply. Well. Connected.",
+    "url": "https://bals.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Kies voor de beste prestaties. Bals Schakelmateriaal en CEE-contactmaterialen zijn 24/7 belastbaar. Bals VARIABOX wandverdelers onderscheiden zich in duurzaamheid en robuustheid. De betrouwbare e-mobility producten zijn loodvrij en met LEDLINES biedt Bals ledverlichting voor professionele werkplekken, van bureau tot industriehal.",
+    "url": "https://bals.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Bals producten zijn te koop via de elektrotechnische groothandel.",
+    "url": "https://bals.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Doordacht en compromisloos design maken Bals producten veelzijdig onderscheidend in zowel montage- en gebruiksgemak als robuuste kwaliteit en duurzaamheid. Daarom kiezen professionals voor Bals: Simply. Well. Connected.",
+    "url": "https://bals.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Bals producten kenmerken zich door montage- en gebruiksgemak. Lees meer over de technische specificaties van onze producten.",
+    "url": "https://bals.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Robuuste kwaliteit kenmerkt alle Bals producten. Dat is het gevolg van ons streven naar maximale kwaliteit. Certificaten van ISO 9001, VDE en ENEC tonen dat aan.",
+    "url": "https://bals.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Bij familiebedrijf Bals draait alles om duurzame verbinding met mens en natuur. Bals onderschrijft de 17 sustainability goals van de Verenigde Naties. Dat vind je terug in onze producten, onze bedrijfsactiviteiten en ons gedrag.",
+    "url": "https://bals.nl/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bals Nederland B.V. | LinkedIn Bals Nederland B.V. | LinkedIn LinkedIn https://nl.linkedin.com > bals-nederland",
+    "url": "https://nl.linkedin.com/company/bals-nederland",
+    "pass": 3
+   },
+   {
+    "quote": "Joost Goossens - Engineer bij Bals Nederland BV - LinkedIn Joost Goossens - Engineer bij Bals Nederland BV - LinkedIn LinkedIn https://nl.linkedin.com > joost-goosse...",
+    "url": "https://nl.linkedin.com/in/joost-goossens-654601114",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bals Nederland BV | Haarlem - Facebook Bals Nederland BV | Haarlem - Facebook Facebook https://www.facebook.com > ... > Merk > Elektronica",
+    "url": "https://www.facebook.com/balsnl/?locale=nl_NL",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bals.nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.netherlandsandyou.nl/web/japan-en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nl.emb-japan.go.jp/itprtop_ja/index.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renewable-ei.org/activities/column/REupdate/20240531.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.investinholland.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bealinternational.com/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E3%82%92%E6%8E%A2%E3%81%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toukibo.ai-con.lawyer/search-service/result/9010501053504",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4120001220746",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cnavi.g-search.or.jp/detail/4120001220746.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bals.com/en/inno-product/nachhaltigkeit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/GillesBP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.netherlandsandyou.nl/web/japan-en/interpreters-translators",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emobile-bals.com/en/company/our_company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961RTvZAKnOjoI30jv7BkXYQAqBAJnscMjSlsHLgf5eAuusiZ4WM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hubs.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getreditus.com/resources/glossary/white-label-saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-saas-platforms-to-resell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.neno.co/resources/content/blog/start-up-capital-for-your-dutch-business-here-is-how-to-finance-your-launch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.finextra.com/pressarticle/105619/dutch-fintech-godutch-raises-pre-seed-funding-round-of-12m",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/countries/netherlands/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/company/bals-nederland",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/joost-goossens-654601114",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/balsnl/?locale=nl_NL",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bals Nederland",
+   "results": [
+    "https://bals.nl/",
+    "https://www.bals.com/contact/foreign-subsidiaries",
+    "https://www.sdgnederland.nl/user/bals+nl/",
+    "https://www.facebook.com/balsnl/?locale=nl_NL",
+    "https://reshark.io/companies/bals-nederland-b-v-0840222b6442",
+    "https://www.creditsafe.com/business-index/nl-nl/company/bals-nederland-bv-nl02048771"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "Bals Nederland 日本 導入",
+   "results": [
+    "https://www.netherlandsandyou.nl/web/japan-en",
+    "https://www.nl.emb-japan.go.jp/itprtop_ja/index.html",
+    "https://www.renewable-ei.org/activities/column/REupdate/20240531.php",
+    "https://japan.investinholland.com/",
+    "https://www.tel.co.jp/museum/magazine/natural_energy/161031_report01_01/02.html",
+    "https://www.maff.go.jp/j/seisan/kaki/flower/pdf/kaki_meguji3_2709.pdf",
+    "https://www.netherlandsandyou.nl/web/japan",
+    "https://www.mofa.go.jp/mofaj/press/release/press4_009880.html",
+    "https://www.chugoku.meti.go.jp/r8fy/event/handoutai/pdf/260911_2.pdf?=260930.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Bals Nederland 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://bealinternational.com/jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E3%82%92%E6%8E%A2%E3%81%99/",
+    "https://toukibo.ai-con.lawyer/search-service/result/9010501053504",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4120001220746",
+    "https://cnavi.g-search.or.jp/detail/4120001220746.html",
+    "https://vals-c.com/",
+    "https://www.brastel.com/ja/",
+    "https://bals-inc.com/",
+    "https://www.hi.u-tokyo.ac.jp/publication/kiyo/26/kiyo0026-13.pdf",
+    "https://bals.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Bals Nederland Japan",
+   "results": [
+    "https://www.bals.com/en/inno-product/nachhaltigkeit",
+    "https://x.com/GillesBP",
+    "https://www.netherlandsandyou.nl/web/japan-en/interpreters-translators",
+    "https://www.emobile-bals.com/en/company/our_company",
+    "https://light-building.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/bals-elektrotechnik-gmbh--co-kg.html",
+    "https://www.foxsports.com/watch-vertical/fmc-5gqotn45v41bf11j",
+    "https://leidenasiacentre.nl/cooperation-japan-netherlands-semiconductors/",
+    "https://www.bals.com/en/contact/international-agencies",
+    "https://www.nebs.nl/news/four-weeks-of-offshore-engineering-and-dutch-japanese-collaboration/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Bals Nederland manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961RTvZAKnOjoI30jv7BkXYQAqBAJnscMjSlsHLgf5eAuusiZ4WM",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "https://www.hubs.com/case-studies/",
+    "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.factbird.com/resources/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Bals Nederland white label OR reseller OR partner program",
+   "results": [
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://getreditus.com/resources/glossary/white-label-saas",
+    "https://trillet.ai/blogs/best-white-label-saas-platforms-to-resell",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.reddit.com/r/startups/comments/w857z8/b2b_white_label_saas_reselling/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.emailvendorselection.com/best-white-label-saas-software-services/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Bals Nederland founded funding employees revenue",
+   "results": [
+    "https://www.neno.co/resources/content/blog/start-up-capital-for-your-dutch-business-here-is-how-to-finance-your-launch",
+    "https://www.finextra.com/pressarticle/105619/dutch-fintech-godutch-raises-pre-seed-funding-round-of-12m",
+    "https://bullfincher.io/",
+    "https://dealroom.co/countries/netherlands/",
+    "https://projectstartups.com/pages/netherlands/",
+    "https://tracxn.com/d/geographies/netherlands/__pgH5b8Uz8CsARS6q2pmpnBS6xJ9ZBWegKZqvvI3KpuE",
+    "https://blog.startupstash.com/top-dutch-startups-that-bloomed-in-2021-fef505c25c05",
+    "https://www.gain.ai/insights/blog/the-new-makers-top-100",
+    "https://www.angelinvestmentnetwork.nl/business-proposal/industry-technology-22"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Bals Nederland",
+   "results": [
+    "https://note.com/newsweek_japan/n/nf36f4ef76ce6",
+    "https://note.com/balus/n/n3f72acc09b0b",
+    "https://note.com/templa_nakamura/n/nc307eb02f25d?hl=en",
+    "https://note.com/tokuriki/n/nce3eccf3f14e",
+    "https://note.com/nihongo1000/n/n866976a59fa8",
+    "https://note.com/jenny_walker/n/n65777c908b57",
+    "https://note.com/tatamullina/n/n7b06b3111433",
+    "https://note.com/rapportcycling/n/nb0fd164610c0/comments",
+    "https://note.com/nn1112/n/n5e3a99278b7d",
+    "https://note.com/templa_nakamura/n/n4fe851b1ad78"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Bals Nederland",
+   "results": [
+    "https://x.com/IFFR",
+    "https://x.com/TamalikaBanerj5",
+    "https://x.com/GovNL/status/2045107522361504029",
+    "https://x.com/itm_nlab/status/688025882796158976",
+    "https://x.com/kinro_ntv/status/616822708819464192",
+    "https://x.com/ghiblimamire/status/350607579392647168",
+    "https://x.com/baris250209/status/2122961002115313881",
+    "https://x.com/ANAaltenVooruit",
+    "https://x.com/SmashingPumpkin"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Bals Nederland",
+   "results": [
+    "https://nl.linkedin.com/company/bals-nederland",
+    "https://nl.linkedin.com/in/joost-goossens-654601114",
+    "https://nl.linkedin.com/in/guido-van-belleghem-a115644a",
+    "https://nl.linkedin.com/in/stephanbals",
+    "https://nl.linkedin.com/in/johan-hof-0060068a",
+    "https://nl.linkedin.com/in/pim-bals",
+    "https://nl.linkedin.com/in/tahn%C3%A9-bals-14a292227",
+    "https://nl.linkedin.com/in/siri-ter-bals",
+    "https://nl.linkedin.com/in/marcel-ter-bals-797a4363"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Bals Nederland",
+   "results": [
+    "https://www.facebook.com/balsnl/?locale=nl_NL",
+    "https://www.facebook.com/walterbals/",
+    "https://www.facebook.com/rian.hartogbals/",
+    "https://www.facebook.com/masdushikulekker.nl/posts/respect-y-hopi-love-pa-rasta-bals%EF%B8%8F/1117398793929332/",
+    "https://www.facebook.com/balsnl/posts/haarlem-jamborette-mooi-hoe-vrijwilligers-grootse-prestaties-kunnen-leveren-onze/789031609889396/",
+    "https://www.facebook.com/BalsElektrotechnik/",
+    "https://www.facebook.com/officialpipa/posts/superbreeder-npo-men-from-stef-bals-direct-maarten-huijsmans-grandson-miss-unive/1166563453550145/",
+    "https://www.facebook.com/TheReikiCatLady/posts/artist-wim-bals/738781208053415/",
+    "https://www.facebook.com/tjerno.duijvelshoff/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Bals Nederland note 社長",
+   "results": [
+    "https://note.com/balus",
+    "https://note.com/balus/n/n4ded0ad46dda",
+    "https://nl.linkedin.com/in/stephanbals",
+    "https://www.bals.com/en/news-and-knowledge/news/guenter_bals",
+    "https://note.com/bvbv",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://renasunocpa.com/archives/information/note%E3%81%A7%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E8%A8%98%E4%BA%8B%E3%81%AE%E5%9F%B7%E7%AD%86%E3%82%92%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F",
+    "https://www.filmfonds.nl/en/funding/fund/minority-co-productions-nff-hbf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Bals Nederland X 投稿",
+   "results": [
+    "https://x.com/ministerBZ",
+    "https://www.instagram.com/reel/De3tztwo7bi/",
+    "http://twitter.com/nbls_oblg",
+    "https://www.nttdata.com/global/ja/news/services_info/2016/021801/",
+    "https://nlab.itmedia.co.jp/cont/articles/3223176/",
+    "https://www.reddit.com/r/MonsterHunter/comments/1x13dsr/apparently_theres_a_working_valstrax_mod_in_wilds/?tl=ja",
+    "https://www.itmedia.co.jp/news/article/1308/03/1130803010/",
+    "https://store.steampowered.com/app/220200/Kerbal_Space_Program/?l=japanese"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）"
+ }
+}

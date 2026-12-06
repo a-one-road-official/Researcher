@@ -1,0 +1,151 @@
+{
+ "name": "Alfen N.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T00:03:36.338095+00:00",
+ "official_url": "https://www.alfen.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Whether you are using Alfen to deliver a smart energy project, supply and connect a substation, integrate a battery or charge your car, you can be confident that you have one of the highest quality solutions available and that it was designed with the future in mind.",
+    "url": "https://www.alfen.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Our long history of distribution grid innovation makes Alfen a highly experienced partner for smart energy products and projects. We design, install, connect, automate and maintain various types of public and private projects. These typically incorporate our own manufactured solutions but also extend to connection and integration of commercial renewables projects.",
+    "url": "https://www.alfen.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Three product lines: integrated solutions",
+    "url": "https://www.alfen.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Alfen is unique in its ability to offer integrated solutions across our product lines. All our products are built from the same foundation and can be seamlessly integrated.",
+    "url": "https://www.alfen.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Electricity issues will become increasingly complex as the energy transition progresses to the next phase and more electricity is generated, transported and consumed. Alfen is unparalleled in its ability to deliver integral electricity solutions by seamlessly combining its products.",
+    "url": "https://www.alfen.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "April 22, 2026",
+    "url": "https://www.alfen.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Alfen and Return bring Antares into operation as the first battery storage project directly connected to TenneT’s Dutch high-voltage grid",
+    "url": "https://www.alfen.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Alfen delivers largest modular electricity distribution station in Enexis’s 800-substation expansion programme",
+    "url": "https://www.alfen.com/en",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.alfen.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Alfen N.V. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alfen N.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alfen N.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alfen N.V. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alfen N.V. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alfen N.V. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Alfen N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Alfen N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Alfen N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Alfen N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alfen N.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alfen N.V. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）"
+ }
+}

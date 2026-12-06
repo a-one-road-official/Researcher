@@ -1,0 +1,540 @@
+{
+ "name": "Nova Grup Vices Romania",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T23:40:47.336079+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nova Grup Vices - LinkedIn Nova Grup Vices | 33 followers on LinkedIn. Nova Grup Vices is the only Romanian manufacturer of vices and workholding products. We are also specialized in manufactures precision machine parts in ...",
+    "url": "https://www.linkedin.com/company/nova-grup-vices",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://novagrup.ro/about-nova-grup-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nova.global/en-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nova_(eikaiwa)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ro.emb-japan.go.jp/itpr_ja/11_000001_00901.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://novagrupvices.ro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://novagrup.ro/about-nova-grup-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nova.global/ro-ro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nova-holdings.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://novagrupvices.ro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arnold.co.il/nova-grup-en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://novagrupvices.ro/products/cnc-precision-vices/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://novagrupvices.ro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.novacura.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://novagrupvices.ro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nova-grup-vices",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.novisign.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/v-nova",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nova-grup-vices",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jusmundi.com/fr/document/decision/en-nova-group-investments-b-v-v-romania-award-thursday-13th-june-2024",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vestbee.com/insights/articles/nova-talent-raises-3-2-m",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nova-grup-vices",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nova Grup Vices Romania",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://novagrup.ro/",
+    "https://listafirme.ro/nova-grup-vices-srl-42683855/",
+    "https://termene.ro/firma/42683855-NOVA-GRUP-VICES-SRL",
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://kr.kompass.com/c/nova-grup-vices-srl/ro1202234/",
+    "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "https://novagrupvices.ro/products/cnc-precision-vices/",
+    "https://www.facebook.com/p/Nova-Grup-100068255365763/",
+    "https://ngt.novagrup.ro/vices"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社Nova Grup Vices Romania",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://ngt.novagrup.ro/vices",
+    "https://www.italaw.com/cases/6284",
+    "https://jusmundi.com/fr/document/decision/en-nova-group-investments-b-v-v-romania-award-thursday-13th-june-2024",
+    "https://nova.global/ro-ro/about/",
+    "https://termene.ro/firma/42683855-NOVA-GRUP-VICES-SRL",
+    "https://listafirme.eu/nova-group-investment-srl-13986464/",
+    "https://listafirme.ro/nova-grup-vices-srl-42683855/",
+    "https://novagrup.ro/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Nova Grup Vices Romania 株式会社",
+   "results": [
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://novagrupvices.ro/",
+    "https://ngt.novagrup.ro/vices",
+    "https://jusmundi.com/fr/document/decision/en-nova-group-investments-b-v-v-romania-award-thursday-13th-june-2024",
+    "https://nova.global/ro-ro/about/",
+    "https://termene.ro/firma/42683855-NOVA-GRUP-VICES-SRL",
+    "https://www.novagroupgbc.com/about",
+    "https://listafirme.eu/nova-group-investment-srl-13986464/",
+    "https://novagrup.ro/about-nova-grup-2/",
+    "https://novagrup.ro/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Ｎｏｖａ　Ｇｒｕｐ　Ｖｉｃｅｓ　Ｒｏｍａｎｉａ",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://listafirme.ro/nova-grup-vices-srl-42683855/",
+    "https://novagrup.ro/",
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://termene.ro/firma/42683855-NOVA-GRUP-VICES-SRL",
+    "https://kr.kompass.com/c/nova-grup-vices-srl/ro1202234/",
+    "https://ngt.novagrup.ro/vices",
+    "https://www.facebook.com/p/Nova-Grup-100068255365763/",
+    "https://novagrupvices.ro/products/cnc-precision-vices/",
+    "https://novagrup.ro/oem-cnc-machine-accessories/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "NovaGrupVicesRomania",
+   "results": [
+    "https://www.facebook.com/vikajigulina/posts/proud-to-be-invited-by-the-romanian-equestrian-federation-federa%C8%9Bia-ecvestr%C4%83-rom/1657451459070729/",
+    "https://true-romania.tours/romania-group-tour/",
+    "https://entry.equipe.com/meetings/8498",
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://www.vjv.com/europe-tours/romania/",
+    "https://novapolis.ro/en/about-us/",
+    "https://www.youtube.com/watch?v=zaSZlCaY5dU",
+    "https://novosia.ro/",
+    "https://ngt.novagrup.ro/info-center/about-nova-grup"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nova Grup Vices Romania Japan",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "https://arnold.co.il/nova-grup-en",
+    "https://novagrupvices.ro/products/cnc-precision-vices/",
+    "https://novagrup.ro/about-nova-grup-2/",
+    "https://www.machineks.com/directory/country_results.php?country=135",
+    "https://novatooling.ro/en/home/",
+    "https://www.novami.com/nova-office/",
+    "https://novagrup.ro/",
+    "https://ngt.novagrup.ro/vices"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Nova Grup Vices Romania 日本",
+   "results": [
+    "https://www.italaw.com/cases/6284",
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://novagrup.ro/about-nova-grup-2/",
+    "https://jusmundi.com/fr/document/decision/en-nova-group-investments-b-v-v-romania-award-thursday-13th-june-2024",
+    "https://novagrupvices.ro/",
+    "https://www.iareporter.com/articles/nova-group-v-romania-provisional-measures-order-surfaces-arbitrators-affirm-power-to-enjoin-criminal-proceedings-but-decline-to-do-so/",
+    "https://nova.global/ro-ro/about/",
+    "https://en.wikipedia.org/wiki/Nova_(eikaiwa)",
+    "https://novagrp.com/services/",
+    "https://novagrup.ro/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Nova Grup Vices Romania K.K.",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "https://novagrupvices.ro/products/cnc-precision-vices/",
+    "https://jusmundi.com/fr/document/decision/en-nova-group-investments-b-v-v-romania-award-thursday-13th-june-2024",
+    "https://novagrup.ro/about-nova-grup-2/",
+    "https://termene.ro/firma/42683855-NOVA-GRUP-VICES-SRL",
+    "https://listafirme.ro/nova-grup-vices-srl-42683855/",
+    "https://novatooling.ro/en/home/",
+    "https://listafirme.eu/nova-group-investment-srl-13986464/",
+    "https://novagrup.ro/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Nova Grup Vices Romania 日本 導入",
+   "results": [
+    "https://novagrup.ro/about-nova-grup-2/",
+    "https://nova.global/en-jp/",
+    "https://en.wikipedia.org/wiki/Nova_(eikaiwa)",
+    "https://www.ro.emb-japan.go.jp/itpr_ja/11_000001_00901.html",
+    "https://tokyo.mae.ro/en/node/429",
+    "https://www.jetro.go.jp/biznews/2025/12/d130c909c7250cbd.html",
+    "https://roja-nexus-forum.com/",
+    "https://www.mofa.go.jp/mofaj/files/000214536.pdf",
+    "https://nuvve.com/nuvve-expands-international-footprint-launch-nuvve-japan/",
+    "https://novagrupvices.ro/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Nova Grup Vices Romania 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://novagrup.ro/about-nova-grup-2/",
+    "https://nova.global/ro-ro/",
+    "https://nova-holdings.jp/en/",
+    "https://www.novagroupsofinternational.com/",
+    "https://novagroup2019.co.jp/",
+    "https://novagroup-official.com/",
+    "https://novagrup.ro/",
+    "https://www.nevagrupglobal.com/ja/index.html",
+    "https://www.emis.com/php/company-profile/RO/Nova_Grup_Vices_SRL_en_14157605.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Nova Grup Vices Romania Japan",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "https://arnold.co.il/nova-grup-en",
+    "https://novagrupvices.ro/products/cnc-precision-vices/",
+    "https://novagrup.ro/about-nova-grup-2/",
+    "https://www.machineks.com/directory/country_results.php?country=135",
+    "https://novatooling.ro/en/home/",
+    "https://www.novami.com/nova-office/",
+    "https://novagrup.ro/",
+    "https://ngt.novagrup.ro/vices"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Nova Grup Vices Romania manufacturing customer case study",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.novacura.com/case-studies/",
+    "https://nova-praxis.com/en/case-studies/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.homag.com/en/company/news/case-studies",
+    "https://noax.com/en/case-studies/",
+    "https://novagrup.ro/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Nova Grup Vices Romania white label OR reseller OR partner program",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://novagrup.ro/oem-cnc-machine-accessories/",
+    "https://www.novisign.com/partners/",
+    "https://www.novaglobal.com/en/become-partner-or-distributor/",
+    "https://nova.global/ro-ro/",
+    "https://www.novaservices.hu/partners",
+    "https://vemcogroup.com/partners",
+    "https://energyindustryreview.com/events/nova-power-gas-becomes-a-partner-of-u-bt-cluj-napoca/",
+    "https://en.wikipedia.org/wiki/Value-added_reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Nova Grup Vices Romania founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/v-nova",
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://jusmundi.com/fr/document/decision/en-nova-group-investments-b-v-v-romania-award-thursday-13th-june-2024",
+    "https://vestbee.com/insights/articles/nova-talent-raises-3-2-m",
+    "https://www.balcanicaucaso.org/en/cp_article/romania-new-support-for-innovative-startups/",
+    "https://dealroom.co/news/177918-romania-s-nucleo-ventures-backs-14-startups-from-new-27m-fund/",
+    "https://www.f6s.com/companies/romania/lo",
+    "https://www.deloitte.com/ro/en/about/press-room/23-de-companii-antreprenoriale-romanesti-cu-o-cifra-de-afaceri-cumulata-de-28-miliarde-de-euro-si-peste-9000-de-angajati-au-primit-certificarea-deloitte--best-managed-companies-pentru-performanta-manageriala.html",
+    "https://bullfincher.io/",
+    "https://www.emis.com/php/company-profile/RO/Nova_Grup_Vices_SRL_en_14157605.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Nova Grup Vices Romania",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/kuroe1160/n/n372adfc9180c",
+    "https://note.com/diparururun",
+    "https://note.com/muratamika2021",
+    "https://note.com/urumaicizhi",
+    "https://note.com/nekonote_ai_lab/n/n52607456e848",
+    "https://note.com/nuo195/n/n973b3a1aeb2f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nova Grup Vices Romania",
+   "results": [
+    "https://x.com/ViceRomania",
+    "https://x.com/grup_nova",
+    "https://jf.x.com/images/media-preview/2125832909034852725",
+    "https://about.x.com/en",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://jf.x.com/images/media-preview/2127783662410489890",
+    "https://x.com/factoai7/status/2108565102630936699"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nova Grup Vices Romania",
+   "results": [
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://www.linkedin.com/pub/dir/Nova+/Grup+Vices+",
+    "https://ro.linkedin.com/in/simescu-bogdan-45a725114",
+    "https://ro.linkedin.com/in/marius-ioan-blidar-0b102381",
+    "https://in.linkedin.com/company/novacolor-romania",
+    "https://it.linkedin.com/company/novagroupsrl",
+    "https://id.linkedin.com/company/nova-group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nova Grup Vices Romania",
+   "results": [
+    "https://www.facebook.com/NGV.workholding/",
+    "https://www.facebook.com/p/Nova-Grup-100068255365763/",
+    "https://www.facebook.com/NOVAGROUPINVESTMENT/",
+    "https://www.facebook.com/100066878671169/",
+    "https://www.facebook.com/100068255365763/",
+    "https://www.facebook.com/100057155601901/",
+    "https://www.facebook.com/p/Nova-Grup-Constimpex-SRL-100067105659815/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nova Grup Vices Romania note 社長",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://novagrup.ro/",
+    "https://www.emis.com/php/company-profile/RO/Nova_Grup_Vices_SRL_en_14157605.html",
+    "https://ngt.novagrup.ro/vices",
+    "https://novagrup.ro/about-nova-grup-2/",
+    "https://www.linkedin.com/company/nova-grup-vices",
+    "https://hk.kompass.com/c/nova-grup-srl/ro039041/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nova Grup Vices Romania X 投稿",
+   "results": [
+    "https://novagrupvices.ro/",
+    "https://novagrup.ro/",
+    "https://ngt.novagrup.ro/vices",
+    "https://x.com/ViceRomania",
+    "https://www.emis.com/php/company-profile/RO/Nova_Grup_Vices_SRL_en_14157605.html",
+    "https://www.facebook.com/NGV.workholding/",
+    "https://novagrup.ro/about-nova-grup-2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

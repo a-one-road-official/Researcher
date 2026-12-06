@@ -1,0 +1,373 @@
+{
+ "name": "gaprotec",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T23:26:44.068140+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Gaprotec | LinkedIn — Gaprotec | LinkedIn LinkedIn https://www.linkedin.com > gaprotec",
+    "url": "https://www.linkedin.com/company/gaprotec",
+    "pass": 3
+   },
+   {
+    "quote": "JOIN OUR TEAM! GAPROTEC SECURITY INC. is URGENTLY ... — JOIN OUR TEAM! GAPROTEC SECURITY INC. is URGENTLY ... Facebook https://www.facebook.com > posts > job-vacancies-join-o...",
+    "url": "https://www.facebook.com/100054386116390/posts/job-vacancies-join-our-team-gaprotec-security-inc-is-urgently-hiring-qualified-a/1439850051171185/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://globalregulatorypartners.co.jp/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.gientech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jgap.jp/news/1497",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://labchem-wako.fujifilm.com/jp/equipment/products/00120.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-dx.com/column/agency_dealer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.growit.jp/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deex.co.jp/media/8uGKOPAJ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsukasa-e.co.jp/gaptec-electronic-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digikey.jp/ja/supplier-centers/gaptec-electronic",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/gaprotec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100054386116390/posts/job-vacancies-join-our-team-gaprotec-security-inc-is-urgently-hiring-qualified-a/1439850051171185/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.agcbio.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trackforce.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highqa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "gaprotec",
+   "results": [
+    "https://www.facebook.com/p/Gaprotec-Security-Inc-100054386116390/",
+    "https://www.waze.com/live-map/directions/ph/central-visayas/cebu-city/gaprotec-security-inc.?to=place.ChIJGTiNU0GZqTMRsXi2F-TAaCY",
+    "https://www.facebook.com/100054386116390/mentions/",
+    "https://www.linkedin.com/company/gaprotec",
+    "https://fr.scribd.com/document/461209428/gaprotect-security-inc-quotation-1",
+    "https://www.fme.nl/onze-leden/gaprotec",
+    "https://gapinc.service-now.com/",
+    "https://guardtexas.com/san-antonio/",
+    "https://ja.wikipedia.org/wiki/G_PROJECT"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "株式会社gaprotec",
+   "results": [
+    "https://www.gaprise.com/",
+    "https://www.gapinc.com/ja-jp/",
+    "https://jp.gientech.com/",
+    "https://x.com/gaprise_martech",
+    "https://www.tsukasa-e.co.jp/gaptec-electronic-gmbh/",
+    "https://www.alpaca-tech.ai/company",
+    "https://www.ferrotec.co.jp/company/company_location.php",
+    "http://2024.retailagenda.jp/sponsor/?id=ra23_750",
+    "https://www.g1tec.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec 株式会社",
+   "results": [
+    "https://graphtec.co.jp/",
+    "https://www.g-tekt.jp/",
+    "https://gptech.jp/",
+    "https://www.ferrotec.co.jp/",
+    "https://www.gaprise.com/",
+    "https://pr.www.ipros.com/g-place/",
+    "https://www.gpac.co.jp/",
+    "https://gopher-tec.jp/about/",
+    "https://www.garrettmotion.com/ja/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ｇａｐｒｏｔｅｃ",
+   "results": [
+    "https://www.facebook.com/p/Gaprotec-Security-Inc-100054386116390/",
+    "https://www.waze.com/live-map/directions/ph/central-visayas/cebu-city/gaprotec-security-inc.?to=place.ChIJGTiNU0GZqTMRsXi2F-TAaCY",
+    "https://www.facebook.com/100054386116390/mentions/",
+    "https://www.linkedin.com/company/gaprotec",
+    "https://fr.scribd.com/document/461209428/gaprotect-security-inc-quotation-1",
+    "https://www.fme.nl/onze-leden/gaprotec",
+    "https://mt.maptons.com/p/10669586698",
+    "https://www.facebook.com/groups/1469541686699430/posts/4396576400662596/",
+    "https://ja.wikipedia.org/wiki/G_PROJECT"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec Japan",
+   "results": [
+    "https://www.linkedin.com/company/gaprotec",
+    "https://www.gapinc.com/ja-jp/",
+    "https://www.facebook.com/100054386116390/posts/job-vacancies-join-our-team-gaprotec-security-inc-is-urgently-hiring-qualified-a/1439850051171185/",
+    "https://www.jetro.go.jp/en/invest/newsroom/2026/67777081b2b78cf2.html",
+    "https://www.ga-tech.co.jp/en/",
+    "https://gaptek.eu/",
+    "https://www.gap.com/",
+    "https://www.gastec.co.jp/",
+    "https://www.gaprise.com/en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec 日本",
+   "results": [
+    "https://graphtec.co.jp/",
+    "https://www.graphteccorp.com/cutting/cutting-japan/",
+    "https://www.linkedin.com/company/gaprotec",
+    "https://www.goremedical.com/ja-jp/products",
+    "https://globalregulatorypartners.co.jp/",
+    "https://www.gore.co.jp/",
+    "https://www.facebook.com/100054386116390/posts/job-vacancies-join-our-team-gaprotec-security-inc-is-urgently-hiring-qualified-a/1439850051171185/",
+    "https://www.g-tekt.jp/english/",
+    "https://www.garrettmotion.com/ja/corporate/our-story/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec K.K.",
+   "results": [
+    "https://www.facebook.com/p/Gaprotec-Security-Inc-100054386116390/",
+    "https://gaprotectivegroup.com/",
+    "https://www.gapinc.com/en-us/",
+    "https://www.gaprotectionservices.com/",
+    "https://www.linkedin.com/company/gap-japan-k-k",
+    "https://mystore.gaptech.com/login",
+    "https://portal.gap.com/",
+    "https://www.mercari.com/us/item/m77286825244/?ref=brand_detail",
+    "https://www.kgprotectionagency.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec 日本 導入",
+   "results": [
+    "https://globalregulatorypartners.co.jp/news/",
+    "https://jp.gientech.com/",
+    "https://jgap.jp/news/1497",
+    "https://labchem-wako.fujifilm.com/jp/equipment/products/00120.html",
+    "https://www.g1tec.jp/",
+    "https://www.jbcc.co.jp/",
+    "https://www.ge.com/news/press-releases/ge%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%B9-%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bglobal-application-technology%EF%BC%88gapt%EF%BC%89%E3%81%AE%E8%83%BD%E5%8A%9B%E6%8B%A1%E5%A4%A7%E3%82%92%E5%8A%A0%E9%80%9F",
+    "https://www.jetro.go.jp/services/gsap.html",
+    "https://viivhealthcare.com/ja-jp/news/press-releases/2022/january/viiv-healthcare-announces-us-fda-approval-of-apretude/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://growth-dx.com/column/agency_dealer/",
+    "https://www.growit.jp/partner/",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=6354",
+    "https://kawatex.co.jp/company/agency/",
+    "https://www.bgent.net/",
+    "https://b-seeds.com/business/use/lowrisk",
+    "https://www.wadax.ne.jp/company/agent/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec Japan",
+   "results": [
+    "https://www.tsukasa-e.co.jp/gaptec-electronic-gmbh/",
+    "https://www.digikey.jp/ja/supplier-centers/gaptec-electronic",
+    "https://www.linkedin.com/company/gaprotec",
+    "https://www.facebook.com/100054386116390/posts/job-vacancies-join-our-team-gaprotec-security-inc-is-urgently-hiring-qualified-a/1439850051171185/",
+    "https://gafro.stores.jp/",
+    "https://gaptec-electronic.com/contact/",
+    "https://www.gwapotech.com/about-us",
+    "https://www.digikey.jp/ja/videos/g/gaptec-electronic/gaptec-electronic-overview",
+    "https://www.facebook.com/Tami.Intl/posts/we-are-currently-looking-for-qualified-applicants-pls-see-details-below-you-may/581971631252336/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec manufacturing customer case study",
+   "results": [
+    "https://www.agcbio.com/case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.trackforce.com/resources/case-studies/",
+    "https://highqa.com/case-studies/",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E963gcSi5yMO86JoIr_46CH1bvvh5t9xLFmy0Et-gs9FVG4NdBOtW",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.factbird.com/resources/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "gaprotec white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "gaprotec founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com gaprotec",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com gaprotec",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com gaprotec",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com gaprotec",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "gaprotec note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "gaprotec X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索19回）"
+ }
+}

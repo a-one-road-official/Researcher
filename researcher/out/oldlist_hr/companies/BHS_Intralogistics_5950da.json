@@ -1,0 +1,976 @@
+{
+ "name": "BHS Intralogistics",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T23:50:31.423928+00:00",
+ "official_url": "https://www.bhs-intralogistics.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Rosenhofer Straße 11, Neutraubling, Bayern 93073, DE",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "mit Fokus auf die Papier- und Wellpappenbranche. Durch innovative, prozess- und lösungsorientierte Produkte werden bisherige manuelle Prozesse",
+    "url": "https://www.bhs-intralogistics.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". Durch jahrelange Erfahrung und ein tiefes Verständnis im Bereich der Wellpappenproduktion und Weiterverarbeitung bieten wir maßgeschneiderte Lösungen, um die",
+    "url": "https://www.bhs-intralogistics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Effizienz und Produktivität",
+    "url": "https://www.bhs-intralogistics.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". Ab Übergabe der Rolle aus dem Rollenlager an die iPrep® nimmt die Rolle automatisch den Weg auf den iShuttle® hin zum Splicer.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "In unserem Whitepaper erhalten Sie einen umfassenden Einblick in die Produktwelt von BHS Intralogistics.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Bitte prüfen Sie nach dem Absenden Ihr E-Mail-Postfach und gegebenenfalls Ihren Spam Ordner. Sie erhalten eine Aufforderung zur Bestätigung Ihrer E-Mail-Adresse. Anschließend erhalten Sie direkten Zugriff auf das White Paper.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "- schaffen wir einen durchgängigen und automatisierten Materialfluss von der Wellpappenanlage bis zum Fertigwarenlager. Damit sorgen wir für maximale Effizienz, Transparenz und Prozesssicherheit entlang Ihrer gesamten Produktion.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions",
+    "pass": 1
+   },
+   {
+    "quote": ". Intelligente Conveyor-Systeme übernehmen den Transport zwischen den einzelnen Produktionsbereichen und sorgen für",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "pass": 1
+   },
+   {
+    "quote": "Verknüpfte Produktionsschritte",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "pass": 1
+   },
+   {
+    "quote": "an die Anforderungen Ihrer Produktion",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "pass": 1
+   },
+   {
+    "quote": "Effizienter Transport und intelligente Zwischenlagerung von Stapeln innerhalb des Produktionsprozesses. Transparente Verwaltung von WIP-Beständen zur optimalen Auslastung nachfolgender Prozessschritte.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "pass": 1
+   },
+   {
+    "quote": "Automatische Versorgung der Weiterverarbeitungsanlagen sowie Anbindung von Prozessen wie Strapping, Etikettierung etc.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "pass": 1
+   },
+   {
+    "quote": "Zuverlässiger Transport fertiger Produkte vom Produktionsbereich in das Fertigwarenlager inklusive Übergabe an Lager- und Logistikprozesse.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "pass": 1
+   },
+   {
+    "quote": "Ihrer Produktion ausschöpfen?",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "pass": 1
+   },
+   {
+    "quote": "iFlow® sorgt für vernetze Prozesse, transparene Materialflüsse und datenbasierte Entscheidungen in Echtzeit.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "pass": 1
+   },
+   {
+    "quote": "ermöglicht die einfache Integration unserer Shuttles in Ihre Produktionsstätten. Weitere iShuttle",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/ishuttle-50p",
+    "pass": 1
+   },
+   {
+    "quote": "wird Ihre Produktion durch den Ladevorgang der iShuttle",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/ishuttle-50p",
+    "pass": 1
+   },
+   {
+    "quote": "Produktions- und Lagerumgebungen integrieren",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/ishuttle-50p",
+    "pass": 1
+   },
+   {
+    "quote": "Einfache Skalierbarkeit der Flottengröße je nach Produktionsvolumen und Layout",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/ishuttle-50p",
+    "pass": 1
+   },
+   {
+    "quote": "iPrep der BHS Intralogistics",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "iPrep® der BHS Intralogistics",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "hebt die Wellpappenproduktion auf ein neues Level. Durch autonome Detektion von Beschädigungen auf der Mantelfläche von Papierrollen, sowie der anschließenden Entfernung der beschädigten Papierbahnen wird der Rohmaterialausschuss gesenkt. Dies führt zu Kosteneinsparungen durch weniger Materialverbrauch, als auch durch die Verminderung von potenziellen Stillständen des Corrugators.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "Durchsatz von bis zu 25 Rollen pro Stunde",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "iPrep® individuell einsetzbar",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "In der iPrep® wird die",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "verwendet, um Beschädigungen auf der Mantelfläche der Papierrollen präzise zu erkennen. So werden selbst kleinste Beschädigungen identifiziert, bevor diese zu Bahnrissen und somit zum Stillstand der Wellpappenanlage führen.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "Nach der Detektion entfernt die iPrep® automatisch die betroffenen Papierbahnen, wodurch eine durchgehende Produktionsqualität gewährleistet und der Materialverlust minimiert wird.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "optimiert die Prozesse am Wet-End",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der iPrep® gewährleisten wir eine",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsabläufe stabil und zuverlässig",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "und trägt somit zur Wirtschaftlichkeit der Produktion bei.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "Standardisierung des Schälprozesses",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "standardisiert sich der Schälprozess der Rollen",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "Dies führt zu einer höheren Qualität der Kartonage und verringert das Risiko von Produktionsfehlern.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "225 Tonnen Papier pro Jahr",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "Vielseitigkeit der iPrep®",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": ", da die Anlage alle beschädigten Lagen und den damit verbundenen Materialverlust erfasst und präzise dokumentiert.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "Effizient. Präzise. Vernetzt.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "zwischen dem Rollenlager und Ihrer Produktion – für einen reibungslosen, effizienten Materialfluss.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "lässt sich das RHS jederzeit unkompliziert zur iPrep® erweitern - für noch mehr Automatisierung und Zukunftssicherheit.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "Separate Seiten für Infeed und Outfeed ermöglichen einen klar strukturierten Übergabeprozess",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "Papierfreundlich & präzise",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "erhöht und die Abläufe in der Wellpappenproduktion deutlich optimiert.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "in der Produktion - ein klarer Vorteil bei der Planung und Erweiterung Ihrer Logistiklösungen.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsqualität steigert",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "von BHS Intralogistics lassen sich alle Prozesse zentral steuern und überwachen.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "Die Rolle wird nur soweit angehoben, wie es für den Prozess erforderlich ist - dadurch wird der",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "inklusive automatische Stoppfunktionen, Lichtschranken und Not-Aus-Schaltern für umfassenden Schutz während des gesamten Arbeitsprozesses.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "Upgradefähig zur iPrep®",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "iPrep® aufrüsten lässt",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": ". Die iPrep® erkennt und entfernt automatisch beschädigte Papierbahnen - und reduziert dadurch den Ausschuss erheblich.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "225 Tonnen Papier pro Jahr",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "- ein klarer Wettbewerbsvorteil angesichts steigender Rohstoffpreise.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "iFlow® optimiert die gesamte Produktions- und Logistikkette, indem es folgende Kernprobleme löst:",
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/iflowr",
+    "pass": 1
+   },
+   {
+    "quote": "Beseitigt die Diskrepanz zwischen Wellpappenanlage, Produktion und Logistik",
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/iflowr",
+    "pass": 1
+   },
+   {
+    "quote": "Koordiniert den Materialfluss ganzheitlich, von Halbfertig- bis Fertigprodukte",
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/iflowr",
+    "pass": 1
+   },
+   {
+    "quote": "stellt iFlow® den aktuellen Status von Produktion, Intralogistik und Lager transparent dar – von der Wellpappenanlage bis zum Versand.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/iflowr",
+    "pass": 1
+   },
+   {
+    "quote": "Produktions‑, Auftrags‑, Logistik‑ und Lagerdaten",
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/iflowr",
+    "pass": 1
+   },
+   {
+    "quote": "verschiedener Systeme – auch bei wechselnden Produktionsbedingungen.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/iflowr",
+    "pass": 1
+   },
+   {
+    "quote": "Datenbasierte Produktions‑ und Prozessoptimierung",
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/iflowr",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Tragen Sie einfach Ihre E-Mail-Adresse ein, um das Dokument kostenlos zu erhalten.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Bitte prüfen Sie nach dem Absenden Ihr E-Mail-Postfach und gegebenenfalls Ihren Spam Ordner. Sie erhalten eine Aufforderung zur Bestätigung Ihrer E-Mail-Adresse. Anschließend erhalten Sie direkten Zugriff auf das White Paper.",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "info@bhs-intralogistics.com",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/ishuttle-50p",
+    "pass": 1
+   },
+   {
+    "quote": "info@bhs-intralogistics.com",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "pass": 1
+   },
+   {
+    "quote": "info@bhs-intralogistics.com",
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "pass": 1
+   },
+   {
+    "quote": "info@bhs-intralogistics.com",
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/icms-portfolio",
+    "pass": 1
+   },
+   {
+    "quote": "Please do not enter any personal data such as your name, telephone number, or email address.",
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Intralogistics expertise in plant engineering and goods flow for corrugators",
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "Under the slogan “Driven by Intelligence, Powered by Efficiency,” the intralogistics solution from BHS Intralogistics ensures a fully automated material flow from the roll storage to the corrugator. This enables a sustainable increase in the safety, flexibility and productivity of a corrugated box plant, ensuring that companies are optimally prepared for future demands.",
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "iCMS® offers 100% interconnection of all BHS iMotion® products. The iCMS® (Intelligent Control and Management System) from BHS Intralogistics is the leading material flow and control software for the automated and autonomous transport of goods within a corrugated box plant. It essentially consists of two software packages:",
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "iCMS® Fleetmanager (FM), which handles the interaction of individual driverless transport vehicles within specific layouts. These interactions are coordinated via several easy-to-use interfaces in accordance with industrial standards.",
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "iCMS® Intralogistics (IL), which takes care of optimizing the material flow of plant production through the continuous coordination of digital and manual resources. Continuous optimization is based on the specific requirements of the respective production orders",
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "More efficient material and logistics processes, a high degree of automation, autonomous solutions - all this is Intralogistics 4.0. With BHS Intralogistics as your partner, you can make the leap into the future. Regardless of whether you want to build or modernize a new manufacturing facility, a new warehouse, a new logistics center:",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "From unloading the truck to reloading it with your manufactured products, everything literally stays in flow. Precisely on time. Let us realize together what our motto promises: \"The future factory\".",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The BHS iShuttle is our autonomous transport shuttle with a load capacity of up to 4.4 tons at a height of only 285 mm. This compactness makes it easy to integrate our shuttles into your production facilities or warehouses.",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BHS Intralogistics | intelligent intralogistics — BHS Intralogistics sees itself as a development and solution provider in the field of intralogistics with a focus on the paper and corrugated board industry. Innovative, process- and solution-oriented products automate previous manual processes, thereby increasing efficiency and reducing costs.",
+    "url": "https://www.bhs-intralogistics.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Intralogistics expertise in plant engineering and goods flow ... — BHS Intralogistics combines the know-how of BHS Corrugated in the development and construction of corrugators with the automation and control expertise of KS Control. The result: concentrated intralogistics expertise in plant engineering and goods flow.",
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics | intelligente Intralogistiklösungen — BHS Intralogistics – Ihr Partner für intelligente und leistungsstarke Intralogistiklösungen BHS Intralogistics versteht sich als Entwicklungs- und Lösungsanbieter im Bereich Intralogistik mit Fokus auf die Papier- und Wellpappenbranche.",
+    "url": "https://www.bhs-intralogistics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Company – BHS Intralogistics GmbH — BHS Intralogistics sees itself as a development and solution provider in the field of intralogistics with a focus on the paper and corrugated board industry. Innovative, process- and solution-oriented products automate previous manual processes, thereby increasing efficiency and reducing costs. Let us convince you of our solutions!",
+    "url": "https://www.bhs-intralogistics.com/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics — BHS Intralogistics sees itself as a development and solution provider in the field of intralogistics with a focus on the paper and corrugated industry. Innovative, process- and solution-oriented products automate previous manual processes, thereby increasing efficiency and reducing costs.",
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics GmbH | LinkedIn — BHS Intralogistics GmbH | LinkedInのフォロワー数7,811人。Driven by Intelligence, Powered by Efficiency! | BHS Intralogistics - the market leader in automated roll logistics in the paper and corrugated board industry! BHS Intralogistics operates as a development and solutions provider in intralogistics, with focus on the corrugated board industry. Innovative, process- an",
+    "url": "https://jp.linkedin.com/company/bhs-intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics Revenue, Funding & Valuation - prospeo.io — BHS Intralogistics has revenue of $5,475,520, estimated valuation of $17,600,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics 2026 Company Profile: Valuation, Funding ...BHS Revenue, Funding & ValuationBHS Intralogistics GmbH : Revenue, Funding, Valuation ...BHS Intralogistics GmbH: Revenue, Competitors, AlternativesFacts and figures about BHS IntralogisticsBHS Intralogistics - Crunchbase Company Profile & Funding — Information on valuation, funding, acquisitions, investors, and executives for BHS Intr",
+    "url": "https://pitchbook.com/profiles/company/466053-13",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics GmbH : Revenue, Funding, Valuation ... — Operating alongside 5 competitors, BHS Intralogistics GmbH continues to develop its market presence. BHS Intralogistics GmbH expanded its team by 23% over the tracked period. BHS Intralogistics GmbH is a Industrial company headquartered in Germany. With 85 employees generating $353K in revenue per person, the company shows strong producti",
+    "url": "https://compworth.com/company/bhs-intralogistics-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics GmbH: Revenue, Competitors, Alternatives — BHS Intralogistics GmbH top competitors are BHS Intralogistics GmbH and ProLeiT and they have annual revenue of $30M and 85 employees.",
+    "url": "https://growjo.com/company/BHS_Intralogistics_GmbH",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "BHS Intralogistics Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics Revenue",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At BHS Intralogistics",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of BHS Intralogistics?",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does BHS Intralogistics have?",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BHS Intralogistics GmbH - LinkedIn BHS Intralogistics develops intelligent and automated intralogistics solutions for the paper and corrugated board industry. Founded in 2018, we have evolved from a specialist in automated roll ...",
+    "url": "https://www.linkedin.com/company/bhs-intralogistics",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics Shanghai | 领英 - 领英 (中国) BHS Intralogistics Shanghai | 在领英上有 455 位关注者。Leading logistics solutions for corrugated industry | Logistics solutions for corrugated industry",
+    "url": "https://cn.linkedin.com/company/bhs-intralogistics-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "#bhsinternational #intralogistics #corrugated #imotion # ... We proudly present: Our iMotion product family. The combination of performance, efficiency and precision. Join us as we redefine automated roll handling in the Intralogistics industry. # ...",
+    "url": "https://www.linkedin.com/posts/bhs-intralogistics_we-proudly-present-our-imotion-product-family-activity-7186732722319433728-FraN",
+    "pass": 3
+   },
+   {
+    "quote": "Oliver Braun – BHS Intralogistics GmbH | LinkedInStefan Lang – BHS Intralogistics GmbH | LinkedIn#bhsintralogistics #innovation #efficiency #automation # ...BHS Corrugated Maschinen- und Anlagen GmbH | LinkedIn I believe the future of intralogistics will not be defined by the best individual… · Berufserfahrung: BHS Intralogistics GmbH · Ausbildung: VWA-Hochschule für berufsbegleitendes Studium · O",
+    "url": "https://de.linkedin.com/in/oliver-braun",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BHS Intralogistics - Facebook BHS Intralogistics",
+    "url": "https://www.facebook.com/BHS-Intralogistics-104941267548112/",
+    "pass": 3
+   },
+   {
+    "quote": "Bhs Intralogistics - Facebook Bhs Intralogistics is on Facebook. Join Facebook to connect with Bhs Intralogistics and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/people/Bhs-Intralogistics/61555811731278/",
+    "pass": 3
+   },
+   {
+    "quote": "BHS, Inc. Custom Material Handling Solutions - FacebookBHS Intralogistics GmbH - FacebookBHS Logistics | Rønne - FacebookBHS LOGISTICS LLC | Lewis Center OH - FacebookBHS Corrugated - Box Plant 2025 - Lets think beyond... | Facebook Nov 4, 2026 · BHS, Inc. Custom Material Handling Solutions. 8,263 followers · 13 talking about this. BHS delivers dependable, flexible, and affordable forklift battery",
+    "url": "https://www.facebook.com/BHSbuilt/",
+    "pass": 3
+   },
+   {
+    "quote": "BHS Intralogistics GmbH - Facebook BHS Intralogistics GmbH",
+    "url": "https://www.facebook.com/BHS-Intralogistics-GmbH-104306332276823/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bhs-intralogistics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/sheet-handling-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/ishuttle-50p",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/iprep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-intralogistics.com/portfolio/equipment-solutions/roll-handover-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/iflowr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-intralogistics.com/portfolio/digital-solutions/icms-portfolio",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.bhs-intralogistics.com/fileadmin/_processed_/2/d/csm_In_the_categories_User_Interface__UI____Product_Interface__2__a046fc8400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/common/001216812.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bhslogistics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bhs.global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bhs-world.com/en/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bhs.global/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://na.bhs1.com/blog/post/bhs-case-study-bhs-inc-improves-manufacturing-efficiency-with-assembly-work-stations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://na.bhs1.com/blog/category/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/466053-13",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/bhs-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/bhs-intralogistics-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bhs-intralogistics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/bhs-intralogistics-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bhs-intralogistics_we-proudly-present-our-imotion-product-family-activity-7186732722319433728-FraN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/oliver-braun",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BHS-Intralogistics-104941267548112/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Bhs-Intralogistics/61555811731278/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BHSbuilt/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BHS-Intralogistics-GmbH-104306332276823/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BHS Intralogistics 日本 導入",
+   "results": [
+    "https://www.bhs-intralogistics.com/en/",
+    "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "https://www.bhs-intralogistics.com/",
+    "https://www.mlit.go.jp/common/001216812.pdf",
+    "https://ohno-inkjet.com/?p=105413",
+    "https://jp.linkedin.com/company/bhs-intralogistics",
+    "https://www.tksl.co.jp/case-study/central_japan_international_airport.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BHS Intralogistics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://bhslogistics.com/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://bhs.global/",
+    "https://bnslogis.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "http://www.ydh.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BHS Intralogistics Japan",
+   "results": [
+    "https://www.bhs-intralogistics.com/en/",
+    "https://www.bhs-intralogistics.com/en/company/",
+    "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "https://www.bhs-world.com/en/contact/",
+    "https://jp.linkedin.com/company/bhs-intralogistics",
+    "https://www.bhs-globallogistics.com/en/news/detail/bhs-intralogistics-staerkt-marke-und-marktposition-durch-die-erweiterung-des-produktportfolios",
+    "https://bhslogistics.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BHS Intralogistics manufacturing customer case study",
+   "results": [
+    "https://bhs.global/case-studies/",
+    "https://na.bhs1.com/blog/post/bhs-case-study-bhs-inc-improves-manufacturing-efficiency-with-assembly-work-stations",
+    "https://na.bhs1.com/blog/category/case-studies",
+    "https://www.bhs-intralogistics.com/en/",
+    "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "https://storage.googleapis.com/media-share/SM/SM-1340+Case+Study-Following+the+Success+of+Custom+Assembly+Tables,+BHS+Returns+with+Packing+Solutions.pdf",
+    "https://bhs.global/case-studies/delivering-precision-in-safe-transport-of-high-value-manufacturing-equipment/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BHS Intralogistics white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.seoreseller.com/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://business.google.com/us/support/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BHS Intralogistics founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/bhs-intralogistics-revenue",
+    "https://pitchbook.com/profiles/company/466053-13",
+    "https://prospeo.io/c/bhs-revenue",
+    "https://compworth.com/company/bhs-intralogistics-gmbh",
+    "https://growjo.com/company/BHS_Intralogistics_GmbH",
+    "https://www.bhs-intralogistics.com/en/company/facts-figures",
+    "https://www.crunchbase.com/organization/bhs-intralogistics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BHS Intralogistics",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/bhscorporation/n/n30acd9dc1025",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BHS Intralogistics",
+   "results": [
+    "https://x.com/bhsbuilt",
+    "https://x.com/bhs_equip",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/AlstefGroup",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BHS Intralogistics",
+   "results": [
+    "https://www.linkedin.com/company/bhs-intralogistics",
+    "https://cn.linkedin.com/company/bhs-intralogistics-ltd",
+    "https://www.linkedin.com/posts/bhs-intralogistics_we-proudly-present-our-imotion-product-family-activity-7186732722319433728-FraN",
+    "https://de.linkedin.com/in/oliver-braun",
+    "https://de.linkedin.com/in/stefan-lang-a2a130232",
+    "https://pe.linkedin.com/posts/bhs-intralogistics_bhsintralogistics-innovation-efficiency-activity-7274454594649305091-Yg9Y",
+    "https://my.linkedin.com/company/bhs-world"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BHS Intralogistics",
+   "results": [
+    "https://www.facebook.com/BHS-Intralogistics-104941267548112/",
+    "https://www.facebook.com/people/Bhs-Intralogistics/61555811731278/",
+    "https://www.facebook.com/BHSbuilt/",
+    "https://www.facebook.com/BHS-Intralogistics-GmbH-104306332276823/",
+    "https://www.facebook.com/bhslogistics/",
+    "https://www.facebook.com/bhslogisticsllc/",
+    "https://www.facebook.com/bhs.world/posts/box-plant-2025-lets-think-beyond-integrationstart-your-production-process-with-h/752282146941758/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BHS Intralogistics note 社長",
+   "results": [
+    "https://www.bhs-intralogistics.com/en/",
+    "https://www.bhs-intralogistics.com/en/company/",
+    "https://www.bhs-world.com/en/portfolio/intralogistics",
+    "https://www.bhs-world.com/fileadmin/user_upload/Box_Plant_2025_-_IPBI/_BHS_Corrugated_-_Plant_of_2025_-_Lars_Engel_ABDRUCK.pdf",
+    "https://cn.linkedin.com/company/bhs-intralogistics-ltd",
+    "https://bhslogistics.com/",
+    "https://note.com/bewex_official/n/n25e6e798e51e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BHS Intralogistics X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部27頁・検索12回）"
+ }
+}

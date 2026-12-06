@@ -1,0 +1,961 @@
+{
+ "name": "HÜTTENES-ALBERTUS",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-06T00:12:21.702741+00:00",
+ "official_url": "https://www.ha-group.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$52,000",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Wiesenstraße 23, Düsseldorf, Nordrhein-Westfalen 40549, DE",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1970",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Seit über 100 Jahren stehen wir eng an der Seite der Gießereien. Mit innovativen Produkten, einem umfassenden Service und vor allem: Unserer weltweiten HA-Familie.",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Individuelle Lösungen für die gesamte Prozesskette",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HA Group stärkt Präsenz in Asien mit neuem Werk in Südkorea",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IFEX 2026 – Starke Präsenz der HA Group in Mumbai",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "INSIDE Chemie – Alle Videos jetzt auf YouTube!",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ExoPlast – Prototyping und Kleinserien neu gedacht",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Theorie im Hörsaal, Praxis im CoC",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Anruf zum Erfolg: Effizientere Cerabeads-Regenerierung für 3D-Druckverfahren",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Weltmarktführer 2024: HA Group weiterhin an der Spitze im Bereich Spezialchemieprodukte für die Gießereiindustrie",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Interview mit MEUSELWITZ Guss Eisengießerei",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduziert auf das Wesentliche – Pragmatische Lösung zur Schlichteaufbereitung",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Von der Theorie in die Praxis: Masterarbeit inspiriert zur Prozessoptimierung",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimale Ergänzung: Die Produkte von HA und PETROFER",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prüfung von Speisern und Speisermassen",
+    "url": "https://www.ha-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Covid-19-Schutzmaßnahmen, die wir sowohl betriebsintern als auch bei der Auslieferung unserer Produkte konsequent umsetzen, schützen unsere Kollegen und Dienstleister und sorgen für eine sichere Lieferkette.",
+    "url": "https://www.ha-group.com/medien/news-fachbeitraege/detail/corona-information-fuer-unsere-kunden-und-geschaeftspartner/",
+    "pass": 1
+   },
+   {
+    "quote": "In allen unseren Produktionsstätten – in Deutschland und auch in den weltweiten Niederlassungen – wird produziert und die Kundenaufträge können in bewährter Weise erfüllt werden. Die bereits vor Monaten ergriffenen umfassenden Maßnahmen für eine sichere und geschützte Produktion gelten unverändert weiter.",
+    "url": "https://www.ha-group.com/medien/news-fachbeitraege/detail/corona-information-fuer-unsere-kunden-und-geschaeftspartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bedanken uns bei Ihnen herzlich für die enge Zusammenarbeit in den letzten Monaten und möchten Sie bitten, uns weiter so proaktiv und frühzeitig über jede Änderung Ihrer Aufträge oder Nachfrage zu informieren. Auf diese Weise können wir auch zukünftig zuverlässige Lieferketten gewährleisten. Selbstverständlich werden auch wir Sie weiterhin über jede Änderung der Situation informieren.",
+    "url": "https://www.ha-group.com/medien/news-fachbeitraege/detail/corona-information-fuer-unsere-kunden-und-geschaeftspartner/",
+    "pass": 1
+   },
+   {
+    "quote": "ZEISS INSPECT pro version",
+    "url": "https://www.handsonmetrology.com/ja/video/huttenes-albertus%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%EF%BC%9A%E9%8B%B3%E9%80%A0%E6%A5%AD%E7%95%8C%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E5%89%B5%E3%82%8B/",
+    "pass": 3
+   },
+   {
+    "quote": "ZEISS INSPECT – Pro Line",
+    "url": "https://www.handsonmetrology.com/ja/video/huttenes-albertus%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%EF%BC%9A%E9%8B%B3%E9%80%A0%E6%A5%AD%E7%95%8C%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E5%89%B5%E3%82%8B/",
+    "pass": 3
+   },
+   {
+    "quote": "In the early 1920s, Albert Stahn started to realign the company with a focus on foundry chemistry, developing new organic core binders and machines for the production of castings.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "1950s: The Hüttenes brothers present their products.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "The companies Gebr. Hüttenes and Albertuswerke were sought-after problem solvers and helped foundries to respond to the growing demand for more sophisticated cast products. The two companies initially developed “core oils” based on vegetable and animal oils and fats. These oils were used in core production for many years.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "From the 1950s onwards, synthetic resin binders came to the fore. Liquid phenolic resins (Resole) and solid-state novolaks for resin-coated sands (Resital) delivered a productivity and quality revolution.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "Whether new, high-quality casting materials, large-part casting, series production or reduced throughput: for all of these challenges a solution had to be found in the field of binder technology.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "On 1 January 1970, the two companies merged to form Hüttenes-Albertus Chemische Werke GmbH. The unified company successfully manages to establish itself as a full-range supplier of chemicals for all common core production processes and also to secure a valuable technological lead in this increasingly global marketplace.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "The company swiftly invested in laboratories where new products were developed and existing products were continuously refined.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "Whether new, high-quality casting materials, large-part casting, series production or reduced throughput: for all of these challenges a solution had to be found in the field of binder technology. At that time, too, there was an increased focus on",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "\"We do not strive to sell what is currently in our product catalouge, but to develop and manufacture products that will helps foundries solve problems.\"",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "New core binder technologies ranging from shell moulding, furan resin, water glass, warm/hot box to cold box and inorganics were developed and quickly adopted by core shops. Foundry additives, including feeders and coatings, gradually expanded the company’s product portfolio.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "From 1962 onwards, HA also extended its presence abroad. From its first subsidiary in France, the company branched out into other European countries, North and South America, Africa, Australia and Asia over the next few decades.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "The HA Group is today represented in more than 30 countries.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "The company’s 1,800 employees are dedicated to providing our customers around the world with expert advice and support. Systematic expansion builds on existing business to strengthen the leading position of Hüttenes-Albertus in the global foundry markets.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": ". We learned from our founding fathers that innovation is the decisive driving force. Therefore, we constantly continue to refine and improve our",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "and solutions. With such strong and stable roots, we are able to look beyond the horizon as we strive to innovate, add value for our customers and protect the environment.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": ", HA takes further strides in the development of increasingly environmentally-friendly products: The latest HA cold box generation uses rapeseed methyl ester, “biodiesel”, to revolutionise core production.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": ", HA introduces modern inorganic binders and raises the bar for more environmentally friendly product alternatives.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": ", the joint venture HA Química de México adds another HA company in North America and ensures that HA is now also represented in Mexico.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "Comparing to the great past inventions, the technical innovation is the result of so many improvements’ combination. But the achievements are compelling.",
+    "url": "https://www.ha-china.com/en/who-we-are/",
+    "pass": 3
+   },
+   {
+    "quote": "Today, the HA Group is one of the largest global foundry suppliers, and present in over 30 countries on all continents.",
+    "url": "https://www.ha-china.com/en/who-we-are/",
+    "pass": 3
+   },
+   {
+    "quote": "process. With over 100 years of history, the family-owned HA Group operates in more",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "superior customer value and serving as a preferred partner for foundries worldwide. To",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "better align its business processes, it needed to upgrade its subsidiaries, including",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“SAP S/4HANA Cloud Public Edition provided the",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Products and services",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Chemical products and",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Aligning subsidiary processes with global standards while meeting local requirements",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• SAP Services and Support, with a track record of successful implementations and comprehensive",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Improved operational efficiency and reduced errors in production orders through real-time data",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processing, enhanced integration across functions, and better visibility into operations",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Standardized processes and data management that increased overall financial performance",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Optimized management of bill-of-materials processes, improving accuracy that leads to less waste",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing, Druckguss, Trennmittel, Anorganik, Bindersysteme, Cold-Box, Gießereichemie, Handformguss, Hot-Box, Kokillenschlichten, Metallurgische Produkte, No-Bake, Schlichten, Speiser, Umhüllte Sande, Warm-Box, Maskenformverfahren",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aéroport Marseille Provence",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke has approximately",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacture of other chemical products n.e.c.",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "HA enters into a partnership with SATEF Hüttenes-Albertus S.p.A. in Italy.Also in 1974, foundries worldwide welcome a competent partner for innovative feeder systems with the foundation of Chemex GmbH, which, 44 years later, rebrands as Chemex Foundry Solutions GmbH.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "In Turkey, Metko Kimya Sanayi, founded in the late-1980s, rebrands as Metko HA.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "the HA family gains a UK subsidiary (later HA UK). One year later, HA begins operations in Asia,starting with Japan.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The company’s 1,800 employees are dedicated to providing our customers around the world with expert advice and support. Systematic expansion builds on existing business to strengthen the leading position of Hüttenes-Albertus in the global foundry markets.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "In the same year, HA also makes its first moves in China with the joint venture HA Foundry Auxiliary Material (HAFMaS) in Shanghai. In 2000, the company becomes a wholly-owned subsidiary of HA.",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke Revenue",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Hüttenes-Albertus Chemische Werke",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Hüttenes-Albertus Chemische Werke?",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Hüttenes-Albertus Chemische Werke have?",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "HÜTTENES-ALBERTUS Chemische Werke GmbH, Düsseldorf: Balance sheet, revenue, shareholders | Implisense",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   },
+   {
+    "quote": "Balance sheet and revenue: HÜTTENES-ALBERTUS Chemische Werke GmbH",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result, equity and the multi-year history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result and equity across every available year",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus CZ: Revenue, Profit, Employees & Net Worth | Helgi Library",
+    "url": "https://www.helgilibrary.com/companies/huttenes-albertus-cz",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus CZ is the Czech subsidiary of Hüttenes-Albertus, a German group that makes chemicals for foundries. The limited liability company (s.r.o.) is based in Děčín, was founded in 1999 and sells chemical products, mainly foundry binders and auxiliary materials, to Czech foundries.",
+    "url": "https://www.helgilibrary.com/companies/huttenes-albertus-cz",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Hüttenes-Albertusグループ：鋳造業界の未来を創る – HandsOnMetrolog... — Hüttenes-Albertusのコンピテンスセンターを紹介します。鋳造技術に特化したこのプラットフォームは、新しいアイデアを形にするためのテストを行い、包括的なプロトタイピングサービスを提供します。3Dスキャンと3D検査により、高まり続ける顧客の期待とニーズに対応します。 HandsOnMetrologyの ...",
+    "url": "https://www.handsonmetrology.com/ja/video/huttenes-albertusグループ：鋳造業界の未来を創る/",
+    "pass": 3
+   },
+   {
+    "quote": "The history of Hüttenes-Albertus - HA China — Gebr. Hüttenes and Albertuswerke join forces On 1 January 1970, the two companies merged to form Hüttenes-Albertus Chemische Werke GmbH. The unified company successfully manages to establish itself as a full-range supplier of chemicals for all common core production processes and also to secure a valuable technological lead in this increasingly global ",
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus - HA Group — Jul 9, 2026 · With a track record stretching back more than 100 years, we have become a close partner for foundries around the world – with innovative products, comprehensive service and above all, our worldwide HA family.",
+    "url": "https://www.ha-group.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Downloads Hüttenes-Albertus - HA Group — All of our downloads in one place Whether you are looking for a brochure, a certificate, terms of delivery or our general terms and conditions – this is the place where you can find all of the downloadable materials from the different pages of our website in one place. Simply click on ‘Show Categories’ to filter the documents and quickly find what you are s",
+    "url": "https://www.ha-group.com/en/media/downloads/",
+    "pass": 3
+   },
+   {
+    "quote": "岡崎ヒュッテナス・アルバータス化成株式会社 Index Page — 私たちは、岡崎鑛産物株式会社とヨーロッパ最大の鋳造用粘結剤の総合メーカーであるドイツ Hüttenes-Albertus Chemische Werke GmbH 社との間に設立された合弁企業です。フラン樹脂、フェノール・ウレタン樹脂、ポリオール・ウレタン樹脂などの鋳造用粘結剤を製造販売。また、離型剤等副資材の製造 ...",
+    "url": "https://okazakiha.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "This is Hüttenes-Albertus - HA China — HA (Hüttenes-Albertus) was founded in Germany and has a history of more than one hundred years. It is not only the global strategic partner of international automobile brands, but also one of the major pace makers in the global foundry auxiliary materials industry.",
+    "url": "https://www.ha-china.com/en/who-we-are/",
+    "pass": 3
+   },
+   {
+    "quote": "HA Group - Hüttenes-Albertus — Nov 4, 2026 · Seit über 100 Jahren stehen wir eng an der Seite der Gießereien. Mit innovativen Produkten, einem umfassenden Service und vor allem: Unserer weltweiten HA-Familie.",
+    "url": "https://www.ha-group.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Hüttenes-Albertus achieves significant ... — Hüttenes-Albertus saves six-figure procurement costs with Valantic Hüttenes-Albertus, an international manufacturer for the foundry industry, faced structural weaknesses in procurement. Its challenges included non-transparent data and limited supplier selection for solvents and packaging materials, alongside inefficient and fragmented paymen",
+    "url": "https://www.casestudies.com/company/valantic/case-study/huttenes-albertus-saves-six-figure-procurement-costs-with-valantic",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Hüttenes-Albertus as the Customer — Explore case studies featuring Hüttenes-Albertus as the customer — learn how vendors and partners helped Hüttenes-Albertus solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/huttenes-albertus",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus: Innovating foundry chemistry across the globe — HA Group aims to be the most innovative company in the foundry industry, delivering superior customer value and serving as a preferred partner for foundries worldwide. To better align its business processes, it needed to upgrade its subsidiaries, including Hüttenes-Albertus Korea, to a more scalable and cost-effective ERP solution.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Service at Hüttenes-Albertus - HA Group — Hüttenes-Albertus is proud to be the foundry industry’s partner of choice, supporting foundries with the best possible service. Foundry engineering is a complex science and requires metallurgical, mineralogical and chemical expertise, along with extensive practical knowledge.",
+    "url": "https://www.ha-group.com/en/products-and-services/service/",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus - The Foundry in the Age of Industry 4.0 ... — Oct 25, 2016 · Together with Hüttenes-Albertus, moulding materials and binder systems had already been optimised for this production process. With regards to the coating process, the au-tomated core handling held further challenges for both companies. This is illustrated in the following case study.",
+    "url": "https://www.foundry-planet.com/d/huettenes-albertus-the-foundry-in-the-age-of-industry-4-0-new-plant-technology-requires-new-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke Revenue, Funding & Valuation — Hüttenes-Albertus Chemische Werke has revenue of $10,000,000, estimated valuation of $32,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke GmbH Information - RocketReachHÜTTENES-ALBERTUS Chemische Werke GmbH, Düsseldorf: Balance ...Hüttenes-Albertus CZ: Revenue, Profit, Employees & Net Worth ...Hüttenes-Albertus Chemische Werke Financials - Craft.coHuttenes Albertus Ilarduya Information - RocketReachHüttenes-Albertus Chemische Werke Company Profile - Office ... — Hüttenes-Albertus Chemische Werke Gmb",
+    "url": "https://rocketreach.co/huttenes-albertus-chemische-werke-gmbh-profile_b43f9be9c1e15624",
+    "pass": 3
+   },
+   {
+    "quote": "HÜTTENES-ALBERTUS Chemische Werke GmbH, Düsseldorf: Balance ... — Nov 11, 2025 · Balance sheet and revenue 2023, shareholder list as PDF. HÜTTENES-ALBERTUS Chemische Werke GmbH is a GmbH (Limited Liability Company) based in Düsseldorf. Company profile on Implisense.",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus CZ: Revenue, Profit, Employees & Net Worth ... — Hüttenes-Albertus CZ is the Czech subsidiary of Hüttenes-Albertus, a German group that makes chemicals for foundries. The limited liability company (s.r.o.) is based in Děčín, was founded in 1999 and sells chemical products, mainly foundry binders and auxiliary materials, to Czech foundries.",
+    "url": "https://www.helgilibrary.com/companies/huttenes-albertus-cz",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke Financials - Craft.co — Nov 29, 2026 · Hüttenes-Albertus Chemische Werke financials data including stock price, CreditSafe score, income statement, balance sheet, cash flow, and acquistions and subsidiaries.",
+    "url": "https://craft.co/huttenes-albertus-chemische-werke/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Chemical Manufacturing",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing, Druckguss, Trennmittel, Anorganik, Bindersysteme, Cold-Box, Gießereichemie, Handformguss, Hot-Box, Kokillenschlichten, Metallurgische Produkte, No-Bake, Schlichten, Speiser, Umhüllte Sande, Warm-Box, Maskenformverfahren",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Property, Plant & Equipment",
+    "url": "https://www.helgilibrary.com/companies/huttenes-albertus-cz",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: email address, phone number, multi-year financial figures, VAT ID, and 6 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   },
+   {
+    "quote": "The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.",
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke GmbH - LinkedIn Hüttenes-Albertus Chemische Werke GmbH | 5,043 followers on LinkedIn. Inventive Foundry Solutions | Innovations in foundry chemistry support the key industries of our economy. Hüttenes-Albertus ...",
+    "url": "https://www.linkedin.com/company/ha-group-de",
+    "pass": 3
+   },
+   {
+    "quote": "GARGI HÜTTENES-ALBERTUS PRIVATE LIMITED - LinkedIn GARGI HÜTTENES-ALBERTUS PRIVATE LIMITED | 5,108 followers on LinkedIn. Inventive Foundry Solutions | Gargi HA - Part of the global foundry family We are dedicated to developing, manufacturing ...",
+    "url": "https://www.linkedin.com/company/gargi-hüttenes-albertus-private-limited",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke GmbH | LinkedIn Hüttenes-Albertus (HA Group) relies on intensive research, the use of the latest technical and digital methods and many years of sound expertise. Together with customers and partners, HA develops the solutions for tomorrow. Hüttenes-Albertus (HA) is a leading international manufacturer of chemical products for the foundry industry.",
+    "url": "https://in.linkedin.com/company/ha-group-de",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke GmbH (HA Group) - LinkedIn Hüttenes-Albertus Chemische Werke GmbH (HA Group) | 5.074 Follower:innen auf LinkedIn. HA Group - Inventive Foundry Solutions | Die HA Group ist ein weltweit führender Hersteller von chemischen Produkten für die Gießereiindustrie. 🧪🔥 Bei Hüttenes-Albertus (HA) setzen wir auf eine intensive Forschung, den Einsatz neuester technischer und ",
+    "url": "https://de.linkedin.com/company/ha-group-de",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke GmbH (HA Group) - LinkedIn Hüttenes-Albertus Chemische Werke GmbH (HA Group) | LinkedInのフォロワー数5,048人。HA Group - Inventive Foundry Solutions | Die HA Group ist ein weltweit führender Hersteller von chemischen Produkten für die Gießereiindustrie. 🧪🔥 Bei Hüttenes-Albertus (HA) setzen wir auf eine intensive Forschung, den Einsatz neuester technischer und digitaler Met",
+    "url": "https://jp.linkedin.com/company/ha-group-de",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke GmbH | DüsseldorfHüttenes Albertus - FacebookHüttenes-Albertus Chemische Werke GmbH - FacebookFoundry-Lexicon - Hüttenes-Albertus Chemische Werke GmbH...Gargi Hüttenes-Albertus Private Limited | Mumbai - FacebookIt's official:... - Hüttenes-Albertus Chemische Werke GmbH ...Hüttenes-Albertus Chemische Werke GmbH - Facebook Aug 20, 2024 · Hüttenes-Albertus Chemische",
+    "url": "https://www.facebook.com/HuettenesAlbertusGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Hüttenes-Albertus Chemische Werke GmbH - Facebook Hüttenes-Albertus Chemische Werke GmbH",
+    "url": "https://www.facebook.com/pages/Hüttenes-Albertus-Chemische-Werke-GmbH/146705512047845/",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry-Lexicon - Hüttenes-Albertus Chemische Werke GmbH... Hüttenes-Albertus is one of the world‘s leading manufacturers of chemical products for the foundry industry. The HA brand stands for a wide range of high-quality materials designed for the various mould and core making methods.",
+    "url": "https://www.facebook.com/foundrylexicon/posts/hüttenes-albertus-chemische-werke-gmbhhüttenes-albertus-is-one-of-the-worlds-lea/1292929164236984/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ha-group.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ha-group.com/medien/news-fachbeitraege/detail/corona-information-fuer-unsere-kunden-und-geschaeftspartner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.handsonmetrology.com/ja/video/huttenes-albertus%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%EF%BC%9A%E9%8B%B3%E9%80%A0%E6%A5%AD%E7%95%8C%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E5%89%B5%E3%82%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ha-china.com/en/who-we-are/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.okazaki_huttenes-albertus_chemicals_co_ltd.9be5c81d724a4a0190db2c70b49d5a23.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7799480Z:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ha-china.com/en/who-we-are/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/valantic/case-study/huttenes-albertus-saves-six-figure-procurement-costs-with-valantic",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/huttenes-albertus",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.huntress.com/partners/resellers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://whop.com/blog/reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reply.io/blog/best-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/huttenes-albertus-chemische-werke-gmbh-profile_b43f9be9c1e15624",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.helgilibrary.com/companies/huttenes-albertus-cz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ha-group-de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gargi-hüttenes-albertus-private-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/ha-group-de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/ha-group-de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HuettenesAlbertusGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Hüttenes-Albertus-Chemische-Werke-GmbH/146705512047845/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/foundrylexicon/posts/hüttenes-albertus-chemische-werke-gmbhhüttenes-albertus-is-one-of-the-worlds-lea/1292929164236984/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/ha-group-de",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HÜTTENES-ALBERTUS 日本 導入",
+   "results": [
+    "https://www.handsonmetrology.com/ja/video/huttenes-albertusグループ：鋳造業界の未来を創る/",
+    "https://www.ha-china.com/en/who-we-are/history",
+    "https://www.ha-group.com/en/",
+    "https://www.ha-group.com/en/media/downloads/",
+    "https://okazakiha.co.jp/index.html",
+    "http://www.okazakiha.co.jp/sub/gaiyou.html",
+    "https://www.ha-international.com/about-us/history"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HÜTTENES-ALBERTUS 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HÜTTENES-ALBERTUS Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.okazaki_huttenes-albertus_chemicals_co_ltd.9be5c81d724a4a0190db2c70b49d5a23.html",
+    "https://www.bloomberg.com/profile/company/7799480Z:JP",
+    "https://www.ha-china.com/en/who-we-are/",
+    "https://www.ha-group.com/en/",
+    "https://www.ha-group.com/",
+    "http://www.okazakiha.co.jp/",
+    "https://www.ha-international.com/about-us/history"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HÜTTENES-ALBERTUS manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/valantic/case-study/huttenes-albertus-saves-six-figure-procurement-costs-with-valantic",
+    "https://www.casestudies.com/customer/huttenes-albertus",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_huttenes-albertus_922423.pdf",
+    "https://www.ha-group.com/en/products-and-services/service/",
+    "https://www.foundry-planet.com/d/huettenes-albertus-the-foundry-in-the-age-of-industry-4-0-new-plant-technology-requires-new-materials/",
+    "https://www.foundry-planet.com/d/huettenes-albertus-20-year-success-story/",
+    "https://www.ha-group.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HÜTTENES-ALBERTUS white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.huntress.com/partners/resellers",
+    "https://whop.com/blog/reseller-programs/",
+    "https://reply.io/blog/best-saas-reseller-programs/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.siptrunk.com/blog/how-to-find-the-best-white-label-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HÜTTENES-ALBERTUS founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/huttenes-albertus-chemische-werke-revenue",
+    "https://rocketreach.co/huttenes-albertus-chemische-werke-gmbh-profile_b43f9be9c1e15624",
+    "https://app.implisense.com/en/companies/huettenes-albertus-chemische-werke-gmbh-duesseldorf--DEVFK4ZUBX82",
+    "https://www.helgilibrary.com/companies/huttenes-albertus-cz",
+    "https://craft.co/huttenes-albertus-chemische-werke/financials",
+    "https://rocketreach.co/huttenes-albertus-ilarduya-profile_b5c315c0f42e0f1f",
+    "https://craft.co/huttenes-albertus-chemische-werke"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HÜTTENES-ALBERTUS",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/yoneyan_ss/n/n3de6a99ea4d1",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HÜTTENES-ALBERTUS",
+   "results": [
+    "https://x.com/mikealbertus",
+    "https://x.com/",
+    "https://x.com/albertussocial",
+    "https://x.com/albertusesports",
+    "https://x.com/albertus_wih",
+    "https://x.com/TurkDokum",
+    "https://x.com/netflix/status/2125982919294398833"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HÜTTENES-ALBERTUS",
+   "results": [
+    "https://www.linkedin.com/company/ha-group-de",
+    "https://www.linkedin.com/company/gargi-hüttenes-albertus-private-limited",
+    "https://in.linkedin.com/company/ha-group-de",
+    "https://de.linkedin.com/company/ha-group-de",
+    "https://uk.linkedin.com/company/ha-group-de",
+    "https://jp.linkedin.com/company/ha-group-de",
+    "https://mx.linkedin.com/company/ha-group-de"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HÜTTENES-ALBERTUS",
+   "results": [
+    "https://www.facebook.com/HuettenesAlbertusGroup/",
+    "https://www.facebook.com/Hüttenes-Albertus-494399437321188/",
+    "https://www.facebook.com/pages/Hüttenes-Albertus-Chemische-Werke-GmbH/146705512047845/",
+    "https://www.facebook.com/foundrylexicon/posts/hüttenes-albertus-chemische-werke-gmbhhüttenes-albertus-is-one-of-the-worlds-lea/1292929164236984/",
+    "https://www.facebook.com/people/Gargi-Hüttenes-Albertus-Private-Limited/61576243184455/",
+    "https://www.facebook.com/HuettenesAlbertusGroup/posts/-its-official-the-hagroup-is-now-a-member-of-the-tfs-together-for-sustainability/713513160798521/",
+    "https://www.facebook.com/HuettenesAlbertusGroup/posts/-innovative-speisungstechnik-einfach-erklärt-jetzt-die-chemex-animationen-auf-un/816579763825193/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HÜTTENES-ALBERTUS note 社長",
+   "results": [
+    "https://www.ha-group.com/en/who-we-are/management/",
+    "https://die-deutsche-wirtschaft.de/familienunternehmen/huettenes-familie-huettenes-albertus-chemische-werke-gmbh-duesseldorf-inhaber/",
+    "https://jp.linkedin.com/company/ha-group-de",
+    "https://www.xing.com/pages/ha-group/employees",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=356565",
+    "https://www.ha-group.com/en/",
+    "https://www.ha-international.com/about-us/history"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HÜTTENES-ALBERTUS X 投稿",
+   "results": [
+    "https://www.ha-group.com/en/",
+    "https://www.ha-group.com/en/media/downloads/",
+    "https://www.ha-china.com/更多/",
+    "https://www.giesserei.eu/artikel/anzeige-huettenes-albertus-60293",
+    "https://www.ha-international.com/about-us/history",
+    "https://www.ucp-ha.ru/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

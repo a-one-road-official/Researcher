@@ -8,32 +8,108 @@
  ],
  "context": "失敗",
  "kind": "market",
- "researched_at": "2026-12-03T04:13:50.660216+00:00",
+ "researched_at": "2026-12-05T23:33:36.750507+00:00",
  "evidence": {
-  "突き合わせ・推定": [
+  "一次情報の探し方": [
    {
-    "quote": "To quantify the efficiency gains of our approach, we compare its cost against a naive generative baseline. The baseline cost is estimated by using",
+    "quote": "The World Wide Web forms the foundational data repository for modern AI, serving as the primary source for training corpora like C4",
     "url": "https://arxiv.org/html/2511.23119v1",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "Cost estimate (flops)",
+    "quote": "https://readability.readthedocs.io/_/downloads/en/latest/pdf/",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "document—we establish a standardized evaluation protocol. For the latter case, all",
     "url": "https://arxiv.org/html/2511.23119v1",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "After extraction, an ML quality predictor estimates how reliable the result is. It's a 27-feature XGBoost regression model that predicts the expected F1 score. Pages scoring below 0.80 are candidates for LLM fallback — you can route them to MinerU-HTML or another neural extractor while keeping the fast heuristic path for the 92% of pages where it works well.",
+    "quote": "Example data from WebMainBench",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "An example data from WebMainBench. It includes the raw source, the ground-truth main HTML, its Markdown conversion, and a rich set of metadata for fine-grained analysis.",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "These aren't edge cases. In the WCXB dataset, 47% of pages are non-articles. And the failures are architectural — no amount of parameter tuning within an article-focused extractor can fix them. You need a different extraction strategy for each page type.",
     "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "For an external cross-check that isn't this base's own work, trafilatura's",
+    "quote": "This is the basis for hybrid extraction pipelines: heuristic speed on most pages, neural quality on the hard cases.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"https://example.com\"",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "try to get the best of both worlds. A heuristic extractor handles every page first. An ML confidence predictor flags the ones it is unsure about, and those get routed to a neural model for a second pass. You get heuristic speed on the 90%+ of pages where it works well, and neural quality on the hard cases.",
+    "url": "https://webcontentextraction.org/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "warns that indiscriminately deleting repeated content in contracts or reports can destroy meaning, such as section identity or page order. UnRAG's rule of thumb is to keep headings, lists, code blocks, warnings, notes, examples, FAQ labels and freshness or scope metadata whenever they change meaning. Do not remove anything whose loss changes usefulness to a reader.",
+    "url": "https://blog.gyrence.com/blog/boilerplate-removal",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "allow you to control which elements of the webpage are extracted. For example, you can select for",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "for Summarization (with Examples),\" Dev.to, 2023. Available: https://dev.to/aws-",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "summarization-with-examples-jjg.",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "in this research base — 11 fixtures in the content-fidelity set, 40 article units and 17 boilerplate units. These are synthetic fixtures deliberately weighted toward the adversarial cases, so read them as mechanism, not as a real-corpus ranking.",
     "url": "https://thunderbit.com/blog/trafilatura",
     "pass": 3,
     "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "trafilatura is aimed at article-oriented main-content extraction. It is a candidate for building text corpora, readable archives, or NLP inputs from static HTML when heuristic cleaning is acceptable. The shared fixture comparison supports lower boilerplate leakage than Readability, while Readability retained more of the short and non-prose cases.",
+    "url": "https://thunderbit.com/blog/trafilatura",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Top 10 Common AI Agent Scraping Mistakes to Avoid",
+    "url": "https://blog.gyrence.com/blog/boilerplate-removal",
+    "pass": 3,
+    "first_seen": "2026-11-08"
    }
   ],
   "手順・やり方": [
@@ -206,112 +282,41 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "一次情報の探し方": [
+  "突き合わせ・推定": [
    {
-    "quote": "The World Wide Web forms the foundational data repository for modern AI, serving as the primary source for training corpora like C4",
+    "quote": "To quantify the efficiency gains of our approach, we compare its cost against a naive generative baseline. The baseline cost is estimated by using",
     "url": "https://arxiv.org/html/2511.23119v1",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "https://readability.readthedocs.io/_/downloads/en/latest/pdf/",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "document—we establish a standardized evaluation protocol. For the latter case, all",
+    "quote": "Cost estimate (flops)",
     "url": "https://arxiv.org/html/2511.23119v1",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "Example data from WebMainBench",
-    "url": "https://arxiv.org/html/2511.23119v1",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "An example data from WebMainBench. It includes the raw source, the ground-truth main HTML, its Markdown conversion, and a rich set of metadata for fine-grained analysis.",
-    "url": "https://arxiv.org/html/2511.23119v1",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "These aren't edge cases. In the WCXB dataset, 47% of pages are non-articles. And the failures are architectural — no amount of parameter tuning within an article-focused extractor can fix them. You need a different extraction strategy for each page type.",
+    "quote": "After extraction, an ML quality predictor estimates how reliable the result is. It's a 27-feature XGBoost regression model that predicts the expected F1 score. Pages scoring below 0.80 are candidates for LLM fallback — you can route them to MinerU-HTML or another neural extractor while keeping the fast heuristic path for the 92% of pages where it works well.",
     "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "This is the basis for hybrid extraction pipelines: heuristic speed on most pages, neural quality on the hard cases.",
-    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"https://example.com\"",
-    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "try to get the best of both worlds. A heuristic extractor handles every page first. An ML confidence predictor flags the ones it is unsure about, and those get routed to a neural model for a second pass. You get heuristic speed on the 90%+ of pages where it works well, and neural quality on the hard cases.",
-    "url": "https://webcontentextraction.org/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "warns that indiscriminately deleting repeated content in contracts or reports can destroy meaning, such as section identity or page order. UnRAG's rule of thumb is to keep headings, lists, code blocks, warnings, notes, examples, FAQ labels and freshness or scope metadata whenever they change meaning. Do not remove anything whose loss changes usefulness to a reader.",
-    "url": "https://blog.gyrence.com/blog/boilerplate-removal",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "allow you to control which elements of the webpage are extracted. For example, you can select for",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "for Summarization (with Examples),\" Dev.to, 2023. Available: https://dev.to/aws-",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "summarization-with-examples-jjg.",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "in this research base — 11 fixtures in the content-fidelity set, 40 article units and 17 boilerplate units. These are synthetic fixtures deliberately weighted toward the adversarial cases, so read them as mechanism, not as a real-corpus ranking.",
+    "quote": "For an external cross-check that isn't this base's own work, trafilatura's",
     "url": "https://thunderbit.com/blog/trafilatura",
     "pass": 3,
     "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "trafilatura is aimed at article-oriented main-content extraction. It is a candidate for building text corpora, readable archives, or NLP inputs from static HTML when heuristic cleaning is acceptable. The shared fixture comparison supports lower boilerplate leakage than Readability, while Readability retained more of the short and non-prose cases.",
-    "url": "https://thunderbit.com/blog/trafilatura",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Top 10 Common AI Agent Scraping Mistakes to Avoid",
-    "url": "https://blog.gyrence.com/blog/boilerplate-removal",
-    "pass": 3,
-    "first_seen": "2026-11-08"
    }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.intimatemerger.com/n/n804e57a2224f?gs=64490c709b0f0125a77399b70c84dbb1",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
     "status": "ok",
@@ -338,22 +343,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/llmoo/n/n61f9963e7c7e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/shigoto_auto_lab/n/n832ffd195e13",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/fumika_pen7/n/n4b0fde5fdf40",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "url": "https://note.com/ai_hajime_note/n/n368155ddde21",
     "status": "ok",
     "method": "http"
    },
@@ -363,8 +353,13 @@
     "method": "http"
    },
    {
-    "url": "https://substack.com/@snakajima1/p-214431027",
-    "status": "http_403",
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fumika_pen7/n/n93040ebd0f52",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -373,32 +368,7 @@
     "method": "http"
    },
    {
-    "url": "https://ts-smartplan.com/?p=9741",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://help.hatenablog.com/entry/sidebarmodules/advanced",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://webtraining.jp/wordpress/wordpress-fullsite/wordpress-fullsite03/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jin-theme.com/manual/side-menu/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nishi2002.com/3740.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jinr.jp/category-separator/",
+    "url": "https://note.com/fumika_pen7/n/na85094bd7c2c",
     "status": "ok",
     "method": "http"
    },
@@ -408,12 +378,17 @@
     "method": "http"
    },
    {
-    "url": "https://leosophia.co.jp/marketing/seo-article/",
+    "url": "https://finnext-media.com/small-business-content-repurposing-guide/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://staff.hatenablog.com/entry/2014/05/01/163941",
+    "url": "https://hebochans.xsrv.jp/blog-structure/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://100xmarketing.jp/column/seo-article-outline-template/",
     "status": "ok",
     "method": "http"
    },
@@ -423,12 +398,37 @@
     "method": "http"
    },
    {
-    "url": "https://seory.co.jp/layout/",
+    "url": "https://www.hostinger.com/jp/tutorials/wordpress-seo-tips/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://hebochans.xsrv.jp/blog-structure/",
+    "url": "https://help.hatenablog.com/entry/sidebarmodules/advanced",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://db-event.jpn.org/deim2015/paper/276.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://direct.nict.go.jp/members/ohtake/publishing/TOD13.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://jinr.jp/category-separator/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://btobmarketing-textbook.com/seo-article-writing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sounddish/n/nd758f2662500",
     "status": "ok",
     "method": "http"
    },
@@ -468,6 +468,7 @@
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 site:note.com",
    "results": [
+    "https://note.com/intimatemerger/n/n804e57a2224f",
     "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
     "https://note.com/sakamototakuma/n/nacb12b87af18",
     "https://note.com/lihaku_man/n/ne9f293e62b24",
@@ -475,75 +476,75 @@
     "https://note.com/dotai/n/n2823cc901c1a",
     "https://note.com/llmoo/n/n61f9963e7c7e",
     "https://note.com/kida_lw/n/nb6a199831026",
-    "https://biz.note.com/n/na4e823bc16bc",
     "https://biz.note.com/n/n0b4ae029e6c8",
-    "https://note.com/hearty_tapir2395/n/n67e9b218dc79"
+    "https://note.com/komarase/n/n6c78ad947672"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 17
   },
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 note",
    "results": [
-    "https://note.com/shigoto_auto_lab/n/n832ffd195e13",
-    "https://note.com/fumika_pen7/n/n4b0fde5fdf40",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://note.com/ai_hajime_note/n/n368155ddde21",
     "https://note.com/_soutao/n/nc726c582ffd8",
-    "https://substack.com/@snakajima1/p-214431027",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://note.com/fumika_pen7/n/n93040ebd0f52",
     "https://note.com/fumika_pen7/n/n7085c30ba50f",
     "https://note.com/fumika_pen7/n/na85094bd7c2c",
     "https://studyhacker.net/note-taking-6method",
-    "https://note.com/fumika_pen7/n/n6fe8735f18af",
-    "https://note.com/kida_lw/n/nb6a199831026"
+    "https://note.com/fumika_pen7/n/n400d00872a9c",
+    "https://note.com/kida_lw/n/nb6a199831026",
+    "https://note.com/komarase/n/n6c78ad947672"
    ],
    "engines": [
     "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 やり方",
-   "results": [
-    "https://www.youtube.com/watch?v=tR8-RO5q8zQ",
-    "https://ts-smartplan.com/?p=9741",
-    "https://help.hatenablog.com/entry/sidebarmodules/advanced",
-    "https://webtraining.jp/wordpress/wordpress-fullsite/wordpress-fullsite03/",
-    "https://jin-theme.com/manual/side-menu/",
-    "https://www.nishi2002.com/3740.html",
-    "https://jinr.jp/category-separator/",
-    "https://web-guided.com/1774/",
-    "https://saruwakakun.design/hey/",
-    "https://hatenablogmedia.zendesk.com/hc/ja/articles/360031014172-記事一覧モジュールの-高度なカスタマイズ"
-   ],
-   "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
   },
   {
-   "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 事例",
+   "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 やり方",
    "results": [
     "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://www.siteengine.co.jp/",
-    "https://leosophia.co.jp/marketing/seo-article/",
-    "https://staff.hatenablog.com/entry/2014/05/01/163941",
-    "https://xinobix.jp/blog/article-structure/",
-    "https://seory.co.jp/layout/",
+    "https://finnext-media.com/small-business-content-repurposing-guide/",
     "https://hebochans.xsrv.jp/blog-structure/",
-    "https://ferret-one.com/blog/article-structure",
-    "https://cone-c-slide.com/see-sla/blog/seo-structure/",
-    "https://hatenablogmedia.zendesk.com/hc/ja/articles/360031014172-記事一覧モジュールの-高度なカスタマイズ"
+    "https://100xmarketing.jp/column/seo-article-outline-template/",
+    "https://xinobix.jp/blog/article-structure/",
+    "https://www.hostinger.com/jp/tutorials/wordpress-seo-tips/",
+    "https://www.xserver.ne.jp/blog/blog-template/",
+    "https://255255255.com/mediaretriever/focus-strategy/",
+    "https://en.wikipedia.org/wiki/Self-hosting_(network)"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 29
+  },
+  {
+   "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 事例",
+   "results": [
+    "https://help.hatenablog.com/entry/sidebarmodules/advanced",
+    "https://db-event.jpn.org/deim2015/paper/276.pdf",
+    "https://direct.nict.go.jp/members/ohtake/publishing/TOD13.pdf",
+    "https://jinr.jp/category-separator/",
+    "https://www.youtube.com/watch?v=JGx_MWy2olU",
+    "https://btobmarketing-textbook.com/seo-article-writing/",
+    "https://note.com/sounddish/n/nd758f2662500",
+    "https://webst8.com/blog/blog-writing/",
+    "https://third-party.org/wordpress-popular-posts/",
+    "https://hatenablogmedia.zendesk.com/hc/ja/articles/360031014172-記事一覧モジュールの-高度なカスタマイズ"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
   },
   {
    "query": "boilerplate removal main content extraction heuristics link density evaluation trafilatura readability",
@@ -563,7 +564,7 @@
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 18
   },
   {
    "query": "site:note.com 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型",
@@ -571,77 +572,91 @@
     "https://note.com/aramodo/n/n14b6b7aadfdd",
     "https://note.com/kawaidesign/n/n3c528b932832",
     "https://note.com/hckn_3104/n/n5d93ee59ab4f",
-    "https://note.com/tsunobuchi/n/n17982922130d",
-    "https://note.com/suzukiyuto/n/nf8d732e9dbe0",
     "https://note.com/misaki_ai_work/n/ncf3719c7972c",
-    "https://note.com/hobbydevelop/n/n25b553742dcc",
-    "https://note.com/kajiken0630/n/n0bea8dd0d3d5?hl=en",
-    "https://note.com/kawaidesign/n/n79109f3ac938",
-    "https://note.com/yusukexz777/n/n9fbf99e16099"
+    "https://note.com/tsunobuchi/n/n17982922130d?hl=en",
+    "https://note.com/711704/n/n2f3277dd3846",
+    "https://note.com/kiyo_ai_note/n/n428a4366476e",
+    "https://note.com/quirky_raven119/n/nc096a099b5b8",
+    "https://note.com/matrixflow/n/n74ef0b04c485",
+    "https://note.com/kajiken0630/n/n0bea8dd0d3d5?hl=en"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   },
   {
    "query": "site:x.com 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型",
    "results": [
     "https://x.com/shota7180/article/2088098521430073500",
+    "https://x.com/tatsuki_nowave/article/2050212561438769378",
     "https://x.com/nobel_824/article/2036953599729950862",
     "https://x.com/fujikawa/status/2126450320796774884",
     "https://x.com/swarm_japan/article/2060287955533738127",
-    "https://x.com/claudecode_lab/article/2078299319661137987",
     "https://x.com/keitowebai/article/2061222002921517346",
+    "https://x.com/claudecode_lab/article/2078299319661137987",
     "https://x.com/mikami01_ai/article/2045843013273014450",
     "https://x.com/ai_ai_ailover/article/2078421184962572401",
-    "https://x.com/tatsuki_nowave/article/2050212561438769378",
-    "https://x.com/ninjacodeee"
+    "https://x.com/takabu_koiwa/status/2100064351973720164"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   },
   {
    "query": "site:linkedin.com 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型",
    "results": [
-    "https://jp.linkedin.com/pulse/level-up-your-team-communication-build-centralized-knowledge-davies-1sbsc?tl=ja",
-    "https://jp.linkedin.com/pulse/heatmap-guide-decoding-complexity-color-chartexpo-ompme?tl=ja",
-    "https://jp.linkedin.com/",
-    "https://jp.linkedin.com/learning/sharepoint-server-2016-essential-training/701683",
-    "https://www.linkedin.com/help/linkedin/answer/a519819?lang=ja",
-    "https://www.linkedin.com/help/learning/answer/a522427?lang=ja-JP",
-    "https://jp.linkedin.com/pulse/linkedin-articles-vs-posts-when-use-each-your-business-dan-burner-b7ahe?tl=ja",
-    "https://jp.linkedin.com/learning/sharepoint-server-2016-essential-training/701681",
-    "https://jp.linkedin.com/learning/business-etiquette-foundations-tools-and-documents/2896764"
+    "https://jp.linkedin.com/learning/indesign-2023-essential-training-typography-tables-and-print/2643730",
+    "https://biz.note.com/n/n0b4ae029e6c8",
+    "https://biz.note.com/n/na4e823bc16bc",
+    "https://note.com/kida_lw/n/nb6a199831026",
+    "https://note.com/ai_jikken_lab01/n/n1e98e8502d38",
+    "https://note.com/komarase/n/n6c78ad947672",
+    "https://note.com/stoneweb_sns/n/nb48b7406e0ae",
+    "https://note.com/maguronia_ml/n/n19f871c24ee6",
+    "https://note.com/hirokawa0709/n/n31c35270cc4d",
+    "https://note.com/tegakiai/n/nb281b1a01a3a"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 11
   },
   {
    "query": "site:facebook.com 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://biz.note.com/n/n0b4ae029e6c8",
+    "https://biz.note.com/n/na4e823bc16bc",
+    "https://note.com/kida_lw/n/nb6a199831026",
+    "https://note.com/ai_jikken_lab01/n/n1e98e8502d38",
+    "https://note.com/komarase/n/n6c78ad947672",
+    "https://note.com/stoneweb_sns/n/nb48b7406e0ae",
+    "https://note.com/maguronia_ml/n/n19f871c24ee6",
+    "https://note.com/hirokawa0709/n/n31c35270cc4d",
+    "https://note.com/tegakiai/n/nb281b1a01a3a",
+    "https://note.com/hearty_tapir2395/n/n67e9b218dc79"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
   },
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 note 社長",
    "results": [
-    "https://note.com/shigoto_auto_lab/n/n832ffd195e13",
-    "https://note.com/_soutao/n/nc726c582ffd8",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://note.com/fumika_pen7/n/n93040ebd0f52",
-    "https://substack.com/@snakajima1/p-214431027",
-    "https://note.com/info/n/n1574843acb3c",
-    "https://note.com/fumika_pen7/n/na85094bd7c2c",
-    "https://studyhacker.net/note-taking-6method",
-    "https://note.com/fumika_pen7/n/n6fe8735f18af",
+    "https://note.com/recommend",
+    "https://note.com/notelabsota/n/n25b91cdcd254",
+    "https://note.com/auto_tori33/n/n3e94acf6fda8",
+    "https://note.com/yossytech123/n/n1722b2844e3b",
+    "https://evernote.com/ja-jp/user-stories/how-one-users-sidebar-customization-created-the-perfect",
+    "https://note.com/ogasawarahayato/n/ne2480bf2c13b",
+    "https://note.com/tag/%E8%A8%98%E4%BA%8B%E3%81%AE%E5%9E%8B",
+    "https://en-jp.wantedly.com/companies/kadobeya/post_articles/1018712",
+    "https://note.com/notelabsota/n/nb54343d2c1d1",
     "https://note.com/kida_lw/n/nb6a199831026"
    ],
    "engines": [
@@ -654,31 +669,44 @@
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 X 投稿",
    "results": [
     "https://help.x.com/ja/using-x/articles",
-    "https://qiita.com/sunstripe2011/items/e1c880fb4fe7f57e7a73",
     "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://www.ajsa.or.jp/kentei/sns/x/x-get-recommended.html",
     "https://www.siteengine.co.jp/",
     "https://note.com/niiko_design/n/n97716e0eea19",
     "https://www.youtube.com/watch?v=Sc3ewp_bN-0",
     "https://www.xserver.ne.jp/blog/blog-template/",
-    "https://support.microsoft.com/ja-jp/teams/copilot/how-to-use-microsoft-365-copilot-in-teams-chats-and-channels",
+    "https://support.apple.com/ja-jp/guide/iphone/iphbf4977cff/ios",
+    "https://www.mouse-jp.co.jp/mouselabo/entry/2025/04/23/100195?srsltid=AY6E962Vhvu2vqzNnFYBUja1dqxuNmyMeV76bdATnB21LiToAuAzOpSE",
     "https://hatenablogmedia.zendesk.com/hc/ja/articles/360031014172-記事一覧モジュールの-高度なカスタマイズ"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
   },
   {
    "query": "boilerplate removal main content extraction heuristics link density evaluation trafilatura readability site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
+    "https://trafilatura.readthedocs.io/en/stable/extraction-overview.html",
+    "https://www.osti.gov/servlets/purl/2429881",
+    "https://mbrenndoerfer.com/writing/document-extraction-html-parsing-boilerplate-removal-trafilatura",
+    "https://pypi.org/project/trafilatura/",
+    "https://scrapegraphai.com/glossary/data-extraction/how-to-extract-only-the-main-content-from-a-web-page",
+    "https://mdisbetter.com/blog/web-content-extraction-readability-vs-trafilatura",
+    "https://bulkmd.app/blog/readability-vs-trafilatura-extractors",
+    "https://maurelf.users.greyc.fr/docs/conferences/SIGIR_2025_paper_1968.pdf",
+    "https://blog.gyrence.com/blog/boilerplate-removal"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 14,
+ "runs": 15,
  "first_researched_at": "2026-11-06T15:55:02.475695+00:00"
 }

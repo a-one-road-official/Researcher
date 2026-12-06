@@ -1,0 +1,357 @@
+{
+ "name": "Otto Fuchs",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T23:33:31.715928+00:00",
+ "official_url": "https://www.otto-fuchs.com/de/start",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Flüge ins All, weltweite Beförderung von Menschen und internationaler Transport von Gütern, Hochtechnologie im Maschinenbau, die Prägung großer Städte durch moderne Architektur:",
+    "url": "https://www.otto-fuchs.com/de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Hier finden Sie unsere aktuellen Nachrichten, Presseinformationen und alles über unsere Events.",
+    "url": "https://www.otto-fuchs.com/de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Downloads & Zertifizierungen",
+    "url": "https://www.otto-fuchs.com/de/start",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.otto-fuchs.com/de/start",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otto.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ottocap.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otto.vet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otto.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ottocap.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otto.vet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otto.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ottocap.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otto.vet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otto.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ottocap.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otto.vet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otto.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ottocap.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otto.vet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otto.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ottocap.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otto.vet/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Otto Fuchs 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Otto Fuchs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Otto Fuchs Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Otto Fuchs manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Otto Fuchs white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Otto Fuchs founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Otto Fuchs",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Otto Fuchs",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Otto Fuchs",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Otto Fuchs",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Otto Fuchs note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Otto Fuchs X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Otto_Group",
+    "https://www.otto.de/",
+    "https://ottocap.com/",
+    "https://otto.vet/",
+    "https://flow.otto.vet/en-US/account/login?return_to=/en-US/app/search/search?q=index=_internal+host=\"ip-10-30-0-69.us-east-2.compute.internal\"+source=*web_service.log+log_level=ERROR+requestid=6820ae748e7f30c426d350",
+    "https://ottocap.com/resources/catalog",
+    "https://ottoinsurance.com/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

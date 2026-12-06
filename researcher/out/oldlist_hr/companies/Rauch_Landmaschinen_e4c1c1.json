@@ -1,0 +1,426 @@
+{
+ "name": "Rauch Landmaschinen",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T23:37:15.465100+00:00",
+ "official_url": "https://rauch.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Düngerstreuer vom Hersteller | Präzise Düngung mit RAUCH",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "an unterschiedlichen Leistungsklassen der Streuer, die wir kompromisslos in der RAUCH Manufaktur „",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "und Produktion verleihen unserem Team von",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Präzision durch ausgefeilte Technologien für",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unser Sortiment der RAUCH Streuer umfasst unter anderem Zweischeibendüngerstreuer, Großflächenstreuer, Präzisionsdüngerstreuer, Pneumatik-Düngerstreuer und auch Kastendüngerstreuer für den Gemüseanbau. Für den Winterdienst bieten wir Ihnen Scheibenstreuer, Kastenstreuer oder Streuwagen.",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro Jahr führt das Testhallen-Team etwa 3.000 Streuversuche durch. Wichtigstes Ziel der Versuche ist es, Einstellungsempfehlungen für neue Düngersorten zu ermitteln und in Streutabellen zu erfassen.",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "einen unserer Händler vor Ort. Einen persönlichen Eindruck von unserer RAUCH Landmaschinenfabrik können Sie sich auch bei einer Werkführung machen. Gerne nehmen wir uns die Zeit, Ihnen unsere Produktion zu zeigen und alle Ihre Fragen kompetent zu beantworten.",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "In Deutschland entwickelt und produziert, weltweit im Einsatz.",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Auf der ganzen Welt vertrauen Landwirte, Kommunen, Großbetriebe sowie Lohnunternehmer auf die Qualität, Zuverlässigkeit und die lange Lebensdauer der RAUCH-Produkte.",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "XactMap und XCheck machen Präzisionsdüngung einfach und wirtschaftlich",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Technologischer Fortschritt auf höchstem Niveau: RAUCH AXIS 55, mehr Deckungsbeitrag pro Hektar durch Präzision, Schlagkraft und intelligente Automatisierung",
+    "url": "https://rauch.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of digital Marketing",
+    "url": "https://rauch.de/unternehmen/kontakt/ansprechpartner.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Sie haben technische Fragen zu Ihrem RAUCH-Streuer? Mit dem RAUCH Online-Service-Formular erreichen Sie den RAUCH-Kundendienst direkt. Unsere Spezialisten beantworten Ihre technischen Fragen, geben \"Erste Hilfe\" per E-Mail oder am Telefon und koordinieren den Einsatz vor Ort.",
+    "url": "https://rauch.de/unternehmen/kontakt/ansprechpartner.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rauch.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rauch.de/unternehmen/kontakt/ansprechpartner.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/rauch-na/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/rauch-na/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/rauch-na/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/rauch-na/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rauch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rauch.cc/rauch-na/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Rauch Landmaschinen 日本 導入",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Rauch Landmaschinen 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Rauch Landmaschinen Japan",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Rauch Landmaschinen manufacturing customer case study",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Rauch Landmaschinen white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Rauch Landmaschinen founded funding employees revenue",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Rauch Landmaschinen",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Rauch Landmaschinen",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Rauch Landmaschinen",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Rauch Landmaschinen",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Rauch Landmaschinen note 社長",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Rauch Landmaschinen X 投稿",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Rauch_(company)",
+    "https://en.m.wikipedia.org/wiki/Rauch",
+    "https://www.rauch.cc/company/about-us/",
+    "https://www.rauch.cc/rauch-na/",
+    "https://rauch.de/en/the-company/about-us.html",
+    "https://www.rauchinc.org/",
+    "https://irauch.com/",
+    "https://m.imdb.com/name/nm1851981/",
+    "https://www.rauch-ft.com/en/",
+    "https://rauch.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

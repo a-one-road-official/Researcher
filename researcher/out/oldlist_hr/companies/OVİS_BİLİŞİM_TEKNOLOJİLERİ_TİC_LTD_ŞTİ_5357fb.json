@@ -1,0 +1,452 @@
+{
+ "name": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T23:56:06.336585+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Ovis’ business partners include brands such as Cincoze, Sintrones, Inelmatic, AAEON, DMD, Innodisk and Advantech and provide high quality transportation and automation solutions.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Among the areas we serve; defense industry, mobile transportation, automation, digital signage projects.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ovis, one of the dynamic names in the sector, offers its customers turnkey kiosk services together with fanless industrial computers, industrial mobile computers, rugged tablets, touch panel PCs, modular industrial screen types and all the accessories required for these solutions.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ — Ovis, one of the dynamic names in the sector, offers its customers turnkey kiosk services together with fanless industrial computers, industrial mobile computers, rugged tablets, touch panel PCs, modular industrial screen types and all the accessories required for these solutions.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ovis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ovis.ist/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ovibt.com/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/yaren-çelik-6a5194230_ovis-bilisim-teknolojileri-tic-ltd-sti-activity-6917055951577448448-s96B",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ovis-bilisim-teknolojileri-tic-ltd-sti/466467476",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/ovis-bilisim-teknolojileri-tic-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/ovis-bilisim-teknolojileri-tic-ltd-sti-profile_b411e6e0ff71f1ae",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.signalhire.com/companies/ovis-bilisim-teknolojileri-tic-ltd-sti",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.ovibt.com/",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.linkedin.com/company/ovis"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.ovibt.com/",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.cbinsights.com/company/ovis-bilisim-teknolojileri-tic-sti",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ 株式会社",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.ovibt.com/",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/ovis-bilisim-teknolojileri-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＯＶİＳ　ＢİＬİŞİＭ　ＴＥＫＮＯＬＯＪİＬＥＲİ　ＴİＣ．　ＬＴＤ．　ŞＴİ",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/ovis-bilisim-teknolojileri-tic-ltd-sti",
+    "https://www.ovibt.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİSBİLİŞİMTEKNOLOJİLERİTİC.LTD.ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ Japan",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.ovibt.com/",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.cbinsights.com/company/ovis-bilisim-teknolojileri-tic-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ 日本",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.ovibt.com/",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/ovis-bilisim-teknolojileri-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ K.K.",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.ovibt.com/",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://tr.linkedin.com/company/ovis",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カーライル・グループ",
+    "https://www.linkedin.com/company/ovis",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.databricks.com/jp/company/contact/office-locations",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ Japan",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.ovibt.com/",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.cbinsights.com/company/ovis-bilisim-teknolojileri-tic-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.linkedin.com/posts/yaren-çelik-6a5194230_ovis-bilisim-teknolojileri-tic-ltd-sti-activity-6917055951577448448-s96B",
+    "https://www.maktekfuari.com/en/exhibitor-list/ovis-bilisim-teknolojileri-tic-ltd-sti-145243-3162",
+    "https://www.ovis.ist/",
+    "https://tr.linkedin.com/posts/ovis_ovis-industry40-edgecomputing-activity-7447161461904293888-tJfb",
+    "https://www.linkedin.com/posts/yaren-çelik-6a5194230_car-factory-introduces-cincozes-cv-117p1101-activity-6988843650982006784-wseW"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://incentiveguide.partner.microsoft.com/en-US/csp-indirect-reseller-incentives/microsoft-365-csp-incentive-indirect-reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/ovis-bilisim-teknolojileri-tic-ltd-sti/466467476",
+    "https://www.cbinsights.com/company/ovis-bilisim-teknolojileri-tic-sti",
+    "https://rocketreach.co/ovis-bilisim-teknolojileri-tic-ltd-sti-profile_b411e6e0ff71f1ae",
+    "https://www.signalhire.com/companies/ovis-bilisim-teknolojileri-tic-ltd-sti",
+    "https://www.marketinsidedata.com/en/company/ovis-bilisim-teknolojileri/f0c55e5cec40ae421b9810e2b28de118",
+    "https://tr.linkedin.com/company/ovis",
+    "https://contactout.com/company/Ovis-Bilisim-Teknolojileri-Tic-Ltd-Sti-44933"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ",
+   "results": [
+    "https://note.com/aiaicreate/n/n393a78856269",
+    "https://note.com/fab_kanano",
+    "https://note.com/brave_raven4464",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/bushcraftbox/n/n0368791bad6f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ",
+   "results": [
+    "https://x.com/MegSti",
+    "https://x.com/ayrintiproje",
+    "https://jf.x.com/images/media-preview/2124819597530652969",
+    "https://x.com/CnrSistemLtd",
+    "https://x.com/dmzbilisim",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ",
+   "results": [
+    "https://www.linkedin.com/company/ovis",
+    "https://tr.linkedin.com/company/ovi-bilişim-teknolojileri",
+    "https://www.linkedin.com/jobs/view/elektrik-teknisyeni-at-ovis-bilisim-teknolojileri-tic-ltd-sti-4025240918",
+    "https://tr.linkedin.com/in/mehmet-tayyip-mutlu-906582219",
+    "https://tr.linkedin.com/in/cihan-aksoy-035255160",
+    "https://tr.linkedin.com/in/oğulcan-öztürk-370095383",
+    "https://in.linkedin.com/company/phoenix-contact-turkey"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ",
+   "results": [
+    "https://www.facebook.com/oxitbilisimteknolojileri/",
+    "https://www.facebook.com/OvaBilisimSistemleri/",
+    "https://www.facebook.com/OvisBilisim/",
+    "https://www.facebook.com/oxitbilisimteknolojileri/posts/oxit-bilişim-teknolojileri-ltd-ştiteknopark-ankarada/2280497212035893/",
+    "https://www.facebook.com/FabrikaBilisim/",
+    "https://www.facebook.com/ModaMakinaBilisimTeknolojileri/",
+    "https://www.facebook.com/pages/Özilke-bilişim-teknolojileri-iç-ve-dış-tic-ltd-şti/2316260645291300/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ note 社長",
+   "results": [
+    "https://www.ovis.ist/",
+    "https://www.ovis.ist/wp-content/uploads/2026/09/OVIS_Katalog_2026_TR_eposta_ikili_sayfa.pdf",
+    "https://www.ovibt.com/",
+    "https://www.sahaistanbul.org.tr/en/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://tr.linkedin.com/company/ovis",
+    "https://www.sahaistanbul.org.tr/firma/ovis-bilisim-teknolojileri-ticaret-limited-sirketi",
+    "https://www.cbinsights.com/company/ovis-bilisim-teknolojileri-tic-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OVİS BİLİŞİM TEKNOLOJİLERİ TİC. LTD. ŞTİ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

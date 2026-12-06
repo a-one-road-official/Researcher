@@ -1,0 +1,470 @@
+{
+ "name": "Wajer Yachts B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T23:27:29.419426+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Wajer Yachts BV - Company Profile and News - Bloomberg Markets — Oct 10, 2002 · Wajer Yachts B.V. designs, manufactures, and services yachts. The Company provides worldwide customer service, yacht maintenance, manages sales and marketing of its vessels.",
+    "url": "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://wajer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wajer.com/pre-owned",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/wajer-yachts-bv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.quotenet.nl/zakelijk/a61577614/dries-wajer-interview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/HYBE_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jfsan.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jac-recruitment.jp/market/multi-national-company/gaishi-japanese-corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wajer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boats.com/boats-for-sale/?country=japan&make=wajer",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://wajer.com/find-your-wajer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/superhero-cheesecake/case-study/wajer-yachts-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pimvandaelen.com/work/wajer-yachts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wajer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moleculesocial.com/case-studies/wayer-yachts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Wajer_Yachts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/wajer-yachts/449575524",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/wajer-yachts-profile_b4552daefc97cc93",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/wajer-yachts",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wajer Yachts B.V.",
+   "results": [
+    "https://wajer.com/",
+    "https://wajer.com/department/shipyard",
+    "https://www.linkedin.com/company/wajer-yachts-bv/",
+    "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "https://arconyachts.com/shipyards/wajer-yachts",
+    "https://companyinfo.nl/organisatieprofiel/bouw-van-sport-en-recreatievaartuigen/wajer-yachts-b-v-heeg-01097775-000016362500",
+    "https://www.hiswa.nl/en/boats-for-sale/yachtbuilders/4265/wajer-yachts-b-v"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Wajer Yachts B.V.",
+   "results": [
+    "https://wajer.com/",
+    "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "https://www.linkedin.com/company/wajer-yachts-bv/",
+    "https://wajer.com/about",
+    "https://www.hiswa.nl/bedrijven/hiswa-erkende-bedrijven/4265/wajer-yachts-b-v",
+    "https://www.yachtbuyer.com/en/wajer",
+    "https://www.yachtworld.com/brands/wajer/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. 株式会社",
+   "results": [
+    "https://wajer.com/",
+    "https://wajer.com/department/shipyard",
+    "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "https://www.linkedin.com/company/wajer-yachts-bv/",
+    "https://www.hiswa.nl/en/hiswa-certified-yachtbrokers/4265/wajer-yachts-b-v",
+    "https://pitchbook.com/profiles/company/149778-10",
+    "https://jp.linkedin.com/company/wajer-yachts-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｗａｊｅｒ　Ｙａｃｈｔｓ　Ｂ．Ｖ．",
+   "results": [
+    "https://wajer.com/",
+    "https://wajer.com/contact",
+    "https://arconyachts.com/shipyards/wajer-yachts",
+    "https://www.linkedin.com/company/wajer-yachts-bv/",
+    "https://www.hiswa.nl/en/boats-for-sale/yachtbuilders/4265/wajer-yachts-b-v",
+    "https://itboat.com/en/builder/850-wajer-ZOk0K/for-sale",
+    "https://companyinfo.nl/organisatieprofiel/bouw-van-sport-en-recreatievaartuigen/wajer-yachts-b-v-heeg-01097775-000016362500"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WajerYachtsB.V.",
+   "results": [
+    "https://wajer.com/",
+    "https://wajer.com/about",
+    "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "https://www.hiswa.nl/en/boats-for-sale/yachtbuilders/4265/wajer-yachts-b-v",
+    "https://www.hiswa.nl/bedrijven/hiswa-erkende-bedrijven/4265/wajer-yachts-b-v",
+    "https://www.highperformr.ai/company/wajer-yachts-bv",
+    "https://theluxuryeditor.com/business-spotlight/spotlight-on-wajer-yachts/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. Japan",
+   "results": [
+    "https://wajer.com/",
+    "https://www.boats.com/boats-for-sale/?country=japan&make=wajer",
+    "https://wajer.com/find-your-wajer",
+    "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "https://jp.linkedin.com/company/wajer-yachts-bv",
+    "https://www.boatinternational.com/profiles/wajer-yachts--8181",
+    "https://www.linkedin.com/company/wajer-yachts-bv/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. 日本",
+   "results": [
+    "https://wajer.com/",
+    "https://wajer.com/department/shipyard",
+    "https://jp.linkedin.com/company/wajer-yachts-bv",
+    "https://arconyachts.com/shipyards/wajer-yachts",
+    "https://www.linkedin.com/company/wajer-yachts-bv/",
+    "https://www.hiswa.nl/en/boats-for-sale/yachtbuilders/4265/wajer-yachts-b-v",
+    "https://www.moranyachts.com/builders/wajer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. K.K.",
+   "results": [
+    "https://wajer.com/",
+    "https://wajer.com/department/shipyard",
+    "https://arconyachts.com/shipyards/wajer-yachts",
+    "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "https://www.linkedin.com/company/wajer-yachts-bv/",
+    "https://www.boatinternational.com/profiles/wajer-yachts--8181",
+    "https://www.moranyachts.com/builders/wajer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. 日本 導入",
+   "results": [
+    "https://wajer.com/",
+    "https://wajer.com/pre-owned",
+    "https://jp.linkedin.com/company/wajer-yachts-bv",
+    "https://www.quotenet.nl/zakelijk/a61577614/dries-wajer-interview/",
+    "https://www.moranyachts.com/builders/wajer/",
+    "https://theluxuryeditor.com/business-spotlight/spotlight-on-wajer-yachts/",
+    "https://www.mby.com/news/wajer-44s-first-look-built-to-order-and-beautifully-judged-134446"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/HYBE_JAPAN",
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "http://www.jfsan.org/",
+    "https://www.jac-recruitment.jp/market/multi-national-company/gaishi-japanese-corporation/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.jotun.com/ww-en/contact-us",
+    "https://www.wtwco.com/ja-jp/news/2024/12/notification-of-business-entities-name-change-in-japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. Japan",
+   "results": [
+    "https://wajer.com/",
+    "https://www.boats.com/boats-for-sale/?country=japan&make=wajer",
+    "https://wajer.com/find-your-wajer",
+    "https://www.bloomberg.com/profile/company/2112484D:NA",
+    "https://jp.linkedin.com/company/wajer-yachts-bv",
+    "https://www.boatinternational.com/profiles/wajer-yachts--8181",
+    "https://www.linkedin.com/company/wajer-yachts-bv/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/superhero-cheesecake/case-study/wajer-yachts-customer-case-study",
+    "https://www.pimvandaelen.com/work/wajer-yachts/",
+    "https://wajer.com/",
+    "https://www.moleculesocial.com/case-studies/wayer-yachts",
+    "https://www.hullvane.com/project/11-8m-wajer-38s/",
+    "https://www.excoretechnologies.com/en/industry-impact/success-stories-wajer-yachts/",
+    "https://www.thegentlemansjournal.com/article/keeping-it-in-the-family-wajer-yachts/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.google.com/",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Wajer_Yachts",
+    "https://www.zoominfo.com/c/wajer-yachts/449575524",
+    "https://rocketreach.co/wajer-yachts-profile_b4552daefc97cc93",
+    "https://compworth.com/company/wajer-yachts",
+    "https://pitchbook.com/profiles/company/149778-10",
+    "https://www.thecompanycheck.com/company/b/wajer-yachts/w8gwwh7bypzm9y5g7",
+    "https://www.northdata.com/Wajer+Super+Yachts+B·V·,+Lemmer/KVK+76654591"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Wajer Yachts B.V.",
+   "results": [
+    "https://note.com/world_money/n/n21e6d5b4a7dd",
+    "https://note.com/seigo77",
+    "https://note.com/hatsumuradesu/n/n6c669815ff19",
+    "https://note.com/ikinokore_3k/n/nf2345e0fb9bf",
+    "https://note.com/shv12/n/n1cf50c3c56f8",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/fukuso_sutaro/n/nf365aa7a3733"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Wajer Yachts B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Wajer Yachts B.V.",
+   "results": [
+    "https://www.linkedin.com/company/wajer-yachts-bv/",
+    "https://nl.linkedin.com/company/wajer-yachts-bv",
+    "https://es.linkedin.com/company/wajer-yachts-bv",
+    "https://nl.linkedin.com/in/dries-wajer-32b287197",
+    "https://www.linkedin.com/posts/wajer-yachts-bv_we-spent-the-day-with-dries-wajer-our-managing-activity-7326541255767699456-zzKt",
+    "https://nl.linkedin.com/in/hans-v-81720628",
+    "https://nl.linkedin.com/in/harry-visser-0360b177"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Wajer Yachts B.V.",
+   "results": [
+    "https://www.facebook.com/wajeryachts/",
+    "https://www.facebook.com/wajeryachts/posts/the-details-evolve-but-the-identity-stays-the-same-ronald-van-hulst-director-of/1585689940264513/",
+    "https://www.facebook.com/wajeryachts/videos/1090396093584846/",
+    "https://www.facebook.com/wajeryachts/posts/the-wajer-38-on-home-watersdennis-shows-us-aroundmore-dates-in-our-journal-link-/1523862546447253/",
+    "https://www.facebook.com/p/Wajer-Yachts-Careers-61560067626179/",
+    "https://www.facebook.com/wajeryachts/posts/30-wajers-one-iconic-harbor-welcome-to-the-monaco-yacht-show-2026-️/1543356941164480/",
+    "https://www.facebook.com/wajeryachts/videos/our-new-wajer-44-s-in-full-speed-wajer44s-wajer-yachts-wajeryachts-launch-mallor/479848681606121/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. note 社長",
+   "results": [
+    "https://wajer.com/",
+    "https://nl.linkedin.com/in/dries-wajer-32b287197",
+    "https://wajer.com/journal-detail/a-family-affair",
+    "https://www.cbinsights.com/company/wajer-yachts/people",
+    "https://pitchbook.com/profiles/company/149778-10",
+    "https://www.thegentlemansjournal.com/article/keeping-it-in-the-family-wajer-yachts/",
+    "https://fd.nl/podcast/fd-persoonlijk-de-podcast/60126056/jachtenbouwer-dries-wajer-een-boot-aan-trump-verkopen-gaat-me-te-ver"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wajer Yachts B.V. X 投稿",
+   "results": [
+    "https://wajer.com/",
+    "https://wajer.com/department/shipyard",
+    "https://www.instagram.com/wajer_yachts/",
+    "https://www.linkedin.com/company/wajer-yachts-bv/",
+    "https://www.moranyachts.com/builders/wajer/",
+    "https://www.yachtbuyer.com/en/wajer",
+    "https://www.facebook.com/wajeryachts/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

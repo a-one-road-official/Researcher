@@ -1,0 +1,886 @@
+{
+ "name": "SMA Solar Technology",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T23:45:09.471784+00:00",
+ "official_url": "https://www.forbes.com/companies/sma-solar-technology/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1981",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Niestetal",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Upgrade To Receive Expanded Profile Features",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Here are all the best new movies and TV shows to watch this weekend on Netflix, Prime Video, Disney+, Paramount+, HBO Max and in theaters.",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Did Belle Burden Miss That There’s Much Discontent In Happy Marriages?",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "To not express discontent about one's marriage is arguably an expression of enormous amounts of discontent.",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Trump’s OPEC Gamble Could Backfire On American Oil Producers",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Trump's reported efforts to weaken OPEC could lower oil prices, but that may come at a cost to American shale producers and future U.S. oil production.",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Gold And Silver Prices Are Falling—But Don’t Expect Jewelry To Get Much Cheaper Before The Holidays",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Gold and silver prices have fallen far from all-time peaks reached in early 2026, but analysts say jewelry costs may still remain elevated this holiday season as lower prices haven’t “hit the shelf yet.”",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "The employers on this global ranking were rated highest by female employees due to competitive pay, expansive benefits and representation of women in leadership roles.",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Forbes Licensing & Syndication Content Partnerships - Forbes Connect",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Looking for Forbes.com content?",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Content, Your Platform",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver Value With A Forbes Content Partnership",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Forbes is the world’s most trusted source for business, finance, technology, leadership and entrepreneurial analysis and insights. Through Forbes licensing, you can integrate our award-winning journalism and proprietary data into your platforms, and publications.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Licensing Opportunities - Our Content, Your Platform",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Leadership, C-Suite, & Entrepreneurship Insights",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Interviews and Insights from world-renowned leaders and experts",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Videos, Podcasts and Other Media",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "How Our Partners Leverage Forbes Content",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Forbes is open to a number of partnership opportunities, including traditional syndication deals and revenue share models. We can deliver volume or focus on topics specific to your industry through our wide range of staff and contributor content. Forbes works with partners to deliver customized content feeds tailor-made to brands and publications.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Power smart devices, AI assistants, and newsfeeds with trusted content.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide investors and clients with real-time business and market analysis.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Specialized Content Licensing Solutions",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Syndicate Forbes content directly to your website, work portal, or educational platform to meet your audience where they work and learn. Delivered through a dedicated RSS feed, we create tailor-made content to meet your users’ needs.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring prestige and credibility to your platform by showcasing Forbes’ renowned rankings, from Forbes Billionaires to Best Startup Employers.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Empower business leaders with exclusive interviews, commentary and trend analysis from top executives and thought leaders.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Content focused on your geographical area when possible.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Content that speaks to entrepreneurs, executives and innovators worldwide.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "When you license Forbes content you will receive a unique feed managed by Forbes employees who are dedicated to your audience and business needs. Explore some of our feed options below.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "For over a century, Forbes has transformed complex financial and corporate topics into sharp and accessible insights for professionals, entrepreneurs and investors. Now you can license Forbes expert business journalism for your audiences, employees or students.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Our leadership content explores the mindset, habits and strategies of successful leaders and entrepreneurs across industries. We offer actionable insights on decision-making and team building. Use our leadership content to help guide your teams towards success.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep up to date with the latest moves from the most successful leaders around the globe. From our real-time billionaires list to interviews and profiles of today’s business titans, partner with Forbes to gain insights on the world’s wealthiest people.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Get strategic insights from top executives navigating high-stake decision making. Our content covers leadership trends and the evolving roles of C-Suite professionals and senior leaderships. Partner with Forbes to gain access to the insights from top business leaders.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Forbes content spotlights cutting-edge technologies transforming business and investing. From breakthroughs in Artificial intelligence to disruptive start-ups, our content examines how leaders harness innovation to drive growth and deliver a competitive advantage.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "The investment landscape Warren Buffett mastered shifted long ago. His death may mark the end of the era when human ingenuity leads the investment world.",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Built Protein Bar Founder Is A Billionaire Thanks To $2.8 Billion Sale To Hershey",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Nick Greer started the protein bar brand in 2018. Less than a decade later, the Mormon from Utah is arguably the single biggest winner in the food industry in the past…",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign Up For The Billie Newsletter: Inside, how a former teenage coding prodigy made a $3.2 billion AI fortune before turning 30—and is now worried about AI.",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "What they crave now is harder to get: human work. Ali Ansari is the man who provides it.",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "In an exclusive interview, the ex-wife of Zoho co-founder Sridhar Venmbu alleges he shifted shares without telling her. “He pulled the rug out from under me,” she says.",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "With entry-level employment tight and AI spreading, Forbes ranked the colleges whose graduates earn the most—and found lessons that go well beyond internships and majors.",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "As Paid Family And Sick Leave Spreads To 14 Blue States, Small Businesses Struggle",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Despite November’s job losses, economists see signs of improving career opportunities. But inflation and sluggish hiring could impact the labor market landscape in 2027.",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how human connection can help you bypass automated hiring filters, build relationships with future peers, earn referrals, and uncover career opportunities.",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "A new ranking identifies 10 careers with low AI exposure that don’t require a college degree. Compare pay, projected openings and how quickly you can get started.",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The buck stops with the top leader means that they must take responsibility during a crisis, hold final decision authority, and protect their team by accepting…",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharma Procurement Has An AI Readiness Edge Hiding In Its SOPs",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Only 23% of CPOs see very high AI value on cost and commercial outcomes. Pharma procurement can improve by turning its GxP SOPs into decision rules AI agents can follow.",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2026, disabled people took the world's biggest stages, from primetime TV to the Met Gala. On International Day of Persons with Disabilities, a look at the year's wins.",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "As Illinois Builds Its Next Generation Of Manufacturing Workers, Can Training Keep Up?",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Illinois plans advanced manufacturing future with Hyundai and training investments.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "How Education Trends Are Influencing Future Workforce Readiness",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Will robots replace humans, or will they do work we can't or won't do. Here's one robotics company CEO with a surprising answer ... and a remarkably intelligent strategy.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Health insurance costs are squeezing manufacturers. Explore five ways to rethink coverage, manage risk and protect employee care without simply shifting the bill.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The U.S. government assesses security by how fast weapons can be replaced. Programs take on average more than 12 yrs to deliver. To help defense manufacturers, Tulip…",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Midterm Voters Disapproved Of Trump’s Tariffs And Immigration Policies",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "U.S. voters in the midterm elections expressed dissatisfaction with the Trump administration’s trade and immigration policies.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dave Evans argues humanoid robots now hinge on manufacturing, not AI: scaling needs precision parts, actuators and magnets, so the U.S. must build the industrial base.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "From Toys To Tools: Bambu Lab’s Third Gen 3D Printer Makes Multi-Material Manufacturing Just Work",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Engineering, Manufacturing",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Virtual Power Plants To The Rescue",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "As Illinois Builds Its Next Generation Of Manufacturing Workers, Can Training Keep Up?",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Illinois plans advanced manufacturing future with Hyundai and training investments.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Epoch Biodesign has bought a Spanish nylon plant and aims to use enzymes to turn textile waste into nylon 66 for less than it costs to make virgin nylon.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "How Manufacturers Can Respond To Rising Health Insurance Costs",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Health insurance costs are squeezing manufacturers. Explore five ways to rethink coverage, manage risk and protect employee care without simply shifting the bill.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Army Is About To Test Where America’s Factories Break",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The U.S. government assesses security by how fast weapons can be replaced. Programs take on average more than 12 yrs to deliver. To help defense manufacturers, Tulip…",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Robot Revolution Needs An Industrial Base To Match",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dave Evans argues humanoid robots now hinge on manufacturing, not AI: scaling needs precision parts, actuators and magnets, so the U.S. must build the industrial base.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "From Toys To Tools: Bambu Lab’s Third Gen 3D Printer Makes Multi-Material Manufacturing Just Work",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Roman Kopylov def. Israel Adesanya on 3 days' notice. Full UFC Fight Night results, Ian Machado Garry's TKO of Amosov and Mairon Santos' head-kick KO.",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Pope, in his third season at Kentucky, has been on the hot seat for much of the early part of this season",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Did Belle Burden Miss That There’s Much Discontent In Happy Marriages?",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "To not express discontent about one's marriage is arguably an expression of enormous amounts of discontent.",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "The employers on this global ranking were rated highest by female employees due to competitive pay, expansive benefits and representation of women in leadership roles.",
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Forbes is open to a number of partnership opportunities, including traditional syndication deals and revenue share models. We can deliver volume or focus on topics specific to your industry through our wide range of staff and contributor content. Forbes works with partners to deliver customized content feeds tailor-made to brands and publications.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Share leadership and innovation insights that inspire employees and clients.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "When you license Forbes content you will receive a unique feed managed by Forbes employees who are dedicated to your audience and business needs. Explore some of our feed options below.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "For over a century, Forbes has transformed complex financial and corporate topics into sharp and accessible insights for professionals, entrepreneurs and investors. Now you can license Forbes expert business journalism for your audiences, employees or students.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Why There Will Never Be Another Warren Buffett",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "The investment landscape Warren Buffett mastered shifted long ago. His death may mark the end of the era when human ingenuity leads the investment world.",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Warren Buffett Died A Bigger Philanthropist Than Carnegie, Rockefeller Or Mellon",
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "AGLT: First Pure-Play Humanoid Robot Company Starts Trading On Nasdaq Today",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The United States has its first pure-play humanoid robotics company on public markets, as Agility Robotics lists as AGLT on the NASDAQ.",
+    "url": "https://www.forbes.com/manufacturing/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Interested in licensing Forbes content or building a syndication partnership? Contact us today by filling out the below form to explore how Forbes can power your platform.",
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "Should You Use AI To Write Work Emails? Read This Before You Hit Send",
+    "url": "https://www.forbes.com/careers/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.forbes.com/companies/sma-solar-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/sites/purdue-university/2026/11/02/from-campus-to-industry-inside-purdue-universitys-impactful-partnerships-with-accenture-and-google/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/connect/content-partnerships/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/daily-cover-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/sites/jp-morgan-payments/2026/11/09/5-payments-challenges-to-navigate-for-global-growth/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/lists/japan-billionaires/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/careers-at-forbes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/sites/johntamny/2026/12/05/whom-do-you-trust-about-china-jensen-huang-or-pundits--politicians/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/sites/careers-at-forbes/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/sites/the-billie/2026/11/30/meet-the-29-year-old-ai-billionaire-whos-now-warning-about-ai/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/02/this-robot-ceo-turns-down-customers-who-only-want-to-replace-human-workers/?ss=manufacturing",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/sites/natanlinder/2026/11/19/the-army-is-about-to-test-where-americas-factories-break/?ss=manufacturing",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/sites/johnkoetsier/2026/11/05/aglt-first-pure-play-humanoid-robot-company-starts-trading-on-nasdaq-today/?ss=manufacturing",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://imageio.forbes.com/specials-images/imageserve/6aff5e75e69ca3cd3f44c9f5/0x0.jpg?format=jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.facebook.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/login.php/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/�%",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://l.facebook.com/facebook/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.spotify.com/us/download/windows/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://open.spotify.com/download/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.spotify.com/us/download/other/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://open.spotify.com/intl-ja/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.moonshinegrill.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moonshinegrill.com/menus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moonshinegrill.com/locations/avery-ranch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moonshinegrill.com/events/catering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lodgeworks.com/hotel/archer-hotel-austin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archerhotel.com/austin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archerhotel.com/austin/location",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archer.hotels-texas.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ice_hockey",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ice_hockey_in_the_United_States",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nhl.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iihf.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SMA Solar Technology 日本 導入",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/�%",
+    "https://l.facebook.com/facebook/",
+    "https://l.facebook.com/r.php/?display=page",
+    "https://upload.facebook.com/login/identify/",
+    "https://m.me/www.facebook.com",
+    "https://business.facebook.com/",
+    "https://www.meta.com/facebook-app/",
+    "https://www.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SMA Solar Technology 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.spotify.com/us/download/windows/",
+    "https://open.spotify.com/download/",
+    "https://www.spotify.com/us/download/other/",
+    "https://spotify.link/",
+    "https://open.spotify.com/",
+    "https://connect.spotify.com/download",
+    "https://apps.microsoft.com/detail/9ncbcszsjrsb?hl=en-US&gl=US",
+    "https://accounts.spotify.com/en/login",
+    "https://open.spotify.com/home",
+    "https://www.techspot.com/downloads/5223-spotify.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "SMA Solar Technology Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SMA Solar Technology manufacturing customer case study",
+   "results": [
+    "https://www.moonshinegrill.com/",
+    "https://www.moonshinegrill.com/menus/",
+    "https://www.moonshinegrill.com/locations/avery-ranch",
+    "https://www.moonshinegrill.com/events/catering",
+    "https://www.moonshinegrill.com/locations/downtown-austin",
+    "https://www.moonshinegrill.com/reservations",
+    "https://www.moonshinegrill.com/events/sunday-house",
+    "https://www.moonshinegrill.com/about/",
+    "https://www.moonshinegrill.com/events/",
+    "https://www.moonshinegrill.com/locations"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "SMA Solar Technology white label OR reseller OR partner program",
+   "results": [
+    "https://lodgeworks.com/hotel/archer-hotel-austin/",
+    "https://archerhotel.com/austin",
+    "https://archerhotel.com/austin/location",
+    "https://archer.hotels-texas.com/en/",
+    "https://www.airbnb.com/rooms/1812849995911997371",
+    "https://www.booking.com/hotel/us/archer-austin.html",
+    "https://archer.austin-tx-hotels.com/en/",
+    "https://www.tripadvisor.com/Hotel_Review-g30196-d9807437-Reviews-Archer_Hotel_Austin-Austin_Texas.html",
+    "https://www.hotelsone.com/austin-hotels-us/archer-hotel-austin-at-the-domain.html",
+    "https://www.myboutiquehotel.com/en/boutique-hotels-austin/archer-hotel-austin.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "SMA Solar Technology founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ice_hockey",
+    "https://en.wikipedia.org/wiki/Ice_hockey_in_the_United_States",
+    "https://www.nhl.com/",
+    "https://www.iihf.com/",
+    "https://www.britannica.com/sports/ice-hockey",
+    "https://www.flashscore.com/hockey/",
+    "https://www.olympics.com/en/sports/ice-hockey/",
+    "https://www.espn.com/nhl/",
+    "https://www.iihf.com/en/",
+    "https://www.livesport.com/hockey/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:note.com SMA Solar Technology",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com SMA Solar Technology",
+   "results": [
+    "https://en.wikipedia.org/wiki/Diffuse_sky_radiation",
+    "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/10.20/related/rwa/why-is-the-sky-blue-or-red/",
+    "https://spaceplace.nasa.gov/blue-sky/en/",
+    "https://biologyinsights.com/is-the-sky-ever-green-the-science-of-sky-colors/",
+    "https://www.sciencetimes.com/articles/62870/20261109/why-does-sky-change-colors-science-behind-blue-skies-red-sunsets.htm",
+    "https://www.timeanddate.com/astronomy/red-sunset.html",
+    "https://www.sciencenewstoday.org/what-color-is-the-sky-actually-the-science-explained",
+    "https://thesunrisesandsets.com/why-the-sky-turns-red-at-sunrise-and-sunset",
+    "https://scied.ucar.edu/learning-zone/atmosphere/appearance-sky",
+    "https://biologyinsights.com/what-color-is-the-sky-actually-the-science-explained/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com SMA Solar Technology",
+   "results": [
+    "https://en.wikipedia.org/wiki/Diffuse_sky_radiation",
+    "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/10.20/related/rwa/why-is-the-sky-blue-or-red/",
+    "https://biologyinsights.com/is-the-sky-ever-green-the-science-of-sky-colors/",
+    "https://www.sciencetimes.com/articles/62870/20261109/why-does-sky-change-colors-science-behind-blue-skies-red-sunsets.htm",
+    "https://www.sciencenewstoday.org/what-color-is-the-sky-actually-the-science-explained",
+    "https://thesunrisesandsets.com/why-the-sky-turns-red-at-sunrise-and-sunset",
+    "https://www.timeanddate.com/astronomy/red-sunset.html",
+    "https://scied.ucar.edu/learning-zone/atmosphere/appearance-sky",
+    "https://biologyinsights.com/what-color-is-the-sky-actually-the-science-explained/",
+    "https://gml.noaa.gov/grad/about/redsky/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "site:facebook.com SMA Solar Technology",
+   "results": [
+    "https://www.sspp-parish.org/",
+    "https://www.yelp.com/search?find_desc=Catholic+Churches&find_loc=Tucson,+AZ",
+    "https://cathedral-staugustine.org/",
+    "https://diocesetucson.org/parishfinder",
+    "https://www.catholicchurchtimes.com/churches/united-states/arizona/tucson",
+    "https://www.yelp.com/search?find_desc=Catholic+Church&find_loc=Tucson,+AZ",
+    "https://diocesetucson.org/parishes",
+    "https://catholicchurch.directory/city/az-tucson",
+    "https://catholicmasstime.org/church/city/arizona/tucson/",
+    "https://www.catholicdirectory.com/arizona/tucson"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMA Solar Technology note 社長",
+   "results": [
+    "https://maps.google.com/",
+    "https://support.google.com/maps/answer/144349?hl=en&co=GENIE.Platform=Android",
+    "https://support.google.com/maps/answer/6258979?hl=en&co=GENIE.Platform=iOS",
+    "https://webapps.stackexchange.com/questions/90918/google-maps-how-do-i-start-a-route-that-ive-saved-to-my-maps",
+    "https://webapps.stackexchange.com/questions/4438/create-a-google-maps-link-to-a-specific-location",
+    "https://support.google.com/maps/answer/6230175?hl=en-GB&co=GENIE.Platform=Desktop",
+    "https://support.google.com/business/answer/7107242/",
+    "https://support.google.com/maps/?hl=no",
+    "https://support.google.com/maps/community?hl=es",
+    "https://support.google.com/business/answer/16043467?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMA Solar Technology X 投稿",
+   "results": [
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/manage-organizations-for-a-work-or-school-account-in-the-my-account-portal",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-gb/contactus"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

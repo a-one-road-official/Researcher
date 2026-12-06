@@ -1,0 +1,333 @@
+{
+ "name": "Schneider Electric Automation",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AUMS不適合",
+ "researched_at": "2026-12-05T23:41:18.532352+00:00",
+ "official_url": "https://www.se.com/us/en/all-products/#overview",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "You don't have permission to access \"http://www.se.com/us/en/all-products/\" on this server.",
+    "url": "https://www.se.com/us/en/all-products/#overview",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.se.com/us/en/all-products/#overview",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_Electric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_National",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_Electric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_National",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_Electric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_National",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_Electric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_National",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_Electric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_National",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_Electric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schneider_National",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Schneider Electric Automation 日本 導入",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Schneider Electric Automation 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Schneider Electric Automation Japan",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Schneider Electric Automation manufacturing customer case study",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Schneider Electric Automation white label OR reseller OR partner program",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Schneider Electric Automation founded funding employees revenue",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Schneider Electric Automation",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Schneider Electric Automation",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Schneider Electric Automation",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Schneider Electric Automation",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Schneider Electric Automation note 社長",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Schneider Electric Automation X 投稿",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Schneider_Electric",
+    "https://en.m.wikipedia.org/wiki/Schneider_National",
+    "https://www.se.com/us/en/",
+    "https://www.se.com/ww/en/",
+    "https://schneiderjobs.com/",
+    "https://dsl.schneider-electric.com/",
+    "https://schneider.com/company/about",
+    "https://www.linkedin.com/company/schneider-electric/",
+    "https://shop.se.com/pro/us/en/",
+    "https://schneider.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）"
+ }
+}

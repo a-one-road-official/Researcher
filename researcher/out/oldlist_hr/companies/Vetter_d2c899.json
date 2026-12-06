@@ -1,0 +1,1399 @@
+{
+ "name": "Vetter",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T23:39:10.824365+00:00",
+ "official_url": "https://www.vetter-pharma.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1950年 資本金  従業員数 7700名",
+    "url": "https://ptj.jiho.jp/product/30073/company/152226",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Frost & Sullivan Best Practices Award 2023",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "pass": 1
+   },
+   {
+    "quote": "Managing DirectorのCarsten Pressは、次のように述べています",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-expands-global-manufacturing-network-to-support-future-customer-needs/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrative Entry Program",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-achieves-platinum-status-as-a-best-managed-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Deloitte PrivateでドイツのBest Managed Company（BMC）プログラムの責任者を務めるMarkus Seiz氏は次のように述べています",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-achieves-platinum-status-as-a-best-managed-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Best Managed Companies Awardは、Deloitte Private、UBS、Frankfurter Allgemeine ZeitungおよびBundesverband der Deutschen Industrie e.V（ドイツ産業連盟）により運営されています",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-once-again-named-best-managed-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Deloitte PrivateのBest Managed Companiesプログラムリード兼ディレクターであるMarkus Seiz氏は次のように述べています",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-once-again-named-best-managed-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Senator h.c. Udo J. Vetter, Chairman of the Advisory Board and member of the owner family (second from right) along with Vetter Managing Director Titus Ottinger (second from left), Holger Loesch, Deputy Director General of the Federation of German Industries (first from left) and moderator Susanne Schoene, at the presentation of the Best Managed Companies Award",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-once-again-named-best-managed-company/",
+    "pass": 1
+   },
+   {
+    "quote": "世界的に著名な本賞は、Deloitte Private、Frankfurter Allgemeine Newspaperおよびドイツ産業連盟（BDI）によって、毎年、40カ国以上の中規模ファミリー企業の中から受賞企業が選ばれます",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/best-managed-companies-award-2023/",
+    "pass": 1
+   },
+   {
+    "quote": "Best Managed CompanyプログラムのマネージャでありDeloitte Privateのディレクターであるマーカス・シーズ氏は、審査員の評価について次のように説明しています",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/best-managed-companies-award-2023/",
+    "pass": 1
+   },
+   {
+    "quote": "Use of these documents, images and photographs is strictly prohibited.",
+    "url": "https://ptj.jiho.jp/product/30073/release/163035",
+    "pass": 3
+   },
+   {
+    "quote": "Use of these documents, images and photographs is strictly prohibited.",
+    "url": "https://ptj.jiho.jp/product/30073/company/152226",
+    "pass": 3
+   },
+   {
+    "quote": "Preventative Maintenance",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "Add us as a preferred source",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "What best describes your current maintenance workforce challenge?",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "Training and mentorship are falling behind",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "プレフィルドシリンジ（pre-filled syringe）の着想が事業戦略の中核になったと紹介されています",
+    "url": "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "pass": 3
+   },
+   {
+    "quote": "pharmaceutical single market, Japan is home to a number of leading global companies which offer a promising injectable",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "worldwide clients through every phase of their drug product's lifecycle, from early product development to launch to",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "\"For more than 35 years, the name Vetter has been synonymous with high-quality aseptically prefilled drug-delivery systems.",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "\"Our presence in Japan will help to increase awareness of Vetter's services in this growing healthcare market by presenting",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "hub in Singapore last year, the new office is a further development, establishing a dedicated presence in the most important",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "It all starts with a vision. To reach millions of people, medications must be manufactured under the best possible conditions, with the utmost precision, adaptability, and consideration for the most recent regulatory requirements. But how does a vision become an innovative solution? The answer lies in a partnership characterized by trust, openness, and innovation.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "As one of the world’s leading CDMOs (Contract Development and Manufacturing Organization), Vetter faced a complex challenge. The market required versatile and effective filling systems that could process different containers, such as syringes, vials, and cartridges in the nest while adhering to stringent aseptic regulations.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "The current project with Vetter involves the development and implementation of six state-of-the-art filling lines: four nest filling lines for syringes, one bulk filling line for vials, and a flexible combination line for vials, syringes, and cartridges.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "The challenge in our projects is always to find a common denominator between the standards of the equipment manufacturers and our customer’s requirements. Together with groninger, we have been able to accomplish this very well.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "Director Technical Project Management, Vetter",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "It was clear from the start that this would not be a typical project. There were some obstacles in the way, but that was a testimony to the partnership’s strength. Both companies cooperation was on equal terms.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Manager, groninger",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "The technology: Precision meets flexibility",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "This innovation makes it possible to calibrate (three-point calibration) the machines precisely and repeatedly, which guarantees consistently good product quality and lowers maintenance work.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "The use of Track & Trace ensures the complete traceability of every product, increases transparency along the entire supply chain and improves safety for both manufacturers and end users.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "The cutting-edge camera stations ensure that only defect-free units are sent on for additional processing by continuously assessing the goods’ quality.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "This technical innovation simplifies maintenance and minimizes the risk of product contamination, making the aseptic production process safer and more efficient.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "Intuitive and user-friendly operator guidance from production preparation to the end of the batch ensures smooth operation and significantly minimizes the effort required for training.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "Complete documentation and precise and reliable quality control are ensured by carefully and individually tracking each object through assignment in the shift register.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "The system ensures that faulty tubs are automatically ejected so that only flawless products are processed further.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "Each project is the culmination of the efforts of all those involved. Their voices show why this partnership is so successful:",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "Project Manager, groninger",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "As a CDMO, Vetter brings a lot of market know-how from different angles to the table. With this know-how we can together pioneer to develop new and future-proof filling solutions.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Management, groninger",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "1. Introduction: Data-Based Continuous Process Verification in the Pharmaceutical Industry",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "A particularly time-consuming step was the extensive evaluation of process performance for each individual parameter, which formed the basis for deciding which parameters to include in regular CPV reporting. Manual steps introduced a risk of errors, and the requirement for the four-eyes principle in critical evaluation steps significantly slowed down the entire process.",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Our existing CPV processes had grown historically—this led to high manual effort and product-specific approaches. It was clear to us: We need a future-proof, scalable solution that stands up both regulatorily and practically.",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": ", Team Lead QA Trending Process Data, Vetter",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "that met the diversity of customer/product/cleanroom combinations as well as regulatory requirements—while integrating existing systems and data sources.",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "3. Project Goals and Approach",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Given the many challenges and the need to evaluate CPV-relevant data efficiently and securely, a clear joint objective was defined at the start of the project:",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "for CPV programs to reduce manual steps.",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "to ensure consistent and traceable evaluations—regardless of product, customer, or cleanroom.",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "enabling key users to define CPV reports independently, without programming knowledge.n",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The project was a strategic milestone on the path to a digitally integrated quality management system for us. What mattered most was that we didn’t just get a technical solution—but one that genuinely improved our internal processes and would be sustainable in the long term.",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": ", Director Quality Assurance Process Performance & System Compliance, Vetter",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "product-, customer-, and cleanroom-specific workflows",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "in Statistica for statistical evaluation of production data—within a validated software architecture aligned with Vetter’s existing system landscape.",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": ", especially Vetter’s SAP-BW system, which serves as the primary source for in-process control (IPC) data. The new solution automatically retrieves this data and structures it according to defined parameters—based on product- and customer-specific configurations.",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Product- and Customer-Specific Parameterization",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "For each product/customer/cleanroom scenario, a",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "was stored. This defines which CPPs (Critical Process Parameters) and CQAs (Critical Quality Attributes) are analyzed with which methods (e.g., run charts, control charts, process capability analyses) and over what time periods. This creates",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Calculation of process capabilities",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Evaluations are generated automatically and presented in a",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ドイツ、米国、オーストリアに最先端の製造拠点を有し、アジアにおけるプレゼンスを拡大している弊社Vetterは、世界各国の規制当局に対する比類ない実績、バイオ医薬品や複雑なコンパウンドの製造実績、厳格な品質基準を備えており、日本およびアジアの急成長するバイオ医薬品市場に於いて、お客様が必要とする競争力を提供します",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "pass": 1
+   },
+   {
+    "quote": "ユニークな製品パラメーターや、日本の厳格な外観基準、規制当局からの要求に合わせてカスタマイズされた、幅広い革新的なソリューションを提供いたします",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "pass": 1
+   },
+   {
+    "quote": "日本特有の製剤の外観検査要求を満たすためのマニュアル目視検査プロセスを提供いたします",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "pass": 1
+   },
+   {
+    "quote": "日本市場向けの厳格な外観基準に適合する製剤をお届けする、カスタマイズされた2次パッケージング設備がございます",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "pass": 1
+   },
+   {
+    "quote": "日本、シンガポール、韓国、中国など、アジア各国に営業拠点を有し、地域に密着した専門的な業界知識を提供しています",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "pass": 1
+   },
+   {
+    "quote": "【プレスリリース】Vetter、新たな治験薬製造拠点の着工を記念して起工式を実施 | Vetter | PTJ WEB展示場 | PHARM TECH JAPAN ONLINE-製剤技術とGMPの最先端技術情報サイト",
+    "url": "https://ptj.jiho.jp/product/30073/release/163035",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】ダイト株式会社 様での導入事例を公開しました",
+    "url": "https://ptj.jiho.jp/product/30073/release/163035",
+    "pass": 3
+   },
+   {
+    "quote": "国内初の物流パークが始動 | Vetter | ベトナム在住日本人向けメディア",
+    "url": "https://wkvetter.com/?p=90589",
+    "pass": 3
+   },
+   {
+    "quote": "【ホーチミン市】12月限定50％OFF!日本人整体師が在籍！ファンビッチャンに「ココロとカラダ治療院...",
+    "url": "https://wkvetter.com/?p=90589",
+    "pass": 3
+   },
+   {
+    "quote": "日本人が開いたベトナムバインミー店 日本のベスト10に選出され注目集める",
+    "url": "https://wkvetter.com/?p=90589",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新版】ハノイの日本人街最新ガイド！｜リンラン・キンマ―・ファンケビンエリア17選！｜飲...",
+    "url": "https://wkvetter.com/?p=90589",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter | ベトナム在住日本人向けメディア",
+    "url": "https://wkvetter.com/?p=90589",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter | PTJ WEB展示場 | PHARM TECH JAPAN ONLINE-製剤技術とGMPの最先端技術情報サイト",
+    "url": "https://ptj.jiho.jp/product/30073/company/152226",
+    "pass": 3
+   },
+   {
+    "quote": "東京、ドイツ（本社）、オーストリア、米国、アジア（シンガポール、韓国、中国）",
+    "url": "https://ptj.jiho.jp/product/30073/company/152226",
+    "pass": 3
+   },
+   {
+    "quote": "成長を続けるアジアの医薬品市場における顧客サービス向上のため、フェッター・ファーマ日本法人の設立を発表 - MRO Magazine",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "成長を続けるアジアの医薬品市場における顧客サービス向上のため、フェッター・ファーマ日本法人の設立を発表",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人（本社：東京）の設立を発表しました",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "久保庭 均氏（中外製薬株式会社、常務執行役員 製薬本部長）、ペーター・ゼルクナー（フェッター経営責任者）によるテープカット",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "アジア・パシフィックにおける第二のオフィス、フェッター・ファーマ・インターナショナル・ジャパン株式会社ウェルカムレセプションにて",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "シンガポールを拠点とするアジア・パシフィックのキーアカウントマネジメント・ディレクターであるシェルヴィー・ホーのもと、ビジネスディベロップメント・マネージャーである鈴木宏明がフェッターの日本における事業活動を率いてまいります",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "新法人設立は、フェッターが日本市場を重要視していることのあらわれです",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "世界第2位の医薬品市場である日本では、数多くの製薬・バイオ医薬品企業が、豊富な注射剤のパイプラインもって積極的な海外展開を図っています",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "このような事業環境を踏まえ、フェッター・ファーマ・インターナショナル・ジャパンは、日本におけるカスタマー・リレーションの強化をとおし、日本の顧客の事業拡大を支援してまいります",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人設立は、これまでにグローバル市場にて医薬品開発の初期段階から市場投入、さらに市販供給まで、製品ライフサイクルのあらゆる段階を支援してきたフェッターが、日本の製薬・バイオ医薬品企業の戦略的なパートナーとしてのポジションをさらに高めるていくものと確信しております",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "今回の日本法人設立により、アジアを含めグローバル規模に拡大している顧客ニーズに応え、さらなるサービス向上をはかっていくという我々の強い意志を示していけるものと考えています",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "また、フェッター本社の経営責任者のペーター・ゼルクナーは、「日本法人の設立は、フェッターの高い専門性を有するサービスのアウェアネス向上と市場におけるプレゼンス確立につながるものと考えています",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "パシフィックの活動拠点構築に続く日本法人の設立により、より密着した顧客との関係を築き上げ、リージョンの最重要市場である日本市場に特化したサービスを提供してまいります",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "中外製薬株式会社の久保庭 均 常務執行役員・製薬本部長は「フェッターのアジア",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "パシフィックにおけるプレゼンス拡大、および今回の日本法人設立の決断は、日本市場を重視する姿勢と市場ニーズに応えるサービス提供に対する、強いコミットメントを感じさせるものです",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "私達は、信頼のおけるパートナーとして、今回の日本法人設立を歓迎すると共に、ホー氏と鈴木氏の順調なスタートを祈念いたしております",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "新オフィスは、現在も急速な開発が進む品川エリアに位置し、東京の主要ターミナルのひとつである品川駅に直結するビジネスビルの28階にあります",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "(東京都港区港南2−15−1品川インターシティA棟28階)",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "フェッター・ファーマ・インターナショナル・ジャパン株式会社",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区港南2-15-1",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma International Japan K.K.",
+    "url": "https://j-pda.jp/pfss2022/webinar_doc/Vetter.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業との具体的な案件名・提携名は公式公開情報からは確認できず、調査中です（ただしPMDA対応を含む日本市場向け支援が言及されています）",
+    "url": "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "pass": 3
+   },
+   {
+    "quote": "日本向けに製造する製造所について、PMDAがGMPへの適合を調べた結果です",
+    "url": "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter | ベトナム在住日本人向けメディア",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【ホーチミン市】12月限定50％OFF!日本人整体師が在籍！ファンビッチャンに「ココロとカラダ治療院」がオープン！",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【ハノイ】皮膚科医が全施術を担当 日本語OKの安心美肌治療｜Hada Clinic（肌クリニック）",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【12月04日】イベントカレンダー｜SAIGON SAKE FEST 2026！JAPANESE FILM FEST 2026！など",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【みんなのヘルスケアQ&A】ファミリーメディカルプラクティス（FMP）｜ベトナムの病院から日本の病院へ紹介状を書いてもらうことはできますか？",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【みんなのヘルスケアQ&A】日本国際眼科病院｜子どもが斜視と診断されました",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【みんなのヘルスケアQ&A】ファミリーメディカルプラクティス（FMP）｜日本とは異なる「硬水」の長年使用による人体への影響を教えてください",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【ホーチミン】メガネプリンス｜大切な目だから見える安心を 日本と変わらぬ品質のめがね店",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Germany's Vetter creates new entity in Japan",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "Germany-based Vetter has opened a new business entity in Tokyo, Japan. Vetter is a leading manufacturer of drug-delivery",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "Hiroaki Suzuki in his role as Business Development Manager for Vetter Pharma International Japan K.K. will lead Vetter's",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "business activities in Japan. He will report to Chervee Ho, Director Key Account Management Asia Pacific, based in",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter indicates that the new office underlines the importance of Japan for its business activities. As the second largest",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "pharmaceutical single market, Japan is home to a number of leading global companies which offer a promising injectable",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "pipeline. It is also a point of departure for several established Japanese companies for increasing their global reach.",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "The new office will support Vetter's customer relations and aid in the development of new business within Japan, and",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "With our new office in Japan, we continue to build upon that history with a further demonstration of our strategy to better",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "\"Our presence in Japan will help to increase awareness of Vetter's services in this growing healthcare market by presenting",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも「寝正月」という言葉がありますが、9日間も家でゴロゴロしていると根が生えますよｗ",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   },
+   {
+    "quote": "家飲み用のお酒をお求めいただいたり、「腹八分目セット」（おつまみ盛り合わせや、ざる蕎麦が付きます）で日本酒を楽しんだり、どうぞふらりとお立ち寄りくださいませ",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Vetter Pharma — Vetter Pharma Vetter Pharma https://www.vetter-pharma.com > cdmo",
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "pass": 3
+   },
+   {
+    "quote": "新たな治験薬製造拠点の着工を記念して起工式を実施 | Vetter — 新たな治験薬製造拠点の着工を記念して起工式を実施 | Vetter PHARM TECH JAPAN ONLINE https://ptj.jiho.jp > product > release",
+    "url": "https://ptj.jiho.jp/product/30073/release/163035",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter 、包括的なサステナブル戦略を 導入 - ESG Journal — Vetter 、包括的なサステナブル戦略を 導入 - ESG Journal ESG Journal https://esgjournaljapan.com > 海外ニュース",
+    "url": "https://esgjournaljapan.com/world-news/22995",
+    "pass": 3
+   },
+   {
+    "quote": "国内初の物流パークが始動 | Vetter — 国内初の物流パークが始動 | Vetter wkvetter.com https://wkvetter.com > ...",
+    "url": "https://wkvetter.com/?p=90589",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter 、持続可能なビジネスプラクティスへの取り組みを ... — Vetter 、持続可能なビジネスプラクティスへの取り組みを ... CNET Japan https://japan.cnet.com > リリース",
+    "url": "https://japan.cnet.com/release/30836334/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter | PTJ WEB展示場 - PHARM TECH JAPAN — Vetter | PTJ WEB展示場 - PHARM TECH JAPAN PHARM TECH JAPAN ONLINE https://ptj.jiho.jp > product > company",
+    "url": "https://ptj.jiho.jp/product/30073/company/152226",
+    "pass": 3
+   },
+   {
+    "quote": "企業ウェビナー概要（ Vetter ） ドイツのラベンスバーグ ... — 企業ウェビナー概要（ Vetter ） ドイツのラベンスバーグ ... 一般社団法人 日本PDA製薬学会 PDF https://j-pda.jp > pfss2022 > webinar_doc > Vetter",
+    "url": "https://j-pda.jp/pfss2022/webinar_doc/Vetter.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Locations - Vetter Pharma — Locations - Vetter Pharma Vetter Pharma https://www.vetter-pharma.com > loc...",
+    "url": "https://www.vetter-pharma.com/en/locations/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Sales Office - Vetter Pharma — Japan Sales Office - Vetter Pharma Vetter Pharma https://www.vetter-pharma.com > jap...",
+    "url": "https://www.vetter-pharma.com/en/locations/sales-offices/japan-sales-office/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter (フェッター)：注射製剤の無菌充填・2次包装 ... - CDMO.jp — Vetter (フェッター)：注射製剤の無菌充填・2次包装 ... - CDMO.jp CDMO.jp https://cdmo.jp > CDMOを探す",
+    "url": "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter | ベトナム在住 日本 人向けメディア — Vetter | ベトナム在住 日本 人向けメディア wkvetter.com https://wkvetter.com",
+    "url": "https://wkvetter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Germany's Vetter creates new entity in Japan — Germany's Vetter creates new entity in Japan BioSpectrum Asia PDF https://biospectrumasia.com > article > pdf",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "The Vetter success story: Milestones and highlights — The Vetter success story: Milestones and highlights Vetter Pharma https://www.vetter-pharma.com > hist...",
+    "url": "https://www.vetter-pharma.com/en/about-us/history-heritage/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma | Case Study | groninger — Vetter Pharma | Case Study | groninger groninger group https://www.groninger-group.com > ...",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "We contribute to commercial launches of eight customer ... — We contribute to commercial launches of eight customer ... Vetter Pharma https://www.vetter-pharma.com > news",
+    "url": "https://www.vetter-pharma.com/en/news/we-contribute-to-commercial-launches-of-eight-customer-products-in-2023/",
+    "pass": 3
+   },
+   {
+    "quote": "How Vetter Is Setting New Standards with Automated CPV — How Vetter Is Setting New Standards with Automated CPV StatSoft GmbH https://www.statsoft.de > Statistica",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Advances Sites Across Europe and the US as Clinical ... — Vetter Advances Sites Across Europe and the US as Clinical ... BioSpace https://www.biospace.com > vetter-ad...",
+    "url": "https://www.biospace.com/press-releases/vetter-advances-sites-across-europe-and-the-us-as-clinical-manufacturing-gains-strategic-importance",
+    "pass": 3
+   },
+   {
+    "quote": "Continuing Our Growth Path in Our Anniversary Year — Continuing Our Growth Path in Our Anniversary Year Vetter Pharma https://www.vetter-pharma.com > news",
+    "url": "https://www.vetter-pharma.com/en/news/continuing-our-growth-path-in-our-anniversary-year/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma - Wikipedia — Vetter Pharma - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Vett...",
+    "url": "https://en.wikipedia.org/wiki/Vetter_Pharma",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma 2026 Company Profile - PitchBook — Vetter Pharma 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/127508-77",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter's Competitors, Revenue , Number of Employees ... - Owler — Vetter's Competitors, Revenue , Number of Employees ... - Owler Owler https://www.owler.com > vetter-pharma",
+    "url": "https://www.owler.com/company/vetter-pharma",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma-Fertigung - Crunchbase Company Profile ... — Vetter Pharma-Fertigung - Crunchbase Company Profile ... Crunchbase https://www.crunchbase.com > vetter-...",
+    "url": "https://www.crunchbase.com/organization/vetter-pharma-fertigung",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Research and Markets: Global Industrial Welding Robots Market 2015-2019 – Increase in adoption of welding robot in automotive industries →",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Network",
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma-Fertigung GmbH & Co. KG (Ravensburg Mooswiesen Plant)",
+    "url": "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma-Fertigung GmbH & Co. KG (Helmut-Vetter-Strasse plant)",
+    "url": "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma-Fertigung GmbH & Co. KG (Langenargen Manufacturing Plant)",
+    "url": "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "pass": 3
+   },
+   {
+    "quote": "Germany-based Vetter has opened a new business entity in Tokyo, Japan. Vetter is a leading manufacturer of drug-delivery",
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma | Case Study | groninger | groninger group",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "As one of the world’s leading CDMOs (Contract Development and Manufacturing Organization), Vetter faced a complex challenge. The market required versatile and effective filling systems that could process different containers, such as syringes, vials, and cartridges in the nest while adhering to stringent aseptic regulations.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "The challenge in our projects is always to find a common denominator between the standards of the equipment manufacturers and our customer’s requirements. Together with groninger, we have been able to accomplish this very well.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineers, software specialists and technicians worked hand in hand to develop state-of-the-art filling lines that not only meet today’s requirements, but also set new standards for the future.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "The use of Track & Trace ensures the complete traceability of every product, increases transparency along the entire supply chain and improves safety for both manufacturers and end users.",
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY DOWNLOAD (PDF)",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail: info@statsoft.de",
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【テトに開いてる店はどこ？！ Vetter に一覧掲載 ... - note 【テトに開いてる店はどこ？！ Vetter に一覧掲載 ... - note note https://note.com > ライフスタイル > 住まい・暮らし",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【テトに開いてる店はどこ？！Vetterに一覧掲載。ファンビッチャンは？当店【蔵 KURA】の営業日について】｜月森砂名",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   },
+   {
+    "quote": "【テトに開いてる店はどこ？！Vetterに一覧掲載。ファンビッチャンは？当店【蔵 KURA】の営業日について】",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】ベトナムのテト休み中に開いているお店はどこ？ハノイやホーチミン市で旧正月を過ごすあなたのための「テト休みカレンダー」450店舗以上を公開！",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   },
+   {
+    "quote": "https://wkvetter.com/wp-content/uploads/【Vetter】2026-Tet-Calender-HanoiFeb11th.pdf",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   },
+   {
+    "quote": "https://wkvetter.com/wp-content/uploads/【Vetter】2026-Tet-CalenderHCMC.pdf",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   },
+   {
+    "quote": "今年のテトは2/14（土）～2/22（日）の9連休！",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   },
+   {
+    "quote": "案外、ホーチミンに残っている方、近場に出かけて後半には戻ってきている人など、いらっしゃるようです。",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   },
+   {
+    "quote": "開いている店はどこ？どこがデリバリーできるの？自炊するにもスーパーは開いてるの？",
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Landon Vetter (@landon_vetter) / X Landon Vetter (@landon_vetter) / X X https://x.com > landon_vetter",
+    "url": "https://x.com/landon_vetter",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Dental (@drvetterfargo) / X Vetter Dental (@drvetterfargo) / X X https://x.com > drvetterfargo",
+    "url": "https://x.com/drvetterfargo",
+    "pass": 3
+   },
+   {
+    "quote": "Johannes Vetter (@jojo_javelin) / X Johannes Vetter (@jojo_javelin) / X X https://x.com > jojo_javelin",
+    "url": "https://x.com/jojo_javelin",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Ecosystem Official (@Vetterplatform) / X Vetter Ecosystem Official (@Vetterplatform) / X X https://x.com > Vetterplatform",
+    "url": "https://x.com/Vetterplatform",
+    "pass": 3
+   },
+   {
+    "quote": "週刊ベッター｜Weekly Vetter (@vetter_vietnam) / X 週刊ベッター｜Weekly Vetter (@vetter_vietnam) / X X https://x.com > vetter_vietnam",
+    "url": "https://x.com/vetter_vietnam",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Vetter Pharma - LinkedIn Vetter Pharma - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/vetter-pharma",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Pharma: Jobs - LinkedIn Vetter Pharma: Jobs - LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/vetter-pharma/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Troy Carpenter - Vetter Pharma International (GMBH) - LinkedIn Troy Carpenter - Vetter Pharma International (GMBH) - LinkedIn LinkedIn https://www.linkedin.com > troy-carp...",
+    "url": "https://www.linkedin.com/in/troy-carpenter-b436264",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Software - LinkedIn Vetter Software - LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/vetter-software/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Meet Dr. Bill Vetter , MD! - Saint Alphonsus - Facebook Meet Dr. Bill Vetter , MD! - Saint Alphonsus - Facebook Facebook https://www.facebook.com > ... > Saint Alphonsus > Videos",
+    "url": "https://www.facebook.com/SaintAlphonsus/videos/meet-dr-bill-vetter-md/2171133500486988/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter | Facebook Vetter | Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/vetterkult/",
+    "pass": 3
+   },
+   {
+    "quote": "Vetter Racing (@VetterRacing) - Facebook Vetter Racing (@VetterRacing) - Facebook Facebook https://www.facebook.com > ... > Sports team",
+    "url": "https://www.facebook.com/VetterRacing/",
+    "pass": 3
+   },
+   {
+    "quote": "Mary Vetter Challenge (@maryvetterchallenge) - Facebook Mary Vetter Challenge (@maryvetterchallenge) - Facebook Facebook https://www.facebook.com > ... > Event > Sports Event",
+    "url": "https://www.facebook.com/maryvetterchallenge/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-expands-global-manufacturing-network-to-support-future-customer-needs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-achieves-platinum-status-as-a-best-managed-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-strengthens-global-clinical-manufacturing-network-with-strategic-site-enhancements/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/pharmaceutical-service-provider-vetter-pharma-to-build-new-manufacturing-site-in-germany/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-once-again-named-best-managed-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/vetter-development-service-rankweil-receives-permanent-manufacturing-authorization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/cdmo/best-managed-companies-award-2023/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/ja/business-partner/",
+    "status": "http_503",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.vetter-pharma.com/resources/_build/images/logos/vetter-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/resources/_build/images/logos/vetter-logo-small.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/resources/_build/images/logos/vetter-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.vetter-pharma.com/media/_processed_/a/0/csm_clinical_manufacturing_filling_46f4cb82b0.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ptj.jiho.jp/product/30073/release/163035",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://esgjournaljapan.com/world-news/22995",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wkvetter.com/?p=90589",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ptj.jiho.jp/product/30073/company/152226",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://j-pda.jp/pfss2022/webinar_doc/Vetter.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wkvetter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biospectrumasia.com/article/pdf/7080",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://suitedash.com/white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Vetter_Pharma",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/127508-77",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/vetter-pharma",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sanavn_sake88/n/n764007984de7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/landon_vetter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/drvetterfargo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/jojo_javelin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Vetterplatform",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/vetter-pharma",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/vetter-pharma/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/troy-carpenter-b436264",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/vetter-software/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SaintAlphonsus/videos/meet-dr-bill-vetter-md/2171133500486988/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vetterkult/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/VetterRacing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/maryvetterchallenge/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/vetter_vietnam",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Vetter 日本 導入",
+   "results": [
+    "https://www.vetter-pharma.com/ja/cdmo/",
+    "https://ptj.jiho.jp/product/30073/release/163035",
+    "https://esgjournaljapan.com/world-news/22995",
+    "https://wkvetter.com/?p=90589",
+    "https://japan.cnet.com/release/30836334/",
+    "https://ptj.jiho.jp/product/30073/release/161354",
+    "https://digitalpr.jp/r/60558",
+    "https://www.vetter-pharma.com/ja/cdmo/new-fully-automated-warehouse/",
+    "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "https://www.vetter-pharma.com/en/locations/sales-offices/japan-sales-office/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Vetter 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.vetter-pharma.com/ja/cdmo/",
+    "https://ptj.jiho.jp/product/30073/company/152226",
+    "https://www.mromagazine.com/press-releases/%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E5%8C%BB%E8%96%AC%E5%93%81%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%A1%A7%E5%AE%A2%E3%82%B5/",
+    "https://j-pda.jp/pfss2022/webinar_doc/Vetter.pdf",
+    "https://www.vetter-pharma.com/en/locations/",
+    "https://wkvetter.com/",
+    "https://digitalpr.jp/r/67669",
+    "https://jp.gempharmatech.com/other/single_187_100707.html",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Vetter Japan",
+   "results": [
+    "https://www.vetter-pharma.com/en/locations/sales-offices/japan-sales-office/",
+    "https://cdmo.jp/companies/vetter-pharma-cdmo/",
+    "https://wkvetter.com/",
+    "https://biospectrumasia.com/article/pdf/7080",
+    "https://www.vetter-pharma.com/en/about-us/history-heritage/",
+    "https://ptj.jiho.jp/product/30073/company/152226",
+    "https://www.facebook.com/vetter.vn/",
+    "https://j-pda.jp/pfss2022/webinar_doc/Vetter.pdf",
+    "https://www.timesargus.com/news/business/vetter-advances-sites-across-europe-and-the-us-as-clinical-manufacturing-gains-strategic-importance/article_f2dff21a-0f63-54b5-85be-79bbc0675dac.html",
+    "https://www.vetter-pharma.com/en/locations/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Vetter manufacturing customer case study",
+   "results": [
+    "https://www.groninger-group.com/en/pharma/case-studies/vetter-pharma-fertigung/",
+    "https://www.vetter-pharma.com/en/news/we-contribute-to-commercial-launches-of-eight-customer-products-in-2023/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.statsoft.de/en/vetter-cpv-case-study/",
+    "https://www.biospace.com/press-releases/vetter-advances-sites-across-europe-and-the-us-as-clinical-manufacturing-gains-strategic-importance",
+    "https://www.vimachem.com/customers",
+    "https://www.pharmaceutical-technology.com/uncategorized/vetter/",
+    "https://www.contractpharma.com/exclusives/vetter-injectable-manufacturing-capacity/",
+    "https://www.vectra.ai/resource-type/customer-stories",
+    "https://www.getvetter.com/vetter-case-studies.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Vetter white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://suitedash.com/white-label-software-to-resell/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Vetter founded funding employees revenue",
+   "results": [
+    "https://www.vetter-pharma.com/en/news/continuing-our-growth-path-in-our-anniversary-year/",
+    "https://en.wikipedia.org/wiki/Vetter_Pharma",
+    "https://pitchbook.com/profiles/company/127508-77",
+    "https://www.owler.com/company/vetter-pharma",
+    "https://www.crunchbase.com/organization/vetter-pharma-fertigung",
+    "https://www.pharmamanufacturing.com/sector/contract-manufacturing/article/55313840/vetter-looks-back-ahead-as-it-celebrates-75th-anniversary-as-global-cdmo",
+    "https://www.zoominfo.com/c/vetter/160399437",
+    "https://finance.yahoo.com/healthcare/articles/vetter-expands-global-manufacturing-network-121700699.html",
+    "https://dealigence.vc/company/vetter-pharma",
+    "https://prospeo.io/c/vetter-revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Vetter",
+   "results": [
+    "https://note.com/kyrie_asako/n/n596dcc73caad?hl=en",
+    "https://note.com/vn_news_link/n/n2ce74ccca54f",
+    "https://note.com/sanavn_sake88/n/n764007984de7",
+    "https://note.com/shiftvision/n/na8a7fe2dd246",
+    "https://note.com/vn_news_link/n/n88c8799d39b3",
+    "https://note.com/sanavn_sake88/n/n5f579ab80d8a",
+    "https://note.com/vn_news_link/n/n281a499ddd06?sub_rt=share_pb",
+    "https://note.com/patesalo/n/n8fc78fe7b9fc",
+    "https://note.com/vn_news_link/n/ndef5c1aba038",
+    "https://note.com/vn_news_link/n/n754d81352843"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Vetter",
+   "results": [
+    "https://x.com/landon_vetter",
+    "https://x.com/drvetterfargo",
+    "https://x.com/jojo_javelin",
+    "https://x.com/Vetterplatform",
+    "https://x.com/Kanonvetter16",
+    "https://x.com/henryvetter11",
+    "https://x.com/NikiV147",
+    "https://x.com/BraedenVetter",
+    "https://x.com/GaryGvetter",
+    "https://x.com/Medline/status/2127431729912713553"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Vetter",
+   "results": [
+    "https://www.linkedin.com/company/vetter-pharma",
+    "https://www.linkedin.com/company/vetter-pharma/jobs",
+    "https://www.linkedin.com/in/troy-carpenter-b436264",
+    "https://www.linkedin.com/products/vetter-software/",
+    "https://www.linkedin.com/in/james-vetter-27175211b",
+    "https://www.linkedin.com/in/jeffreyvetter",
+    "https://www.linkedin.com/in/tarl-vetter-a046756b",
+    "https://www.linkedin.com/in/marilynvetter",
+    "https://www.linkedin.com/in/stevenvetter",
+    "https://de.linkedin.com/in/carsten-press"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Vetter",
+   "results": [
+    "https://www.facebook.com/SaintAlphonsus/videos/meet-dr-bill-vetter-md/2171133500486988/",
+    "https://www.facebook.com/vetterkult/",
+    "https://www.facebook.com/VetterRacing/",
+    "https://www.facebook.com/maryvetterchallenge/",
+    "https://www.facebook.com/p/Vetter-Beef-100080435832817/",
+    "https://www.facebook.com/GCMCOnline/videos/german-army-col-norbert-vetter-head-of-digitalization-support-for-cyber-reserve-/984614497406223/",
+    "https://www.facebook.com/alexvetter/",
+    "https://www.facebook.com/VetterEquipMissouriValley/",
+    "https://www.facebook.com/jbvetter/",
+    "https://www.facebook.com/vetterlumber/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Vetter note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/shacho_homon/m/m1bd972cc202e",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Vetter X 投稿",
+   "results": [
+    "https://x.com/vetter_vietnam",
+    "https://wkvetter.com/",
+    "https://www.reddit.com/r/fujifilm/comments/14h248j/is_the_autofocus_on_xh2s_much_better_than_the_one/",
+    "https://retorque.re/zotero-better-bibtex/",
+    "https://vetx.net/register-2/",
+    "https://www.facebook.com/vetter.vn/",
+    "https://www.instagram.com/weekly_vetter_official/",
+    "https://x.com/vetter_vietnam/status/1957389132176511185",
+    "https://socialxup.com/vetter78846",
+    "https://www.instagram.com/yvetter_x/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）"
+ }
+}
