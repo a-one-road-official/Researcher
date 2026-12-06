@@ -1,0 +1,308 @@
+{
+ "name": "MSN B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T11:09:41.855299+00:00",
+ "official_url": "https://www.msn.com/ja-jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Niek Koops - MSN. bv Marine Service Noord ( owner ) | LinkedInMast Services Nederland - LinkedInOur specialists | House of Contracting - LinkedInMSN B.V. is overgenomen door House of Contracting | IMPASkarthik BV - Mechanical Engineer at MSN Laboratories | LinkedInMohan Reddy Bonthala, - Head of Information Technology | LinkedInMSN Laboratories - LinkedIn MSN. bv Marine Service Noord ( owner ) · E",
+    "url": "https://nl.linkedin.com/in/niek-koops-1665348",
+    "pass": 3
+   },
+   {
+    "quote": "Our specialists | House of Contracting - LinkedIn MSN B.V. acquired by House of Contracting Marine Service Noord and sister companies IMPAS and Tehado Engineering B.V. have been acquired by House of Contracting. The acquisition follows a careful ...",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7402614345043685377/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.msn.com/ja-jp",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/MSN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itmedia.co.jp/news/0301/28/nj00_msn_japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyokeizai.net/articles/-/47454?display=b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://caliberuniversal.com/resources/case-studies/case-study-msn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/qm-digital-agency/case-study/msn-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://caliberuniversal.com/resources/wp-content/uploads/sites/2/2024/04/Case-Study-MSN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://msn-global.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/435764-89",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/msn-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/msn-profile_b5c61ddef42e0c4b",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlasbig.com/companies/microsoft",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/niek-koops-1665348",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7402614345043685377/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MSN B.V. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/MSN",
+    "https://www.msn.com/ja-jp?�����",
+    "https://www.itmedia.co.jp/news/0301/28/nj00_msn_japan.html",
+    "https://toyokeizai.net/articles/-/47454?display=b",
+    "https://land.globalcitizenshq.com/msnニュースの日本での利用とその影響/",
+    "https://japan.cnet.com/article/20357097/",
+    "https://www.msn.com/ja-jp?+"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MSN B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MSN B.V. Japan",
+   "results": [
+    "https://www.msn.com/ja-JP/",
+    "https://www.msn.com/ja-jp?�����",
+    "https://www.msn.com/ja-jp?bv=midlevel",
+    "https://www.msn.com/en-us/channel/topic/Japan/sr-Y_92c0a93e-7895-4e5d-b622-b991c7c31912",
+    "https://databasesets.com/company/JP_6030001120342",
+    "https://support.microsoft.com/ja-jp/msn/welcome-to-the-msn-home-page",
+    "https://www.msn.com/?l=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MSN B.V. manufacturing customer case study",
+   "results": [
+    "https://caliberuniversal.com/resources/case-studies/case-study-msn/",
+    "https://www.casestudies.com/company/qm-digital-agency/case-study/msn-customer-case-study",
+    "https://caliberuniversal.com/resources/wp-content/uploads/sites/2/2024/04/Case-Study-MSN.pdf",
+    "https://msn-global.com/case-studies/",
+    "https://www.msn.com/en-us/channel/topic/Manufacturing/tp-Y_8547a4b2-bcce-40cd-aaeb-4499642acb35",
+    "https://www.studocu.com/en-us/document/fairleigh-dickinson-university/digital-marketing-strategies/2020-digital-marketingmktg6111-case-study-msn/14968551",
+    "https://www.microsoft.com/en/customers/story/23047-bridgestone-emea-microsoft-fabric"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MSN B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://learn.microsoft.com/en-us/partner-center/customers/indirect-provider-tasks-in-partner-center",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://partner.microsoft.com/en-us/dashboard/account/exp/enrollment/welcome?cloudInstance=Global&accountProgram=valueaddedreseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MSN B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/435764-89",
+    "https://prospeo.io/c/msn-group-revenue",
+    "https://rocketreach.co/msn-profile_b5c61ddef42e0c4b",
+    "https://www.atlasbig.com/companies/microsoft",
+    "https://www.zippia.com/msn-careers-32079/revenue/",
+    "https://prospeo.io/c/msn-inc-revenue",
+    "https://www.owler.com/company/msn"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MSN B.V.",
+   "results": [
+    "https://note.com/ai_design_log/n/ndf007a8a6870?hl=en",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/beginwiththeend/n/nd3af017840e7?hl=en",
+    "https://note.com/msnbbc/n/n28c5ec14f95d?hl=en",
+    "https://tales.note.com/20220612/wr98m266akp5v",
+    "https://note.com/thomasnano/n/nf976333576bb"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MSN B.V.",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/msn_masten",
+    "https://x.com/msn",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://business.x.com/en/advertising",
+    "https://x.com/msnsdbb/status/2129251074381078863"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MSN B.V.",
+   "results": [
+    "https://nl.linkedin.com/in/niek-koops-1665348",
+    "https://www.linkedin.com/company/mast-services-nederland-bv",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7402614345043685377/",
+    "https://in.linkedin.com/in/karthik-bv-9b2b4a36a",
+    "https://in.linkedin.com/in/mohan-reddy-bonthala-7b8480219",
+    "https://uk.linkedin.com/company/msnlabs",
+    "https://nl.linkedin.com/posts/impas_msn-bv-is-overgenomen-door-house-of-contracting-activity-7402716491109785600-CDa8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MSN B.V.",
+   "results": [
+    "https://www.facebook.com/msn/home/",
+    "https://www.facebook.com/msnllc/",
+    "https://business.facebook.com/groups/bedrn/",
+    "https://business.facebook.com/groups/StansburyClassifieds/",
+    "https://www.facebook.com/@msnnl/",
+    "https://www.facebook.com/MSN.News/",
+    "https://www.facebook.com/N/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MSN B.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MSN B.V. X 投稿",
+   "results": [
+    "https://www.msn.com/zh-cn/partnerhub/login?partner_type=c2s&rurl=/zh-cn/partnerhub/analytics/content/overview",
+    "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11303725281",
+    "https://marine-service-noord.com/nieuws/msn-bv-is-overgenomen-door-house-of-contracting/",
+    "https://x.com/msn",
+    "https://www.msn.com/?''",
+    "https://www.msn.cn/zh-cn/?r=1",
+    "https://missavtv.com/ja/genres/投稿"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

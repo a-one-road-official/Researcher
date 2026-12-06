@@ -1,0 +1,495 @@
+{
+ "name": "Priema Cetra B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T11:03:15.682393+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Priema Cetra B.V. Information - RocketReach — Priema Cetra B.V. is a Mining company located in NL with 1 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "pass": 3
+   },
+   {
+    "quote": "Priema Cetra B.v. - to Hardenberg, Netherlands | KompassPriema Cetra B.V. Information - RocketReachPriema Cetra B.V. full company profile on CreditsafePriema Cetra Metaal BV | Hardenberg, NL | TechpilotSupply Chain Data Of Priema Cetra Bv Company Profile | Trademo — Priema Cetra B.V. (Metal forging contractors, Hardenberg) Service • Importer Exporter 7772 BC Hardenberg - Netherlands • Priema Cetra",
+    "url": "https://gb.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "pass": 3
+   },
+   {
+    "quote": "Priema Cetra B.V. full company profile on Creditsafe — Priema Cetra B.V. operates within the Forging, pressing, stamping and profile rolling of metal; powder metallurgy industry. It was incorporated in 2006. Its headquarters are located at De Nieuwe Haven 10, 7772 BC, Hardenberg. The company number for Priema Cetra B.V. is 8151122, with a safe number NL00348724.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724?fromLanguageSwitcher=1",
+    "pass": 3
+   },
+   {
+    "quote": "Priema BV Revenue, Funding & Valuation - prospeo.ioPriema - Overview, News & Similar companies | ZoomInfo.comPriema BV: Contact Details and Business Profile - RocketReachPriema - Crunchbase Company Profile & FundingPriema Cetra B.V. Information - RocketReachPriema-cetra bv Financial Overview, Employee Count, and ...Priema Bv: Company Overview, Services & Contacts | RevenueBase — Priema BV has reve",
+    "url": "https://prospeo.io/c/priema-bv-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://priemabv.nl/en/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://priemabv.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trademo.com/companies/priema-cetra-bv/48056371",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prominent.com/en/Company/Company/Locations/Locations.html?country=6318",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omterra.com/jp/ja/home.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://priemabv.nl/en/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://priemabv.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gb.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://priemabv.nl/en/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://priemabv.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prezi.com/wipc_zfzmcrc/priemapresentatie30/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techpilot.com/en/profiles/priema-cetra-metaal-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/priema-bv-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/priema-bv/355486940",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/priema-bv-profile_b5881051f627e0e0",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/priema",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Priema Cetra B.V.",
+   "results": [
+    "https://priemabv.nl/",
+    "https://priemabv.nl/en/",
+    "https://xk.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "https://www.fme.nl/onze-leden/priema-cetra-bv",
+    "https://nl.linkedin.com/company/priema-bv",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0520245342",
+    "https://www.intercell.nl/en/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Priema Cetra B.V.",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724?fromLanguageSwitcher=1",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724",
+    "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "https://www.techpilot.com/en/profiles/priema-cetra-metaal-bv",
+    "https://xk.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "https://priemabv.nl/en/machinery/",
+    "https://priemabv.nl/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. 株式会社",
+   "results": [
+    "https://priemabv.nl/en/machinery/",
+    "https://priemabv.nl/en/",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724",
+    "https://xk.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "https://gb.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724?fromLanguageSwitcher=1",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0520245342"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｐｒｉｅｍａ　Ｃｅｔｒａ　Ｂ．Ｖ．",
+   "results": [
+    "https://priemabv.nl/",
+    "https://priemabv.nl/en/",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0520245342",
+    "https://nl.linkedin.com/company/priema-bv",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724?fromLanguageSwitcher=1",
+    "https://www.fme.nl/onze-leden/priema-cetra-bv",
+    "https://www.creditsafe.com/business-index/en-ie/company/priema-cetra-bv-nl00348724"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PriemaCetraB.V.",
+   "results": [
+    "https://primacentral.org/",
+    "https://primacentral.org/aboutus/",
+    "https://www.facebook.com/primacentral/",
+    "https://x.com/PRIMAcentral",
+    "https://www.oracle.com/construction-engineering/primavera-p6/",
+    "https://www.instagram.com/reel/DgejVtrBBO8/",
+    "https://primibia.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. Japan",
+   "results": [
+    "https://priemabv.nl/en/machinery/",
+    "https://priemabv.nl/en/",
+    "https://gb.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724?fromLanguageSwitcher=1",
+    "https://www.techpilot.com/en/profiles/priema-cetra-metaal-bv",
+    "https://www.trademo.com/companies/priema-cetra-bv/48056371"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. 日本",
+   "results": [
+    "https://priemabv.nl/en/machinery/",
+    "https://priemabv.nl/",
+    "https://gb.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724?fromLanguageSwitcher=1",
+    "https://www.intercell.nl/en/contact/",
+    "https://www.dnb.com/business-directory/company-profiles.priema_cetra_bv.affd5eb348622554da5aff936a60c867.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. K.K.",
+   "results": [
+    "https://priemabv.nl/en/machinery/",
+    "https://priemabv.nl/en/about-us/",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0520245342",
+    "https://xk.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724?fromLanguageSwitcher=1",
+    "https://gb.kompass.com/c/priema-cetra-b-v/nl102220/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. 日本 導入",
+   "results": [
+    "https://priemabv.nl/en/machinery/",
+    "https://priemabv.nl/en/",
+    "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "https://www.trademo.com/companies/priema-cetra-bv/48056371",
+    "https://www.eximpedia.app/companies/priema-cetra-bv/35004615",
+    "https://www.techpilot.com/en/profiles/priema-cetra-metaal-bv",
+    "https://www.primera-japan.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.prominent.com/en/Company/Company/Locations/Locations.html?country=6318",
+    "https://www.omterra.com/jp/ja/home.html",
+    "https://www.galderma.com/jp-jp/japan",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. Japan",
+   "results": [
+    "https://priemabv.nl/en/machinery/",
+    "https://priemabv.nl/en/",
+    "https://gb.kompass.com/c/priema-cetra-b-v/nl102220/",
+    "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "https://www.creditsafe.com/business-index/en-gb/company/priema-cetra-bv-nl00348724?fromLanguageSwitcher=1",
+    "https://www.techpilot.com/en/profiles/priema-cetra-metaal-bv",
+    "https://www.trademo.com/companies/priema-cetra-bv/48056371"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. manufacturing customer case study",
+   "results": [
+    "https://priemabv.nl/en/machinery/",
+    "https://priemabv.nl/en/",
+    "https://prezi.com/wipc_zfzmcrc/priema_presentatie_30/",
+    "https://www.techpilot.com/en/profiles/priema-cetra-metaal-bv",
+    "https://prezi.com/t3fae_hrknhi/priemapresentatie40/",
+    "https://nl.linkedin.com/company/priema-bv",
+    "https://gb.kompass.com/c/priema-cetra-b-v/nl102220/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/priema-bv-revenue",
+    "https://www.zoominfo.com/c/priema-bv/355486940",
+    "https://rocketreach.co/priema-bv-profile_b5881051f627e0e0",
+    "https://www.crunchbase.com/organization/priema",
+    "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "https://www.apollo.io/companies/Priema-cetra-bv/66fe59b92c757b000127a1d6",
+    "https://revenuebase.ai/companies/profiles/priema"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Priema Cetra B.V.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/lively_pika8336/n/n5adf36c23e7b",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/draft_hakkutsu/n/n5ce6a91c26ec",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Priema Cetra B.V.",
+   "results": [
+    "https://x.com/Cetra_app",
+    "https://jf.x.com/images/media-preview/2125545050012561667",
+    "https://x.com/PRIMACinema",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/AaronGleeman/status/2126765139332415872",
+    "https://x.com/primacenterpku",
+    "https://x.com/primapartsbv/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Priema Cetra B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/priema-bv",
+    "https://www.linkedin.com/in/bre-undefined-227846376",
+    "https://nl.linkedin.com/in/henk-bakker-5a5693150",
+    "https://www.linkedin.com/jobs/priema-cetra-bv-owner-died-priema-cetra-ownership-management-netherlands-jobs",
+    "https://lu.linkedin.com/company/maprima-management-bv",
+    "https://nl.linkedin.com/in/harald-hankamp-0b5880183",
+    "https://nl.linkedin.com/in/henk-willems-2073a914"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Priema Cetra B.V.",
+   "results": [
+    "https://www.facebook.com/Priema-Cetra-BV-815975788415088/",
+    "https://www.facebook.com/Priema-Cetra-310184136350928/",
+    "https://www.facebook.com/Priema-Cetra-100132402425283/",
+    "https://www.facebook.com/pages/Priema-Cetra-BV/502274673195467/",
+    "https://www.facebook.com/priema-cetra-metaal-110795542271712/",
+    "https://www.facebook.com/100063610959036/posts/voor-priema-cetra-bv-te-hardenberg-heeft-robwelding-een-inventieve-lasmal-ontwor/706141421516217/",
+    "https://www.facebook.com/profile.php/?id=100075841404593"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://rocketreach.co/priema-bv-management_b5881051f627e0e0",
+    "https://priemabv.nl/",
+    "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "https://priemabv.nl/en/about-us/",
+    "https://nl.linkedin.com/in/bert-jan-roesink-046264118",
+    "https://nl.linkedin.com/company/priema-bv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Priema Cetra B.V. X 投稿",
+   "results": [
+    "https://priemabv.nl/en/",
+    "https://priemabv.nl/",
+    "https://www.facebook.com/Priema-Cetra-115231671526713/",
+    "https://rocketreach.co/priema-cetra-bv-management_b71175e6c4a76db3",
+    "https://www.facebook.com/Priema-Cetra-BV-324689848089104/",
+    "https://www.linkedin.com/jobs/priema-cetra-bv-owner-died-priema-cetra-ownership-management-netherlands-jobs",
+    "https://x.com/PRIMAcentral"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

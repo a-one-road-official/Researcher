@@ -1,0 +1,798 @@
+{
+ "name": "Reis Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-06T11:04:00.372777+00:00",
+ "official_url": "https://reisrobotics.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1957",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Obernburg, Bavaria , Germany",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "RPL (Reis Programming Language) は Reis Robotics ロボット専用に作られた言語で、生産作業で高い精度と柔軟性を提供します",
+    "url": "https://nexarob.com/ja/%E8%A3%BD%E5%93%81%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0/reis-robotics-rpl/",
+    "pass": 3
+   },
+   {
+    "quote": "Offline Programming（シミュレーション環境）",
+    "url": "https://nexarob.com/ja/%E8%A3%BD%E5%93%81%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0/reis-robotics-rpl/",
+    "pass": 3
+   },
+   {
+    "quote": "各工程（例: solder paste塗布、ねじ締め、connector接続）を個別procedureとして記述し、製品variant間を迅速に切り替えられるようにしました",
+    "url": "https://nexarob.com/ja/%E8%A3%BD%E5%93%81%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0/reis-robotics-rpl/",
+    "pass": 3
+   },
+   {
+    "quote": "1.1.5 Projection welding",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "7.1.4 Coating by e.g. Thermal spraying, build-up welding",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "7.1.11 Plant for the production",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics – independent, open to all technologies, and fully focused on delivering powerful automation solutions for your production.",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1957, Reis Robotics has stood for reliable, future-ready robotic systems. Today, we combine this expertise with fresh innovation, modular concepts, and tailored consulting – to help you optimize your production processes.",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary control system ROBOTstar – powerful, precise, flexible",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "Practical, results-driven solutions – developed with and for our customers",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Private (subsidiary of Reis Robotics GmbH & Co. KG)",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to robots and peripheral modules, Reis Robotics produces spotting and trimming presses and trimming tools.",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics comprises three German subsidiaries and eight international subsidiaries and several representative agencies. Reis Robotics USA has two locations, the headquarters in",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "development companies in Germany which focused on specific areas of robot application and supplied their products to both Reis Robotics and companies out of the Reis group. Since 2012, Reis Robotics has also been developing",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "and automation equipment for the post-processing of cast parts for",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": ", a non-profit organization.",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Optimizamos la robótica y el control industrial a través del talento de nuestro equipo multidisciplinario en las diferentes rampas de la ingeniería, aumentando la innovación y la productividad de la industria en nuestro país.",
+    "url": "https://reisrobotics.com.mx/",
+    "pass": 3
+   },
+   {
+    "quote": "Diseñamos y realizamos proyectos, productos y robots con la mezcla de la excelencia alemana y el ingenio Mexicano. Llevamos a las empresas a potenciar su producción.",
+    "url": "https://reisrobotics.com.mx/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study Reis Robotics: simulation module production plant",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics GmbH: simulation module production plant",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The simulation of complex production systems has become increasingly important in the photovoltaic industry. It is now used throughout the entire value chain, particularly for analysing plant concepts in terms of output and overall availability.",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Production structure and process",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The system under consideration manufactures a variant of photovoltaic modules. The central production steps are:",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Lamination: The matrices are covered with film and placed in laminating ovens. There is a time-critical limit between the application of the film and the start of the lamination process.",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The SimPlan Solar Building Kit was used for modelling – a specially developed module package that maps the typical processes of module production, including conveyor technology and stations. The model was built based on the layout, i.e. conveyor lengths and elements were taken directly from CAD data.",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The input data was provided via a structured Excel database. This enabled the parameters to be automatically imported and transferred to the model modules. The hourly throughput of the plant was the key parameter for the evaluation. This was compared with three target throughputs derived from:",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Another focus was on investigating the cycle times of critical process stations. The aim was to evaluate their influence on the overall throughput and to identify potential bottlenecks in the plant layout at an early stage.",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "RUAG: From the manufactory to batch production",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/reis-robotics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/reis-robotics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/reis-robotics/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "業界規格（例: automotive、食品）が変更された場合、最高の安全基準を維持するためコードも適応させる必要があります",
+    "url": "https://nexarob.com/ja/%E8%A3%BD%E5%93%81%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0/reis-robotics-rpl/",
+    "pass": 3
+   },
+   {
+    "quote": "1.1.2 Additive manufacturing",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "7.1.11 Plant for the production",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "German industrial robot manufacturer",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial robots and software solutions",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": ", an industrial robot-manufacturing company acquired 51% shares of Reis Robotics.",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "\"Industrial Automation, Robots and Unmanned Vehicles Company - Reis Robotics USA, Inc. | RoboticsTomorrow\"",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies established in 1957",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Optimizamos la robótica y el control industrial a través del talento de nuestro equipo multidisciplinario en las diferentes rampas de la ingeniería, aumentando la innovación y la productividad de la industria en nuestro país.",
+    "url": "https://reisrobotics.com.mx/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study Reis Robotics: simulation module production plant",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics GmbH: simulation module production plant",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Digital validation of output and cycle times in photovoltaic manufacturing",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The simulation of complex production systems has become increasingly important in the photovoltaic industry. It is now used throughout the entire value chain, particularly for analysing plant concepts in terms of output and overall availability.",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics develops manufacturing systems for photovoltaic modules. Simulation was used in the early planning phase to validate the system concept with regard to the required output and to identify bottlenecks at an early stage.",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The input data was provided via a structured Excel database. This enabled the parameters to be automatically imported and transferred to the model modules. The hourly throughput of the plant was the key parameter for the evaluation. This was compared with three target throughputs derived from:",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "the expected minimum availability of the entire plant",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Another focus was on investigating the cycle times of critical process stations. The aim was to evaluate their influence on the overall throughput and to identify potential bottlenecks in the plant layout at an early stage.",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "RUAG: From the manufactory to batch production",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "人型ロボットTorobo - Tokyo Robotics",
+    "url": "https://nexarob.com/ja/%E8%A3%BD%E5%93%81%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0/reis-robotics-rpl/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email for a fix notification (optional)",
+    "url": "https://nexarob.com/ja/%E8%A3%BD%E5%93%81%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0/reis-robotics-rpl/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home | Industrial Robotics | Reis — Discover Reis Robotics. We deliver advanced industrial automation, high-performance robot systems, and comprehensive integration services.",
+    "url": "https://reisrobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics RPL：Reisロボットプログラミング | NexaRob — Reis Robotics RPL 信頼性が高く柔軟なプログラミングツールです Reisロボット 、コントローラーやビジョンシステムとの深い統合と円滑な連携を提供します。 NexaRob 導入を全面的に支援します - プロセス分析、コード作成・最適化から長期サービスまで対応し ...",
+    "url": "https://nexarob.com/ja/製品・サービス/サポートサービス/プログラミング/reis-robotics-rpl/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics GmbH & Co. KG - SCHWEISSEN & SCHNEIDEN — Jan 1, 2012 · Back on Track for Success – with Reis Robotics! Visit us in Hall 3 | Booth D66 Reis Robotics – independent, open to all technologies, and fully focused on delivering powerful automation solutions for your production. Whether it's welding, cutting, casting, deburring or handling – we offer systems that integrate seamlessly and not",
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics - Wikipedia — Reis Robotics is a German industrial robot manufacturer and systems integrator. [1] In addition to robots and peripheral modules, Reis Robotics produces spotting and trimming presses and trimming tools.",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Locations and Partners | Industrial Robotics | Reis — Learn more about Reis Robotics Locations and Partners. We provide turnkey automation lines, robot integrations, and control software globally.",
+    "url": "https://reisrobotics.com/locations-and-partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics – Reis — Equipo Reis Refacciones Acerca de Nosotros Optimizamos la robótica y el control industrial a través del talento de nuestro equipo multidisciplinario en las diferentes rampas de la ingeniería, aumentando la innovación y la productividad de la industria en nuestro país.",
+    "url": "https://reisrobotics.com.mx/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics - LinkedIn — Reis Robotics is a globally active company in robot technology and system integration. With our headquarters in Obernburg, Germany, we are one of the leading integrators for complex automation ...",
+    "url": "https://www.linkedin.com/company/reisrobotics",
+    "pass": 3
+   },
+   {
+    "quote": "Case study Reis Robotics: simulation module production plant — Objective of the simulation study Reis Robotics develops manufacturing systems for photovoltaic modules. Simulation was used in the early planning phase to validate the system concept with regard to the required output and to identify bottlenecks at an early stage. Production structure and process",
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Services | Industrial Robotics | Reis — Maximize uptime with Reis Robotics Customer Services. Technical support, training programs, spare parts, and custom system retrofits.",
+    "url": "https://reisrobotics.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "REIS Robotics 2026 Company Profile: Valuation, Investors ...Reis Robotics Stock Price, Funding, Valuation, Revenue ...Reis Robotics Information - RocketReachReis Robotics - Overview, News & Similar companies - ZoomInfoReis Robotics Funding History, Valuation and Investors - aVentureReis Robotics company profile: firmographics, business model ...Reis Robotics - Crunchbase Company Profile & Funding ",
+    "url": "https://pitchbook.com/profiles/company/62979-85",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics Stock Price, Funding, Valuation, Revenue ... — Jun 28, 2023 · See Reis Robotics funding rounds, investors, investments, exits and more. Evaluate their financials based on Reis Robotics's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/reis-robotics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics Information - RocketReach — Reis Robotics is an Automation Machinery Manufacturing company located in Bayern, DE with $5.6 million in revenue and 144 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/reis-robotics-profile_b709c4fdc4c2f6bc",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics - Overview, News & Similar companies - ZoomInfo — View Reis Robotics (www.reisrobotics.com) location in Bavaria, Germany , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/reis-robotics/371259286",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics Funding History, Valuation and Investors - aVenture — Oct 22, 2026 · Reis Robotics is a German supplier of industrial robots and automation systems for joining, coating, and handling processes.",
+    "url": "https://aventure.vc/companies/reis-robotics-obernburg-de/fundraising",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Reis Robotics comprises three German subsidiaries and eight international subsidiaries and several representative agencies. Reis Robotics USA has two locations, the headquarters in",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Private (subsidiary of Reis Robotics GmbH & Co. KG)",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": ", an industrial robot-manufacturing company acquired 51% shares of Reis Robotics.",
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Optimizamos la robótica y el control industrial a través del talento de nuestro equipo multidisciplinario en las diferentes rampas de la ingeniería, aumentando la innovación y la productividad de la industria en nuestro país.",
+    "url": "https://reisrobotics.com.mx/",
+    "pass": 3
+   },
+   {
+    "quote": "Ubicación Centro de Desarrollo",
+    "url": "https://reisrobotics.com.mx/",
+    "pass": 3
+   },
+   {
+    "quote": "Teléfono Centro de Desarrollo",
+    "url": "https://reisrobotics.com.mx/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/reis-robotics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/reis-robotics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Acquired funding round",
+    "url": "https://www.cbinsights.com/company/reis-robotics/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Reis Robotics - LinkedIn Reis Robotics is a globally active company in robot technology and system integration. With our headquarters in Obernburg, Germany, we are one of the leading integrators for complex automation ...",
+    "url": "https://www.linkedin.com/company/reisrobotics",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics | LinkedIn Reis Robotics is a globally active company in robot technology and system integration. With our headquarters in Obernburg, Germany, we are one of the leading integrators for complex automation systems in all major industries. Since July 2023, Reis Robotics is part of the family- owned industrial group Cocchi Technologies and FAI Holding AG. Reis Robotics is your partner fo",
+    "url": "https://mx.linkedin.com/company/reisrobotics",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics | LinkedIn Reis Robotics ist ein weltweit tätiges Unternehmen in der Robotik und Systemintegration. Mit unserem Hauptsitz in Obernburg, Deutschland, sind wir einer der führenden Integratoren für komplexe Automatisierungssysteme für alle wichtigen Industrien. Seit Juli 2023 ist Reis Robotics Teil der familiengeführten Industriegruppe Aretè Cocchi Technology und FAI Holding AG. Reis Ro",
+    "url": "https://de.linkedin.com/company/reisrobotics",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics (México) - LinkedIn REIS ROBOTICS es uno de los más exitosas compañías líderes en tecnología de robots e integraciones. Nuestras actividades incluyen el desarrollo y la producción de robots industriales, y ...",
+    "url": "https://www.linkedin.com/company/reisroboticsmx",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Reis Robotics USA | Elgin IL - FacebookReis Robotics USA | Elgin IL - FacebookReis Robotics Mexico - FacebookReis Robo - FacebookReis GmbH & Co. KG Maschinenfabrik | Obernburg am Main - FacebookReis and Irvy's | San Diego CA - FacebookConoce a REIS Robotics en FABTECH... - Reis Robotics Mexico ... Mar 18, 2013 · Reis Robotics USA, Elgin. 1,210 followers · 1 talking about this · 22 were here. Reis ",
+    "url": "https://www.facebook.com/profile.php/?id=100080008848807",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics USA | Elgin IL - Facebook Mar 18, 2013 · Reis Robotics USA, Elgin. 1,205 likes · 22 were here. Reis Robotics designs, delivers and installs completely integrated turnkey automation systems for many different industries.",
+    "url": "https://www.facebook.com/p/Reis-Robotics-USA-100080008848807/",
+    "pass": 3
+   },
+   {
+    "quote": "Reis Robotics Mexico - FacebookReis Robo - FacebookReis GmbH & Co. KG Maschinenfabrik | Obernburg am Main - FacebookReis and Irvy's | San Diego CA - FacebookConoce a REIS Robotics en FABTECH... - Reis Robotics Mexico ... May 4, 2026 · Reis Robotics Mexico. 82 likes. REIS ROBOTICS es uno de los más exitosas compañías líderes en tecnología de robots e integracio Reis Robo is on Facebook. Join Facebo",
+    "url": "https://www.facebook.com/reisroboticsmx/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://reisrobotics.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://robotstart.info/article/2026/10/27/382564.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://logishift.net/2025/12/09/post-170/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexarob.com/ja/%E8%A3%BD%E5%93%81%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0/reis-robotics-rpl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hairobotics.com/contact/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reisrobotics.com.mx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rivelinrobotics.com/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/62979-85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/reis-robotics/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/reis-robotics-profile_b709c4fdc4c2f6bc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/reis-robotics/371259286",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/reisrobotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/reisrobotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/reisrobotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/reisroboticsmx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100080008848807",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Reis-Robotics-USA-100080008848807/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/reisroboticsmx/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Reis Robotics 日本 導入",
+   "results": [
+    "https://reisrobotics.com/",
+    "https://robotstart.info/article/2026/10/27/382564.html",
+    "https://logishift.net/2025/12/09/post-170/",
+    "https://nexarob.com/ja/製品・サービス/サポートサービス/プログラミング/reis-robotics-rpl/",
+    "https://machineryline.jp/-/industrial-robots/Reis--c2483tm10274",
+    "https://www.techno-edge.net/release/prtimes2/20261016/25006.html",
+    "https://zeals.ai/news/d1-launch-2026"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reis Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.schweissen-schneiden.com/joining-cutting-surfacing/exhibitor-list/detail/reis-robotics-gmbh-und-co-kg-55d46",
+    "https://www.hairobotics.com/contact/global-locations",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reis Robotics Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reis_Robotics",
+    "https://reisrobotics.com/",
+    "https://reisrobotics.com/locations-and-partners/",
+    "https://reisrobotics.com.mx/",
+    "https://www.linkedin.com/company/reisrobotics",
+    "https://www.ricerobotics.com/",
+    "https://www.mmh.com/company/reis_robotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reis Robotics manufacturing customer case study",
+   "results": [
+    "https://www.simplan.de/en/fallstudien/reis-module-production/",
+    "https://reisrobotics.com/",
+    "https://www.rivelinrobotics.com/case-studies",
+    "https://reisrobotics.com/service/",
+    "https://mobile-industrial-robots.com/cases",
+    "https://ifr.org/case-studies/industry-robots-case-studies",
+    "https://www.universal-robots.com/case-stories/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reis Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.vizrt.com/partner-program/",
+    "https://nebius.com/nebius-partner-program",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reis Robotics founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/62979-85",
+    "https://www.cbinsights.com/company/reis-robotics/financials",
+    "https://rocketreach.co/reis-robotics-profile_b709c4fdc4c2f6bc",
+    "https://www.zoominfo.com/c/reis-robotics/371259286",
+    "https://aventure.vc/companies/reis-robotics-obernburg-de/fundraising",
+    "https://akta.pro/company-profiles/00hby24/reis-robotics",
+    "https://www.crunchbase.com/organization/reis-robotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Reis Robotics",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/unmetempathy0111/n/nc00e8abad42a",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/ipusiro/n/nc92ad555b463",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Reis Robotics",
+   "results": [
+    "https://x.com/reisnirvys",
+    "https://x.com/reisrobotnl",
+    "https://x.com/RiseRobotics",
+    "https://x.com/reliable_robot",
+    "https://x.com/theharisreis",
+    "https://x.com/Dinhodivx",
+    "https://x.com/ricardoreisprof/status/2129385814081540156"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Reis Robotics",
+   "results": [
+    "https://www.linkedin.com/company/reisrobotics",
+    "https://mx.linkedin.com/company/reisrobotics",
+    "https://de.linkedin.com/company/reisrobotics",
+    "https://www.linkedin.com/company/reisroboticsmx",
+    "https://sg.linkedin.com/company/reis-robotics-singapore-pte-ltd",
+    "https://de.linkedin.com/in/uwe-eich-b46925250",
+    "https://cn.linkedin.com/in/bob-sue-a81705121"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Reis Robotics",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100080008848807",
+    "https://www.facebook.com/p/Reis-Robotics-USA-100080008848807/",
+    "https://www.facebook.com/reisroboticsmx/",
+    "https://www.facebook.com/reisroboticsusa/",
+    "https://www.facebook.com/p/Reis-GmbH-Co-KG-Maschinenfabrik-100066837637017/",
+    "https://www.facebook.com/reisandirvys/",
+    "https://www.facebook.com/reisroboticsmx/posts/conoce-a-reis-robotics-en-fabtech-méxico-2026quieres-hacer-tus-procesos-de-produ/1544803280982632/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reis Robotics note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://reisrobotics.com/",
+    "https://reisrobotics.com/2025/10/14/new-chapter-in-the-management-of-reis-robotics/",
+    "https://www.cbinsights.com/company/reis-robotics/people",
+    "https://www.crunchbase.com/person/walter-reis",
+    "https://note.com/reisaishacho",
+    "https://de.linkedin.com/in/nicole-maier-26205450"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reis Robotics X 投稿",
+   "results": [
+    "https://reisrobotics.com/",
+    "https://reisrobotics.com.mx/",
+    "https://reisrobotics.com/products-reis/",
+    "https://x.com/MojuZhao/status/2108800297187643880",
+    "https://www.ricerobotics.com/",
+    "https://arxiv.org/list/cs.RO/recent",
+    "https://x.com/Maruo_0314/article/2128068562158018622"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

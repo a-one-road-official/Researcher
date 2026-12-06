@@ -8,8 +8,378 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-03T13:26:14.613643+00:00",
+ "researched_at": "2026-12-06T10:40:34.610401+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "key estimate reported by responding units or obtained from equivalent quality sources",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "key estimates reported by responding units or obtained from equivalent quality sources",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "estimated totals originating from a small set of cases. Consequently, the majority of",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "53 percent of the total estimate (value). The remaining four units, which are selected with",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "certainty, account for 47 percent of the total estimate.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "payroll, capital expenditures) to account for the unit’s relative importance in the estimates",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "improve the quality of the estimates. Analysts strive to reduce imputation rates for all key",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "expected to contribute substantially to the estimate, followed by intensive analyst research",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ". Ry is the weighted estimate obtained by summing reported data for item y in the",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ". Ay is the weighted estimate obtained by summing equivalent source data (auxiliary",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ". Y is the estimated (weighted) total of the item in the statistical period. It includes all",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "data used to develop the publication estimate, including imputed data and",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "measures at that point in time of the proportion of the estimate that was not imputed. In this",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ratio of correlated random variables and that the point estimates in the time series are not",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and covariance estimates used in analysis must account for the complex survey design, if",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "missingness is the potential for nonresponse bias. Bias in survey estimates could lead to",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "30% of estimate",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "70% of estimate",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "importance in the estimates (Tucker et al., 2007). At the U.S. Census Bureau, economic",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "improve the quality of the estimates. Analysts strive to reduce imputation rates for all",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "substantially to the estimate, followed by intensive analyst research for “large impute”",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "data to test the null hypothesis that ther e is no difference between estimates for",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "It might be useful to compare early and late respondents on key estimates. In essence this",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "3.3.2 Compare Respondent Estimates to Estimates from Administrative Data",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Estimates of monthly sales and end-of-mont h inventories are then derived from the",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Sampling units expected to have a large effect on the precision of the estimates are",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The QSS provides estimates of total and change in quarterly receipts (published about 75",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "days after the end of the reference quarter) and early estimates of calendar year receipts",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and ACE-2 samples are selected every year so that ACES estimates are based on",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the capital expenditures estimate in a given industry is usually obtained from the certainty",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "There are many ways to deal with item non-response, with case deletion and mean replacement being the most popular. Due to researchers’ familiarity with item non-response, the remainder of this paper focuses on the less talked about subject of unit non-response bias. Our next steps are to measure and then adjust for any bias in the data.",
+    "url": "https://www.greenbook.org/marketing-research/non-response-bias",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "perspective for monitoring them. We illustrate this approach with examples from ongoing",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "that is unusual and in many cases unexpected. Moreover, control charts are useful because",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "they show what a process is capable of – for example, providing evidence that a given",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "target value. In the latter case, some form of modiﬁcation of the process would be required",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Bureau. Section 4 provides background on our two case studies. In Section 5, we discuss",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "estimated totals originating from a small set of cases. Consequently, the majority of",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "(1) include “large” cases with certainty; (2) may sample “medium sized” cases with high",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "sampling rates; and (3) sample the remaining cases with very low sampling rates (usually",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "less than 0.01). As a result, sampled cases with large design weights often contribute very",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "To avoid overrepresentation of such small cases in computation, the URR is computed",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the certainty or large noncertainty cases, making URR an inconsistent indicator of data",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "quality. Consider the ﬁctional business survey example presented below in Figures 1 and 2.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "four certainty cases. The URR is approximately 87% (26/30), but the TQRR value is",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "nonresponding cases contribute very little to the total tabulation so that the TQRR value",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "is approximately 93%. These examples demonstrate how the more consistent measures",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "method with examples from ongoing economic programs conducted by the U.S. Census",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "world of business surveys. Section 4 provides illustrative examples of the methods",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "presented in Section 3, with selected anal yses from three cases studies conducted at the",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "collecting survey data. A tabulation unit is one used for estimation. For example,",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2 For example, consider the grocery store industry, where the majority of business is conducted by",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "nonrespondents that do not improve the URR. For example, a program might require",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Because business data tend to be highly skewed, sampled cases with large design weights",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "such small cases in computation, URRs are computed without using design weights.",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The TQRR for a given item can be very different than the program’s URR. For example,",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "accomplished by nonresponse follow-up of large cases expected to contribute",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "cases comprised of more phone calls (targeted questions) and searches for auxiliary data",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the case. Like household surveys, busin ess surveys often use one of the following",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for certainty or large noncertainty units. Fo r example, a monthly survey may restrict",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "follow-up exclusively to large cases, whereas an annual survey may perform most of its",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "follow-up on large cases, but may follow-up on smaller cases later in the processing",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "Non-Response Bias In Survey Sampling — Greenbook",
@@ -216,220 +586,6 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "key estimate reported by responding units or obtained from equivalent quality sources",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "key estimates reported by responding units or obtained from equivalent quality sources",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "estimated totals originating from a small set of cases. Consequently, the majority of",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "53 percent of the total estimate (value). The remaining four units, which are selected with",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "certainty, account for 47 percent of the total estimate.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "payroll, capital expenditures) to account for the unit’s relative importance in the estimates",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "improve the quality of the estimates. Analysts strive to reduce imputation rates for all key",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "expected to contribute substantially to the estimate, followed by intensive analyst research",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ". Ry is the weighted estimate obtained by summing reported data for item y in the",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ". Ay is the weighted estimate obtained by summing equivalent source data (auxiliary",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ". Y is the estimated (weighted) total of the item in the statistical period. It includes all",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "data used to develop the publication estimate, including imputed data and",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "measures at that point in time of the proportion of the estimate that was not imputed. In this",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ratio of correlated random variables and that the point estimates in the time series are not",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and covariance estimates used in analysis must account for the complex survey design, if",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "missingness is the potential for nonresponse bias. Bias in survey estimates could lead to",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "30% of estimate",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "70% of estimate",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "importance in the estimates (Tucker et al., 2007). At the U.S. Census Bureau, economic",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "improve the quality of the estimates. Analysts strive to reduce imputation rates for all",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "substantially to the estimate, followed by intensive analyst research for “large impute”",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "data to test the null hypothesis that ther e is no difference between estimates for",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "It might be useful to compare early and late respondents on key estimates. In essence this",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3.3.2 Compare Respondent Estimates to Estimates from Administrative Data",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Estimates of monthly sales and end-of-mont h inventories are then derived from the",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Sampling units expected to have a large effect on the precision of the estimates are",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The QSS provides estimates of total and change in quarterly receipts (published about 75",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "days after the end of the reference quarter) and early estimates of calendar year receipts",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and ACE-2 samples are selected every year so that ACES estimates are based on",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the capital expenditures estimate in a given industry is usually obtained from the certainty",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "gov/indicator/qss/qsstecdoc.pdf.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "http://www.census.gov/retail/mrts/www/benchmark/2010/pdf/Explanatory_Material.pdf.",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "http://www.census.gov/indicator/qss/qsstechdoc.pdf.",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "http://www.whitehouse.gov/omb/assets/omb/inforeg/pmc_survey_guidance_2006.pdf",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "http://www.census.gov/retail/mrts/www/benchmark/2010/pdf/Explanatory_Material.",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "There are many ways to deal with item non-response, with case deletion and mean replacement being the most popular. Due to researchers’ familiarity with item non-response, the remainder of this paper focuses on the less talked about subject of unit non-response bias. Our next steps are to measure and then adjust for any bias in the data.",
@@ -624,189 +780,33 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "実例": [
+  "一次情報の探し方": [
    {
-    "quote": "There are many ways to deal with item non-response, with case deletion and mean replacement being the most popular. Due to researchers’ familiarity with item non-response, the remainder of this paper focuses on the less talked about subject of unit non-response bias. Our next steps are to measure and then adjust for any bias in the data.",
-    "url": "https://www.greenbook.org/marketing-research/non-response-bias",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "perspective for monitoring them. We illustrate this approach with examples from ongoing",
+    "quote": "gov/indicator/qss/qsstecdoc.pdf.",
     "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "that is unusual and in many cases unexpected. Moreover, control charts are useful because",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "they show what a process is capable of – for example, providing evidence that a given",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "target value. In the latter case, some form of modiﬁcation of the process would be required",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Bureau. Section 4 provides background on our two case studies. In Section 5, we discuss",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "estimated totals originating from a small set of cases. Consequently, the majority of",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "(1) include “large” cases with certainty; (2) may sample “medium sized” cases with high",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "sampling rates; and (3) sample the remaining cases with very low sampling rates (usually",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "less than 0.01). As a result, sampled cases with large design weights often contribute very",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "To avoid overrepresentation of such small cases in computation, the URR is computed",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the certainty or large noncertainty cases, making URR an inconsistent indicator of data",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "quality. Consider the ﬁctional business survey example presented below in Figures 1 and 2.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "four certainty cases. The URR is approximately 87% (26/30), but the TQRR value is",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "nonresponding cases contribute very little to the total tabulation so that the TQRR value",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "is approximately 93%. These examples demonstrate how the more consistent measures",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "method with examples from ongoing economic programs conducted by the U.S. Census",
+    "quote": "http://www.census.gov/retail/mrts/www/benchmark/2010/pdf/Explanatory_Material.pdf.",
     "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "world of business surveys. Section 4 provides illustrative examples of the methods",
+    "quote": "http://www.census.gov/indicator/qss/qsstechdoc.pdf.",
     "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "presented in Section 3, with selected anal yses from three cases studies conducted at the",
+    "quote": "http://www.whitehouse.gov/omb/assets/omb/inforeg/pmc_survey_guidance_2006.pdf",
     "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "collecting survey data. A tabulation unit is one used for estimation. For example,",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "2 For example, consider the grocery store industry, where the majority of business is conducted by",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "nonrespondents that do not improve the URR. For example, a program might require",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Because business data tend to be highly skewed, sampled cases with large design weights",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "such small cases in computation, URRs are computed without using design weights.",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The TQRR for a given item can be very different than the program’s URR. For example,",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "accomplished by nonresponse follow-up of large cases expected to contribute",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "cases comprised of more phone calls (targeted questions) and searches for auxiliary data",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the case. Like household surveys, busin ess surveys often use one of the following",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for certainty or large noncertainty units. Fo r example, a monthly survey may restrict",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "follow-up exclusively to large cases, whereas an annual survey may perform most of its",
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "follow-up on large cases, but may follow-up on smaller cases later in the processing",
+    "quote": "http://www.census.gov/retail/mrts/www/benchmark/2010/pdf/Explanatory_Material.",
     "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -837,7 +837,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.heisei-u.ac.jp/ba/fukui/lecture/lecms_06.pdf",
+    "url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -857,27 +857,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.tdb.co.jp/report/economic/nb1126/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www150.statcan.gc.ca/n1/en/catalogue/12-001-X202200100006",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
+    "url": "https://www.mof.go.jp/pri/reference/ssc/summary/nenpotebiki1.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.researchgate.net/publication/232556558_Introduction_Understanding_and_Dealing_With_Organizational_Survey_Nonresponse",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "url": "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -887,9 +872,24 @@
     "method": "http"
    },
    {
-    "url": "https://jbam.scholasticahq.com/article/1069-early-versus-later-respondents-in-intranet-based-organizational-surveys.pdf",
+    "url": "https://aspe.hhs.gov/sites/default/files/private/pdf/255531/Decliningresponserates.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://harris.uchicago.edu/files/jsm2015_bgm_unit_non-response_in_cps.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4257477/",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -901,16 +901,18 @@
     "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_howto.pdf",
     "https://www.soumu.go.jp/main_content/000877573.pdf",
     "https://www.pref.hiroshima.lg.jp/uploaded/attachment/144166.pdf",
-    "https://www.heisei-u.ac.jp/ba/fukui/lecture/lecms_06.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
     "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
     "https://www.nistep.go.jp/wp/wp-content/uploads/guide_j-nis2026.pdf",
     "https://www.rieti.go.jp/jp/publications/dp/26j002.pdf",
-    "https://www.tdb.co.jp/report/economic/nb1126/"
+    "https://www.mof.go.jp/pri/reference/ssc/summary/nenpotebiki1.pdf",
+    "https://note.com/s_o_0517/n/n127e12eaff87"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査の欠けを埋める順（大きい先の追跡→行政記録の直接の値→モデルの推計）と、早く答えた先と遅く答えた先の比較で非回答の向きを見る実務（統計局・センサス局・調査方法の書き手） note",
@@ -919,11 +921,11 @@
     "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_howto.pdf",
     "https://www.soumu.go.jp/main_content/000877573.pdf",
     "https://www.pref.hiroshima.lg.jp/uploaded/attachment/144166.pdf",
-    "https://www.heisei-u.ac.jp/ba/fukui/lecture/lecms_06.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
     "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
     "https://www.nistep.go.jp/wp/wp-content/uploads/guide_j-nis2026.pdf",
     "https://www.rieti.go.jp/jp/publications/dp/26j002.pdf",
-    "https://www.tdb.co.jp/report/economic/nb1126/"
+    "https://www.mof.go.jp/pri/reference/ssc/summary/nenpotebiki1.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -937,11 +939,11 @@
     "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_howto.pdf",
     "https://www.soumu.go.jp/main_content/000877573.pdf",
     "https://www.pref.hiroshima.lg.jp/uploaded/attachment/144166.pdf",
-    "https://www.heisei-u.ac.jp/ba/fukui/lecture/lecms_06.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
     "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
     "https://www.nistep.go.jp/wp/wp-content/uploads/guide_j-nis2026.pdf",
     "https://www.rieti.go.jp/jp/publications/dp/26j002.pdf",
-    "https://www.tdb.co.jp/report/economic/nb1126/"
+    "https://www.mof.go.jp/pri/reference/ssc/summary/nenpotebiki1.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -955,11 +957,11 @@
     "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_howto.pdf",
     "https://www.soumu.go.jp/main_content/000877573.pdf",
     "https://www.pref.hiroshima.lg.jp/uploaded/attachment/144166.pdf",
-    "https://www.heisei-u.ac.jp/ba/fukui/lecture/lecms_06.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
     "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
     "https://www.nistep.go.jp/wp/wp-content/uploads/guide_j-nis2026.pdf",
     "https://www.rieti.go.jp/jp/publications/dp/26j002.pdf",
-    "https://www.tdb.co.jp/report/economic/nb1126/"
+    "https://www.mof.go.jp/pri/reference/ssc/summary/nenpotebiki1.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -969,20 +971,22 @@
   {
    "query": "business survey nonresponse follow-up large units administrative data substitution early late respondents comparison",
    "results": [
-    "https://www150.statcan.gc.ca/n1/en/catalogue/12-001-X202200100006",
     "http://www.asasrms.org/Proceedings/y2010/Files/306113_55883.pdf",
-    "https://www.researchgate.net/publication/232556558_Introduction_Understanding_and_Dealing_With_Organizational_Survey_Nonresponse",
-    "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
     "https://academic.oup.com/jrsssa/article/185/Supplement_2/S310/7069524",
-    "https://jbam.scholasticahq.com/article/1069-early-versus-later-respondents-in-intranet-based-organizational-surveys.pdf",
-    "https://www.researchpublish.com/upload/book/Understanding%20Non-Response%20in%20Business-837.pdf",
+    "https://aspe.hhs.gov/sites/default/files/private/pdf/255531/Decliningresponserates.pdf",
+    "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "https://harris.uchicago.edu/files/jsm2015_bgm_unit_non-response_in_cps.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4257477/",
+    "https://www.aeaweb.org/conference/2022/preliminary/paper/H3e9AQh9",
+    "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
     "https://trcmarketresearch.com/whitepaper/non-response-bias-in-survey-sampling-complete/",
-    "https://mtab.com/blog/nonresponse-bias"
+    "https://www.census.gov/newsroom/blogs/research-matters/2026/09/evaluating-nonresponse-bias.html"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   },
   {
    "query": "site:note.com 事業所・企業の調査の欠けを埋める順（大きい先の追跡→行政記録の直接の値→モデルの推計）と、早く答えた先と遅く答えた先の比較で非回答の向きを見る実務（統計局・センサス局・調査方法の書き手）",
@@ -990,13 +994,13 @@
     "https://note.com/loyal_ivy9071/n/n95be3510a3b2",
     "https://note.com/loyal_ivy9071/n/n25de3448f0a8",
     "https://note.com/nekota_toure/n/n0255c5773eee",
-    "https://note.com/ocaml/n/na588eab9a296",
     "https://note.com/2025onkochishin/n/na2e2b56595f8",
+    "https://note.com/ocaml/n/na588eab9a296",
     "https://note.com/studiopetit_note/n/n8d9a8537272c",
     "https://note.com/s_o_0517/n/n127e12eaff87",
     "https://note.com/nabexus/n/n035387c5ab2b",
     "https://note.com/massets/n/n18bbdd7128ff",
-    "https://note.com/b76rmxiicg/n/n76e97e019960"
+    "https://note.com/hiroyu_note/n/nf3f36cd44507"
    ],
    "engines": [
     "ddgs:google",
@@ -1008,12 +1012,12 @@
    "query": "site:x.com 事業所・企業の調査の欠けを埋める順（大きい先の追跡→行政記録の直接の値→モデルの推計）と、早く答えた先と遅く答えた先の比較で非回答の向きを見る実務（統計局・センサス局・調査方法の書き手）",
    "results": [
     "https://x.com/kate_sekkei/status/2110687130943156228",
+    "https://x.com/career_hack001/status/2124622952067133934",
+    "https://x.com/NanonLab/status/2128236049684148645",
     "https://x.com/kokiaioutput/status/2100004790801727757",
     "https://x.com/uchita_success/status/2088957275444801879",
-    "https://x.com/SG8E5oIXpe3OteQ/status/2030900942363869258",
-    "https://x.com/issi_com/status/2122827882112471311",
-    "https://x.com/techcirc_daihyo/status/2123615156080988594",
-    "https://x.com/s4chax_/status/2086580822321008993"
+    "https://x.com/WashizuD/status/2085481557800956301",
+    "https://x.com/SG8E5oIXpe3OteQ/status/2030900942363869258"
    ],
    "engines": [
     "ddgs:google"
@@ -1025,14 +1029,14 @@
    "results": [
     "https://jp.linkedin.com/pulse/insight-to-action-closing-gap-between-research-dlzoc?tl=ja",
     "https://jp.linkedin.com/pulse/agentic-ai-data-pipelines-closing-investigation-gap-prabal-singh-ecohc?tl=ja",
-    "https://www.linkedin.com/posts/cloco-kuniyoshi_仕様書に書かれた言葉のその先をどう読むか-開発ではそこに意外と大きな差が出ます-activity-7501126138321063937-zsc1",
     "https://www.linkedin.com/posts/walkme-japan_ai導入の理想と現実のギャップを埋める方法グローバルの最新ai調査から読-activity-7458032857547010048-WWaK",
-    "https://ma.linkedin.com/posts/travis-mcculloch-01109a9_攻撃で大慌てになる企業に欠けていたサイバーレジリエンスの視点-activity-7006250256669540352-apTi",
+    "https://www.linkedin.com/posts/shinyanakayama_整理された新規事業はその時点で新しさに欠けている新たなイノベーションを生み-activity-7134904128341737473-jOdf",
     "https://cn.linkedin.com/posts/hideki-nozawa-ab9906201_日本コングロマリット企業の未来へ向けて第八章インターナルカーボンプライシング-activity-6987929852129550338-cUzH",
-    "https://jp.linkedin.com/posts/shoichionaka_弊社のことを調べたうえで商談に臨んでくださった方から-珍しい仕事の仕方されてますよね-activity-7500824878099566593-vHFT"
+    "https://ma.linkedin.com/posts/travis-mcculloch-01109a9_攻撃で大慌てになる企業に欠けていたサイバーレジリエンスの視点-activity-7006250256669540352-apTi",
+    "https://jp.linkedin.com/posts/eiichi-nakano_強みを伸ばす組織と弱みを埋める組織の決定的な違い-人を育てるとき組織-activity-7513753813607104512-kxuN"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -1040,12 +1044,12 @@
    "query": "site:facebook.com 事業所・企業の調査の欠けを埋める順（大きい先の追跡→行政記録の直接の値→モデルの推計）と、早く答えた先と遅く答えた先の比較で非回答の向きを見る実務（統計局・センサス局・調査方法の書き手）",
    "results": [
     "https://www.facebook.com/tochokoho/posts/回答はお済みですか令和8年経済センサス活動調査全国すべての事業所企業が対象ですご協力いただいた事業所の皆様ありがとうございました回答がお済みでない事業所は回答を/1344329904547037/",
-    "https://www.facebook.com/AomoriPref.koho/posts/令和8年経済センサス活動調査がはじまります統計分析課昨年は国勢調査にご協力いただきありがとうございましたところで経済の国勢調査とも呼ばれている経済センサス活動調/1233720375615010/",
     "https://www.facebook.com/AomoriPref.koho/photos/令和8年経済センサス活動調査がはじまります統計分析課昨年は国勢調査にご協力いただきありがとうございましたところで経済の国勢調査とも呼ばれている経済センサス活動調/1233720345615013/",
+    "https://www.facebook.com/EYJapanOfficial/photos/全9回連載事業ポートフォリオ変革のためのカーブアウト第3回対象事業の独立運営に向けて解決すべき課題を特定するカーブアウト分析as-isとto-beの差分をどう埋/1542034731267842/",
+    "https://www.facebook.com/AomoriPref.koho/posts/令和8年経済センサス活動調査がはじまります統計分析課昨年は国勢調査にご協力いただきありがとうございましたところで経済の国勢調査とも呼ばれている経済センサス活動調/1233720375615010/",
     "https://www.facebook.com/PRI.MOF.Japan/photos/12月1日-法人企業統計調査-令和7年79月期の結果を公表いたしました下記リンクから調査の結果についてご確認いただけますのでどうぞご覧くださいhttpswwwm/1271725918328971/",
     "https://www.facebook.com/dnpjp.official/posts/100年以上続く長寿企業の経営実態を調査持続的成長の秘訣は守り続けることではなく時代にあわせて変化し続けることdnpは企業の持続的成長について長寿企業に関する経/1459784552835891/",
-    "https://www.facebook.com/nistep.japan/posts/博士人材追跡調査第5次報告書調査資料-356を公表529-社会情勢が目まぐるしく移り変わる現代において経済成長の原動力となる研究力イノベーション創出力を高めるこ/1482243983947663/",
-    "https://www.facebook.com/morii.yoshihide/videos/起業初期は社長が穴を埋める年間1000件の事業計画を見る中小企業診断士中小企業の伸びる事業失敗する事業を毎日解説-続きはyoutube本編でnontitle6感/1460024396012490/"
+    "https://www.facebook.com/nistep.japan/posts/博士人材追跡調査第5次報告書調査資料-356を公表529-社会情勢が目まぐるしく移り変わる現代において経済成長の原動力となる研究力イノベーション創出力を高めるこ/1482243983947663/"
    ],
    "engines": [
     "ddgs:google"
@@ -1059,11 +1063,11 @@
     "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_howto.pdf",
     "https://www.soumu.go.jp/main_content/000877573.pdf",
     "https://www.pref.hiroshima.lg.jp/uploaded/attachment/144166.pdf",
-    "https://www.heisei-u.ac.jp/ba/fukui/lecture/lecms_06.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
     "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
     "https://www.nistep.go.jp/wp/wp-content/uploads/guide_j-nis2026.pdf",
     "https://www.rieti.go.jp/jp/publications/dp/26j002.pdf",
-    "https://www.tdb.co.jp/report/economic/nb1126/"
+    "https://www.mof.go.jp/pri/reference/ssc/summary/nenpotebiki1.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -1077,11 +1081,11 @@
     "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_howto.pdf",
     "https://www.soumu.go.jp/main_content/000877573.pdf",
     "https://www.pref.hiroshima.lg.jp/uploaded/attachment/144166.pdf",
-    "https://www.heisei-u.ac.jp/ba/fukui/lecture/lecms_06.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
     "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
     "https://www.nistep.go.jp/wp/wp-content/uploads/guide_j-nis2026.pdf",
     "https://www.rieti.go.jp/jp/publications/dp/26j002.pdf",
-    "https://www.tdb.co.jp/report/economic/nb1126/"
+    "https://www.mof.go.jp/pri/reference/ssc/summary/nenpotebiki1.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -1091,19 +1095,19 @@
   {
    "query": "business survey nonresponse follow-up large units administrative data substitution early late respondents comparison site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/amram-migdal-5ab8554",
-    "https://www.linkedin.com/in/benson-lao",
-    "https://www.linkedin.com/in/codiesanchez",
-    "https://www.linkedin.com/in/williamhryan",
-    "https://www.linkedin.com/in/jeffselingo",
-    "https://www.linkedin.com/in/neilgomes",
+    "https://www.linkedin.com/posts/niaunderwood_workforcepivot-executivehr-peopleandculture-activity-7339347555236933632-1aml",
+    "https://www.linkedin.com/top-content/business-strategy/measuring-business-performance/improving-business-outcomes-with-surveys/",
+    "https://www.linkedin.com/top-content/marketing/analyzing-consumer-insights/extracting-business-insights-from-survey-responses/",
+    "https://www.linkedin.com/in/annasaffer",
+    "https://www.linkedin.com/in/susancolantuono",
+    "https://www.linkedin.com/in/jcpolls",
+    "https://www.linkedin.com/in/dolulanlehin",
     "https://www.linkedin.com/in/jason-a-moss",
-    "https://www.linkedin.com/in/constance-l-hunter",
-    "https://www.linkedin.com/in/cameron-s-kay",
-    "https://news.linkedin.com/2025/networks--not-ai-or-search--are-the--1-trusted-source-amid-infor"
+    "https://www.linkedin.com/in/neilgomes",
+    "https://www.linkedin.com/pulse/when-numbers-leave-questions-unanswered-adrian-brudan-phd-wqrge"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1111,6 +1115,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-08T06:39:43.664701+00:00"
 }

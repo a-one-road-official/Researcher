@@ -1,0 +1,485 @@
+{
+ "name": "NPROXX B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T11:51:05.039042+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "From Start-Up to series production – High pressure",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "High Pressure Hydrogen Storge Solutions for stationary and mobile",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "enforced H2 – pressure tanks and tank systems.",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "40 years of experience in carbon fiber product manufacturing",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "Production + Labs: Juelich, Germany",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "Commercial in Confidence / © NPROXX BV 2022",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "NPROXX – History and Ambitions",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "ORIGIN ACCELERATE GROWTHPROJECT VESSEL",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "Type IV Pressure Vessels – Core Competence",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "We produce pressure vessels for stationary and mobile applications:",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "Our Type IV CFRP composite pressure vessels offer obvious advantages over other pressure vessels.",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "• The carbon fibre reinforced structure produces a superior strength/stiffness to weight ratio, allowing a potential weight reduction",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "• This significantly reduces fuel consumption and underlines the economic arguments in favour of hydrogen propulsion.",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "• Other advantages of CFRP pressure vessels include durability, chemical resistance, X-ray transparency and non-existent thermal",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "The development and certification of tanks and tank systems as well as the simulation of crash loads and (de-)filling scenarios can be",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "philipp.breuer@nproxx.com",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Core competence is the manufacturing of lighweight carbon fiber",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   },
+   {
+    "quote": "40 years of experience in carbon fiber product manufacturing",
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nproxx.com/about/company-heritage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cummins.com/jp-ja/news/releases/2020/06/23/cummins-form-joint-venture-nproxx-hydrogen-storage",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nproxx.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cummins.com/jp-ja/news/releases/2020/11/13/cummins-closes-nproxx-joint-venture-hydrogen-storage",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nproxx.com/about/company-heritage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nproxx.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nproxx.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nproxx.com/category/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nproxx.com/news-and-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hydrogen-central.com/nproxx-hydrogen-fuel-tank-system-mine-haul-truck/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://prospeo.io/c/nproxx-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/nproxx/463023893",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nproxx/__h5ZKHyTCxex410K1eF0xDFij-PHj-bgk-Ow3hqLnkZ4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.owler.com/company/nproxx",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NPROXX B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/nproxx-bv-nl04899583",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/nproxx-b-v-heerlen-72560657-000040664309",
+    "https://www.cognitivemarketresearch.com/company_profile/nproxx-b-v",
+    "https://www.linkedin.com/company/nproxx",
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社NPROXX B.V.",
+   "results": [
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/about/",
+    "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "https://www.cognitivemarketresearch.com/company_profile/nproxx-b-v",
+    "https://www.info-clipper.com/en/company/netherlands/nproxx-bv.nld85dp17.html",
+    "https://eurostaffs.org/company/nproxx-bv",
+    "https://www.linkedin.com/company/nproxx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. 株式会社",
+   "results": [
+    "https://www.nproxx.com/about/",
+    "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "https://www.nproxx.com/about/company-heritage/",
+    "https://www.nproxx.com/legal-information/",
+    "https://www.cognitivemarketresearch.com/company_profile/nproxx-b-v",
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/about/team/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＮＰＲＯＸＸ　Ｂ．Ｖ．",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NPROXXB.V.",
+   "results": [
+    "https://www.drugs.com/medical-answers/naproxen-ibuprofen-difference-3117722/",
+    "https://www.webmd.com/drugs/naproxen",
+    "https://www.roblox.com/?home",
+    "https://www.drugs.com/compare/codeine-vs-naproxen",
+    "https://www.goodrx.com/compare/naproxen-vs-tylenol",
+    "https://www.goodrx.com/naproxen/what-is",
+    "https://www.healthline.com/health/naproxen-oral-tablet"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. Japan",
+   "results": [
+    "https://www.nproxx.com/about/company-heritage/",
+    "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "https://www.nproxx.com/about/",
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/about/team/",
+    "https://www.nproxx.com/contact/",
+    "https://www.nproxx.com/nl/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. 日本",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "https://www.nproxx.com/about/",
+    "https://www.nproxx.com/about/company-heritage/",
+    "https://www.nproxx.com/legal-information/",
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/contact/",
+    "https://www.nproxx.com/about/team/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. K.K.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "https://tracxn.com/d/companies/nproxx/__h5ZKHyTCxex410K1eF0xDFij-PHj-bgk-Ow3hqLnkZ4",
+    "https://www.cognitivemarketresearch.com/company_profile/nproxx-b-v",
+    "https://www.info-clipper.com/en/company/netherlands/nproxx-bv.nld85dp17.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/nproxx-bv-nl04899583",
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. 日本 導入",
+   "results": [
+    "https://www.nproxx.com/about/company-heritage/",
+    "https://www.cummins.com/jp-ja/news/releases/2020/06/23/cummins-form-joint-venture-nproxx-hydrogen-storage",
+    "https://www.nproxx.com/about/",
+    "https://www.cummins.com/jp-ja/news/releases/2020/11/13/cummins-closes-nproxx-joint-venture-hydrogen-storage",
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/de/",
+    "https://www.nproxx.com/about/team/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NPROXX B.V. Japan",
+   "results": [
+    "https://www.nproxx.com/about/company-heritage/",
+    "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "https://www.nproxx.com/about/",
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/about/team/",
+    "https://www.nproxx.com/contact/",
+    "https://www.nproxx.com/nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. manufacturing customer case study",
+   "results": [
+    "https://www.nproxx.com/category/case-study/",
+    "https://www.nproxx.com/news-and-case-studies/",
+    "https://hydrogen-central.com/nproxx-hydrogen-fuel-tank-system-mine-haul-truck/",
+    "https://www.swagelok.com/-/media/distributor-media/c-g/duesseldorf/services/h2_nproxx_breuer.ashx",
+    "https://www.compositesworld.com/news/nproxx-powers-up-h2-tank-production-with-move-to-alsdorf-facility",
+    "https://www.go.netline.com/form/nproxx-and-mybrand-conclusion-complete-high-pressure-migration-to-sap-s-4hana-cloud-public-edition/w_aide12/prgm.cgi?sr=hicat&_t=hicat:1093",
+    "https://www.sciencedirect.com/science/article/pii/S1464285919301683"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NPROXX B.V. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/nproxx-revenue",
+    "https://www.zoominfo.com/c/nproxx/463023893",
+    "https://tracxn.com/d/companies/nproxx/__h5ZKHyTCxex410K1eF0xDFij-PHj-bgk-Ow3hqLnkZ4",
+    "https://www.owler.com/company/nproxx",
+    "https://pitchbook.com/profiles/company/436402-99",
+    "https://rocketreach.co/nproxx-profile_b45a639bfc65ed1a",
+    "https://www.cbinsights.com/company/nproxx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NPROXX B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/yhresearch_news/n/n559175dc1ee9?hl=en",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NPROXX B.V.",
+   "results": [
+    "https://x.com/_NPROXX",
+    "https://x.com/",
+    "https://x.com/teddyriner/status/2128221860366291403",
+    "https://x.com/Didiss_15/status/2105919191639380435",
+    "https://x.com/KNVB/status/2119391842240221271",
+    "https://x.com/TexansPR/status/2128258165708050481",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NPROXX B.V.",
+   "results": [
+    "https://www.linkedin.com/company/nproxx",
+    "https://de.linkedin.com/company/nproxx",
+    "https://de.linkedin.com/in/michael-ismar-1a55099b",
+    "https://nl.linkedin.com/in/dylan-op-den-camp-021946192",
+    "https://nl.linkedin.com/in/jan-hünen-582348131",
+    "https://de.linkedin.com/in/breuerm",
+    "https://www.linkedin.com/posts/nproxx_𝗖𝗼𝗺𝗽𝗮𝗻𝘆-𝗛𝗲𝗿𝗶𝘁𝗮𝗴𝗲-𝗡𝗣𝗥𝗢𝗫𝗫-activity-7402633582663450624-CC2I"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NPROXX B.V.",
+   "results": [
+    "https://www.facebook.com/pages/Nproxx/105378368762108/",
+    "https://www.facebook.com/2EnergyNBeyond/posts/nproxx-is-active-in-the-design-development-and-sale-of-composite-pressure-vessel/166131068444460/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/NewPowerProgress/posts/cummins-closes-nproxx-hydrogen-joint-venturenproxxs-leading-hydrogen-storage-pro/718509675435088/",
+    "https://www.facebook.com/EnergyNews.biz/posts/nproxx-to-build-a-tank-system-that-could-securely-and-cost-effectively-store-eno/307393137569262/",
+    "https://www.facebook.com/FuelCells/posts/new-nproxx-video-film-makers-visited-nproxx-offices-h2-bus-fuelling-station-to-e/4094364487260988/",
+    "https://www.facebook.com/teamdigit.agency/videos/innovating-the-future-of-energy-with-hydrogen-we-partnered-with-nproxx-a-world-l/234212799661095/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NPROXX B.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NPROXX B.V. X 投稿",
+   "results": [
+    "https://x.com/_NPROXX",
+    "https://www.linkedin.com/company/nproxx",
+    "https://www.bloomberg.com/profile/company/1810056D:NA",
+    "https://eurostaffs.org/company/nproxx-bv",
+    "https://www.cognitivemarketresearch.com/company_profile/nproxx-b-v",
+    "https://www.nproxx.com/",
+    "https://www.nproxx.com/nl/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

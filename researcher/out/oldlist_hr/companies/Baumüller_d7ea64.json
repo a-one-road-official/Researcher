@@ -1,0 +1,1119 @@
+{
+ "name": "Baumüller",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T10:31:36.103307+00:00",
+ "official_url": "http://ww19.baumuller.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Baumüller BM-HMI-101B 10.1 in. の置き換え — Baumüller BM-HMI-101B 10.1 in. の置き換え Industrial Monitor Direct https://industrialmonitordirect.com > pages",
+    "url": "https://industrialmonitordirect.com/ja/pages/baumueller-bm-hmi-101b-replacement?srsltid=AY6E9607HfclMuYix_elAg4DWz3ERlyBcGdxo_ps24JQPL-0S4EnFqxc",
+    "pass": 3
+   },
+   {
+    "quote": "Locations Worldwide | Baumüller Group - Baumueller — Locations Worldwide | Baumüller Group - Baumueller Baumüller https://www.baumueller.com > locatio...",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Buy Baumüller Parts | EU Automation — Buy Baumüller Parts | EU Automation EU Automation https://www.euautomation.com > baumuller",
+    "url": "https://www.euautomation.com/jp/manufacturers/baumuller",
+    "pass": 3
+   },
+   {
+    "quote": "BAUMÜLLER 製品カタログ - JAES Company — BAUMÜLLER 製品カタログ - JAES Company jaescompany.com https://jaescompany.com > ホーム > メーカーカタログ",
+    "url": "https://jaescompany.com/catalogo_prodotti.php?lang=jp&producerid=854&producer=BAUM%C3%9CLLER",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller's Drive and Automation Systems — Baumüller's Drive and Automation Systems Baumüller https://www.baumueller.com > ...",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Repairs - Baumüller Services — Repairs - Baumüller Services Baumüller Services https://www.baumueller-services.com > ...",
+    "url": "https://www.baumueller-services.com/us/repairs",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller Group - Nürmont — Baumüller Group - Nürmont Nürmont https://www.nuermont.de > company",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "References - Baumueller — References - Baumueller Baumüller https://www.baumueller.com > refere...",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study : Baumüller x SalesViewer® — Case Study : Baumüller x SalesViewer® SalesViewer https://www.salesviewer.com > baum...",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "Milestones: The history of Baumüller — Milestones: The history of Baumüller Baumüller https://www.baumueller.com > milest...",
+    "url": "https://www.baumueller.com/en/company/milestones",
+    "pass": 3
+   },
+   {
+    "quote": "Baumuller Group - Baumüller Services — Baumuller Group - Baumüller Services Baumüller Services https://www.baumueller-services.com > ...",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller - Overview, News & Similar companies - ZoomInfo — Baumüller - Overview, News & Similar companies - ZoomInfo ZoomInfo https://www.zoominfo.com > baumüll...",
+    "url": "https://www.zoominfo.com/c/baumu%CC%88ller-ltd/346736076",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Prime Resources General Trading LLC - Authorized Representant of Baumüller Group in UAE",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "709, Dev Atelier, Opp. Dev Aurum Anand Nagar Cross Roads, Prahaladnagar Ahmedabad",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Suzhou, Jiangsu Province",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Hybrid ship propulsion",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Electric ship propulsion",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Hydrogen ship propulsion",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Servo eccentric presses",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Retrofitting flywheel presses",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Servo-hydraulic presses",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Paper & Printing Industry",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "OPC UA server ProDataX",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Motion-Axis Servopress",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Drive Control Servo-Eccentric Presses",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Sheet metal production",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We support our customers throughout the entire life cycle – from engineering to commissioning to the predictive maintenance of their machines and systems.",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "With the help of our products, services and systems, manufacturing processes and mobility concepts can reduce their ecological footprint and reduce the consumption of energy and resources in the long term. We are enablers for more sustainable industrial manufacturing processes and enable the mobility of tomorrow.",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover customer projects",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our products?",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Predictive and Preventative Maintenance",
+    "url": "https://www.baumueller-services.com/us/repairs",
+    "pass": 3
+   },
+   {
+    "quote": "Our Baumuller factory trained specialists provide the only OEM certified services for Baumuller motion control systems in the United States. Quality and reliability in accordance to OEM specifications.",
+    "url": "https://www.baumueller-services.com/us/repairs",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller has its headquarters in Nuremberg (Germany). At production sites in Germany, the Czech Republic, Slovenia and China as well as in over 40 branches worldwide, around 2,000 employees develop and produce intelligent system solutions for machine manufacturing and e-mobility.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Further production sites of Baumüller Nürnberg GmbH are located in Kitzingen, Brno (Czech Republic), and Wujiang (China).",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Based on our extensive standard modular system of products, we develop customized solutions for your high-performance applications in series quality.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Complete automation solutions for machine and production automation are implemented at our site in Nuremberg. Our portfolio includes automation with AMRs (Autonomous Mobile Robots). The second division develops hybrid and fully electric drive systems for e-mobility and marine applications.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "As a subsidiary of Baumüller Anlagen-Systemtechnik, Baumüller Dravinja d.o.o. based in Slovenske-Konjice, Slovenia is a solution provider for control cabinet production and wiring as well as sheet metal and machine parts.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "With our range of services, we optimize your manufacturing and logistics processes and enable you to outsource your control cabinet construction and sheet metal production, from the design to the manufacturing stage.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "With our range of services, we enable you to outsource your switch cabinet construction and sheet metal production from design to the finished solution.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "The service unit of the Baumüller Group is responsible for the servicing, repair, and preventive maintenance for motors and generators from all manufacturers. For this purpose, the company uses state-of-the-art diagnostic and maintenance methods. As part of the group of companies, Baumüller Services ensures the long-term supply of replacement parts for Baumüller products.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "As a service provider, Nürmont takes charge of worldwide assembly and the relocation of machines and complete production lines. Nürmont is responsible for full project management as well as other tasks, such as temporary staff placement and commissioning.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Special machine construction, assembly production, and metal and steel construction are located at the Freiberg site.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "As a general contractor, Nürmont handles your major international projects from one source.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller offers the right tools and software modules for every stage of the engineering process.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Sheet metal production, cable assembly, control cabinet wiring, special designs",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller customer projects | Customer testimonials and case studies",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Customer projects by industry",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Paper & Printing Industry",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Over 1.2 million caps produced at K 2025",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Drive intelligence protects the heart of the extruder",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "that prevents costly damage",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Precise plastic parts in record time",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Minimal installation space for precise injection molded parts",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Patented back pressure measurement without additional components",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller equips thermoforming machines with efficient and comprehensive automation systems",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "High-precision and powerful with direct drive technology",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "developed a highly productive",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Hürmak, the Turkish market leader in plastic injection molding machines, has been able to achieve higher energy efficiency, reproducibility, and product stability in its machines thanks to the servo pump solution from its automation partner Baumüller.",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Servo drives from Baumüller ensure increased productivity and a guaranteed manufacturing quality of the packaging in the",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "What no-one expects: The manufacture of paper cups is highly complicated, precision and dynamics are demanded from the machines. The new Drusula 1200S",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "synchropress® 4M servo screw press",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Compact and highly synchronous for precision parts",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller x synchropress: Driving innovation together",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Take the pressure off, boost efficiency – the easy way to servo hydraulics",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Servo hydraulics: Energy-saving pressure and flow rate control",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller supplies a precisely controllable drive system for the newly developed",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "electric powder press",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Sparks are flying – precisely and decentrally positioned",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "use electric arcs to process the rolls with the utmost accuracy. Now, the drive specialist Baumüller has assisted in optimizing the machines by converting them to decentralized drive technology.",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "worked together closely with the drive specialist Baumüller. As part of the project, Baumüller tested the current possibilities of",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1930, Baumüller is supporting their customers throughout the entire machine life cycle. From engineering to launch up to predictive maintenance, Baumüller offers an all-inclusive package for their customers. With SalesViewer®, Baumüller was able to acquire over 350 new customers in the first year and automated the digital sales pipeline on a global scale.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "In larger sales organizations, especially for industrial goods, the sales process is very complex. Enterprise websites and external marketing tools must be exactly in line with the sales focus in order to achieve the maximum automation level between sales and marketing.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Carretera Estatal 431 km 2+200, Lote 95 Módulo 11,Parque Industrial Tecnológico Innovación",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Mektron - Industrial Minutillo S.A.",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Unit E2 New Germany Industrial Park, 14 Henred Rd, New Germany",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Communication",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Relocation, Installation & Manufacturing",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We are a leading manufacturer of electrical drive and",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading manufacturer of",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "With the help of our products, services and systems, manufacturing processes and mobility concepts can reduce their ecological footprint and reduce the consumption of energy and resources in the long term. We are enablers for more sustainable industrial manufacturing processes and enable the mobility of tomorrow.",
+    "url": "https://www.baumueller.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Baumuller factory trained specialists provide the only OEM certified services for Baumuller motion control systems in the United States. Quality and reliability in accordance to OEM specifications.",
+    "url": "https://www.baumueller-services.com/us/repairs",
+    "pass": 3
+   },
+   {
+    "quote": "Leading manufacturer of electric automation and drive systems",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller has its headquarters in Nuremberg (Germany). At production sites in Germany, the Czech Republic, Slovenia and China as well as in over 40 branches worldwide, around 2,000 employees develop and produce intelligent system solutions for machine manufacturing and e-mobility.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, the range of services offered by the Baumüller Group includes engineering, assembly and industrial relocation as well as services, thus covering all aspects of life cycle management.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "With our range of services, we optimize your manufacturing and logistics processes and enable you to outsource your control cabinet construction and sheet metal production, from the design to the manufacturing stage.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "The service unit of the Baumüller Group is responsible for the servicing, repair, and preventive maintenance for motors and generators from all manufacturers. For this purpose, the company uses state-of-the-art diagnostic and maintenance methods. As part of the group of companies, Baumüller Services ensures the long-term supply of replacement parts for Baumüller products.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "As a service provider, Nürmont takes charge of worldwide assembly and the relocation of machines and complete production lines. Nürmont is responsible for full project management as well as other tasks, such as temporary staff placement and commissioning.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial maintenance",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Broad and innovative range of services for electrical machines and electronic drives – independent of manufacturer",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Servo drives from Baumüller ensure increased productivity and a guaranteed manufacturing quality of the packaging in the",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "is compact, digital, and meets the requirements of Industry 4.0 - and it allows glasses manufacturers around the world to have creative design options.",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller is realizing mixing systems for foaming agents together with the fire truck manufacturer",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturer of shredding and compacting machines",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Baumüller x SalesViewer®",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "In larger sales organizations, especially for industrial goods, the sales process is very complex. Enterprise websites and external marketing tools must be exactly in line with the sales focus in order to achieve the maximum automation level between sales and marketing.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "For the sales department of the Baumüller Group, revenue is one of the most important key figures. The fact that a large automotive manufacturer could be won as a maintenance customer through SalesViewer® has triggered a key experience in general.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "1970: Start of electronics manufacturing with the construction of converters",
+    "url": "https://www.baumueller.com/en/company/milestones",
+    "pass": 3
+   },
+   {
+    "quote": "2012: The 1,000,000th GDM disc motor leaves the factory",
+    "url": "https://www.baumueller.com/en/company/milestones",
+    "pass": 3
+   },
+   {
+    "quote": "2014: Expansion of Brno and Kitzingen plants",
+    "url": "https://www.baumueller.com/en/company/milestones",
+    "pass": 3
+   },
+   {
+    "quote": "2023: 30th anniversary of the motor plant in Skalice nad Svitavou, Czech Republic",
+    "url": "https://www.baumueller.com/en/company/milestones",
+    "pass": 3
+   },
+   {
+    "quote": "Leading manufacturer of electric automation and drive systems",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller has its headquarters in Nuremberg (Germany). At production sites in Germany, the Czech Republic, Slovenia and China as well as in over 40 branches worldwide, around 2,000 employees develop and produce intelligent system solutions for machine manufacturing and e-mobility.",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, the range of services offered by the Baumüller Group includes engineering, assembly and industrial relocation as well as services, thus covering all aspects of life cycle management.",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "With our range of services, we optimize your manufacturing and logistics processes and enable you to outsource your control cabinet construction and sheet metal production, from the design to the manufacturing stage.",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "The service unit of the Baumüller Group is responsible for the servicing, repair, and preventive maintenance for motors and generators from all manufacturers. For this purpose, the company uses state-of-the-art diagnostic and maintenance methods. As part of the group of companies, Baumüller Services ensures the long-term supply of replacement parts for Baumüller products.",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "As a service provider, Nürmont takes charge of worldwide assembly and the relocation of machines and complete production lines. Nürmont is responsible for full project management as well as other tasks, such as temporary staff placement and commissioning.",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "Worldwide installation and relocation of machines and complete production lines",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Carretera Estatal 431 km 2+200, Lote 95 Módulo 11,Parque Industrial Tecnológico Innovación",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller has its headquarters in Nuremberg (Germany). At production sites in Germany, the Czech Republic, Slovenia and China as well as in over 40 branches worldwide, around 2,000 employees develop and produce intelligent system solutions for machine manufacturing and e-mobility.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "As a subsidiary of Baumüller Anlagen-Systemtechnik, Baumüller Dravinja d.o.o. based in Slovenske-Konjice, Slovenia is a solution provider for control cabinet production and wiring as well as sheet metal and machine parts.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "The service unit of the Baumüller Group is responsible for the servicing, repair, and preventive maintenance for motors and generators from all manufacturers. For this purpose, the company uses state-of-the-art diagnostic and maintenance methods. As part of the group of companies, Baumüller Services ensures the long-term supply of replacement parts for Baumüller products.",
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "pass": 3
+   },
+   {
+    "quote": "worked together closely with the drive specialist Baumüller. As part of the project, Baumüller tested the current possibilities of",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "is part of an ambitious project for the electrification of shipping on the lakes of Ticino. The joint project of Baumüller and the Società Navigazione del Lago di Lugano (SNL) pursues the goal of operating the entire SNL fleet fully electrically and emission-free by 2035.",
+    "url": "https://www.baumueller.com/us/references",
+    "pass": 3
+   },
+   {
+    "quote": "With SalesViewer®, we acquired more than 350 new customers within the first year.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller’s vision was to unleash the potential of their own websites and to both filter out attractive visitors and to integrate them into their lead management process automatically. The digitization of the whole sales process and the acquisition of new customers via online channels plays a major role.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "For the sales department of the Baumüller Group, revenue is one of the most important key figures. The fact that a large automotive manufacturer could be won as a maintenance customer through SalesViewer® has triggered a key experience in general.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "With the use of SalesViewer®, Baumüller has established modern ways of approaching marketing and sales goals. This has significantly improved the customer acquisition and sales process from lead generation to the closing of contracts.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "Identify exactly which companies are visiting your website and turn that information into new leads and real revenue.",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "Turn interest into real revenue",
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "pass": 3
+   },
+   {
+    "quote": "2008: The joint venture in India becomes 100% part of the Baumüller Group2009 Nürmont opens assembly hall at Freiberg site",
+    "url": "https://www.baumueller.com/en/company/milestones",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller has its headquarters in Nuremberg (Germany). At production sites in Germany, the Czech Republic, Slovenia and China as well as in over 40 branches worldwide, around 2,000 employees develop and produce intelligent system solutions for machine manufacturing and e-mobility.",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "As a subsidiary of Baumüller Anlagen-Systemtechnik, Baumüller Dravinja d.o.o. based in Slovenske-Konjice, Slovenia is a solution provider for control cabinet production and wiring as well as sheet metal and machine parts.",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   },
+   {
+    "quote": "The service unit of the Baumüller Group is responsible for the servicing, repair, and preventive maintenance for motors and generators from all manufacturers. For this purpose, the company uses state-of-the-art diagnostic and maintenance methods. As part of the group of companies, Baumüller Services ensures the long-term supply of replacement parts for Baumüller products.",
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@baumueller-services.com",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "info@servi-tech.co.il",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "sales@motiontronic.co.za",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "info@gsf2022.com",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "bdr.info@baumueller.com",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "info@baumueller.com.au",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "info@marinesurveyor.ie",
+    "url": "https://www.baumueller.com/en/company/locations",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Our Baumuller factory trained specialists provide the only OEM certified services for Baumuller motion control systems in the United States. Quality and reliability in accordance to OEM specifications.",
+    "url": "https://www.baumueller-services.com/us/repairs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Baumüller India Pvt Ltd | LinkedIn Baumüller India Pvt Ltd | LinkedIn LinkedIn India https://in.linkedin.com > company",
+    "url": "https://in.linkedin.com/company/baumuller-india-pvt-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Baumüller Nürnberg GmbH - LinkedIn Baumüller Nürnberg GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/baumueller-nuernberg-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Baumüller presents electric and hybrid drive solutions at ... Baumüller presents electric and hybrid drive solutions at ... Facebook https://www.facebook.com > motiontronic > posts > envir...",
+    "url": "https://www.facebook.com/motiontronic/posts/environmentally-friendly-and-practical-drives-fully-practical-and-efficient-baum/2315996855299326/",
+    "pass": 3
+   },
+   {
+    "quote": "Sebastian Baumüller - Facebook Sebastian Baumüller - Facebook Facebook https://www.facebook.com > sebastian.baumuller",
+    "url": "https://www.facebook.com/sebastian.baumuller/",
+    "pass": 3
+   },
+   {
+    "quote": "Heike Baumüller - Facebook Heike Baumüller - Facebook Facebook https://www.facebook.com > heike.baumuller",
+    "url": "https://www.facebook.com/heike.baumuller/",
+    "pass": 3
+   },
+   {
+    "quote": "Paula Baumüller | Facebook Paula Baumüller | Facebook Facebook https://www.facebook.com > Paula-Baumüller-100005358...",
+    "url": "https://www.facebook.com/p/Paula-Baum%C3%BCller-100005358078123/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://ww19.baumuller.de",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.daiki.co.jp/products/baumueller_afetr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hcltech.com/ja-jp/brochures/ai-led-it-operations-hcltech-ai-forceitops",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portal.brexa-tech.jp/node/2916",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://new.abb.com/news/ja/detail/78480/ABB-Bailey-Japan-and-GSE-announce-first-project-in-strategic-collaboration",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiki.co.jp/products/baumueller_afetr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baumueller.com/en/company/locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/13945/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.euautomation.com/jp/manufacturers/baumuller",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baumueller.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiki.co.jp/products/baumueller_afetr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baumueller-services.com/us/repairs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nuermont.de/en/company/baumueller-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baumueller.com/us/references",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Baumueller-Nuermont_Corp.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/jbaumuller",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.baumueller.com/en/company/milestones",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baumueller-services.com/us/baumuller-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/baumuller-india-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/baumueller-nuernberg-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/motiontronic/posts/environmentally-friendly-and-practical-drives-fully-practical-and-efficient-baum/2315996855299326/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sebastian.baumuller/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/heike.baumuller/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Paula-Baum%C3%BCller-100005358078123/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Baumüller 日本 導入",
+   "results": [
+    "https://www.daiki.co.jp/products/baumueller_afetr/",
+    "https://www.hcltech.com/ja-jp/node/808707",
+    "https://portal.brexa-tech.jp/node/2916",
+    "https://new.abb.com/news/ja/detail/78480/ABB-Bailey-Japan-and-GSE-announce-first-project-in-strategic-collaboration",
+    "https://industrialmonitordirect.com/ja/pages/baumueller-bm-hmi-101b-replacement?srsltid=AY6E9607HfclMuYix_elAg4DWz3ERlyBcGdxo_ps24JQPL-0S4EnFqxc",
+    "https://www.fareastnetwork.co.jp/plapedia/05-gijutsu/hasai-funsai/theme27579/",
+    "https://machine-sanyo.com/works/",
+    "https://www.nexty-ele.com/product/toyota-shokki/controller/",
+    "https://jp.linkedin.com/pulse/%E3%82%B3%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88plc%E3%81%AE%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%A8%E6%B5%B7%E5%A4%96%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC-terravista-insights-group-hub2e",
+    "https://jp.e-suptec.com/baum-ller/1195/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Baumüller 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.daiki.co.jp/products/baumueller_afetr/",
+    "https://www.baumueller.com/en/company/locations",
+    "https://metoree.com/companies/13945/distributors/",
+    "https://www.euautomation.com/jp/manufacturers/baumuller",
+    "https://jaescompany.com/catalogo_prodotti.php?lang=jp&producerid=854&producer=BAUM%C3%9CLLER",
+    "https://www.yusaki-japan.com/501009",
+    "https://jp.linkedin.com/pulse/%E3%82%B3%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88plc%E3%81%AE%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%A8%E6%B5%B7%E5%A4%96%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC-terravista-insights-group-hub2e",
+    "https://www.baumueller.com/en/company/locations/search",
+    "https://www.igus.co.jp/",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Baumüller Japan",
+   "results": [
+    "https://www.baumueller.com/en/",
+    "https://www.daiki.co.jp/products/baumueller_afetr/",
+    "https://www.baumueller-services.com/us/repairs",
+    "https://www.nuermont.de/en/company/baumueller-group",
+    "https://www.euautomation.com/jp/manufacturers/baumuller",
+    "https://www.daiki.jp/new/2021_12post2855.html",
+    "https://jaescompany.com/catalogo_prodotti.php?lang=jp&producerid=854&producer=BAUM%C3%9CLLER",
+    "https://www.baumueller.com/us/products/servo-drives/safety",
+    "https://www.baumueller.com/en/company/locations",
+    "https://www.baumueller.com/en/company/locations/search"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Baumüller manufacturing customer case study",
+   "results": [
+    "https://www.baumueller.com/us/references",
+    "https://www.salesviewer.com/en/customers/casestudies/baumueller/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.siemens.com/en-us/company/software-case-studies/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.baumueller.com/en/references"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Baumüller white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.agentz.ai/partners",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.mycompanyworks.com/reseller",
+    "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Baumüller founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Baumueller-Nuermont_Corp.",
+    "https://www.linkedin.com/in/jbaumuller",
+    "https://www.baumueller.com/en/company/milestones",
+    "https://www.baumueller-services.com/us/baumuller-group",
+    "https://www.zoominfo.com/c/baumu%CC%88ller-ltd/346736076",
+    "https://rocketreach.co/baumuller-nurnberg-gmbh-profile_b5e6f4a8f42e59b5",
+    "https://tracxn.com/d/legal-entities/india/baumuller-india-private-limited/__H43fQ_RFxoz22vCml0yteFwj6gknwmB9Zk86yHMq7EY",
+    "https://about.crunchbase.com/blog/50-successful-companies-minimal-funding",
+    "https://gaps.com/finance/",
+    "https://www.zoominfo.com/c/baumuller-ltd/346736076"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Baumüller",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/tag/みいちゃんと山田さん",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Baumüller",
+   "results": [
+    "https://x.com/BBMHockey/status/2000360267868450894",
+    "https://x.com/TheWHL/status/2129042671192994215/video/1",
+    "https://x.com/MJWARRIORS/status/2127804286151364855",
+    "https://x.com/NAITNewsWatch/status/2126830703262449963",
+    "https://x.com/TheWHL/status/2129042671192994215",
+    "https://x.com/RobMahonPxP",
+    "https://x.com/Pete___Hughes/status/2066088159017074794?lang=bg",
+    "https://x.com/ParkRidgeSupt",
+    "https://x.com/TheWHL/status/2126834001004630472",
+    "https://x.com/hashtag/Baumüller?f=user"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Baumüller",
+   "results": [
+    "https://ca.linkedin.com/company/baumueller-nuermont-corp-",
+    "https://in.linkedin.com/company/baumuller-india-pvt-ltd",
+    "https://uk.linkedin.com/company/baumuller-uk",
+    "https://de.linkedin.com/company/baumueller-nuernberg-gmbh",
+    "https://www.linkedin.com/pub/dir/+/Baumueller",
+    "https://www.linkedin.com/pub/dir/Andreas/Baum%C3%BCller",
+    "https://de.linkedin.com/in/dr-imme-baumueller-mba/en",
+    "https://www.linkedin.com/posts/baumueller-nuernberg-gmbh_baumueller-propulsionsystems-chargingtechnology-activity-7467832701991989249-gsHg",
+    "https://www.linkedin.com/in/ted-baumuller"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Baumüller",
+   "results": [
+    "https://www.facebook.com/motiontronic/posts/environmentally-friendly-and-practical-drives-fully-practical-and-efficient-baum/2315996855299326/",
+    "https://www.facebook.com/sebastian.baumuller/",
+    "https://www.facebook.com/heike.baumuller/",
+    "https://www.facebook.com/p/Paula-Baum%C3%BCller-100005358078123/",
+    "https://www.facebook.com/isabell.amoramor/",
+    "https://www.facebook.com/BaumullerBrno/",
+    "https://www.facebook.com/public/Sam-Baum%C3%BCller/",
+    "https://www.facebook.com/ZamyBaumullerOficial/",
+    "https://www.facebook.com/p/Baumuller-India-Pvt-Ltd-100067362916119/",
+    "https://www.facebook.com/public/Baumüller/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Baumüller note 社長",
+   "results": [
+    "https://www.baumueller.com/en/",
+    "https://www.youtube.com/watch?v=yk7xE_hcPuk",
+    "https://www.baumueller-services.com/en/company/baumueller-group",
+    "https://www.wu.ac.at/fileadmin/wu/d/i/intacc/Lebensl%C3%A4ufe/CV_Josef_Baum%C3%BCller_October_2020.pdf",
+    "https://www.zoominfo.com/c/baumu%CC%88ller-ltd/346736076",
+    "https://www.dr-baumueller.com/en/",
+    "https://www.daiki.jp/new/2023_01post3180.html",
+    "https://www.baumueller.com/en/company/milestones",
+    "https://www.youtube.com/watch?v=71zT4v-q8P4",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Baumüller X 投稿",
+   "results": [
+    "https://www.baumueller.com/en/",
+    "https://x.com/RepJimBaird/following",
+    "https://www.baumueller.com/en/news",
+    "https://x.com/RepBaumgartner",
+    "https://www.bloomberg.co.jp/news/articles/2025-10-31/T4ZF92GOT0JO00",
+    "https://www.fareastnetwork.co.jp/plapedia/05-gijutsu/hasai-funsai/theme27579/",
+    "https://www.asahi.com/articles/AST1C0DQYT1CUHBI006M.html",
+    "https://www.baumueller.com/en/news/press",
+    "https://x.com/hashtag/Baumüller?f=user",
+    "https://www.baumueller.com/en/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

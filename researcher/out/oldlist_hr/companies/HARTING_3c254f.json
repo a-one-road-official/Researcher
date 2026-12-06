@@ -1,0 +1,1302 @@
+{
+ "name": "HARTING",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T10:36:33.478582+00:00",
+ "official_url": "https://www.harting.com/de-DE",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "（所在地",
+    "value": "神奈川県横浜市、代表取締役社長：能方 研爾、以下 ハーティング）と正規代理店契約を締結いたしました",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "〒222-0033 神奈川県横浜市港北区新横浜1-7-9 友泉新横浜1丁目ビル2階",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒171-0022 東京都豊島区南池袋一丁目16番15号 ダイヤゲート池袋8階",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立日",
+    "value": "設立日：1985年12月4日",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：2000年12月21日",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Unsere Highlight-Produkte",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Produkte & -Lösungen",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Kleiner, schneller und gleichzeitig robust: Unsere modulare Geräteanschlusstechnik erfüllt höchste Ansprüche und ist absolut zuverlässig.",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "HARTING präsentiert 14 neue Steckverbinder-Einsätze mit der werkzeuglosen Push-In Anschlusstechnologie.",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Der ICC 20 DAC ermöglicht eine effiziente Skalierbarkeit und effiziente Wartungsprozesse für unbemannte Luftfahrzeuge (UAVs).",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Han® MPC PCB: Mobile Roboter profitieren von einer hohen Signalintegrität bei den Leiterplattenverbindungen",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Design to scale: Die neuen Han® MPC-Leiterplattenvarianten erweitern das MPC-Sortiment und gewährleisten eine zuverlässige Strom- und Signalübertragung in anspruchsvollen Anwendungen.",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "100 % im Besitz der Familie Harting, mehr als 7.000 Mitarbeitende, 1,1 Mrd. Euro Umsatz, 13 Produktionsstandorte und weltweit 42 Vertriebsstandorte. Erfahren Sie mehr über die HARTING Technologiegruppe",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebild herunterladen - HARTING feiert seine Jubilare",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-seine-jubilare",
+    "pass": 1
+   },
+   {
+    "quote": "Auf den Spielerhosen der deutschen Nationalmannschaft prangt erneut das HARTING Logo, in den Arenen sorgen Bodenaufkleber und Werbebanner für weitere Präsenz. Vermittelt wurde die Partnerschaft durch die internationale Sportmarketingagentur SPORTFIVE.",
+    "url": "https://www.harting.com/de-DE/news/harting-begleitet-handball-maenner-zur-heim-wm",
+    "pass": 1
+   },
+   {
+    "quote": "Handball und HARTING verbindet mehr als ein Logo auf der Hose. Teamgeist, Leidenschaft und Verlässlichkeit zählen nicht nur auf dem Spielfeld, sondern auch im Berufsalltag. Seit 2018 ist das Familienunternehmen aus Espelkamp Premium-Partner und Jugend-Förderer des DHB und begleitet die Männer-Nationalmannschaft bei Welt- und Europameisterschaften.",
+    "url": "https://www.harting.com/de-DE/news/harting-begleitet-handball-maenner-zur-heim-wm",
+    "pass": 1
+   },
+   {
+    "quote": "SPORTFIVE betreut den deutschen und internationalen Handball bereits seit vielen Jahren und bringt dabei Marken und Unternehmen mit dem Sport zusammen. Seit 2008 verantwortet die Sportmarketingagentur die Vermarktung der deutschen Handball-Nationalmannschaften. Darüber hinaus ist SPORTFIVE exklusiver Vermarkter der weltweiten Medien- und Marketingrechte der IHF-Weltmeisterschaften bis 2031.",
+    "url": "https://www.harting.com/de-DE/news/harting-begleitet-handball-maenner-zur-heim-wm",
+    "pass": 1
+   },
+   {
+    "quote": "Die IHF Handball-Weltmeisterschaft der Männer findet vom 13. bis zum 31. Januar 2027 in Deutschland statt. 32 Nationalmannschaften kämpfen in München, Stuttgart, Magdeburg, Kiel, Hannover und Köln um den WM-Titel. In Deutschland wird die Weltmeisterschaft von ProSieben im Free-TV und dem Streaminganbieter Dyn übertragen.",
+    "url": "https://www.harting.com/de-DE/news/harting-begleitet-handball-maenner-zur-heim-wm",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebild herunterladen - HARTING begleitet Handball-Männer zur Heim-WM",
+    "url": "https://www.harting.com/de-DE/news/harting-begleitet-handball-maenner-zur-heim-wm",
+    "pass": 1
+   },
+   {
+    "quote": "HARTING präsentiert 14 neue Steckverbinder-Einsätze mit der werkzeuglosen Push-In Anschlusstechnologie.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Han® MPC PCB: Mobile Roboter profitieren von einer hohen Signalintegrität bei den Leiterplattenverbindungen",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Design to scale: Die neuen Han® MPC-Leiterplattenvarianten erweitern das MPC-Sortiment und gewährleisten eine zuverlässige Strom- und Signalübertragung in anspruchsvollen Anwendungen.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Der ICC 20 DAC ermöglicht eine effiziente Skalierbarkeit und effiziente Wartungsprozesse für unbemannte Luftfahrzeuge (UAVs).",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Elektrifizierung ist mehr als Technik. Prof. Schwenzfeier-Hellkamp erklärt, warum robuste, modulare und vernetzte Energiesysteme die entscheidende Grundlage für eine erfolgreiche Energietransformation sind.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "„No transition without transmission\": Ohne intelligente Stromnetze stockt die Transformation. Im Interview erklärt Hitachi-Energy-CEO Pascal Daleiden, welche Rolle KI, Automatisierung und Konnektivität für ein resilientes Stromnetz spielen.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Wer Elektromobilität, Wärme und Industrie elektrifiziert, spart Geld – vorausgesetzt, das Stromnetz hält Schritt. Was Energieexperte Dr. Tim Meyer jetzt fordert, lesen Sie im Interview.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Vom Datenanker bis zur KI-gestützten Produktauswahl: Der digitaler Zwilling revolutioniert das Industrial Engineering. Warum er sich vom Nice-to-have zum zentralen Enabler entwickelt – jetzt lesen.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Konnektivität für das KI-Zeitalter beginnt in der Konstruktion: In Halle A3, Stand 103 präsentiert HARTING Lösungen für Automatisierung, Robotik, Halbleiterfertigung und Industrieelektronik, darunter die Weltpremiere neuer Leiterplattenversionen des Han® MPC.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe hat 29 junge „Young Professionals“ feierlich in den Beruf verabschiedet.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe präsentiert Verbindungslösungen für die NVIDIA Vera Rubin NVL72-Plattform, die die Weiterentwicklung von 800-VDC-Architekturen für KI-Rechenzentren unterstützen.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe hat ihre erweiterten Produktionsstätten in Biel/Schweiz eingeweiht.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Konnektivität für das KI-Zeitalter beginnt in der Konstruktion: In Halle A3, Stand 103 präsentiert HARTING Lösungen für Automatisierung, Robotik, Halbleiterfertigung und Industrieelektronik, darunter die Weltpremiere neuer Leiterplattenversionen des Han® MPC.",
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "pass": 1
+   },
+   {
+    "quote": "Weltpremiere: Han® MPC in neuen Leiterplattenversionen",
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "pass": 1
+   },
+   {
+    "quote": "Design Smarter: Weniger Risiko vom ersten Prototyp an",
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "pass": 1
+   },
+   {
+    "quote": "HARTING verbindet industrietaugliche Steckverbinder mit redundanter Fertigung und einem robusten globalen Distributionsnetz, gestützt auf globale, vertikal integrierte Entwicklungs- und Produktionsstandorte. Das gilt auch für die Halbleiterfertigung, die mit der parallel zur electronica stattfindenden SEMICON Europa in München vertreten ist.",
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "pass": 1
+   },
+   {
+    "quote": "Am 11. November spricht Kurt Robert Hippler im Electrical Connectors Forum auf der electronica Stage in Halle A5 über Single Pair Ethernet. Single Pair Ethernet überträgt Daten mit nur einem Adernpaar vom Sensor bis in die Cloud und spart so Platz und Kosten in der Feldebene.",
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebild herunterladen - Han® MPC - auf Leiterplatte",
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebild herunterladen - Han® MPC - Leiterplattenversion",
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebild herunterladen - Han® MPC",
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe wird ihren Geschäftsbereich Automotive umstrukturieren. Das so genannte Magnetspulen-Geschäft (engl. Solenoids) wird eingestellt. Der Produktbereich war auf Anwendungen im Verbrennungsmotorenbereich ausgerichtet. Die finalen Lieferungen sind für Juni 2027 geplant, der Abschluss erfolgt bis zum Jahresende 2027.",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebilder herunterladen",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe hat 29 junge „Young Professionals“ feierlich in den Beruf verabschiedet.",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-29-neue-fachkraefte",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe hat 29 junge „Young Professionals“ feierlich in den Beruf verabschiedet. Im HARTING Forum überreichten Maresa Harting-Hertz, stellvertretende Vorstandsvorsitzende, und Doris Höpfl, Vorstand für Personal und Recht sowie die zuständigen Fachausbilder den Absolventinnen und Absolventen der Jahrgänge Winter 2025/2026 und Sommer 2026 persönlich ihre Abschlusszeugnisse.",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-29-neue-fachkraefte",
+    "pass": 1
+   },
+   {
+    "quote": "Die vollständigen Namen aller 29 Young Professionals im Überblick:",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-29-neue-fachkraefte",
+    "pass": 1
+   },
+   {
+    "quote": "Tjara Bußmann (Technische Produktdesignerin)",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-29-neue-fachkraefte",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebilder herunterladen",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-29-neue-fachkraefte",
+    "pass": 1
+   },
+   {
+    "quote": "CEO Philip Harting sprach beim Jubiläumsfest im Art Institute of Chicago",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-40-jahre-usa",
+    "pass": 1
+   },
+   {
+    "quote": "Jon DeSouza, Vorstand Marketing und Sales, beim Jubiläumsfest. Gemeinsam mit Mitarbeitenden, Kunden und Partnern feierten sie 40 Jahre HARTING in den USA.",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-40-jahre-usa",
+    "pass": 1
+   },
+   {
+    "quote": "Der Einstieg in den US-Markt war kein Zufall, sondern eine strategische Entscheidung. Dietmar Harting, persönlich haftender Gesellschafter, erinnerte sich anlässlich des Jubiläums: „Um ehrlich zu sein: Vor den USA hatten wir den größten Respekt. Ein riesiges Land, ein anspruchsvoller Markt. Genau deshalb war Amerika für uns der letzte Baustein auf dem Weg zur globalen Aufstellung.\"",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-40-jahre-usa",
+    "pass": 1
+   },
+   {
+    "quote": "„Dieser Standort steht für Menschen, die Verantwortung übernommen und HARTING in den USA geprägt haben\", sagte CEO Philip Harting und ergänzte: „Auf diesem Fundament bauen wir weiter – mit denselben Werten, größeren Ambitionen und einem klaren Bekenntnis zu unseren Kunden und Mitarbeitenden in Amerika.\"",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-40-jahre-usa",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebilder herunterladen",
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-40-jahre-usa",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe präsentiert Verbindungslösungen für die NVIDIA Vera Rubin NVL72-Plattform, die die Weiterentwicklung von 800-VDC-Architekturen für KI-Rechenzentren unterstützen.",
+    "url": "https://www.harting.com/de-DE/news/harting-tritt-nvidia-mgx-oekosystem-bei",
+    "pass": 1
+   },
+   {
+    "quote": "Auf dem OCP Global Summit 2026 präsentiert sich HARTING als Teil des NVIDIA MGX-Ökosystems auf der Partnerwand des NVIDIA AI Factory MGX Ecosystems und zeigt auf dem eigenen Stand C79 die Power-Whip-Lösungen für die NVIDIA Vera Rubin NVL72-Plattform.",
+    "url": "https://www.harting.com/de-DE/news/harting-tritt-nvidia-mgx-oekosystem-bei",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe hat ihre erweiterten Produktionsstätten in Biel/Schweiz eingeweiht.",
+    "url": "https://www.harting.com/de-DE/news/harting-erweitert-standort-biel",
+    "pass": 1
+   },
+   {
+    "quote": "Gemeinsam mit Mitarbeitenden, Kunden, Geschäftspartnern sowie Gästen aus Politik und Wirtschaft feierte das Unternehmen den Neubau und die Menschen, die den Standort über Jahrzehnte geprägt und zu einem wichtigen Bestandteil des internationalen Produktionsnetzwerks gemacht haben.",
+    "url": "https://www.harting.com/de-DE/news/harting-erweitert-standort-biel",
+    "pass": 1
+   },
+   {
+    "quote": "Dass HARTING weiter in Biel investiert, hat gute Gründe: Die Schweiz verbindet industrielle Tradition mit hoher Innovationskraft und steht weltweit für Qualität und Präzision. Zugleich bietet die Region Biel hervorragende Rahmenbedingungen und qualifizierte Fachkräfte, die den Standort seit Jahrzehnten erfolgreich machen.",
+    "url": "https://www.harting.com/de-DE/news/harting-erweitert-standort-biel",
+    "pass": 1
+   },
+   {
+    "quote": "Pressebilder herunterladen",
+    "url": "https://www.harting.com/de-DE/news/harting-erweitert-standort-biel",
+    "pass": 1
+   },
+   {
+    "quote": "Microsoft Advertising",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING needed a simpler way for customers to find and design the right product among more than 27,000 options, as traditional processes were time-consuming and required technical expertise.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The AI solution reduced configuration time from 15 to 20 minutes to just one minute, significantly improving efficiency and rapid creation of custom prototypes.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Finding the right product among more than 27,000 options can feel like searching for a specific grain of sand on the beach. For customers juggling tight deadlines and complex technical needs, this task is often frustrating and time-consuming.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING’s transformation is about more than just speeding up processes—it’s about innovation. A new suite of tools makes designing connectors faster, easier, and more intuitive than ever.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "“We needed an easier way for customers to find and design the product to fit their requirements,” Wedel explains.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": ", lets customers describe their needs in natural language. AI translates these inputs into technical specifications, guiding them to the right product in just one minute. Customers can also visualize their configurations in 3D, building confidence in their decisions.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "When an existing connector doesn’t meet requirements, HARTING’s engineers use a companion tool that was developed by HARTING’s Innovation Hub and interoperates with Siemens' NX and Simcenter, part of the Siemens Xcelerator portfolio, to create custom prototypes in minutes instead of weeks. Engineers can focus on complex tasks and research, while repetitive work is automated.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Ethernet Systemverkabelung",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Ethernet Switch",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Ethernet Switches",
+    "url": "https://www.harting.com/de-DE",
+    "pass": 1
+   },
+   {
+    "quote": "Vom Datenanker bis zur KI-gestützten Produktauswahl: Der digitaler Zwilling revolutioniert das Industrial Engineering. Warum er sich vom Nice-to-have zum zentralen Enabler entwickelt – jetzt lesen.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "HARTING strukturiert Geschäftsbereich Automotive um",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe wird ihren Geschäftsbereich Automotive umstrukturieren. Das so genannte Magnetspulen-Geschäft (engl. Solenoids) wird eingestellt.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "ODVA spezifiziert ix Industrial® als neue Ethernet/IP-Schnittselle",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "Die ODVA (Open DeviceNet Vendor Association) hat das kompakte und industrietaugliche ix Industrial® Steckgesicht nun offiziell für EtherNet/IP Netzwerkanwendungen spezifiziert.",
+    "url": "https://www.harting.com/de-DE/news",
+    "pass": 1
+   },
+   {
+    "quote": "HARTING strukturiert Geschäftsbereich Automotive um | HARTING Technologiegruppe",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "HARTING strukturiert Geschäftsbereich Automotive um",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe wird ihren Geschäftsbereich Automotive umstrukturieren. Das so genannte Magnetspulen-Geschäft (engl. Solenoids) wird eingestellt.",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe wird ihren Geschäftsbereich Automotive umstrukturieren. Das so genannte Magnetspulen-Geschäft (engl. Solenoids) wird eingestellt. Der Produktbereich war auf Anwendungen im Verbrennungsmotorenbereich ausgerichtet. Die finalen Lieferungen sind für Juni 2027 geplant, der Abschluss erfolgt bis zum Jahresende 2027.",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "„Selbstverständlich ist unser Betriebsrat eng in alle Schritte eingebunden und geltendes Arbeits- und Mitbestimmungsrecht wird berücksichtigt\", sagt Marco Grinblats, Managing Director der HARTING Automotive GmbH. „Gemeinsam mit der Personalabteilung arbeiten wir nun an den nächsten Schritten und individuellen Möglichkeiten, um diese Transformation bestmöglich zu gestalten.\"",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "HARTING Automotive steht zu seinen Verpflichtungen: Bestehende Verträge und Lieferpläne werden vollständig eingehalten. Kunden und Lieferanten werden individuell und frühzeitig informiert. Die Umstrukturierung gibt HARTING Automotive mehr Fokus und damit eine stärkere Basis für gemeinsames Wachstum.",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "Die HARTING Technologiegruppe strukturiert ihren Geschäftsbereich Automotive um. Das Bild zeigt den Sitz von der HARTING Automotive GmbH in Espelkamp.",
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "pass": 1
+   },
+   {
+    "quote": "Auf dem OCP Global Summit 2026 präsentiert sich HARTING als Teil des NVIDIA MGX-Ökosystems auf der Partnerwand des NVIDIA AI Factory MGX Ecosystems und zeigt auf dem eigenen Stand C79 die Power-Whip-Lösungen für die NVIDIA Vera Rubin NVL72-Plattform.",
+    "url": "https://www.harting.com/de-DE/news/harting-tritt-nvidia-mgx-oekosystem-bei",
+    "pass": 1
+   },
+   {
+    "quote": "HARTING T1 Industrial ー シングルペアイーサネット（SPE）",
+    "url": "https://mono.ipros.com/company/detail/150689/",
+    "pass": 3
+   },
+   {
+    "quote": "The company implemented an AI-driven assistant fueled by Microsoft Azure OpenAI Service and Microsoft Cloud for Manufacturing, interoperating with Siemens' NX and Simcenter, part of the Siemens Xcelerator portfolio for rapid design and simulation.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoft Cloud for Manufacturing",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Industrials and Manufacturing",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "A key element of the solution is automated customer service case creation. Incoming emails and calls are automatically captured as cases, classified and assigned to the appropriate service representatives. Human agents can access the complete interaction history regardless of the communication channel used by the customer. This reduces manual work and helps teams resolve issues faster.",
+    "url": "https://www.nttdata.com/en-gb/insights/case-studies/harting-modernizes-customer-service-with-microsoft-dynamics-365",
+    "pass": 3
+   },
+   {
+    "quote": "The HARTING Technology Group is one of the world's leading providers of industrial connection technology for the three lifelines of Data, Signal and Power and has 14 production plants and 44 sales companies.",
+    "url": "https://distributors.harting.com/en-US/",
+    "pass": 3
+   },
+   {
+    "quote": "Moreover, the company also produces retail checkout systems, electromagnetic actuators for automotive and industrial series use, charging equipment for electric vehicles, as well as hardware and software for customers and applications in automation technology, mechanical and plant engineering, robotics and transportation engineering.",
+    "url": "https://distributors.harting.com/en-US/",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING KGaA is an Electronics Manufacturing company that employs",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Electronics Manufacturing",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "● Enhanced safety: The tool-changing process is safer and easier to control. Operators can align or slide the upper tool into position before final clamping, thereby reducing the risk of the tool falling or becoming misaligned. This system is ideally suited for precision bending operations and production workshops requiring frequent tool changes.",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "● One-touch operation saves setup time and lowers operator fatigue. The simple control method reduces errors caused by uneven manual tightening. Secure locking helps maintain repeatable bending accuracy and improves production consistency.",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "● It reduces errors caused by unskilled operation and reduces worker workload, making long-term work more manageable.",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "press brake tooling manufacturers",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "1985年に設立された日本支社は、高度に自動化された設備により製造され、世界に認められた高品質な製品により、着実に確固たる地位を築いてきました",
+    "url": "https://mono.ipros.com/company/detail/150689/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品商社のコアスタッフ、 産業用コネクタメーカーのハーティングと正規代理店契約を締結 | コアスタッフ株式会社",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "産業用コネクタメーカーのハーティングと正規代理店契約を締結",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "この度、半導体・電子部品の通販サイトを運営するコアスタッフ株式会社（本社：東京都豊島区、代表取締役社長：戸澤 正紀、",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "以下 コアスタッフ）は、ドイツの老舗産業用コネクタメーカーであるハーティング テクノロジー グループの日本法人 ハーティング株式会社",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "（所在地：神奈川県横浜市、代表取締役社長：能方 研爾、以下 ハーティング）と正規代理店契約を締結いたしました",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "1985年にアジア初の子会社として設立された日本法人 ハーティング株式会社は、高度に自動化された設備により製造され、世界に認められた高品質な製品により、着実に確固たる地位を築いてきました",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "本社所在地： 〒171-0022 東京都豊島区南池袋一丁目16番15号 ダイヤゲート池袋8階",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 ： 半導体・電子部品の正規代理店業務",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "掲載在庫は、正規品のみならず、セットメーカー・代理店で余剰になった在庫を一括買取、もしくは委託販売しているため、生産中止品も多く保有しています",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ハーティング 株式会社について - Harting — ハーティング 株式会社について - Harting Harting https://www.harting.com > ja-JP > about-harting-japan",
+    "url": "https://www.harting.com/ja-JP/about-harting-japan",
+    "pass": 3
+   },
+   {
+    "quote": "産業用接続ソリューション | ハーティング テクノロジーグループ — 産業用接続ソリューション | ハーティング テクノロジーグループ Harting https://www.harting.com > ja-JP",
+    "url": "https://www.harting.com/ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "ハーティング ( HARTING )の 正規販売代理店 - マウザー 日本 — ハーティング ( HARTING )の 正規販売代理店 - マウザー 日本 mouser.jp https://www.mouser.jp > manufacturer > harting",
+    "url": "https://www.mouser.jp/ja/manufacturer/harting/?srsltid=AY6E962CVnILZFkyZb1vF_AIgin16WvreDbUvwNKGZleVlugYHOFUe3T",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内 代理店 | ハーティング テクノロジーグループ - Harting — 日本国内 代理店 | ハーティング テクノロジーグループ - Harting Harting https://www.harting.com > japan-domestic-distributor",
+    "url": "https://www.harting.com/ja-JP/japan-domestic-distributor",
+    "pass": 3
+   },
+   {
+    "quote": "ハーティング 正規 代理店 ・販売店・取扱店 — ハーティング 正規 代理店 ・販売店・取扱店 株式会社タカギコネクト https://www.takagi-c.com > maker > harting",
+    "url": "https://www.takagi-c.com/maker/harting.html",
+    "pass": 3
+   },
+   {
+    "quote": "About HARTING Japan | HARTING Technology Group — About HARTING Japan | HARTING Technology Group Harting https://www.harting.com > en-JP > ab...",
+    "url": "https://www.harting.com/en-JP/about-harting-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Connectivity Solutions | HARTING Technology Group — Industrial Connectivity Solutions | HARTING Technology Group Harting https://www.harting.com > en-JP",
+    "url": "https://www.harting.com/en-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Faster, Smaller, Safer BMS Panels [ Case Study ] - Harting — Faster, Smaller, Safer BMS Panels [ Case Study ] - Harting Harting https://www.harting.com > en-CH > tr...",
+    "url": "https://www.harting.com/en-CH/data-center-infrastructure/transforming-data-center-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING reduces design time from weeks to minutes with ... — HARTING reduces design time from weeks to minutes with ... Microsoft https://www.microsoft.com > story",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Maximizing Throughput for Semiconductor Manufacturers ... — Maximizing Throughput for Semiconductor Manufacturers ... Harting https://www.harting.com > en-US > m...",
+    "url": "https://www.harting.com/en-US/maximizing-throughput-for-semiconductor-equipment-manufacturers",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING modernizes customer service with Dynamics 365 — HARTING modernizes customer service with Dynamics 365 NTT Data https://www.nttdata.com > ... > Insights",
+    "url": "https://www.nttdata.com/en-gb/insights/case-studies/harting-modernizes-customer-service-with-microsoft-dynamics-365",
+    "pass": 3
+   },
+   {
+    "quote": "A Siemens Xcelerator story with HARTING - YouTube — A Siemens Xcelerator story with HARTING - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=tBq10UZa9WA",
+    "pass": 3
+   },
+   {
+    "quote": "Home · Partner Portal - Harting — Home · Partner Portal - Harting Harting https://distributors.harting.com",
+    "url": "https://distributors.harting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING goes after ambitious ARR target with Contentful at ... — HARTING goes after ambitious ARR target with Contentful at ... Contentful https://www.contentful.com > harting",
+    "url": "https://www.contentful.com/case-studies/harting/",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING's Competitors, Revenue , Number of Employees ... — HARTING's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > harting",
+    "url": "https://www.owler.com/company/harting",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING concludes financial year with strong growth — HARTING concludes financial year with strong growth Harting https://www.harting.com > news > har...",
+    "url": "https://www.harting.com/en-TW/news/harting-closes-financial-year-with-strong-growth",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING 2026 Company Profile - PitchBook — HARTING 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/230215-87",
+    "pass": 3
+   },
+   {
+    "quote": "Harting Number of Employees 2026 - Revelio Labs — Harting Number of Employees 2026 - Revelio Labs Revelio Labs https://www.reveliolabs.com > harting",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Harting Stock Price, Funding , Valuation, Revenue & Financial ... — Harting Stock Price, Funding , Valuation, Revenue & Financial ... CB Insights https://www.cbinsights.com > financials",
+    "url": "https://www.cbinsights.com/company/harting/financials",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "1985年にアジア初の子会社として設立された日本法人 ハーティング株式会社は、高度に自動化された設備により製造され、世界に認められた高品質な製品により、着実に確固たる地位を築いてきました",
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "pass": 3
+   },
+   {
+    "quote": "The company implemented an AI-driven assistant fueled by Microsoft Azure OpenAI Service and Microsoft Cloud for Manufacturing, interoperating with Siemens' NX and Simcenter, part of the Siemens Xcelerator portfolio for rapid design and simulation.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "When an existing connector doesn’t meet requirements, HARTING’s engineers use a companion tool that was developed by HARTING’s Innovation Hub and interoperates with Siemens' NX and Simcenter, part of the Siemens Xcelerator portfolio, to create custom prototypes in minutes instead of weeks. Engineers can focus on complex tasks and research, while repetitive work is automated.",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "1,000-9,999 employees",
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Harting Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "total employees worldwide as of",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "from 4,562 employees in 2023 to 5,197 in 2026",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "of total employees, followed by East Asia and Eastern Europe.",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Harting employees by region",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Harting employees by department",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in North America receive the highest compensation, with median pay approximately",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "employees, up from",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Where are Harting employees located?",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Most Harting employees are based in Western Europe (",
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "pass": 3
+   },
+   {
+    "quote": "● Extend the service life of the mold: The three-point bending machine mold distributes the pressure evenly on three supporting points, reducing the pressure peak on the local part of the mold and reducing the wear rate of the mold, thereby significantly extending the service life of the mold and reducing the frequency of mold replacement.",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Integrated interactions across phone, email, chat and cases",
+    "url": "https://www.nttdata.com/en-gb/insights/case-studies/harting-modernizes-customer-service-with-microsoft-dynamics-365",
+    "pass": 3
+   },
+   {
+    "quote": "A key element of the solution is automated customer service case creation. Incoming emails and calls are automatically captured as cases, classified and assigned to the appropriate service representatives. Human agents can access the complete interaction history regardless of the communication channel used by the customer. This reduces manual work and helps teams resolve issues faster.",
+    "url": "https://www.nttdata.com/en-gb/insights/case-studies/harting-modernizes-customer-service-with-microsoft-dynamics-365",
+    "pass": 3
+   },
+   {
+    "quote": "Customers can choose their preferred communication channel — whether email, phone or chat — while receiving a consistent service experience. A coherent omnichannel experience, combined with intelligent automation and personalized service, helps strengthen customer relationships.",
+    "url": "https://www.nttdata.com/en-gb/insights/case-studies/harting-modernizes-customer-service-with-microsoft-dynamics-365",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Press Brake Quick Clamp & Fast Clamping System - note Press Brake Quick Clamp & Fast Clamping System - note note https://note.com > miharting1",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Press Brake Quick Clamp & Fast Clamping System｜MIHARTING",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "Press Brake Quick Clamp & Fast Clamping System",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "die clamps for quick die change",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "cut your machine setup time in half.",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "Utilizing high-strength alloy materials",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "They offer simple operation and rapid mold changes",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "Thereby significantly boosting production efficiency",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   },
+   {
+    "quote": "√ One-Touch Rapid Tool Change",
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "HARTING Americas - X HARTING Americas - X X https://x.com > HARTING",
+    "url": "https://x.com/HARTING",
+    "pass": 3
+   },
+   {
+    "quote": "Vincent Harting (@va_harting) / X Vincent Harting (@va_harting) / X X https://x.com > va_harting",
+    "url": "https://x.com/va_harting",
+    "pass": 3
+   },
+   {
+    "quote": "Harting Football Club (@ClubHarting) / X Harting Football Club (@ClubHarting) / X X https://x.com > ClubHarting",
+    "url": "https://x.com/ClubHarting",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HARTING Technology Group - LinkedIn HARTING Technology Group - LinkedIn LinkedIn https://www.linkedin.com > harting",
+    "url": "https://www.linkedin.com/company/harting",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING Technology Group: Jobs | LinkedIn HARTING Technology Group: Jobs | LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/harting/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Jon DeSouza - HARTING Technology Group - LinkedIn Jon DeSouza - HARTING Technology Group - LinkedIn LinkedIn https://www.linkedin.com > jon-deso...",
+    "url": "https://www.linkedin.com/in/jon-desouza",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING India Pvt Ltd - LinkedIn HARTING India Pvt Ltd - LinkedIn LinkedIn India https://in.linkedin.com > harting-india",
+    "url": "https://in.linkedin.com/company/harting-india",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Mouser Electronics explores Harting's industrial connectivity ... Mouser Electronics explores Harting's industrial connectivity ... Facebook https://www.facebook.com > mouserelectronics > posts",
+    "url": "https://www.facebook.com/mouserelectronics/posts/earlier-this-week-the-harting-north-america-roadshow-truck-rolled-into-mouser-hq/1051360110364875/",
+    "pass": 3
+   },
+   {
+    "quote": "Harting Farms & CCT Co. | Convoy OH - Facebook Harting Farms & CCT Co. | Convoy OH - Facebook Facebook https://www.facebook.com > ... > Business service",
+    "url": "https://www.facebook.com/HartingFarms.CCTco/",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING -North America (@ HARTING .USA) - Photos HARTING -North America (@ HARTING .USA) - Photos Facebook https://www.facebook.com > HARTING.USA > photos",
+    "url": "https://www.facebook.com/HARTING.USA/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "HARTING -North America | Elgin IL - Facebook HARTING -North America | Elgin IL - Facebook Facebook https://www.facebook.com > HARTING",
+    "url": "https://www.facebook.com/HARTING.USA/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.harting.com/de-DE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-seine-jubilare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news/harting-begleitet-handball-maenner-zur-heim-wm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news/harting-auf-der-electronica-2026-smartes-design-beginnt-bei-der-verbindung",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news/harting-strukturiert-geschaeftsbereich-automotive-um",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-29-neue-fachkraefte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news/harting-feiert-40-jahre-usa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news/harting-tritt-nvidia-mgx-oekosystem-bei",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harting.com/de-DE/news/harting-erweitert-standort-biel",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/150689/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mouser.jp/ja/manufacturer/harting/?srsltid=AY6E962CVnILZFkyZb1vF_AIgin16WvreDbUvwNKGZleVlugYHOFUe3T",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2173",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/1795/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.corestaff.co.jp/about/press/detail/133",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.careercross.com/company/detail-601466",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nttdata.com/en-gb/insights/case-studies/harting-modernizes-customer-service-with-microsoft-dynamics-365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://distributors.harting.com/en-US/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.contentful.com/case-studies/harting/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/harting",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/230215-87",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/harting/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/miharting1/n/n2a6a04949758",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HARTING",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/va_harting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ClubHarting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/harting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/harting/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jon-desouza",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/harting-india",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mouserelectronics/posts/earlier-this-week-the-harting-north-america-roadshow-truck-rolled-into-mouser-hq/1051360110364875/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HartingFarms.CCTco/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HARTING.USA/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HARTING.USA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HARTING",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HARTING 日本 導入",
+   "results": [
+    "https://www.harting.com/ja-JP/about-harting-japan",
+    "https://www.harting.com/ja-JP",
+    "https://mono.ipros.com/company/detail/150689/",
+    "https://www.mouser.jp/ja/manufacturer/harting/?srsltid=AY6E962CVnILZFkyZb1vF_AIgin16WvreDbUvwNKGZleVlugYHOFUe3T",
+    "https://www.juntsu.co.jp/kaishabox/61120.php",
+    "https://www.ifm.com/jp/ja/shared/successstories/reports/harting",
+    "https://www.rfid-manufacturer.com/list/harting.html",
+    "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0",
+    "https://www.daiji-web.jp/sp/common_img/%E3%83%8F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0.pdf",
+    "https://ja.wikipedia.org/wiki/ハーティング"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HARTING 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2173",
+    "https://www.harting.com/ja-JP/japan-domestic-distributor",
+    "https://metoree.com/companies/1795/distributors/",
+    "https://www.corestaff.co.jp/about/press/detail/133",
+    "https://www.takagi-c.com/maker/harting.html",
+    "https://www.mouser.jp/ja/manufacturer/harting/?srsltid=AY6E9611m8r43gwQzUXo6A3ESRG9mOJvg2n4f4QYPESRygzABW0h8xqH",
+    "https://www.harting.com/ja-JP/about-harting-japan",
+    "https://jp.rs-online.com/web/b/harting/?srsltid=AY6E960Kkp3o5mMQXecbeIaJj2xV75bXGCSe-TIf3SaVC49irUQTDvVX",
+    "https://metoree.com/companies/1795/distributors/osaka/",
+    "https://www.indexpro.co.jp/distributor/search-distributor"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HARTING Japan",
+   "results": [
+    "https://www.harting.com/en-JP/about-harting-japan",
+    "https://www.harting.com/ja-JP/about-harting-japan",
+    "https://www.careercross.com/company/detail-601466",
+    "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0",
+    "https://www.harting.com/en-JP",
+    "https://www.linkedin.com/company/harting",
+    "https://doda.jp/DodaFront/View/Company/j_id__10013609181/",
+    "https://www.youtube.com/playlist?list=PLXdwlrrZEIh1B8FlBXL9n6F5a4VYqAIBl",
+    "https://www.digikey.jp/en/supplier-centers/harting",
+    "https://ja.wikipedia.org/wiki/ハーティング"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HARTING manufacturing customer case study",
+   "results": [
+    "https://www.harting.com/en-CH/data-center-infrastructure/transforming-data-center-case-study",
+    "https://www.microsoft.com/en/customers/story/22743-harting-cloud-for-manufacturing",
+    "https://www.harting.com/en-US/maximizing-throughput-for-semiconductor-equipment-manufacturers",
+    "https://www.nttdata.com/en-gb/insights/case-studies/harting-modernizes-customer-service-with-microsoft-dynamics-365",
+    "https://www.youtube.com/watch?v=tBq10UZa9WA",
+    "https://www.greatplacetowork.com/certified-company/1423109",
+    "https://www.linkedin.com/company/harting",
+    "https://www.plasticstoday.com/injection-molding/harting-expands-americas-operations-marks-40-years-in-chicagoland",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HARTING white label OR reseller OR partner program",
+   "results": [
+    "https://distributors.harting.com/",
+    "https://www.contentful.com/case-studies/harting/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.reddit.com/r/GrowthHacking/comments/1rxruln/using_a_whitelabel_or_reseller_program_to/",
+    "https://licensesaas.com/blog/white-label-partnership",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HARTING founded funding employees revenue",
+   "results": [
+    "https://www.owler.com/company/harting",
+    "https://www.harting.com/en-TW/news/harting-closes-financial-year-with-strong-growth",
+    "https://pitchbook.com/profiles/company/230215-87",
+    "https://www.reveliolabs.com/companies/harting/employees",
+    "https://www.cbinsights.com/company/harting/financials",
+    "https://www.crunchbase.com/organization/harting",
+    "https://www.zippia.com/harting-inc-of-north-america-careers-333975/revenue/",
+    "https://www.iiga.news/insight-out-posts/harting-technology-group-generates-revenue-leap-to-over-eu-1-billion-growth-drivers-industrial-transformation-digitalisation-and-decarbonisation-cautious-forecast-for-2022-23",
+    "https://www.zoominfo.com/c/harting-technologiegruppe/17269060",
+    "https://prospeo.io/c/harting-eap-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com HARTING",
+   "results": [
+    "https://note.com/zawazawa_cc/n/n928e845bc001",
+    "https://note.com/delightingall/n/ndbee20879728",
+    "https://note.com/fine_sage951/n/n83ed2a6a2154",
+    "https://note.com/miharting1/n/n2a6a04949758",
+    "https://note.com/takachiho_koheki/n/n793a678ed966",
+    "https://note.com/fine_sage951/n/n3543e65e687a",
+    "https://note.com/mute_toad212/n/n6d82a2f893db",
+    "https://note.com/rokuehiroaki",
+    "https://note.com/victorconsulting/n/n38d0ad8cbe76",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com HARTING",
+   "results": [
+    "https://x.com/HARTING",
+    "https://x.com/va_harting",
+    "https://x.com/hannover_messe/status/966601904972271616",
+    "https://x.com/ClubHarting",
+    "https://x.com/MFA_Austria/status/2067985727040745592",
+    "https://x.com/IlseHarting",
+    "https://x.com/JCAonline/status/2093512139344331054",
+    "https://x.com/cmayrharting",
+    "https://x.com/DJLL_Reacts/status/2128972341581684817",
+    "https://x.com/hartingjeffery_"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com HARTING",
+   "results": [
+    "https://www.linkedin.com/company/harting",
+    "https://www.linkedin.com/company/harting/jobs",
+    "https://www.linkedin.com/in/jon-desouza",
+    "https://in.linkedin.com/company/harting-india",
+    "https://www.linkedin.com/in/morgan-c-harting",
+    "https://www.linkedin.com/showcase/harting-americas/",
+    "https://de.linkedin.com/in/philipharting",
+    "https://www.linkedin.com/in/amandamarx",
+    "https://hu.linkedin.com/company/harting",
+    "https://sg.linkedin.com/company/harting"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com HARTING",
+   "results": [
+    "https://www.facebook.com/mouserelectronics/posts/earlier-this-week-the-harting-north-america-roadshow-truck-rolled-into-mouser-hq/1051360110364875/",
+    "https://www.facebook.com/HartingFarms.CCTco/",
+    "https://www.facebook.com/HARTING.USA/photos/",
+    "https://www.facebook.com/HARTING.USA/",
+    "https://www.facebook.com/p/Moorman-Harting-Co-Moorman-Harting-Financial-Services-Ltd-100094570930834/",
+    "https://www.facebook.com/jason.harting.5/",
+    "https://www.facebook.com/p/Harting-Homesteaders-61554411699726/",
+    "https://www.facebook.com/wayne.harting/",
+    "https://www.facebook.com/christopher.harting/",
+    "https://www.facebook.com/GrantHarting/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HARTING note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://x.com/sadaaki",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.harting.com/en-US/philip-harting"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "HARTING X 投稿",
+   "results": [
+    "https://x.com/HARTING",
+    "https://www.harting.com/ja-JP/harting-industrial-ethernet-week-2025",
+    "https://x.com/WASForum",
+    "https://www.harting.com/ja-JP/s",
+    "https://kyodonewsprwire.jp/release/202008313636",
+    "https://jp.misumi-ec.com/vona2/detail/222301192226/?srsltid=AY6E961AieU4r06GaAizFS5TjYXtdwkWEC9TKMnXth3I9xzjy5qtGwHy",
+    "https://www.askul.co.jp/p/PR12058/",
+    "https://www.kaunet.com/kaunet/goods/A0CK0572/",
+    "https://www.harting.com.cn/en-CN/login",
+    "https://www.harting.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

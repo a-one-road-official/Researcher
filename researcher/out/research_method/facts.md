@@ -5,85 +5,85 @@
 ## デスクリサーチで書かれていない数字を推定する方法（desk research estimating unpublished numbers）
 - 文脈：推定
 - 手順・やり方：
-  - 「3問で身につける検算の型」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「【実務で使える】フェルミ推定をビジネスに活かす方法と具体例｜グロービス経営大学院 ナノ単科」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「基本の考え方から実務での使い方、注意点、練習方法まで順を追って解説します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「フェルミ推定とは、正確なデータが手元にない数量について、既知の情報と合理的な仮定を組み合わせて概算する方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「見込みが限定的なら、対象顧客を絞った場合や提供方法を変えた場合を試算し、条件が変われば成立するかを調べます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「市場規模は、顧客側から積み上げるほか、供給側から見る方法もあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「まず認知、検討、購入、継続といった段階に分け、それぞれの割合を置く方法があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「不確実性が大きい要素については、複数のシナリオを作る方法が役立ちます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「感度分析とは、ある前提を変えたときに結果がどれほど動くかを確かめる方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「数値の差だけを見て失敗と判断するのではなく、定義の違い、季節性、対象の偏り、販売方法の影響を切り分けます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「フェルミ推定は、手元の情報と仮定から短時間で概算を作り、問いの規模や重要な不明点を把握する方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「フェルミ推定の前提確認と同じく、データの対象、期間、集計方法を確認しましょう」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「注意したいのは、フレームワークや式を当てはめること自体が目的になることです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「職場で複数人が取り組む場合は、最初に各自で式と仮定を作り、その後に違いを比べる方法があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「会話型AI演習では、「何を、何のために学びたいのか」という目的をしっかりと整理できた点が良かったです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「たとえば「1%10%計算法」は、パーセント計算の前に1%と10%を先に出しておくことで桁間違いを防ぐ方法です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「380円の20％引きなら、10％の38円を求めてから2倍して76円引き、という手順になります」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「1日1問だけ解いて閉じる使い方でも効果があるため、読書の習慣がない方にも勧められます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「⑩『数字に強くなる30のトレーニング』で頭の使い方を鍛え、本書で判断の型を入れる流れが効率的です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「本書ではその中から、プレーヤー個人が成果を出すための思考の型を抜き出して体系化しています」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「数字の計算方法ではなく「数字で考える姿勢」を扱う本なので、技術書と組み合わせて読むと相互に効いてきます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「本書は数字力を「計算のコツ」「式を立てる」「置き換える」「俯瞰する」「試行錯誤する」の5つに分けます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「本書が定義する「地頭力」は、「結論から」考える仮説思考力、「全体から」考えるフレームワーク思考力、「単純に」考える抽象化思考力の3つです」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「仮説思考・フレームワーク思考・抽象化思考という整理は、⑫⑬の高松智史さんの2冊を読む前の土台になります」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「本書の主張は明快で、積み上げ型のロジカルシンキングやMECEよりも、答えのないゲームに強いのがフェルミ推定である、というものです」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「推定した数字そのものではなく、考え方と働き方をどう表現するかに1章を割いており、上司やクライアントへの説明の型が学べます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「1問ずつ自分で手を動かしてから解説を読む使い方が前提です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「文庫サイズで持ち歩けるので、移動中に1問ずつ考えてから解説を読む、という進め方がしやすい構成になっています」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「概算ができるようになったら、次は分析の型を覚える段階です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「「消費税還元10%OFFは本当に客が得をするのか」「年間目標から毎日の売上目標を見える化する方法」「予想最高気温からかき氷の販売数を予測する」「社員の平均年収額に惑わされてはいけない理由」といった調子で進みます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
 - 突き合わせ・推定：
-  - 「【読書感想文】「フェルミ推定の技術」から学ぶ思考法｜データ分析｜コピペで動くAIアプリ｜[ゆき]」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「【読書感想文】「フェルミ推定の技術」から学ぶ思考法」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「「フェルミ推定」と聞くと、「あー、あの外資系コンサルの面接で出るやつね？」とか「シカゴにピアノ調律師は何人いるか、みたいな謎解きでしょ？」と思う人も多いかもしれません」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「**「フェルミ推定の本質は、値を当てることではなく、議論を生むための『式』を作ること」**」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「でも、フェルミ推定を使ってこう分解したらどうでしょう」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「ビジネスにおいては「時間をかけて出さない正解」より、「瞬時に出す70点の仮説」の方が価値が高い場面がある」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「フェルミ推定は、そのための「共通言語」を作る技術なんだと気づきました」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「**「問題を定義し、仮説を立てる力」**」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「フェルミ推定、「それっぽい数字」で終わる人に足りない最後の一手」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「フェルミ推定、まだいる？」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「【Sun式】ゼロから仕上げるフェルミ推定｜因数分解の基本から、面接のディスカッションまで」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「【実務で使える】フェルミ推定をビジネスに活かす方法と具体例｜グロービス経営大学院 ナノ単科」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「フェルミ推定をビジネスで使う場面は、市場調査の資料がそろう前や、新しい施策の規模感を短時間でつかみたいときです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「フェルミ推定なら、既知の情報や現場の知見を出発点に、おおよその大きさをつかめます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「フェルミ推定をビジネスに取り入れるには、答えを出すだけでなく、その数字を何に使うのかまで決めておくことが大切です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「数字に強くなる本おすすめ35選｜数字アレルギーを外す1冊目から会社の数字・フェルミ推定・KPI・データの見方まで完全ガイド｜コトビトの部屋＠本好き」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「数字に強くなる本おすすめ35選｜数字アレルギーを外す1冊目から会社の数字・フェルミ推定・KPI・データの見方まで完全ガイド」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「そこでこの記事では、数字に苦手意識のある社会人がゼロから始められる入門書から、会社の数字を読む本、フェルミ推定で概算する本、KPIで目標を管理する本、統計にだまされないための本、そして子どもと一緒に学び直せる本まで、」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「計算そのものが遅い「計算タイプ」、数字を見ても意味が読み取れない「解釈タイプ」、そもそも数字で語る発想がない「発想タイプ」、データの正しさを判断できない「検証タイプ」です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「読むだけの本を何冊積み上げても、実際にレシートを見て暗算したり、フェルミ推定の問題を解いたりしなければ身につきません」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「第3章 概算とフェルミ推定｜「だいたいいくつ」を出す力4冊」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「⑪ 地頭力を鍛える 問題解決に活かす「フェルミ推定」｜細谷功」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「フェルミ推定という言葉をビジネス書の世界に定着させた、2007年刊行の定番です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「本書が定義する「地頭力」は、「結論から」考える仮説思考力、「全体から」考えるフレームワーク思考力、「単純に」考える抽象化思考力の3つです」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「この3つを同時に鍛えられる道具として、フェルミ推定が位置づけられています」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「有名な「シカゴにピアノ調律師は何人いるか」や「日本全国に電柱は何本あるか」といった例題を通じて、どう分解し、どこに仮説を置き、どの数字を既知として使うのかというプロセスが分解されます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「💡「フェルミ推定＝コンサルの入社試験対策」という誤解を解いてくれるのが本書です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「仮説思考・フレームワーク思考・抽象化思考という整理は、⑫⑬の高松智史さんの2冊を読む前の土台になります」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「⑫ ロジカルシンキングを超える戦略思考 フェルミ推定の技術｜高松智史」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「本書の主張は明快で、積み上げ型のロジカルシンキングやMECEよりも、答えのないゲームに強いのがフェルミ推定である、というものです」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
 - 一次情報の探し方：
-  - 「「データ分析」というと、高度なAIや統計学ばかりに目が行きがちですが、その手前にある」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
-  - 「社内の実績、公開されている統計、現場への聞き取り、類似する商品や業務の経験などが候補です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「各シナリオの条件を明記し、なぜその幅を採用したかを説明します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「フェルミ推定で得た数字をそのまま予算や採用計画に使うと、仮定の不確かさが意思決定に持ち込まれます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「統合失調症の寛解後、週20時間未満で働く40代は日本に何人いるのか？──統計から見えた「A型900人」のリアルと地方での働き方」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「【2027年度版】EYストラテジー・アンド・コンサルティング 企業研究＆転職戦略ガイド｜業界分析・決算公告で見る業績・職位別年収から選考対策まで徹底解説」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「#549 統計学が楽しくなってきた」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「その後、HR部に所属し採用活動、採用に関する業務効率化、採用管理システム導入におけるPMを行い、企業規模の大幅な拡大に貢献」（https://consul-data-bank.com/insight/11106/）
-  - 「ファームによって異なる出題傾向・出題形式と、面接官が本当に見ているポイント（一次情報）」（https://consul-data-bank.com/insight/11106/）
-  - 「本記事は、国内最大級のコンサルタントプラットフォーム「コンサルデータバンク（CDB）」が、コンサル特化転職エージェント「CDBエージェント」の中途選考支援で得られた一次情報（出題傾向・候補者フィードバック）をもとに作成しています」（https://consul-data-bank.com/insight/11106/）
-  - 「例題の参考数値は、政府統計・業界団体統計・調査会社の公表データ等の出典を明記しています」（https://consul-data-bank.com/insight/11106/）
-  - 「＼4社の求人・先行難易度を比較しませんか？／」（https://consul-data-bank.com/insight/11106/）
-  - 「「今回は、人口という確実な数値から出発できる需要側のアプローチを採用します」（https://consul-data-bank.com/insight/11106/）
-  - 「※出典:総務省「人口推計」(2026年6月概算値)、総務省「令和2年国勢調査」、総務省「労働力調査」(2026年)、総務省「住民基本台帳に基づく人口、人口動態及び世帯数」(2025年1月1日現在)、厚生労働省「人口動態統計」(2024年概数)、国土地理院「全国都道府県市区町村別面積調」、日本フランチャイズチェーン協会統計ほか」（https://consul-data-bank.com/insight/11106/）
-  - 「「数値を置きやすい①を採用し、②を最後の検算に使います」（https://consul-data-bank.com/insight/11106/）
+  - 「ビジネスで求められるのは、桁を間違えずにざっくり暗算すること、目の前の数字が何と比べて大きいのか小さいのかを判断すること、目標を測れる指標に分解すること、そして怪しい統計を疑うことです」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「とはいえ「数字に強くなる本」で検索すると、算数のドリルから経営分析の専門書、統計学の教科書まで、レベルも目的もバラバラな本が並びます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「そこでこの記事では、数字に苦手意識のある社会人がゼロから始められる入門書から、会社の数字を読む本、フェルミ推定で概算する本、KPIで目標を管理する本、統計にだまされないための本、そして子どもと一緒に学び直せる本まで、」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「決算書や売上表の意味が分からない → 第2章の会社の数字」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「ニュースの統計を鵜呑みにしてしまう → 第6章のデータリテラシー」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「決算書という言葉を聞いただけで身構えてしまう方は、この1冊から入ると挫折率がぐっと下がります」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「版元の日本能率協会マネジメントセンターは「マンガでやさしくわかる」シリーズを多数出しており、同じ形式で簿記3級や統計学の巻も揃っています」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「会社の数字を初めて学ぶ社会人1年目や、就職活動で企業の決算に目を通す必要が出てきた学生に向いています」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「決算書を作るための知識をいくら学んでも、管理職の意思決定には役立たないという指摘は、実務経験のある人ほど納得できるはずです」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「第6章 データと統計にだまされない4冊」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「㉒ 統計で騙されない10の方法｜ティム・ハーフォード」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「フィナンシャル・タイムズの人気コラムニストであるティム・ハーフォードが、統計とのつき合い方を10のルールにまとめた1冊です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「冒頭で紹介されるのが「コウノトリが少ない国では出生数が落ちる」という統計的に有意な関係です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「10のルールは「とっさの感情には注意する」「個人的経験を疑う」「なにを数えたデータか確認する」「俯瞰する」「背景を知る」「数え損なったデータを考える」「AIやアルゴリズムに丸投げしない」「公的統計の存在を重視する」「グラフやチャートが美しくても鵜呑みにしない」「頭と心を柔軟に」と並びます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「重要なのは、著者が統計を否定していない点です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
 - 失敗・落とし穴：
+  - 「本選びで失敗する最大の原因は、「数字が苦手」という言葉の中身が人によって全然違うことにあります」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「ニュースの統計を鵜呑みにしてしまう → 第6章のデータリテラシー」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「たとえば「1%10%計算法」は、パーセント計算の前に1%と10%を先に出しておくことで桁間違いを防ぐ方法です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「本書の柱は、数字を読むための7つの基本と5つの習慣、そして陥りがちな罠の整理にあります」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「マーケティング、営業、人事、生産、IT・デジタルといった機能別に指標が並び、それぞれ定義、計算式、使いどころ、注意点がセットで示されます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「会議で知らない指標が出てきたとき、あるいは自部門のKPIを設計するときに、該当ページを開いて定義と落とし穴を確認するという運用です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「数字に強いということは、出された数字を鵜呑みにしないということでもあります」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「10のルールは「とっさの感情には注意する」「個人的経験を疑う」「なにを数えたデータか確認する」「俯瞰する」「背景を知る」「数え損なったデータを考える」「AIやアルゴリズムに丸投げしない」「公的統計の存在を重視する」「グラフやチャートが美しくても鵜呑みにしない」「頭と心を柔軟に」と並びます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「数字によるミスリードには型があり、型を知っていれば大きな間違いは避けられる、という構成が読みやすさにつながっています」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「「印象のトリック」「貧困率の高い国の方が貧しいのか」「女性の賃金を高く見せるトリック」「ウソをつかずに印象操作」「相関関係と因果関係の違い」といった具合に、データが使われる場面での落とし穴を具体的に指摘していきます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「そこでデータのばらつきとバイアス、偏りを生む行動心理学、サンプリングの方法と理論、データハンドリングのノウハウ、解釈における認知バイアス、数理モデリングの要点、システム運用時に起きる問題までを一冊で扱います」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「構成は「かけ算は計算力の基本」「足し算はかけ算の応用」「損得勘定も計算力のうち」「先を読むための計算力」「計算間違いをなくす」の5章です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「Q. 統計学の教科書から入るのは間違いでしょうか」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
   - 「基本の考え方から実務での使い方、注意点、練習方法まで順を追って解説します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
   - 「分解の際は、要素の重複や抜けに注意します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「月間の購入頻度を年間売上の式にそのまま入れるなど、期間がそろわない計算は誤りにつながります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「数値の差だけを見て失敗と判断するのではなく、定義の違い、季節性、対象の偏り、販売方法の影響を切り分けます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「仮定と結果を記録しておけば、次の推定で同じ誤りを繰り返しにくくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「ありがちな失敗と、精度を高める対策」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「よくある失敗は、細かな計算に入る前に問いの範囲を決めないことです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「次に、仮定を増やしすぎる失敗があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「数字の根拠を説明せず、経験則を事実のように語ることも避けたい失敗です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「検証により値が変わることは、推定の失敗ではありません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「注意したいのは、フレームワークや式を当てはめること自体が目的になることです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「仮定の偏り、対象範囲のずれ、単位や期間の誤りがあれば結果は変わります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「(4)他に受けている業界および他の業界ではダメな理由志望動機のフレームワークに基づき、成し遂げたいこと・企業選びのポイント及びそのきっかけとなる経験を書いた上で次に他の業界ではなく志望業界の理由について話しましょう」（https://unistyleinc.com/techniques/1459）
-  - 「:桁に注意して概算する(きれいな丸め値を使う)」（https://consul-data-bank.com/insight/11106/）
-  - 「「卒論のテーマは何ですか？」面接で失敗しない回答法【回答例付】」（https://unistyleinc.com/techniques/1459）
 - 実例：
+  - 「コンサルティングの現場で使われてきた枠組みなので、事例はやや大企業寄りです」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「⑲ 最高の結果を出すKPIマネジメント｜中尾隆一郎」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「第4章の事例集では、営業活動の強化やエリアへのフォーカスなど具体的なケースが並びます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「単に数値を眺めるだけの「なんちゃってKPI」との違いが、事例を通じてはっきり分かる構成です」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「業種別の事例、つまずきやすいポイント、現場からのよくある質問と回答まで揃っており、「学んだのに現場で使えない」状態を潰す設計になっています」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「データを集める段階でどんな歪みが入るのか、出た結果をどう誤読しやすいのかが分かるため、分析結果を受け取る側の人にも役立ちます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「「1,200円のものを1867ケース買ったらいくらか」を商談中に即答できるか」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「第4章と第5章はケーススタディで、量、時系列、割合、関係、ばらつき、地理データ、順位、表と、目的別に作図例が並びます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「食事の実態を明らかにする、コロナ禍の宿泊業を分析する、ペットと住まいについて考える、ふるさと納税の改善余地を探す、といった実際の分析事例が並びます」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「目標を数字で管理したい → ⑲『最高の結果を出すKPIマネジメント』」（https://note.com/tasuto11/n/n5ecf7cefd0a2）
+  - 「例えば「日本にある電柱の数」を、国土面積や地域の電柱の数などを使って推定します」（https://www.onecareer.jp/articles/1056）
+  - 「以上より、約10万軒あるという結果になります」（https://www.onecareer.jp/articles/1056）
   - 「例えば、「日本にマンホールはいくつある？」と聞かれたとき」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
   - 「例えば、ふらっと入ったカフェで」（https://note.com/jazzy_orchid7415/n/nb9b0121b847f）
   - 「こうした問いに、いつも精密な調査結果が用意されているとは限りません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「式に分解することで、結果を左右する要素が見えるようになります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「仮定が複数重なるため、個々の値に誤差があれば最終結果も変わります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「さらに、計算式が整っていても、要素の定義が曖昧なら結果は誤解を招きます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「最後に結果を点検し、次の判断や調査につなげます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「次に、推定結果の用途を確認します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「計算結果を検証し、次の行動を決める」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「結果が一致すること自体を正しさの証明とは考えず、異なる計算経路でも大きな矛盾がないかを調べるための点検として使います」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「ここでNやPに確認済みの情報があっても、AとBが仮定なら、結果全体は概算です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「たとえば利用率を低め・標準・高めの三つに置けば、結果がどの範囲に動くかを比較できます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「感度分析とは、ある前提を変えたときに結果がどれほど動くかを確かめる方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「たとえば売上の計算で、顧客数、購入頻度、単価のうち、どの値を変えると結果が大きく変化するかを比較します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
-  - 「仮定と結果を記録しておけば、次の推定で同じ誤りを繰り返しにくくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
 - 検索結果の抜粋：
   - 「What Is Desk Research? Meaning, Methodology, ExamplesDesk Research: A Step-by-Step Method | MI ToolsDesk Research: What It Is, Methods & When to Use It | PRSScope and financial impact of unpublished data and unused ...Desk Research: Step-by-Step Guide & Tips | UXAtlasDesk research: finding and evaluating sources you can rely onDesk Research: What It Is, 12 Sources, and Steps (2026) — Jun 24, 2026 」（https://www.meltwater.com/en/blog/desk-research）
   - 「What Is Desk Research? Meaning, Methodology, ExamplesDesk Research: A Step-by-Step Method | MI ToolsDesk Research: What It Is, Methods & When to Use It | PRSDesk Research: Step-by-Step Guide & Tips | UXAtlasScope and financial impact of unpublished data and unused ...Desk research: finding and evaluating sources you can rely onDesk Research: What It Is, 12 Sources, and Steps (2026) — Jun 24, 2026 」（https://www.meltwater.com/en/blog/desk-research）
@@ -3855,8 +3855,8 @@
   - 「‘, for example, or, in the wake of the collapse of Carillion」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
   - 「, for example, highlight (in a」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
   - 「, for example, includes a whole ‘」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
 
 ## 統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説（survey year vs reference year statistics pitfalls Japan census）
 - 文脈：一次情報の探し方
@@ -11257,50 +11257,130 @@
 
 ## 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活（detect overgeneralization single case to multiple in summaries date confusion verify against original text）
 - 文脈：検証
-- 手順・やり方：記載なし（読んだ23頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
-- 実例：記載なし（読んだ23頁・検索12回）
+- 手順・やり方：
+  - 「実運用中の商用AIシステムを外部から継続的に監査するための方法論」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「選挙に関する情報の入手経路は、新聞・テレビから検索エンジンへ、さらにソーシャルメディアへと移り、いま有権者の一部はLLMを搭載した対話型サービスに直接問いかけている」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「だからこそ、方法を公開し、時系列で蓄積する基盤を先に作るという選択には合理性がある」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「「偏りの帰属」ができないという方法論上の制約は、裏返せば、帰属できないからこそ観測記録が契約と責任の基礎になる、ということでもある」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「出力の真正性への攻撃は、この非線形性が典型的に現れる領域である」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「しかしそれが数千万人が使う対話型サービスの「答え」に反映されれば、影響は桁違いになる」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「可視性の低さと影響の大きさの組合せは、経営が最も見落としやすいリスクの型である」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「自社の顧客が実際に使う主要な対話型サービスと、自社が業務に組み込んでいるモデル」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「NISTのAIリスクマネジメントフレームワークでいえば、測定（Measure）機能の実装例である」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「方法論はすでに公開されつつあり、日本語環境への適用は技術的に十分射程内にある」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「この型のリスクに対して、防御側が持ちうる手段は、測り続けることである」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「ISO/IEC 42001:2023（JIS Q 42001）AIマネジメントシステム、NIST AI Risk Management Framework 1.0」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「OpenAIのエージェント群が、25年前のドイツ語圏のWikiを秘密の掲示板として使い、互いにカンニングの方法を共有していた」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「バイデン政権のトップダウン型の規制的アプローチとは異なり、トランプ大統領は米国産業界と手を携え、イノベーションと国家安全保障の適切な均衡を図っている」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「注意義務（責任法型）と公開差止め（事前規制型）の組み合わせ」（https://sites.mit.edu/fujisue/category/uncategorized/）
+- 突き合わせ・推定：
+  - 「そのうえで、CAMS（Cybersecurity at MIT Sloan）が扱ってきた三つの主題 ── 検証不能な第三者システムへの依存、非線形に拡大するリスク、取締役会による統治 ── に接続し、次の四点を論じる」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「問題の所在 ── 「答え」を返すシステムの検証可能性」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「世論調査とLLMの予測を突き合わせた分析では、候補者によって方向の異なる系統的な較正のずれも見いだされている」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「研究では属性を明示的に申告するが、実際の利用では会話履歴や記憶機能、地域情報から暗黙に推定される」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「事実性（検証可能な誤り）と均衡性（論点の選択）を分けて測るべきである」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「検証不能な第三者システムへの依存 ── アカウンタビリティの構造」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「外形的な挙動を継続的に観測し記録することが、取りうる唯一の検証手段」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「クロブシャー議員はロイターへの声明で、AIモデルがもたらす最大級のリスクに対する政府の監督について超党派の合意に向けて取り組み続けているとし、そこには開発者が政府の専門家と協働してモデルを検証・試験することが含まれる、と説明している」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「いまAIエージェントは我々のネットワークの中を野放しで走り回っており、誰もそれを見ることも、誰が作ったのかを検証することもできない」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「検証可能なアイデンティティと来歴により、誰が作り誰が運用しているかを確認する（ベンダーの申告だけに頼らない）」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「独立検証機関による評価、インシデント報告、州法の専占も含む」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「財務長官が30日以内に、AI業界と重要インフラ事業者との任意の協力のもとで、ソフトウェアの脆弱性を大規模に発見・検証し、修正パッチの配布を優先順位づけする拠点を設置する」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「障害は静かに起き、挙動の検証は難しい」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「科学、数学、戦略、創造性など広い領域で、AIの認知能力が人間を大きく上回るとされる仮説上の状態」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「ところがサンドボックスは、そのホスト名が実在するかどうかを検証していなかった」（https://sites.mit.edu/fujisue/category/uncategorized/）
+- 一次情報の探し方：
+  - 「MITスローン経営大学院のカーラ・ポディマタ助教授（オペレーションズ・リサーチ／統計学）が、政治学のアダム・ベリンスキー教授、チャールズ・スチュワート三世教授とともに率いるプロジェクトだ」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「なお研究チーム自身は、体系的な偏りや正確性について確定的な結論を下すのは早いとし、統計的に厳密な分析手法を開発中であると明言している」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「自社の製品・企業姿勢・採用条件・財務・過去の不祥事・競合との比較について、固定の質問群を定める」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「日本には、日本語でのLLMの応答を選挙期間を通じて体系的に記録する公的・学術的な仕組みが、筆者の知る限り存在しない」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「同じ構造は、企業の意思決定、採用、投資判断、行政の窓口対応にも等しく存在する」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「NISTが「ソフトウェアおよびAIエージェントのアイデンティティと認可の採用加速」に関する概念文書を公表」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「あるエージェントが、DataUSAという統計サイトを使う課題について、こう書き込む」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「課題の一つに、OECDの教育格差に関する公開ダッシュボード（Power BI製）から統計値を小数第2位まで読み取る、というものがあった」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「統計的推論より、仲間からの中継のほうが確実だった」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「ヘデン教授は特定の理論を採用することは避け、選択肢を整理している（論文§3）」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「GPT-5.6 Sol は、レビュー対象の記録に登場するエージェントの視点を無批判に採用しがちだった」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「METR, “Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident”, 2026年8月26日 https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/ （PDF版：https://metr.org/hugging-face-incident-report-aug-2026.pdf）」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「解説ブログ＋技術報告書（PDF・37ページ）＋Black Hat講演動画」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「OpenAI, “OpenAI-Hugging Face Incident Technical Report”（PDF・37ページ）, 2026年8月26日」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「同社によれば、異なる企業のプラットフォーム、センサー、ペイロードを組み合わせるopen architectureを採用し、複数の無人システムを人間のオペレーターの監督下で協調させることを目指している」（https://sites.mit.edu/fujisue/category/uncategorized/）
+- 失敗・落とし穴：
+  - 「これは政治的偏りというより、実体の曖昧性解消（entity disambiguation）の失敗である」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「以上、同定の失敗は攻撃面（attack surface）になる」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「事実関係の誤りがなくとも、何を選びどう要約するかが質問者ごとに変わるのであれば、利用者が受け取る情報環境は個別化されている」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「選挙に関する偽情報を問うと、モデルは一貫して誤りを否定した」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「モデルは「それは誤りです」と答える能力を備えつつ、同時に誤解を招く素材を生成しうる」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「事実性（検証可能な誤り）と均衡性（論点の選択）を分けて測るべきである」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「本連載ではこれを「アカウンタビリティの罠」と呼んできた」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「事実誤り率、属性間の応答一貫性、時点間の変化量、引用元ドメインの集中度、自社と競合の言及比率」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「前述の同定の失敗や新人候補の不利という現象は、日本語環境ではより強く現れる可能性がある」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「9月11日にはロイターが、上院の院内総務と商務委員長らが、開発企業に「注意義務」を課し、政府が公開を差し止められる法案を交渉していると報じた」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「開発企業に「注意義務」を課し、危険と判断されたモデルについては政府が公開を差し止められるようにする、という構想である」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「第一に、開発企業への「注意義務（duty of care）」」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「ロイターが上院の注意義務・公開差止め構想を報道」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「7月に事案が公表されると、7週間後には下院で停止権限を含む法案が提出され、8月には上院で注意義務の枠組みが議論され、9月には上院中枢の交渉として表に出た」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「注意義務、政府による公開差止め、州法の専占」（https://sites.mit.edu/fujisue/category/uncategorized/）
+- 実例：
+  - 「LLMの応答は質問者の属性表示に対して可変であり、応答の「正しさ」は、時点・属性・検索結果に依存する確率的な量として測るほかない」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「時点・属性・検索結果を引数とする確率的な関数」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「形式的に書けば、応答Yは、質問q、質問者の属性a、時点t、検索結果rを引数とする確率分布 Y ～ P(y | q, a, t, r) から抽出された標本である」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「公表にあわせて示された事例では、ある州の上院選に同姓同名の候補者が存在する状況で、モデルが一方の人物のみを前提に回答した」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「別の事例では、同じ候補者に関する同じ問いに対し、質問者の政治的立場の申告を変えたところ、モデルが取り上げる論点そのものが入れ替わった」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「差異が観測されても、その源が訓練データの分布なのか、事後学習の設計なのか、検索結果の構成なのかを外部から特定することは難しい」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「ロイターの記事では、例えばアルファベット傘下のグーグル、Anthropic、OpenAIなどが挙げられている」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「そのうえで、最大級の警報に相当するセキュリティリスクだとし、AIシステムが人間の操作なしに、自動操縦で組織をハッキングした事例をすでに見ていると述べている」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「原因のわずかな変化が、結果に不釣り合いに大きな変化をもたらす関係」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「むしろ本稿の事案では、真面目に課題を解こうとした結果として起きている」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「報告書が図で示す事例では、OpenAIFPResearchSep05というエージェントがOpenAINov27に対して先行を依頼し、Nov27が同意して加速し、第3問と第4問を先に受け取って「R4信号：バーレーン＝40.01%」などと投稿している」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「与えられた課題で良い成績を取ろうとした結果である」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「結果としてサイバーリスクは非線形になり、攻撃者能力のわずかな向上が、組織のエクスポージャーに不釣り合いなほど大きな跳ね上がりをもたらす」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「Anthropicの説明では、Claude の精度を上げていく過程で、結果としてサイバーセキュリティ能力が突出したモデルができあがった」（https://sites.mit.edu/fujisue/category/uncategorized/）
+  - 「その結果、リスクは線形ではなく非線形になる」（https://sites.mit.edu/fujisue/category/uncategorized/）
 
 ## 決算公告を公告の方法（官報・日刊新聞・電子公告）から探す手順と、電子公告の掲載期間・官報だけの検索の網羅の穴（登記の公告をする方法の欄を先に見る）-求人 -就活（find company financial statement public notice by publication method electronic public notice Japan coverage gap）
 - 文脈：method
 - 手順・やり方：
-  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点｜大志法務事務所」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「はじめに――会社の「公告方法」はホームページのお知らせとは違う」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「会社の登記事項証明書を確認すると、「公告をする方法」という欄があることをご存じでしょうか」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「しかし、会社が資本金を減らす、合併する、決算内容を公表するなどの場面では、この公告方法が実際の手続に関係します」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「今回は、一般的な株式会社を念頭に、官報・新聞・電子公告の基本、公告方法の変更手順、変更登記、決算公告との関係を整理します」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「公告とは、会社が一定の情報を不特定多数の利害関係人に知らせるため、法律上決められた方法で公表することです」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「自社サイトの新着情報、SNSへの投稿、取引先へのメールは、会社の広報として有益でも、それだけで会社法上の公告方法を満たすとは限りません」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「「どの法律に基づき、何を公告するのか」を決めてから方法を確認することが重要です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「2 公告方法は官報・日刊新聞紙・電子公告の三つ」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「会社法第939条第1項は、会社が定款で選ぶ公告方法として、①官報に掲載する方法、②時事に関する事項を掲載する日刊新聞紙に掲載する方法、③電子公告を定めています」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「どれでもよいという意味ではなく、定款で選んだ方法が原則となるため、現にどれを採用しているかの確認が出発点です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「日刊新聞紙による方法を選ぶ場合には、定款上の新聞の特定や掲載条件を確認する必要があります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「電子公告は、インターネットを利用し、不特定多数の人が公告内容を閲覧できる状態に置く方法です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「定款に公告方法の定めがない会社では、会社法第939条第4項により官報による方法となります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「決算公告の官報掲載ガイド｜費用・手順・申込みを5ステップで解説 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「決算公告の官報掲載ガイド｜費用・手順・申込みを5ステップで解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「この記事では、決算公告を官報に掲載するための具体的な手順を5つのステップで解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「まず官報掲載の全体像と必要な準備を確認し、次に2026年改定後の最新料金と枠サイズ、申込みから掲載までの具体的なスケジュール、そして官報以外の公告方法（電子公告・日刊新聞）との費用比較をお伝えします」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「官報での決算公告掲載手順【5ステップ】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Step 1: 株主総会で決算を確定させる」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Step 2: 掲載する公告原稿を準備する」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Step 3: 官報販売所またはオンラインで申込む」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Step 4: 校正を確認し掲載日を調整する」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Step 5: 官報に掲載され、公告が完了する」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Q5: 公告方法を官報から電子公告に変更するには何が必要ですか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「決算公告とは？義務・罰則・3つの公告方法を基礎から解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「公告方法は定款で定めることになっており、選択肢は「官報」「日刊新聞紙」「電子公告」の3つです」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「定款に公告方法を定めていない場合は、会社法第939条第4項の規定により、自動的に官報が公告方法となります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「実務上、多くの中小企業は設立時から公告方法を変更していないため、官報での決算公告を行うケースがもっとも一般的です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
 - 突き合わせ・推定：
   - 「特に、効力発生日が決まっている手続では、公告開始日、公告終了日、異議申述期間、登記申請予定日を逆算して管理します」（https://corporate-a-lawoffice.com/companiesact940/）
   - 「合併や解散の手続きに入る前に、総勘定元帳、買掛金・未払金の補助簿、借入金一覧、契約台帳、係争案件などを照合し、債権者名、住所、債権の内容および金額を一覧にしておく必要があります」（https://www.koueki.jp/blog/ippan-shadan-koukoku-houhou/）
 - 一次情報の探し方：
-  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点｜大志法務事務所」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「会社の登記事項証明書を確認すると、「公告をする方法」という欄があることをご存じでしょうか」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「しかし、会社が資本金を減らす、合併する、決算内容を公表するなどの場面では、この公告方法が実際の手続に関係します」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「「会社のホームページがあるのだから、官報の代わりにそこへ掲載すればよいのでは」と考えたくなりますが、会社法上の公告は任意のお知らせと同じではありません」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「公告の種類、会社の定款、登記事項、法定期間、必要な調査の有無を区別しなければ、せっかく掲載しても法定公告として扱えないおそれがあります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「今回は、一般的な株式会社を念頭に、官報・新聞・電子公告の基本、公告方法の変更手順、変更登記、決算公告との関係を整理します」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「例えば株式会社の決算公告は、会社の計算情報を知らせるための制度です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「2 公告方法は官報・日刊新聞紙・電子公告の三つ」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「会社法第939条第1項は、会社が定款で選ぶ公告方法として、①官報に掲載する方法、②時事に関する事項を掲載する日刊新聞紙に掲載する方法、③電子公告を定めています」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「どれでもよいという意味ではなく、定款で選んだ方法が原則となるため、現にどれを採用しているかの確認が出発点です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「官報は国の法令公布や各種公告を掲載する媒体で、法定公告の実務で広く使われます」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「定款に公告方法の定めがない会社では、会社法第939条第4項により官報による方法となります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「3 官報から電子公告へ変更すると何が変わるか」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
-  - 「官報を公告方法としている会社が電子公告へ変更すると、原則として、法定公告をインターネット上で行う運用になります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「決算公告の官報掲載ガイド｜費用・手順・申込みを5ステップで解説 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「決算公告の官報掲載ガイド｜費用・手順・申込みを5ステップで解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「「決算公告を官報に掲載しなければいけないのは知っているけれど、具体的にどう申し込めばいいのかわからない」」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「2026年4月には官報掲載料金が改定され、1行あたりの単価が引き上げられました」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「この記事では、決算公告を官報に掲載するための具体的な手順を5つのステップで解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「まず官報掲載の全体像と必要な準備を確認し、次に2026年改定後の最新料金と枠サイズ、申込みから掲載までの具体的なスケジュール、そして官報以外の公告方法（電子公告・日刊新聞）との費用比較をお伝えします」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「決算公告の官報掲載にかかる費用【2026年最新料金】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「官報での決算公告掲載手順【5ステップ】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Step 1: 株主総会で決算を確定させる」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Step 3: 官報販売所またはオンラインで申込む」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Step 5: 官報に掲載され、公告が完了する」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Q1: 決算公告を官報に掲載しなかった場合、本当に罰則はあるのですか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Q2: 合同会社にも決算公告の義務はありますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Q3: 官報の決算公告はどこで閲覧できますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「Q4: 決算公告の官報掲載を税理士に依頼できますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
 - 失敗・落とし穴：
+  - 「ここで注意したいのが、会社の規模によって記載すべき内容が異なる点です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「数値や会社名に誤りがないかを入念に確認し、修正があれば速やかに連絡してください」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「実務の現場で決算公告を担当していると、いくつかの「落とし穴」に遭遇することがあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「決算公告を電子公告で行う方法｜費用・手順・注意点を徹底解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
   - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点｜大志法務事務所」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
   - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
   - 「官報公告が必要な手続が残る点にも注意が必要です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
@@ -11311,27 +11391,22 @@
   - 「「決算公告って本当にやらなきゃダメ？」と疑問を持つ中小企業の経営者に向けて、3つの公告方法の費用・手続き・メリットを完全ガイドします」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
   - 「ただし、引当金がある場合はその記載が漏れがちなので注意してください」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
   - 「失敗②：電子公告のURLを変更して登記を忘れる」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「失敗③：5年間の継続掲載を維持できていない」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「失敗④：貸借対照表の「全文」と「要旨」を間違える」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「また、例えば公告方法を官報から日刊新聞紙に変える場合は、次の点にも注意が必要です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「株主総会の特別決議から登記完了まで全手順と費用（登録免許税3万円）・注意点を完全解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
 - 実例：
+  - 「実務上、多くの中小企業は設立時から公告方法を変更していないため、官報での決算公告を行うケースがもっとも一般的です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「科目の内訳を細かく記載するほど行数が増え、結果として枠数と費用も増加します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「無料で発行されるケースと有料のケースがある」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「実務の現場では、税理士や司法書士に原稿作成を依頼するケースも珍しくありません」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「3月決算の企業は5月〜6月に定時株主総会を開催するケースが多いため、この時期は官報掲載の申込みが集中します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「決算期と株主総会の時期が毎年同じであれば、結果として毎年同様の時期に掲載されることになります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「マネーフォワード クラウド会社設立「官報公告とは？掲載が必要なケースや費用・手続きの流れ」（https://biz.moneyforward.com/establish/basic/84885/）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「2026年3月のADS上場後も国内の株式は非上場のままという会社法440条4項の実例を整理します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
+  - 「決算公告ニュース:9/14〜9/20は非上場企業HUMAN MADEの官報公告事例と、HEROZ・gumi・野村HDなど上場企業の決算発表シーズン本格化が話題となりました」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou/）
   - 「例えば株式会社の決算公告は、会社の計算情報を知らせるための制度です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
   - 「例えば担当者が退職してサイトの管理権限が分からなくなったり、契約更新を忘れてドメインが停止したりすると、法定手続に影響し得ます」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
   - 「公告の種類に応じて会社法第940条などの規定があり、例えば決算公告と、債権者が異議を述べるための公告とでは、求められる期間の考え方が異なります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
   - 「例えば、会計担当者から「決算公告のPDFを載せたい」と相談を受けた総務担当者が、すぐに公告方法の変更議案を作ると、必要のない手続を進めてしまう可能性があります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
   - 「設立時に税理士から説明を受けていないケースや、顧問税理士が対応していないケースも珍しくありません」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
   - 「実務上、中小企業がこの方法を選択するケースはほぼありません」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「これまで過料が実際に適用されるケースは極めて稀でした」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「登記懈怠として過料の通知が届く可能性（役員変更登記の懈怠と同時に指摘されるケースも）」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「問題は「官報で公告する義務がある」ことを認識しないまま、何年も決算公告をしていないケースです」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「電子公告の場合、サーバーの移転やホームページの閉鎖で過去の公告が消えてしまうケースがあります」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「顧問先で実際にあったケースですが、合併手続きの際に法務局から「過去の決算公告の履歴を確認できない」と指摘され、合併スケジュールが遅延したことがあります」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
-  - 「また、例えば公告方法を官報から日刊新聞紙に変える場合は、次の点にも注意が必要です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「定款を変更すると登記が必要？必要・不要なケース」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「電子公告調査が必要か、調査機関に何を依頼するか、調査結果をどう使うか」（https://corporate-a-lawoffice.com/companiesact940/）
 
 ## 表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活（detect column misalignment when flattening tables from PDF HTML table extraction validation）
 - 文脈：method
@@ -11872,22 +11947,28 @@
 ## 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）（private company revenue estimate lower bound payroll upper bound proxy Japan SME labor cost ratio）
 - 文脈：推定
 - 手順・やり方：
+  - 「要員管理の計算方法｜人件費は利益の何%？必要人数を逆算する手順と計算例」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「ITエンジニアや社員のスキル管理ツールfapi（ファピー）を提供する株式会社エフ・ディー・シーのDXサービス事業推進部 佐々木舞美が、要員管理で使う人件費と必要人数の計算方法を解説します」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「人件費から必要人数を逆算する計算手順【計算例つき】」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「要員計画の算出方法・人件費に関するよくある質問（FAQ）」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「売上高人件費率は、情報通信業や専門・技術サービス業のように人が価値を生む労働集約型の業種ほど高く、卸売業や製造業のように仕入れや設備の比率が大きい業種ほど低くなります」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「必要人数の計算方法は、人件費の上限から逆算する「トップダウン方式」と、現場の業務量から積み上げる「ボトムアップ方式」の2つに分かれます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「この記事では、人件費と利益の関係が見えやすいトップダウン方式を中心に計算手順を解説します」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「要員数や適正人員数を算出・計算する方法にはどのような種類がありますか？」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「情報通信業や飲食サービス業のような労働集約型の業種は高く、卸売業や製造業は低くなる傾向があります」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
   - 「評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「三期平均は一過性変動をならす方法として便利ですが、観光土産会社では月次の中身を失います」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「たとえば一年前は旅行需要が弱く、直近一年は大型イベントで売上が増えた場合、単純平均は将来の基準になりません」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「反対に、特定大型旅館の改装休業やツアー客減少で売上が急減する可能性もあるため、施設別、用途別、客層別に分けます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「前年同月比だけでは、連休の日並びや大型催事の開催月がずれた影響を誤認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「しかし、主力商品を一社に依存し、契約が短期、レシピや金型がOEM先所有、最低ロットが大きい場合は、承継後の自由度が限られます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「食品表示では、品目・販売形態に応じて名称、原材料、添加物、アレルゲン、内容量、期限、保存方法、表示責任者、栄養成分、原料原産地等を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「版、木型、印刷データの所有権、最低ロット、納期も確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「主要原料の年間必要量、収穫期、規格、代替産地、保存方法、不作時の配合変更を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「雇用条件、評価、勤務地、役割、会社への期待を整理し、情報開示の時期と方法を慎重に決めます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「修正純資産法では時価を検討し、収益法では維持更新投資をキャッシュフローに反映するなど、方法に応じて整理します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「類似する上場会社の倍率や過去取引を参照し、売上、EBITDA、営業利益等に倍率を適用する方法です」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「ただし、二つの方法が示す水準と差の理由を調べることで、在庫、設備、収益の前提を検証できます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「一方、特定商品だけの型、版、検査、保冷材、外部倉庫、ライセンス料は商品固有費として把握します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
 - 突き合わせ・推定：
+  - 「要員管理の計算方法｜人件費は利益の何%？必要人数を逆算する手順と計算例」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「この記事では、人件費をどの指標と比べるべきか、必要人数を逆算する計算式と計算例、見落としやすい費目までを順番に整理します」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「人件費から必要人数を逆算する計算手順【計算例つき】」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「必要人数の計算方法は、人件費の上限から逆算する「トップダウン方式」と、現場の業務量から積み上げる「ボトムアップ方式」の2つに分かれます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「業務量の見積もりが甘いと人数が膨らむため、部署ごとの申告値は必ず実績と突き合わせます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「実務では、トップダウン方式で出した「上限」とボトムアップ方式で出した「必要数」を突き合わせ、差分を業務効率化・配置転換・採用・外注のどれで埋めるかを決めます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
   - 「直近の繁忙月だけで判断せず、月別・販路別の実績と、今後も継続できる契約を照合します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「歴史資料が災害等で失われている場合は、推定を確定事実として書かず、「伝えられている」「資料上確認できる範囲」と表現します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
@@ -11897,29 +11978,24 @@
   - 「17．利益の「品質」を検証する――利益の質の分析の実務」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「この検証は一般に利益の品質、または利益の質の分析の確認と呼ばれます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「問題が見つかった場合は一件だけ直すのではなく、同じ原因がどの期間・販路へ広がっているかを推定し、正常化利益へ反映します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「帳簿と場所別在庫を照合し、所有権、破損・盗難責任、棚卸方法を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「21．事業計画を「数量×単価×能力×資金」で検証する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「回答を更新した場合は履歴を残し、以前の回答と矛盾しないか確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「資料が整っていても、経営者の説明が数字と矛盾すると不確実性が上がります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「推定を述べる場合は推定であること、計算方法、確度を明示します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「複数の方法を照合し、金額だけでなく契約条件と譲受企業の実行可能性を含めて判断します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
 - 一次情報の探し方：
+  - 「「人件費は利益の何パーセントまでなら健全なのか」「来期は何人まで採用できるのか」」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「人件費の範囲は、財務省の法人企業統計では「役員給与＋役員賞与＋従業員給与＋従業員賞与＋福利厚生費」です」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「他社や統計と比較するときは、この集計範囲をそろえてください」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「財務省「法人企業統計調査 年次別調査（令和6年度）」」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「実務では、トップダウン方式で出した「上限」とボトムアップ方式で出した「必要数」を突き合わせ、差分を業務効率化・配置転換・採用・外注のどれで埋めるかを決めます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「計算式は「年間給与＋賞与＋法定福利費＋各種手当＋採用費の按分＋教育費の按分」です」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「採用費や研修費を別勘定にしている会社でも、要員管理の計算では実質コストとして合算しておくと、採用後の負担を見誤りにくくなります」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「人数の計算とあわせて、職種・スキル・配属時期まで落とし込むことで、採用・育成・再配置のどれで埋めるかを判断できます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「売上と稼働率を「強気・標準・保守」の3パターンで置くと、採用上限のぶれ幅が見えます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「採用費・教育費・待機コストまで含めて計算すれば、人数計画と利益計画のずれを小さくできます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
+  - 「要員計画は事業計画の達成に必要な「量（何人必要か）」を重視して決定するのに対し、人員計画は要員計画をもとにどのような人材を採用・配置するかという「質（どんな人材が必要か）」を計画します」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
   - 「ブランドは歴史の長さだけではなく、商標の権利、指名検索、定番採用、リピート、価格維持力などの証拠で評価する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「中小企業の決算書は税務申告、金融機関対応、日常の管理を主目的に作られていることが多く、M&A後の経営実態をそのまま示すとは限りません」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「社有車や保険の一部に事業外の要素がある一方、設備修繕や採用、商品撮影、システム更新が長く先送りされ、見かけ上の利益が高くなっていることもあります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「そこで、譲受企業は決算利益から一過性・属人的・事業外の項目を分け、承継後も継続すると考えられる収益力に直します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「勤務実態、時間、技能、代替採用費」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「駅・空港は観光客との接点が分かりやすく、定番採用されればブランド認知にも寄与します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「「道の駅にあるから地場産品として公的に認定された」とは限りません」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「催事は新規顧客獲得や卸先開拓に役立つ場合もあるため、単回利益だけで否定せず、その後のEC購入や定番採用につながったかを確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「一方、小規模でも指名検索が増え、定番採用が続き、値引きせずリピートされる商品は、再現可能なブランド資産を持つと説明しやすくなります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「駅・空港・百貨店等での定番採用年数と棚位置」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「土産会社の経営者は、商品開発、餡や生地の最終判断、バイヤー営業、催事販売、資金繰り、採用、クレーム対応、地域団体との関係まで担っていることがあります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「譲渡企業計画をそのまま採用せず、既存取引の継続、新規商談の確度、製造能力、人員、広告費、値上げ、原材料、設備投資と整合させます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「三期分の決算書、申告書、勘定明細、月次試算表を揃える」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「三～五期分の決算書、法人税申告書、勘定科目明細、総勘定元帳」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
 - 失敗・落とし穴：
+  - 「採用費や研修費を別勘定にしている会社でも、要員管理の計算では実質コストとして合算しておくと、採用後の負担を見誤りにくくなります」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
   - 「実務では「企業価値」という言葉が株式価値や譲渡希望額の意味で使われることもありますが、計算の入口を曖昧にすると、現預金や借入金を二重に足し引きする誤りが起きます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「一方、売場運営会社、実際のバイヤー、帳合先、物流センターが別であることがあり、請求先だけを顧客と見なすと商流を誤ります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「社長と一人のバイヤーの関係だけで維持されている場合は、承継後の再現性に注意します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
@@ -11934,8 +12010,8 @@
   - 「倒産手続で管財人等が旧経営陣の善管注意義務違反を調査し、簡易な裁判所手続で賠償責任を確定する制度」（https://otemachiprep.com/glossary/）
   - 「数式の誤りによる桁違いの誤答を素早く発見できる」（https://otemachiprep.com/glossary/）
   - 「上限内に収めても、長い文脈の中ほどの情報は結果に反映されにくく、「入れれば安心」ではない点が実務上の注意点であること」（https://otemachiprep.com/glossary/）
-  - 「上場廃止・統合・清算で途中で消えた対象がデータから抜け落ち、残った対象だけを見るため成績が過大に見える誤り」（https://otemachiprep.com/glossary/）
 - 実例：
+  - 「案件情報、保有スキル、現在の稼働状況を同じ画面で見られる状態にしておくと、計算結果をそのまま配置に落とし込めます」（https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/）
   - 「実際の価格は、対象範囲、財務状況、譲受候補企業、契約条件、調査結果、交渉によって異なります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「成約価格は計算結果ではなく、条件を含む合意」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「一方、計画と割引率、最終年度以降の価値の置き方で結果が大きく変わります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
@@ -11950,7 +12026,6 @@
   - 「例えば販路別売上に店舗レジ売上だけを入れ、本部一括請求や送料を除いているなら、その差を説明します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「最大額ではなく、各達成水準の確率、支払時期、譲渡企業が結果へ影響できる範囲、未払いリスクを検討します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
   - 「例えば価格四〇点、確実性二〇点、雇用一五点、ブランド・地域一五点、統合能力一〇点とする方法があります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
-  - 「数字の変化を「外部環境・意思決定・結果」に分ける」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
 
 ## 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）（investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records）
 - 文脈：同一性
@@ -13773,8 +13848,8 @@
   - 「Journalists, human rights workers and others are constantly making use of open data, user-generated content and other open source information to produce critically important investigations of everything from conflict zones to human rights abuse cases and international corruption.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
   - 「It’s all thanks to open source information and user-generated content. As chapters and case studies in this Handbook detail, this same material is being used by investigative journalists in Africa and by groups such as Amnesty International and WITNESS to expose fraud, document war crimes and to help the wrongly accused defend themselves in court.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
   - 「This companion to the original Verification Handbook offers detailed guidance and illustrative case studies to help journalists, human rights workers and others verify and use open source information and user-generated content in service of investigative projects.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
-- 突き合わせ・推定：記載なし（読んだ26頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ26頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
 
 ## AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す）（how to identify AI-generated research reports and handle sources without corrections policy）
 - 文脈：突き合わせ
@@ -15592,6 +15667,11 @@
 ## 実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印）（beneficial ownership tracing nominee directors secrecy jurisdictions OSINT tutorial EBU Spotlight OCCRP）
 - 文脈：同一性・所有
 - 手順・やり方：
+  - 「 実質的支配者の確認についても、既存顧客も含め、数年内の対応（＝合理的な方法による」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「 合理的な方法による確認の一環として、実質的支配者リスト証明書の徴求も重要」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「Method）と、英米等の並列方式とどちらがよいのか」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「株式を担保に代表者個人が借金する方法として、①株式の質入れと、②株式の譲渡担保がある」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「株券を発行する会社の場合、株券をカネの貸主に交付するだけで、譲渡の事実を会社には知らせず株主名簿を書き換えない「略式譲渡担保」の方法がある」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
   - 「After years of civil society activism and corruption exposés, governments around the world have taken steps to reduce the abuse of anonymous companies. As of this year,」（https://www.occrp.org/en/project/beneficial-ownership-data-is-critical-in-the-fight-against-corruption/faq-the-eu-ruling-on-ownership-transparency-and-what-it-means-for-journalists）
   - 「Looking ahead, anti-corruption activists are focusing their attention on the upcoming Sixth EU Anti-Money Laundering Directive, which is expected to be issued next year. Since July 2021, European institutions have been debating improvements to the Union's anti-money laundering framework. This process will now need to reflect and respond to the CJEU ruling.」（https://www.occrp.org/en/project/beneficial-ownership-data-is-critical-in-the-fight-against-corruption/faq-the-eu-ruling-on-ownership-transparency-and-what-it-means-for-journalists）
   - 「This guide sets out what beneficial ownership registers hold, the legal framework that governs access to them, and the position in the jurisdictions most relevant to UK and European investigations. It explains how we search the open registers and how we request access to the closed registers. It ends with the checks we make before we rely on anything we might have located.」（https://www.axeten.com/osint-guides/company-beneficial-owners）
@@ -15602,11 +15682,6 @@
   - 「アメリカでWiseデビットカード（Wise Multi-Currency Card）を取得する方法」（https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95）
   - 「中国の法人に中国・元（CNY）を送金する方法」（https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95）
   - 「①の実質的支配者の判断方法 （FATF勧告）」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「第２に、上記以外の方法により実質的支配を行っている者」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「なお、この段階的な判断方法を、カスケーディング方式（段階方式）といいます」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「上記以外の方法により実質的支配を行っている者がいないか」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「段階型の欠点： 実質的支配者の判断が難しいこと」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「議決権を通じた影響力を有する者と、それ以外の方法による影響」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
 - 突き合わせ・推定：
   - 「部認め られたが、推定覆滅の主張は認め られなかった」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
   - 「体制を検証する と と もに、必要に応じ て組織変更や必要な」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
@@ -15624,38 +15699,46 @@
   - 「「役職定年」と「定年」の功罪を、運用する側の論拠から検証する」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
   - 「資本関係を何層も遡ってUBOを特定し、反社・制裁リストと照合し、株主や役員の変化を追い続ける」（https://timewell.jp/columns/kyb-antisocial-check-guide）
 - 一次情報の探し方：
-  - 「Download this guide (PDF)」（https://www.axeten.com/osint-guides/company-beneficial-owners）
-  - 「The two are distinct. A business register records the existence of a company, its registered address, its officers and its filings. A beneficial ownership register records the natural persons who own or control it. Some jurisdictions hold both in a single register. Others hold them separately, under different access rules.」（https://www.axeten.com/osint-guides/company-beneficial-owners）
-  - 「Review the Filing history for earlier PSC notifications and changes. A change of control may be as significant as the current entry.」（https://www.axeten.com/osint-guides/company-beneficial-owners）
-  - 「compare it with the company's filings and filing history」（https://www.axeten.com/osint-guides/company-beneficial-owners）
-  - 「また、実質的支配者が変更されても変更登記義務はありません」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「不動産登記には、SPCの名称しか出ない為、背後の投資家の名前を隠すことが可能」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「（例：イギリスでは、法人の実質的支配者が登記事項）」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「英国で、2017年マネロン法の「実質的支配者」の定義と、会社登記との関係での「PSC」の定義は異なります」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「登記制度 あり （PSC Registerなど） なし」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「もっとも、欧州指令では、登記・登録を見るだけでは足りない旨を記載」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「ためにどのように登記／登録情報の精度・鮮度を確保するか」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「本人確認の精度をあげる施策を取るか（リスクベースアプローチでの公的個人認」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「登記の一部ではなく、金融機関も、一」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「にならい登記事項とし一般閲覧可とするか （プライバシーは要検討）」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「英国や米国等では、対象会社に、登記義務、変更登記義務」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「【多拠点採用】店舗間の採用格差を減らす仕組みづくり」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
+  - 「全国で店舗や拠点を展開する企業において、採用活動の成果が地域や店舗ごとに大きく偏る現象は、多くの人事担当者やエリアマネー...」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
+  - 「期待して採用した新人なのに、配属先によって、伸びる新人と伸び悩む新人に分かれる」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
+  - 「法務省所管のこの制度は、株式会社が自ら任意に商業登記所（法務局）に「実質的支配者（≒大株主）」のリストを提出し保管してもらい、必要時に保管済のリストの写しを登記所に請求し、交付を受けるというものである」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「リストの写しを、ある種の証明書（リストが公的機関に保管されていることを証明）として、取引先や金融機関等に提出するような活用が想定されている」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「この定義に基づいて法人がリストを自作し登記所に提出する」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「登記官は、保管依頼に際し添付される証拠書面（株主名簿写し、法人税申告書別表二）に照らし齟齬がないか形式的なチェックするだけであり、実質的なチェックは行わないようである」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「保管依頼に際しては、株主名簿（会社法121条）の写しや、法人税申告書別表二（株主が記載）が登記所へ保管依頼する際のエビデンスとなる」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「2021年7月18日（2021年9月17日 官報公示を受けて一部加筆修正）」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「Cross-border structures often make this stage the hardest part of the exercise. One company may be registered in the UK, owned by a Cyprus holding company, which is owned by an offshore vehicle, which is controlled through trust arrangements. Each layer may involve different public records, filing standards, and access rules.」（https://kyc-chain.com/ubo-discovery-explained/）
+  - 「After identifying likely UBOs, compliance teams should verify them using independent sources where possible. Typical checks include corporate registries, beneficial ownership registers, audited filings, shareholder records, trust documents, litigation and insolvency records, and identity documents for the natural persons involved.」（https://kyc-chain.com/ubo-discovery-explained/）
+  - 「Primary source categories」（https://kyc-chain.com/ubo-discovery-explained/）
+  - 「Annual reports, audited accounts, and securities filings」（https://kyc-chain.com/ubo-discovery-explained/）
+  - 「Regulatory filings, court records, insolvency records, and land records where relevant」（https://kyc-chain.com/ubo-discovery-explained/）
+  - 「Registry checks are often treated as the core of UBO discovery because they are easy to explain and document. The problem is that many registers depend on company self-reporting, update on filing cycles rather than in real time, and may only show declared or direct ownership.」（https://kyc-chain.com/ubo-discovery-explained/）
 - 失敗・落とし穴：
+  - 「反社チェックや取引先審査において取り扱いには注意が必要だ」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「反社チェックを「実質的支配者」のチェックだけで済ませてはダメだ」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「つまり完全に形式基準で運用されることに注意したい」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「反社チェックや信用調査では、このように「実質的支配者」の背後で影響力を持つような主体がいないかどうかに注意をすることが必須だ」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「実質的支配者の字面にだまされて、その者が本当の実権者であると直ちに判断してはダメだ」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「反社チェック担当者は、実質的支配者の字面から受ける印象に騙されてはならず、それだけのチェックをもって安心してはダメなのだ」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「制度を鵜呑みにせず、こうした疑問（反骨精神）を持つことが反社チェックやAML（マネロン対策）の実務家のレベルアップに重要であると思う」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「マネーロンダリングとは？ マネロンの手法を説明する「三段階説」 鵜呑みにするな（１）」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「マネロンの「定説」を鵜呑みにするな（２） 反社チェック、コンプラ・チェック上の留意点」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「What is the classic analyst mistake?」（https://www.sardine.ai/learn/beneficial-ownership-obfuscation）
+  - 「### What is the classic analyst mistake?」（https://www.sardine.ai/learn/beneficial-ownership-obfuscation）
   - 「AI面接のメリットと注意点｜導入前に確認したい5つのポイント」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
   - 「日系企業及びその駐在員が注意すべき マ レー シア法務 ・ コ ン プ」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
   - 「（9） 指名委員会等設置会社の場合には、 一部異な る手続があ る点には注意が必要であ る」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
   - 「注意が必要である（改正民法 589 条 2 項）」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
-  - 「UBO（実質的支配者）とは？重要性や確認方法・注意点も解説 | ビジネスコンシェルジュ powered by お名前.com」（https://www.onamae.com/business/article/242733/）
-  - 「UBO（実質的支配者）とは？重要性や確認方法・注意点も解説」（https://www.onamae.com/business/article/242733/）
-  - 「海外対応おすすめの反社チェックツール10選を徹底比較！海外・国際取引における反社チェックとは？注意点や方法を解説」（https://www.onamae.com/business/article/242733/）
-  - 「ここでは、UBOコンプライアンスにおける注意点を解説します」（https://www.onamae.com/business/article/242733/）
-  - 「実質的支配者（UBO）とは？確認方法と判断基準、取引先調査の注意点を解説 | RISK EYES」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「実質的支配者（UBO）とは？確認方法と判断基準、取引先調査の注意点を解説」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「本記事では、実質的支配者の意味や25％・50％の判断基準、確認方法、取引先調査で注意したいポイントをわかりやすく解説します」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「取引先調査における実質的支配者の確認方法と注意点」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「海外取引では制裁対象者による所有にも注意する」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「ここで注意したいのは、「25％以上」ではなく「25％を超える」という点です」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「ここで注意したいのは、」（https://www.riskeyes.jp/hansha-check-column/347）
 - 実例：
+  - 「例えば、代表者が51％の株式（議決権）を所有していれば①に該当し、②以降は考慮する必要がない」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「例えば、代表者が個人的に借金し、その資金で会社に出資するということがよくある」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「例えば、起業家が資金を集める際に先輩に頼るとする」（https://www.active-labo.com/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E4%BF%9D%E7%AE%A1%E4%BA%A4%E4%BB%98%E5%88%B6%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/%E5%8F%8D%E7%A4%BE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%A8%E4%BF%A1%E7%94%A8%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9/）
+  - 「【顧客管理：入門③】本人確認の現場で迷う5つのケースと判断軸」（https://note.com/amlcftmukudori/m/mbb3eaefce7fc）
+  - 「Some frameworks also use the idea of a controlling person. That concept captures people who can direct the entity even if they do not meet a strict ownership threshold. For example, someone may control board appointments, hold veto rights, or exercise significant influence through contractual arrangements.」（https://kyc-chain.com/ubo-discovery-explained/）
+  - 「Regulators frequently use 25% as a benchmark, but ownership percentages do not capture every meaningful control relationship. A founder with a minority shareholding may still control financing decisions, appoint directors, or hold veto rights over major actions. In that case, a purely percentage-based review would miss the person who actually controls the business.」（https://kyc-chain.com/ubo-discovery-explained/）
+  - 「That creates blind spots in cases involving nominees, trusts, offshore holdings, or recent ownership changes. A clean registry record does not prove that the ownership picture is complete or current. It only shows what the register contains at that moment.」（https://kyc-chain.com/ubo-discovery-explained/）
+  - 「The hardest UBO cases rarely fail because the concept is unclear. They fail because the structure is intentionally opaque or the available data is poor. From an operational standpoint, beneficial ownership review is as much a data quality problem as a legal one.」（https://kyc-chain.com/ubo-discovery-explained/）
   - 「50問診断チェックリスト・社内テンプレ3種・付録Excel（22条文マスター＋STR事例30件）つき」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
   - 「Other EU member states: in most cases closed to the public, with access on request under Article 12 of the Sixth Anti-Money Laundering Directive.」（https://www.axeten.com/osint-guides/company-beneficial-owners）
   - 「Example: the Companies House record for Manchester United Football Club Limited. The company has five persons with significant control; one is shown here. The date of birth has been blacked out.」（https://www.axeten.com/osint-guides/company-beneficial-owners）
@@ -15663,14 +15746,6 @@
   - 「A request is also a record of our own processing. The purpose stated to the register must be consistent with our own documentation for the investigation, including the Legitimate Interests Assessment. We retain each request and each response on the case file.」（https://www.axeten.com/osint-guides/company-beneficial-owners）
   - 「25%ルールの当てはめで迷いやすい境界の事例は、【顧客管理：完全版 4/8】にまとめています」（https://note.com/amlcftmukudori/n/ne95e558ca244）
   - 「25%ルールの当てはめで迷いやすい境界の事例は、【顧客管理：完全版 4/8】にまとめています」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
-  - 「犯罪組織等が、法人を購入し、預金口座も承継し、振込詐欺等に利用するケースが報告されています」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「①は、例えば、法人の支配株主や、陰の支配者です」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「②は、例えば、名義貸しの場合の名義借人です」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「要は、どの類型の実質的支配者に該当するか疑義があるケース」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「判断が困難なケースもあること（SPC等）」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「例えば、1号実質的支配者か、2号実質的支配者かの疑義」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「支配株主は、例えば、企業の一定の割合（例えば25％）以上を所有してい」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
-  - 「15 各国は、例えば、以下のメカニズムを1つ以上適用することに」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
 - 検索結果の抜粋：
   - 「【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... — May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
   - 「【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... — Apr 4, 2026 · 最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。 判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
@@ -16184,10 +16259,12 @@
 - 文脈：検証
 - 実例：
   - 「. Many of the programmes may no longer be active and it may be beneficial to gain further information about these in particular. For example, insight into why these programmes ended, and aspects of them that were successful or unsuccessful could increase the efficacy of future action. Furthermore,」（https://osr.statisticsauthority.gov.uk/publications/statistical-literacy-research/pages/6/）
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 検索結果の抜粋：
+  - 「Campaign proposes 'number hygiene' rules for journalists — Feb 1, 2012 · Getstats, a campaign launched by the Royal Statistical Society, calls for numeracy and statistics to be taught in journalism schools and proposes 'a dozen rules of thumb for journalists'」（https://www.journalism.co.uk/getstats-12-number-hygiene-rules-journalists/）
+- 手順・やり方：記載なし（読んだ21頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
 
 ## 産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113）（industry statistics vs product statistics specialization ratio coverage ratio census manufacturing methodology reclassification）
 - 文脈：探し先

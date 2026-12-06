@@ -1,0 +1,417 @@
+{
+ "name": "Machine- en Apparatenfabriek Combimac B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-06T10:43:16.890864+00:00",
+ "official_url": "https://www.combimac.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Combimac designs and manufactures 2 product groups, special electric motors and fans.",
+    "url": "https://www.combimac.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Combimac is a wholly independent, middle size company, established in the north east part of the Netherlands, in the town of Emmen. As a designer and supplier of electrical prime movers, for many years Combimac has been a prominent supplier of special electric motors and fans.",
+    "url": "https://www.combimac.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Combimac is well-equipped to design and manufacture custom-build electric motors and fans to suit individual customer’s applications and requirements. In order to meet the requirements of a wide range of applications, Combimac can offer products manufactured from a wide variety of materials.",
+    "url": "https://www.combimac.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to the high quality standards, proven over many years, Combimac has become an established subcontractor for many companies. Combimac's electric motors, installed in vessels of many Navies and various industrial installations world wide, live up to the highest reputation.",
+    "url": "https://www.combimac.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldwide distributors representatives",
+    "url": "https://www.combimac.com/worldwide.html",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Thanks to the high quality standards, proven over many years, Combimac has become an established subcontractor for many companies. Combimac's electric motors, installed in vessels of many Navies and various industrial installations world wide, live up to the highest reputation.",
+    "url": "https://www.combimac.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The company was originally founded by Mr. W.D. Pelger as the company Pelger in Rotterdam, the Netherlands. On the 1st November 1919 Mr. Pelger opened a repair work shop to service direct current motors. In the 1920's a fan manufacturer, named Heinke & Schuitema Musselkanaal (HSM) was taken over and gradually the company evolved into a manufacturer of special electric motors and fans, HSM-Pelger.",
+    "url": "https://www.combimac.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Company details factory address",
+    "url": "https://www.combimac.com/details.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Combimac is a wholly independent, middle size company, established in the north east part of the Netherlands, in the town of Emmen. As a designer and supplier of electrical prime movers, for many years Combimac has been a prominent supplier of special electric motors and fans.",
+    "url": "https://www.combimac.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Machine- en Apparatenfabriek Combimac B.V. - FME — Machine- en Apparatenfabriek Combimac B.V. - FME fme.nl https://www.fme.nl > Onze leden",
+    "url": "https://www.fme.nl/onze-leden/machine-en-apparatenfabriek-combimac-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Machine- en Apparatenfabriek Combimac B.V. | Company.info — Machine- en Apparatenfabriek Combimac B.V. | Company.info Company.info https://companyinfo.nl > machine-en-...",
+    "url": "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-elektromotoren-en-van-elektrische-generatoren-en-transformatoren/machine-en-apparatenfabriek-combimac-b-v-emmen-04032610-000016773780",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.combimac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.combimac.com/worldwide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.combimac.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.combimac.com/details.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Combimac",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fme.nl/onze-leden/machine-en-apparatenfabriek-combimac-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/combimac/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compalyze.co.jp/api/company/7130001003577/export",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bizreach.jp/static/articles/company-3053/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F5431",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Combimac",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/combimac/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.fme.nl/onze-leden/machine-en-apparatenfabriek-combimac-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mceautomation.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Combimac",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/combimac/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://vzcontrols.com/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Combimac",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/combimac/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Machine- en Apparatenfabriek Combimac B.V. 日本 導入",
+   "results": [
+    "https://www.combimac.com/",
+    "https://en.wikipedia.org/wiki/Combimac",
+    "https://www.fme.nl/onze-leden/machine-en-apparatenfabriek-combimac-bv",
+    "https://www.facebook.com/combimac/",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-elektromotoren-en-van-elektrische-generatoren-en-transformatoren/machine-en-apparatenfabriek-combimac-b-v-emmen-04032610-000016773780",
+    "https://www.nsnlookup.com/cage/h2185",
+    "https://www.kyowam.com/en/",
+    "https://nl.linkedin.com/company/combimac",
+    "https://www.instagram.com/p/DABAKwXT4BC/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Machine- en Apparatenfabriek Combimac B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://compalyze.co.jp/api/company/7130001003577/export",
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "https://www.bizreach.jp/static/articles/company-3053/",
+    "https://www.yolo-japan.com/ja/work/company/5431",
+    "https://next.gaishishukatsu.com/companies/2878",
+    "https://life-design.enfactory.co.jp/company/company-3549/",
+    "https://www.jimtof.org/search/jp/ExhibitorDetails?b=E6012",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.mckinsey.com/jp/overview",
+    "https://www.siemens.com/ja-jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Machine- en Apparatenfabriek Combimac B.V. Japan",
+   "results": [
+    "https://www.combimac.com/",
+    "https://en.wikipedia.org/wiki/Combimac",
+    "https://www.facebook.com/combimac/",
+    "https://www.fme.nl/onze-leden/machine-en-apparatenfabriek-combimac-bv",
+    "https://www.youtube.com/watch?v=DwG7Ky5PDeQ",
+    "https://www.comac.it/en/models/combination-machines/73/combimac",
+    "https://www.combimac.com/details.html",
+    "https://www.wenex.fr/en/industrial-sites/combimac-special-electric-motors-and-industrial-fans/",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-elektromotoren-en-van-elektrische-generatoren-en-transformatoren/machine-en-apparatenfabriek-combimac-b-v-emmen-04032610-000016773780",
+    "https://www.combimac.com/manufacture.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Machine- en Apparatenfabriek Combimac B.V. manufacturing customer case study",
+   "results": [
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.combimac.com/",
+    "https://mceautomation.com/casestudies",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.bisonametek.com/resources/learning-zone/case-studies",
+    "https://convergixautomation.com/case-studies",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://en.wikipedia.org/wiki/Combimac",
+    "https://www.simscale.com/customers/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Machine- en Apparatenfabriek Combimac B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.combimac.com/",
+    "https://en.wikipedia.org/wiki/Combimac",
+    "https://www.facebook.com/combimac/",
+    "https://vzcontrols.com/partner-program",
+    "https://www.combimac.com/disclaimer.html",
+    "https://www.consolidatedsupply.com/OrderStatus",
+    "https://connect.re-plus.events/widget/event/re-mid-atlantic/exhibitor/RXhoaWJpdG9yXzIyMjQ3NTQ=",
+    "https://digital.eurotier.com/en/brand/4258",
+    "https://partnerfinder.aveva.com/partners/details/PE-15175",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Machine- en Apparatenfabriek Combimac B.V. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Combimac",
+    "https://www.combimac.com/",
+    "https://bullfincher.io/",
+    "https://www.facebook.com/combimac/",
+    "https://apnews.com/press-release/ein-presswire-newsmatics/small-business-press-release-bd60b77143b4505a1b14c2d37abfb963",
+    "https://growjo.com/company/We_Fabricate",
+    "https://seat11a.com/industrials/",
+    "https://www.combimac.com/details.html",
+    "https://www.dbs.com/insightsdirect/company/TR5044015088"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Machine- en Apparatenfabriek Combimac B.V.",
+   "results": [
+    "https://note.com/fryx404/n/n0ff98fb4a3d0",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/tag/生徒会",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/akih/n/n6cc428c21d80",
+    "https://note.com/kzstock/n/n8464ba129797",
+    "https://note.com/wakari_te/n/nc6668ae5a726"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Machine- en Apparatenfabriek Combimac B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Machine- en Apparatenfabriek Combimac B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/combimac",
+    "https://nl.linkedin.com/company/machine-vision-academy",
+    "https://nl.linkedin.com/company/habers-machine-support",
+    "https://nl.linkedin.com/company/patel-machine-tool-service-b-v",
+    "https://nl.linkedin.com/company/kosters-machine-service",
+    "https://nl.linkedin.com/company/vdmma",
+    "https://www.linkedin.com/company/technicalmachineservices",
+    "https://nl.linkedin.com/company/jense-machine-service",
+    "https://nl.linkedin.com/company/ce-ester-machine-safety"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Machine- en Apparatenfabriek Combimac B.V.",
+   "results": [
+    "https://www.facebook.com/combimac/",
+    "https://www.facebook.com/CombiMac-Bv-192143334291691/",
+    "https://www.facebook.com/combimac.mac/",
+    "https://www.facebook.com/comac.professionalpeople/videos/tough-dirt-combimac-is-readyone-machine-two-cleaning-functions-combimac-brings-s/2392562718237549/",
+    "https://www.facebook.com/combimac/posts/104569708034631/",
+    "https://www.facebook.com/comac.professionalpeople/photos_albums/",
+    "https://www.facebook.com/comac.professionalpeople/videos/combimac-the-new-comac-sweeping-and-scrubbing-combination-machine/1345137714066472/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machine- en Apparatenfabriek Combimac B.V. note 社長",
+   "results": [
+    "https://note.com/cordialdesign",
+    "https://patents.google.com/patent/JPH0331528B2/neuberger-berman-emerging-market-debt-blend-investment-grade-fund-i5-class-ie00bd3dv693",
+    "https://note.com/suzukou_/n/n50638d163ba9",
+    "https://nl.wikipedia.org/wiki/Combimac",
+    "https://next-mg.com/news/",
+    "https://www.facebook.com/FibreMaxbv/posts/its-always-been-our-ambition-to-stay-on-the-forefront-of-change-and-innovation-a/1246689772376080/",
+    "https://sustainable.japantimes.com/lr/75",
+    "https://compalyze.co.jp/company-report/7010001182994",
+    "https://note.com/sankituushin/n/naadc17d1f2b8",
+    "https://en.wikipedia.org/wiki/Combimac"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Machine- en Apparatenfabriek Combimac B.V. X 投稿",
+   "results": [
+    "https://www.combimac.com/",
+    "https://en.wikipedia.org/wiki/Combimac",
+    "https://lu.linkedin.com/company/combimac",
+    "https://www.fme.nl/onze-leden/machine-en-apparatenfabriek-combimac-bv",
+    "https://www.facebook.com/combimac/",
+    "https://www.combimac.com/news.html",
+    "https://www.waermepumpenforum.com/user/3700-mtet/",
+    "https://automation-xperience.nl/en/news/samenwerking-als-antwoord-op-de-toenemende-druk-in-de-machinebouw/",
+    "https://hollandindustrial.com/links/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

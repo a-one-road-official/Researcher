@@ -1,0 +1,498 @@
+{
+ "name": "Veko Lightsystems International B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T11:26:48.611973+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Manufacturing and production",
+    "url": "https://www.veko.com/products/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "LED Linear Lighting and Smart Industrial Solutions | Veko",
+    "url": "https://www.veko.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Distribution centres and warehouses",
+    "url": "https://www.veko.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and production",
+    "url": "https://www.veko.com/products/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Veko Lightsystems International B.V. - Dun & Bradstreet — Find company research, competitor information, contact details & financial data for Veko Lightsystems International B.V. of Breda, Noord-Brabant. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Veko Lightsystems International B.V. | Schagen - FacebookVEKO Lightsystems BV - FacebookVEKO Lightsystems International BV - FacebookFrom design to installation, Veko takes care of the complete ...The foundation of... - Veko Lightsystems International B.V ...Meet Leon Veko’s... - Veko Lightsystems International B.V ...John – 25 years at... - Veko Lightsystems International B.V ... Veko Lightsystem",
+    "url": "https://www.facebook.com/vekolightsystemsbv/",
+    "pass": 3
+   },
+   {
+    "quote": "VEKO Lightsystems BV - FacebookVEKO Lightsystems International BV - FacebookFrom design to installation, Veko takes care of the complete ...The foundation of... - Veko Lightsystems International B.V ...Meet Leon Veko’s... - Veko Lightsystems International B.V ...John – 25 years at... - Veko Lightsystems International B.V ... Oct 28, 2024 · VEKO Lightsystems BV. 187 likes · 6 were here. VEKO Lights",
+    "url": "https://www.facebook.com/vekolightsystems/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.veko.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.veko.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.veko.com/nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/sofon/case-study/veko-lightsystems-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/veko-lightsystems",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.veko.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://econation.be/en/case-studies/veko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.veeam.com/partners/find-a-partner.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekahau.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/veko-lightsystems-international-bv/357532322",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/veko-lightsystems-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/226766-62",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/veko-lightsystems-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/vekolightsystemsbv/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vekolightsystems/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Veko Lightsystems International B.V.",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://www.veko.com/nl/",
+    "https://www.bloomberg.com/profile/company/1583743D:NA",
+    "https://xk.kompass.com/c/veko-lightsystems-international-b-v/nl241665/",
+    "https://www.future-lighting.eu/en/exhibitors/veko-lightsystems-international-bv-230423/",
+    "https://veko.be/benl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Veko Lightsystems International B.V.",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://www.bloomberg.com/profile/company/1583743D:NA",
+    "https://xk.kompass.com/c/veko-lightsystems-international-b-v/nl241665/",
+    "https://www.future-lighting.eu/en/exhibitors/veko-lightsystems-international-bv-230423/",
+    "https://www.vekotune.com/",
+    "https://www.veko.com/products/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. 株式会社",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://www.bloomberg.com/profile/company/1583743D:NA",
+    "https://www.veko.com/nl/",
+    "https://xk.kompass.com/c/veko-lightsystems-international-b-v/nl241665/",
+    "https://www.vekotune.com/",
+    "https://www.future-lighting.eu/en/exhibitors/veko-lightsystems-international-bv-230423/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｖｅｋｏ　Ｌｉｇｈｔｓｙｓｔｅｍｓ　Ｉｎｔｅｒｎａｔｉｏｎａｌ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.veko.com/products/",
+    "https://www.vekotune.com/",
+    "https://veko.be/benl/",
+    "https://www.facebook.com/vekolightsystemsbv/",
+    "https://www.linkedin.com/company/veko-lightsystems-international",
+    "https://www.findglocal.com/NL/Schagen/127380587446710/Veko-Lightsystems-International-B.V."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VekoLightsystemsInternationalB.V.",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.bloomberg.com/profile/company/1583743D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://xk.kompass.com/c/veko-lightsystems-international-b-v/nl241665/",
+    "https://www.creditsafe.com/business-index/en-gb/company/veko-lightsystems-international-bv-nl02302111",
+    "https://acquirezy.com/organization/veko-lightsystems-international-5366442",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0601390739"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. Japan",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://www.bloomberg.com/profile/company/1583743D:NA",
+    "https://www.veko.com/nl/",
+    "https://www.vekotune.com/",
+    "https://xk.kompass.com/c/veko-lightsystems-international-b-v/nl241665/",
+    "https://www.cbinsights.com/company/veko-lightsystems-international"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. 日本",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://www.veko.com/nl/",
+    "https://www.bloomberg.com/profile/company/1583743D:NA",
+    "https://xk.kompass.com/c/veko-lightsystems-international-b-v/nl241665/",
+    "https://www.vekotune.com/",
+    "https://www.linkedin.com/company/veko-lightsystems-international"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. K.K.",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://www.veko.com/products/",
+    "https://www.bloomberg.com/profile/company/1583743D:NA",
+    "https://xk.kompass.com/c/veko-lightsystems-international-b-v/nl241665/",
+    "https://www.vekotune.com/",
+    "https://veko.be/benl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. 日本 導入",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.veko.com/products/",
+    "https://www.veko.com/nl/",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://veko.be/benl/",
+    "https://www.vekotune.com/",
+    "https://www.veko.com/services/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.msh-systems.com/partners/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://vialtopartners.com/ja/home-page",
+    "https://www.phonak.com/ja-jp",
+    "https://www.tcl.com/jp/ja/about-tcl"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Veko Lightsystems International B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/sofon/case-study/veko-lightsystems-customer-case-study",
+    "https://www.casestudies.com/customer/veko-lightsystems",
+    "https://www.veko.com/",
+    "https://econation.be/en/case-studies/veko",
+    "https://www.domino-interiors.co.uk/case-studies/veko-lightsystems/",
+    "https://www.gatewaytogermany.nl/post/veko-lightsystems",
+    "https://www.veko.com/lightlines/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.veeam.com/partners/find-a-partner.html",
+    "https://www.ekahau.com/partners/",
+    "https://www.vielight.com/business-partners/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.google.com/",
+    "https://www.veko.com/",
+    "https://www.future-lighting.eu/en/exhibitors/veko-lightsystems-international-bv-230423/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Veko Lightsystems International B.V. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/veko-lightsystems-international-bv/357532322",
+    "https://prospeo.io/c/veko-lightsystems-revenue",
+    "https://pitchbook.com/profiles/company/226766-62",
+    "https://compworth.com/company/veko-lightsystems-ltd",
+    "https://acquirezy.com/organization/veko-lightsystems-international-5366442",
+    "https://rocketreach.co/veko-lightsystems-international-bv-profile_b5d9620ef42e5e64",
+    "https://tracxn.com/d/companies/veko-lightsystems/__SPZJ3tmHcMuuC6o9lebXRWpZUTHfcw5yuDmI5ZyEgTg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Veko Lightsystems International B.V.",
+   "results": [
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/seigo77",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Veko Lightsystems International B.V.",
+   "results": [
+    "https://x.com/hashtag/veko",
+    "https://x.com/hashtag/LightSystems",
+    "https://x.com/AvantiVastgoed",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/YoavNews1",
+    "https://x.com/davidlisnard/status/2127750826315731382"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Veko Lightsystems International B.V.",
+   "results": [
+    "https://www.linkedin.com/company/veko-lightsystems-international",
+    "https://be.linkedin.com/company/veko-lightsystems-international",
+    "https://uk.linkedin.com/company/veko-lightsystems-international",
+    "https://www.linkedin.com/company/veko-lightsystems",
+    "https://de.linkedin.com/company/veko-lightsystems-international",
+    "https://nl.linkedin.com/in/timsteltenpool/nl",
+    "https://nl.linkedin.com/in/keesrooseprofile"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Veko Lightsystems International B.V.",
+   "results": [
+    "https://www.facebook.com/vekolightsystemsbv/",
+    "https://www.facebook.com/vekolightsystems/",
+    "https://www.facebook.com/VEKO-Lightsystems-International-BV-167537513288229/",
+    "https://www.facebook.com/reel/1649003743274718/",
+    "https://www.facebook.com/vekolightsystemsbv/posts/the-foundation-of-our-lighting-systemsat-our-smd-department-the-pcb-boards-for-o/1874528907226677/",
+    "https://www.facebook.com/vekolightsystemsbv/posts/meet-leonvekos-next-generation-of-dedicated-decentralized-emergency-lighting-is-/1655717835774453/",
+    "https://www.facebook.com/vekolightsystemsbv/posts/john-25-years-at-vekotwenty-five-years-ago-john-swapped-marines-for-veko-and-has/1716712189675017/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. note 社長",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.dnb.com/business-directory/company-profiles.veko_lightsystems_international_bv.8e4f67e74b41de217cecccb24e76fa21.html",
+    "https://www.bloomberg.com/profile/company/1583743D:NA",
+    "https://www.linkedin.com/posts/veko-lightsystems-international_the-next-chapter-at-veko-introducing-our-activity-7303731179852124161-r420",
+    "https://www.cbinsights.com/company/veko-lightsystems-international/people",
+    "https://www.veko.com/products/",
+    "https://find-and-update.company-information.service.gov.uk/officers/fwk9zY5jFQJwSWvlTBtu5cIklrQ/appointments"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Veko Lightsystems International B.V. X 投稿",
+   "results": [
+    "https://www.veko.com/",
+    "https://www.vekotune.com/",
+    "https://www.veko.com/products/",
+    "https://www.adrforum.com/domaindecisions/1492699.htm",
+    "https://veko.be/benl/",
+    "https://www.linkedin.com/company/veko-lightsystems-international",
+    "https://www.facebook.com/vekolightsystemsbv/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）"
+ }
+}

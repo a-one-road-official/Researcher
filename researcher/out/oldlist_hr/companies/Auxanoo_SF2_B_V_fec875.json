@@ -1,0 +1,567 @@
+{
+ "name": "Auxanoo SF2 B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T10:53:47.843255+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Auxanoo Sf2 B.V. full company profile on Creditsafe",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Private Limited Liability Company (Bv) With Ordinary Structure",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-Tax Profit (Total Profit):",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Adverse payment profiles",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Vännäs Verkstads Aktiebolag",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Östergrens Production AB",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your business when trading in less familiar locations with comprehensive international reports.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Easily add company profile data and director information into your apps and build bespoke tools for your business.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Handelsregister producten",
+    "url": "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "pass": 3
+   },
+   {
+    "quote": "Voor meer nieuws, start een proefabonnement.",
+    "url": "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Auxanoo Sf2 BV - Company Profile and News - Bloomberg Markets — Auxanoo Sf2 B.V. was founded in 2022. The company's line of business includes manufacturing miscellaneous structural metal work products, such as metal plaster bases, fabricated bar joists,...",
+    "url": "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "pass": 3
+   },
+   {
+    "quote": "Auxanoo SF2 B.V. Company Profile | Wintelre, Noord-Brabant ... — Find company research, competitor information, contact details & financial data for Auxanoo SF2 B.V. of Wintelre, Noord-Brabant. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "pass": 3
+   },
+   {
+    "quote": "Auxanoo Sf2 B.V. full company profile on Creditsafe — Find up to date company insights for Auxanoo Sf2 B.V.. Get Contact details, financial insights, industry benchmarks, competitors from creditsafe.com",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "pass": 3
+   },
+   {
+    "quote": "Auxanoo SF2 B.V. | Company.info — Bekijk bedrijfsinformatie over Auxanoo SF2 B.V. (64817326-000033602247) in Veldhoven, sector 25530 - Metaalbewerking.",
+    "url": "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "pass": 3
+   },
+   {
+    "quote": "Auxanoo Sf2 BV - Company Profile and News - Bloomberg Markets — Auxanoo Sf2 B.V. was founded in 2022. The company's line of business includes manufacturing miscellaneous structural metal work products, such as metal plaster bases, fabricated bar...",
+    "url": "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Standaard jaarrekeningen",
+    "url": "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://databasesets.com/national-company/id/126064260",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/a-small-studio/case-study/auxano-advisors-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seforall.org/system/files/2024-08/remi-casestudy-auxano-solar-002.pdf?trk=public_post-text",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.osano.com/company/partners-resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/blogs/best-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Auxanoo SF2 B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://www.oozo.nl/bedrijven/eersel/wintelre/wintelre-kom/8988314/auxanoo-sf2-b-v",
+    "https://www.fme.nl/onze-leden/auxanoo-sf2-bv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Auxanoo SF2 B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://www.creditsafe.com/business-index/en-ie/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.hithorizons.com/eu/companies/H-NL0024914495/auxanoo-sf2-bv",
+    "https://www.bloomberg.com/profile/company/2387336D:NA"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. 株式会社",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://www.hithorizons.com/eu/companies/H-NL0024914495/auxanoo-sf2-bv",
+    "https://www.bloomberg.com/profile/company/2387336D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ａｕｘａｎｏｏ　ＳＦ２　Ｂ．Ｖ．",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.bloomberg.com/profile/company/2387336D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://www.creditsafe.com/business-index/en-ie/company/auxanoo-sf2-bv-nl04127671"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AuxanooSF2B.V.",
+   "results": [
+    "https://auxano.pro/",
+    "https://www.auxano.global/",
+    "https://archiveofourown.org/?home",
+    "https://www.aosulife.com/",
+    "https://auxoai.com/newsroom/series-a-announcement",
+    "https://www.youtube.com/watch?v=hyu4uKxNG8A",
+    "https://www.youtube.com/watch?v=g74vHQ6EwjA"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://www.creditsafe.com/business-index/en-ie/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.bloomberg.com/profile/company/2387336D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. 日本",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://www.creditsafe.com/business-index/en-ie/company/auxanoo-sf2-bv-nl04127671",
+    "https://opencorporates.com/companies/nl/57890234",
+    "https://www.hithorizons.com/eu/companies/H-NL0024914495/auxanoo-sf2-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. K.K.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://www.oozo.nl/bedrijven/eersel/wintelre/wintelre-kom/8988314/auxanoo-sf2-b-v",
+    "https://www.hithorizons.com/eu/companies/H-NL0024914495/auxanoo-sf2-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. 日本 導入",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://www.creditsafe.com/business-index/en-ie/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.bloomberg.com/profile/company/2387336D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://commercial.allianz.com/global-offices/japan/jp.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://www.creditsafe.com/business-index/en-ie/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.bloomberg.com/profile/company/2387336D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. manufacturing customer case study",
+   "results": [
+    "https://databasesets.com/national-company/id/126064260",
+    "https://www.casestudies.com/company/a-small-studio/case-study/auxano-advisors-customer-case-study",
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.seforall.org/system/files/2024-08/remi-casestudy-auxano-solar-002.pdf?trk=public_post-text",
+    "https://auxano.com/group-of-4-church-case-studies-based-on-congregation-size/",
+    "https://auxano.io/case-studies/",
+    "https://auxano.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.osano.com/company/partners-resellers",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://botpenguin.com/blogs/best-saas-reseller-programs",
+    "https://buildfire.com/white-label-app-reseller-platform-comparison/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.robofy.ai/blog/top-13-saas-reseller-programs-to-increase-your-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. founded funding employees revenue",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://prospeo.io/c/auxano-revenue",
+    "https://prospeo.io/c/auxano-medical-revenue",
+    "https://compworth.com/company/auxano"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Auxanoo SF2 B.V.",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/sitake1010/n/ndc808e9980ce",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/merumeru1975/n/n1627f5a0fe45",
+    "https://note.com/hirokimiyano/n/ndbc44eb6aa24",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/kzstock/n/n8464ba129797"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Auxanoo SF2 B.V.",
+   "results": [
+    "https://x.com/AuxanoGlobal",
+    "https://x.com/auxano",
+    "https://x.com/Auxano_Capital",
+    "https://help.x.com/zh-cn/using-x",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/auxano_solar",
+    "https://x.com/D_Auxano"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Auxanoo SF2 B.V.",
+   "results": [
+    "https://www.linkedin.com/company/auxanoconnect",
+    "https://nl.linkedin.com/company/auxano-consulting",
+    "https://ng.linkedin.com/company/auxanolaw",
+    "https://www.linkedin.com/company/auxanogroup/",
+    "https://in.linkedin.com/company/auxano-aif",
+    "https://ph.linkedin.com/company/auxano-llp",
+    "https://na.linkedin.com/in/auxano-business-consultants-066a23395"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Auxanoo SF2 B.V.",
+   "results": [
+    "https://www.facebook.com/auxanoenterprises/",
+    "https://www.facebook.com/auxanomarketing/",
+    "https://www.facebook.com/AuxanoPvtLtd/",
+    "https://www.facebook.com/Auxano.chemical/",
+    "https://www.facebook.com/AuxanoLlc/",
+    "https://www.facebook.com/AuxanoConsulting/about/",
+    "https://www.facebook.com/AuxanoLtd/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://companyinfo.nl/organisatieprofiel/metaalbewerking/auxanoo-sf2-b-v-veldhoven-64817326-000033602247",
+    "https://www.bloomberg.com/profile/company/2387336D:NA",
+    "https://www.hithorizons.com/eu/companies/H-NL0024914495/auxanoo-sf2-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Auxanoo SF2 B.V. X 投稿",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387929D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.auxanoo_sf2_bv.e7825a8803046ad2604802e8f596736a.html",
+    "https://www.datocapital.nl/companies/Auxanoo-Sf2-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/auxanoo-sf2-bv-nl04127671",
+    "https://www.bloomberg.com/profile/company/2387336D:NA",
+    "https://x.com/AIvnsfw",
+    "https://x.com/Auxano_Capital"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

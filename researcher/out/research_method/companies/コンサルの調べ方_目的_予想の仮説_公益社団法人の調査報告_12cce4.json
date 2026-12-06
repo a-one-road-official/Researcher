@@ -8,7 +8,7 @@
  ],
  "context": "分析の型",
  "kind": "market",
- "researched_at": "2026-12-03T10:54:57.165581+00:00",
+ "researched_at": "2026-12-06T10:54:20.825324+00:00",
  "evidence": {
   "一次情報の探し方": [
    {
@@ -322,20 +322,6 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "検索結果の抜粋": [
-   {
-    "quote": "コンサル のリサーチ実務どうやるの？4つのステップを実例 ... — コンサル のリサーチ実務どうやるの？4つのステップを実例 ... ラリーグロース株式会社 https://note.rallygrowth.co.jp > おすすめ",
-    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！ -... — Nov 12, 2023 · この記事を読めば、リサーチの種類や方法から具体的なリサーチの事例について理解が深まっていくはずです。 ぜひ、最後まで読んでお役立てください。 【記事監修】安孫子 悠介 コンサルティングファームRally Growth株式会社の取締役。",
-    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "確証バイアスとは、「自分が立てた仮説を支持する情報ばかりに注目してしまい、仮説の反証データを見逃す危険」のことを指します",
@@ -567,70 +553,84 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "コンサル のリサーチ実務どうやるの？4つのステップを実例 ... — コンサル のリサーチ実務どうやるの？4つのステップを実例 ... ラリーグロース株式会社 https://note.rallygrowth.co.jp > おすすめ",
+    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！ -... — Nov 12, 2023 · この記事を読めば、リサーチの種類や方法から具体的なリサーチの事例について理解が深まっていくはずです。 ぜひ、最後まで読んでお役立てください。 【記事監修】安孫子 悠介 コンサルティングファームRally Growth株式会社の取締役。",
+    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.getzinfoz.com/construction-companies-trichy/thuvakudi",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.clickedindia.net/Thuvakudi.htm",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://in.linkedin.com/in/kumaran-thuvakudi-a6659331",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.indiamart.com/precision-automation-thuvakudi/aboutus.html",
+    "url": "https://note.com/paguinu/n/n65c08390a266",
     "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://qorpiq.com/company/thuvakudi-manufacturing-federation/U74999TN2016NPL111923",
-    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://in.jooble.org/jobs/Thuvakudi",
-    "status": "http_403",
+    "url": "https://note.com/kenta_19811025/n/ncf6f624939ac",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/company/links-technology",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/linkandm_dev/n/nfc08247981c4",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://uk.linkedin.com/company/pinnacait",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/aruaruteitei/n/n64b9e9a5d6b7",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://pk.linkedin.com/company/hillcrest-solutions-pvt-ltd",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/nahouemura/n/n1cb5a7682306",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/company/dns-solutions",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/apt_llama7244/n/nada684f14504",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://in.linkedin.com/company/pc-solutions-pvt-ltd",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://ca.linkedin.com/company/subnet-solutions-inc",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/tsuchi_moto_/n/na53114005c32",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kuma_consul/n/n234e42fd2f5d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2020/jp-kpi44.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/lineaconsulting/n/n56ea55fb25fa",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
@@ -638,87 +638,87 @@
     "method": "http"
    },
    {
+    "url": "https://www.arts-crafts.co.jp/post-16243/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proffit.jp/column/1/NDiCG2x5",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
     "url": "https://note.com/ulcons/n/n4e5578444b56",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.labz-inc.com/post/%E4%BB%AE%E8%AA%AC%E6%80%9D%E8%80%83%E3%81%A8%E3%81%AF%EF%BC%9F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B%E4%BB%AE%E8%AA%AC%E3%81%AE%E7%AB%8B%E3%81%A6%E6%96%B9%E3%83%BB%E6%A4%9C%E8%A8%BC%E6%96%B9%E6%B3%95%E3%82%92%E8%A7%A3%E8%AA%AC/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kfurusawa/n/nf281ee09554d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://constep.jp/column/2833",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://co-osk.work/entry/2026/08/10/194700",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://in.linkedin.com/in/kurian-mathew-9b09435",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://in.linkedin.com/in/adv-hana-ameen",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.linkedin.com/company/asian-institute-for-alternative-dispute-resolution/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.linkedin.com/showcase/alternative-dispute-resolution-adr-",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://hk.linkedin.com/in/anel-idriz-8a438151",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://uk.linkedin.com/company/disputeresolutionagency",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.merriam-webster.com/dictionary/consulting",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://centricconsulting.com/locations/charlotte/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://consulting.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ccrconsultinggroup.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qcconsultinggroup.com/",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://cabinco.com/",
+    "url": "https://kanataw.com/knowledge/all/becoming-a-consultant/consultant-work-technique/information-gathering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.movin.co.jp/consul/consul_think/kasetsu.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tiglon-partners.com/knowledge/a10bb00000055sdyaa/21453/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sairu.co.jp/service/consulting/newbusiness/hypothesis-verification/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://willforwardconsulting.com/2026/10/03/financial-consulting-ai-case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firstdigital.co.jp/magazine/617/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.b2binternational.com/publications/desk-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medium.com/the-difference-engine-llc/before-the-brief-how-to-do-desk-research-3032fa305ed5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2912019/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skimle.com/ja/blog/primary-research-consulting-projects-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lexisnexis.com/blog/en-us/business/solutions/how-to-conduct-better-consulting-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digital.gov/guides/hcd/discovery-operations/desk-research",
     "status": "ok",
     "method": "http"
    }
@@ -728,214 +728,245 @@
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） site:note.com",
    "results": [
-    "https://www.getzinfoz.com/construction-companies-trichy/thuvakudi",
-    "https://www.clickedindia.net/Thuvakudi.htm",
-    "https://in.linkedin.com/in/kumaran-thuvakudi-a6659331",
-    "https://www.indiamart.com/precision-automation-thuvakudi/aboutus.html",
-    "https://qorpiq.com/company/thuvakudi-manufacturing-federation/U74999TN2016NPL111923",
-    "https://in.jooble.org/jobs/Thuvakudi",
-    "https://wanderlog.com/place/details/13501272/thuvakudi",
-    "https://www.reddit.com/r/ABraThatFits/comments/367p5b/recommendations_comparable_brands_to_elomi_bijou/",
-    "https://www.amazon.com/Womens-Swimsuits-Cover-Ups-Elomi-Clothing/s?rh=n:1046622,p_4:Elomi",
-    "https://www.amazon.com/stores/Elomi/page/A02C7739-E919-4A9E-97BE-E89ADDC53DAA"
+    "https://note.com/paguinu/n/n65c08390a266",
+    "https://note.com/kenta_19811025/n/ncf6f624939ac",
+    "https://note.com/linkandm_dev/n/nfc08247981c4",
+    "https://note.com/aruaruteitei/n/n64b9e9a5d6b7",
+    "https://note.com/nahouemura/n/n1cb5a7682306",
+    "https://note.com/apt_llama7244/n/nada684f14504",
+    "https://note.com/pogohopper8/n/n72c53042f427",
+    "https://note.com/medical_shift/n/n03a2c03a98e5",
+    "https://note.com/bigbang_future7/n/n6efd0faf5b2a",
+    "https://note.com/scrummasudar/n/n7c9431c64042"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） note",
    "results": [
-    "https://www.linkedin.com/company/links-technology",
-    "https://uk.linkedin.com/company/pinnacait",
-    "https://pk.linkedin.com/company/hillcrest-solutions-pvt-ltd",
-    "https://www.linkedin.com/company/dns-solutions",
-    "https://in.linkedin.com/company/pc-solutions-pvt-ltd",
-    "https://ca.linkedin.com/company/subnet-solutions-inc",
-    "https://in.linkedin.com/company/infogain",
-    "https://business.linkedin.com/hire/customer/admin-center",
-    "https://ge.linkedin.com/company/logisticssolutionsge",
-    "https://uk.linkedin.com/"
+    "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://note.com/tsuchi_moto_/n/na53114005c32",
+    "https://note.com/kuma_consul/n/n234e42fd2f5d",
+    "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2020/jp-kpi44.pdf",
+    "https://note.com/lineaconsulting/n/n56ea55fb25fa",
+    "https://cosuke.coopkyosai.coop/download/dlfiles/paper_pdf_31.pdf",
+    "https://www.meti.go.jp/meti_lib/report/2022FY/000634.pdf",
+    "https://researchmap.jp/denden/presentations/51030763/attachment_file.pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 9
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） やり方",
    "results": [
     "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "https://www.arts-crafts.co.jp/post-16243/",
+    "https://proffit.jp/column/1/NDiCG2x5",
     "https://note.com/ulcons/n/n4e5578444b56",
-    "https://www.labz-inc.com/post/仮説思考とは？ビジネスで使える仮説の立て方・検証方法を解説/",
-    "https://note.com/kfurusawa/n/nf281ee09554d",
-    "https://constep.jp/column/2833",
-    "https://co-osk.work/entry/2026/08/10/194700",
-    "https://renue.co.jp/posts/consulting-strategy-department-guide",
-    "https://book.st-hakky.com/purpose/research-design-and-hypothesis-testing-methods",
-    "https://constep.jp/column/2819",
-    "https://k-iconsulting.jp/column/detail/20251231055440/"
+    "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
+    "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
+    "https://kanataw.com/knowledge/all/becoming-a-consultant/consultant-work-technique/information-gathering/",
+    "https://openjicareport.jica.go.jp/pdf/11679818_01.pdf",
+    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E6%A5%AD%E5%8B%99%E5%A7%94%E8%A8%97%E8%AB%8B%E8%B2%A0%E6%BA%96%E5%A7%94%E4%BB%BB%E5%A5%91%E7%B4%84/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%A5%91%E7%B4%84/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E5%A5%91%E7%B4%84%E3%81%AE%E6%88%90%E6%9E%9C%E7%89%A9%E3%82%92%E6%9B%96%E6%98%A7%E3%81%AB%E3%81%97%E3%81%AA%E3%81%84%E6%98%8E%E7%A2%BA%E5%8C%96%E3%81%AE%E3%82%B3%E3%83%84/",
+    "https://ja.wikipedia.org/wiki/コンサルティング"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 19
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） 事例",
    "results": [
-    "https://in.linkedin.com/in/kurian-mathew-9b09435",
-    "https://in.linkedin.com/in/adv-hana-ameen",
-    "https://www.linkedin.com/company/asian-institute-for-alternative-dispute-resolution/",
-    "https://www.linkedin.com/showcase/alternative-dispute-resolution-adr-",
-    "https://hk.linkedin.com/in/anel-idriz-8a438151",
-    "https://uk.linkedin.com/company/disputeresolutionagency",
-    "https://www.justdial.com/Kannur/Lawyers-For-Alternative-Dispute-Resolution-in-Kannur-South/nct-12153135",
-    "https://www.xnxx.com/search/melissa+moore",
-    "https://xnxx.health/search/melissa+moore",
-    "https://xnxx.health/search/melissa-moore"
+    "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "https://www.arts-crafts.co.jp/post-16243/",
+    "https://www.movin.co.jp/consul/consul_think/kasetsu.html",
+    "https://www.tiglon-partners.com/knowledge/a10bb00000055sdyaa/21453/",
+    "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
+    "https://sairu.co.jp/service/consulting/newbusiness/hypothesis-verification/",
+    "https://willforwardconsulting.com/2026/10/03/financial-consulting-ai-case/",
+    "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://www.firstdigital.co.jp/magazine/617/",
+    "https://ja.wikipedia.org/wiki/コンサルティング"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 11
+   "n_hits": 19
   },
   {
    "query": "consulting desk research hypothesis expected answer association reports",
    "results": [
-    "https://www.merriam-webster.com/dictionary/consulting",
-    "https://centricconsulting.com/locations/charlotte/",
-    "https://consulting.com/",
-    "https://ccrconsultinggroup.com/",
-    "https://qcconsultinggroup.com/",
-    "https://cabinco.com/",
-    "https://www.croixstone.consulting/",
-    "https://www.consulthla.com/",
-    "https://prosidian.com/",
-    "https://www.deloitte.com/us/en/services/consulting..html"
+    "https://www.b2binternational.com/publications/desk-research/",
+    "https://medium.com/the-difference-engine-llc/before-the-brief-how-to-do-desk-research-3032fa305ed5",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2912019/",
+    "https://skimle.com/blog/primary-research-consulting-projects-guide",
+    "https://www.youtube.com/watch?v=SeZCRlAN7nY&vl=ja",
+    "https://www.lexisnexis.com/blog/en-us/business/solutions/how-to-conduct-better-consulting-research",
+    "https://digital.gov/guides/hcd/discovery-operations/desk-research",
+    "https://casecoach.com/b/hypothesis-driven-problem-solving/",
+    "https://www.gallup.com/home.aspx",
+    "https://www.jtboyd.com/mining-consulting-services.php"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 19
   },
   {
    "query": "site:note.com コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）",
    "results": [
-    "https://www.bndestem.nl/binnenland/ruim-6-700-mannen-stonden-al-dna-af-in-onderzoek-naar-dood-nicky-verstappen~a91a9682/117888491/",
-    "https://www.hln.be/buitenland/oproep-aan-8-080-mannen-in-nederland-om-dna-af-te-staan-in-moordonderzoek~a36b2fff/57061135/",
-    "https://www.nieuwsblad.be/binnenland/geen-doorbraak-in-moorddossiers-kim-ken-en-tania-na-afname-118-dna-stalen-in-tweede-ronde-wordt-opnieuw-honderdtal-mannen-uitgenodigd/156392044.html",
-    "https://www.om.nl/actueel/nieuws/2025/02/18/dna-materiaal-grootschalig-dna-onderzoek-nicky-verstappen-vernietigd",
-    "https://www.l1.nl/nieuws/2504210/l1nws-politie-en-justitie-roepen-duizend-mannen-extra-op-voor-dna-onderzoek-nicky-verstappen",
-    "https://nos.nl/artikel/2641043-doorbraken-in-oude-zaken-dankzij-nieuw-dna-onderzoek-we-hebben-goud-in-handen",
-    "https://www.dekrantenkoppen.be/detail/2500213/150-mannen-moeten-opnieuw-dna-afstaan-in-onopgeloste-moordzaak-ingrid-caeckaert.html",
-    "https://www.ad.nl/binnenland/verkrachters-dachten-er-na-30-jaar-mee-weg-te-komen-via-het-dna-van-hun-achterneven-pakt-de-politie-ze-alsnog~a4f76f0c/",
-    "https://www.dekrantenkoppen.be/detail/2500117/150-mannen-moeten-opnieuw-dna-test-afleggen-in-hoop-op-doorbraak-in-cold-case-ingrid-caeckaert.html",
-    "https://www.tiktok.com/@nosstories/video/7712441692774829351"
+    "https://note.com/paguinu/n/n65c08390a266",
+    "https://note.com/anozaki/n/n8373b7aa9879",
+    "https://note.com/tsunobuchi/n/n5100dbf82075",
+    "https://note.com/kenta_19811025/n/ncf6f624939ac",
+    "https://note.com/linkandm_dev/n/nfc08247981c4",
+    "https://note.com/tag/%E4%BC%81%E6%A5%AD%E8%AA%BF%E6%9F%BB",
+    "https://note.com/aruaruteitei/n/n64b9e9a5d6b7",
+    "https://note.com/nahouemura/n/n1cb5a7682306",
+    "https://note.com/apt_llama7244/n/nada684f14504",
+    "https://note.com/medical_shift/n/n03a2c03a98e5"
    ],
    "engines": [
-    "ddgs:bing",
     "ddgs:google",
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 27
+   "n_hits": 20
   },
   {
    "query": "site:x.com コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）",
    "results": [
-    "https://forums.primetimer.com/forum/485-commercials",
-    "https://forums.primetimer.com/topic/134906-ghosts-comparing-the-characters-history-humour-in-the-uk-and-us-comedies/",
-    "https://forums.primetimer.com/forum/378-big-brother/",
-    "https://forums.primetimer.com/forum/4883-ghosts-us/",
-    "https://forums.primetimer.com/forum/472-the-view/",
-    "https://forums.primetimer.com/topic/41266-game-of-thrones-seasons-1-7-non-english-parts-subtitles/",
-    "https://forums.primetimer.com/forum/1712-chicago-med/",
-    "https://forums.primetimer.com/forum/471-sister-wives/",
-    "https://forums.primetimer.com/",
-    "https://forums.primetimer.com/forum/407-outlander/"
+    "https://x.com/hogehogejptweet",
+    "https://en.wikipedia.org/wiki/New_York_City",
+    "https://en.wikipedia.org/wiki/New_York_(state)",
+    "https://de.wikipedia.org/wiki/New_York_City",
+    "https://fr.wikipedia.org/wiki/New_York",
+    "https://www.nyc.gov/main",
+    "https://www.britannica.com/place/New-York-City",
+    "https://www.tripadvisor.com/Attractions-g28953-Activities-zft12438-New_York.html",
+    "https://www.nytimes.com/",
+    "https://www.nyctourism.com/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 21
   },
   {
    "query": "site:linkedin.com コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）",
    "results": [
-    "https://www.payscale.com/research/US/Degree=Bachelor's_Degree,_Accounting/Salary",
-    "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm",
-    "https://www.payscale.com/research/US/Degree=Bachelor's_Degree,_Accounting_&_Finance/Salary",
-    "https://course.careers/career-guides/accounting-salary-complete-breakdown-2026-data",
-    "https://www.ziprecruiter.com/Salaries/Bachelors-Accounting-Salary",
-    "https://www.ziprecruiter.com/Salaries/Accounting-Bachelors-Degree-Salary",
-    "https://www.indeed.com/career-advice/pay-salary/salary-for-accounting-degree",
-    "https://www.allbusinessschools.com/accounting/salary/",
-    "https://www.salary.com/research/salary/opening/accountant-salary",
-    "https://www.zippia.com/accounting-major/salary/"
+    "https://jp.linkedin.com/posts/kpmg-jp_%E8%AA%BF%E6%9F%BB%E5%88%86%E6%9E%90-%E8%AA%BF%E6%9F%BB%E8%A8%AD%E8%A8%88-%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97-activity-7375785979921707008-daCm",
+    "https://jp.linkedin.com/posts/educationdao_%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E6%8A%80%E6%B3%95%E7%AD%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%E3%81%AE%E6%A6%82%E8%A6%81-activity-6966334301026095104-Vygk",
+    "https://jp.linkedin.com/in/junfuku331/en",
+    "https://jp.linkedin.com/in/shohei-hayashi",
+    "https://jp.linkedin.com/in/takashi-higuchi-561353360",
+    "https://jp.linkedin.com/in/hiroki-ishiga-8671361b9",
+    "https://jp.linkedin.com/posts/nakajimakaichi_linkedin%E5%BA%83%E5%91%8A%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bab%E3%83%86%E3%82%B9%E3%83%88%E3%81%AF%E4%BB%AE%E8%AA%AC%E3%81%AE%E6%A4%9C%E8%A8%BC%E3%82%92%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E3%81%A6%E9%81%8B%E7%94%A8%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%82%92%E4%B8%8A%E3%81%92%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB-activity-7465314613996224512-Jdeo",
+    "https://jp.linkedin.com/in/daisukeito1215",
+    "https://jp.linkedin.com/in/sunverdir",
+    "https://kr.linkedin.com/posts/talk2sunder_most-marketing-advice-is-built-on-predictions-activity-7420129490649137153-G40m?tl=ko"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 20
   },
   {
    "query": "site:facebook.com コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/ecfa2030/",
+    "https://www.facebook.com/100068207112532/posts/%E3%83%9C%E3%82%B9%E3%83%88%E3%83%B3%E6%97%A5%E6%9C%AC%E4%BA%BA%E7%A0%94%E7%A9%B6%E8%80%85%E4%BA%A4%E6%B5%81%E4%BC%9A%E3%82%88%E3%82%8A%E4%BB%8A%E9%80%B1%E6%9C%AB%E3%81%AE2%E6%9C%88%E6%9C%88%E4%BE%8B%E8%AC%9B%E6%BC%94%E4%BC%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%94%E6%A1%88%E5%86%85%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99-2%E6%9C%8814%E6%97%A5%E5%9C%9F%E3%81%AE%E4%BA%A4%E6%B5%81%E4%BC%9A%E3%81%A7%E3%81%AF%E4%B8%8B%E8%A8%98%E3%81%AE2%E8%AC%9B%E6%BC%94%E3%82%92%E9%96%8B%E5%82%AC%E4%BA%88%E5%AE%9A%E3%81%A7%E3%81%99%E7%9A%86%E6%A7%98%E3%81%AE%E3%81%94%E5%8F%82%E5%8A%A0%E3%81%8A%E5%BE%85%E3%81%A1%E3%81%97%E3%81%A6%E3%81%8A/1208436664773226/",
+    "https://www.facebook.com/groups/2724628554506206/",
+    "https://www.facebook.com/media/set/?vanity&set=a.122106405332595390",
+    "https://www.facebook.com/tetsuo.kato/posts/%E8%89%AF%E3%81%84npo%E3%81%8C%E3%82%B7%E3%83%B3%E3%82%AF%E3%82%BF%E3%83%B3%E3%82%AF%E6%A9%9F%E8%83%BD%E3%82%92%E6%8C%81%E3%81%A3%E3%81%9F%E3%82%8A%E8%89%AF%E3%81%84%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%82%92%E5%85%AC%E8%A1%A8%E3%81%99%E3%82%8B%E3%81%AE%E3%81%A3%E3%81%A6%E8%89%AF%E3%81%84%E3%81%A8%E6%80%9D%E3%81%86%E3%82%93%E3%81%A7%E3%81%99%E3%82%88%E3%81%AD-%E7%A7%81%E3%82%82%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E5%87%BA%E8%BA%AB%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8C%E3%81%82%E3%81%BB%E3%81%AA%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%81%8B%E3%81%97%E3%81%93%E3%81%84%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%82%92%E5%87%BA%E3%81%97%E3%81%A6/10244054849125658/",
+    "https://www.facebook.com/180DegreesConsultingTokyo/photos/%E6%98%A8%E6%97%A5%E4%B8%80%E6%98%A8%E6%97%A5%E3%81%AB%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%E3%81%B8%E3%81%AE%E3%81%84%E3%81%84%E3%81%AD%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E6%9C%AC%E6%97%A5%E3%82%82%E5%BC%95%E3%81%8D%E7%B6%9A%E3%81%8D%E5%BC%8A%E5%9B%A3%E4%BD%93%E3%81%AE%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%A6%E3%81%84%E3%81%8D%E3%81%BE%E3%81%99-1%E5%90%8D%E5%89%8D-%E4%B8%AD%E6%9D%91%E4%BF%8Ashun-naka/1092929550755052/",
+    "https://www.facebook.com/daishi.yasa/",
+    "https://www.facebook.com/kuniohara36/posts/%EF%B8%8Ffacebook%E3%83%A9%E3%82%A4%E3%83%96%E5%91%8A%E7%9F%A5%EF%B8%8F%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%81%AB%E5%A4%9A%E5%A4%A7%E3%81%AA%E5%88%A9%E7%9B%8A%E3%82%92%E3%82%82%E3%81%9F%E3%82%89%E3%81%99%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%E3%81%AE%E7%A7%98%E5%AF%86%E3%81%A8%E3%81%AFai%E6%99%82%E4%BB%A3%E3%82%92%E7%94%9F%E3%81%8D%E6%8A%9C%E3%81%8F%E3%81%9F%E3%82%81%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E3%81%93%E3%81%A8%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%E3%81%AF%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%81%A9%E3%81%86%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%B9%E3%81%8D/10231147845818697/",
+    "https://www.facebook.com/socalrinri/posts/9%E6%9C%8811%E6%97%A5%E6%B0%B4%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%AF%E3%82%99%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E6%99%82%E9%96%93-700am-800am-%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E5%80%AB%E7%90%86%E7%A0%94%E7%A9%B6%E6%89%80-%E7%B1%B3%E5%9B%BD%E4%BA%8B%E5%8B%99%E6%89%80-%E6%89%80%E9%95%B7-%E4%BC%8F%E6%9C%A8-%E4%B9%85%E7%99%BB-%E6%B0%8F-%E3%83%86%E3%83%BC%E3%83%9E%E3%81%99%E3%81%B9%E3%81%A6%E3%81%AF%E3%81%93%E3%81%AE%E5%83%8D%E3%81%8D%E6%96%B9%E3%81%A7%E8%A7%A3%E6%B1%BA%E3%81%99%E3%82%8B-%E4%BB%8A%E9%80%B1/500312395967697/",
+    "https://www.facebook.com/NanzanGLS/posts/%E5%90%88%E5%90%8C%E7%A0%94%E7%A9%B6%E5%AE%A4%E3%82%88%E3%82%8Adeacon%E5%85%88%E7%94%9F%E3%81%AEtopics-in-gls3%E5%B9%B4%E7%94%9F%E3%81%AE%E6%8E%88%E6%A5%AD%E3%82%92%E5%8F%96%E6%9D%90%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%95%B0%E5%B9%B4%E5%89%8D%E3%81%8B%E3%82%89%E7%B6%9A%E3%81%8F%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B3%E3%83%B3%E3%82%B1%E3%83%B3%E5%A4%A7%E5%AD%A6-%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6%E9%83%A8-%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AD%A6%E7%A7%91%E3%81%AE%E5%AD%A6%E7%94%9F%E3%81%A8%E3%81%AE%E3%82%AA%E3%83%B3%E3%83%A9/1596168055857854/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "https://note.com/chucon/n/n6d87843d2f04",
+    "https://note.com/spring_biz/n/nd7273285304a",
+    "https://note.com/domonjo01/n/n448f18bb8733",
+    "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
+    "https://note.com/koyomi_ct/n/n02a8f3f02097",
+    "https://globis.jp/article/2233/",
+    "https://www.nikkei.com/article/DGXMZO65074540W0A011C2000000",
+    "https://ja.wikipedia.org/wiki/コンサルティング"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） X 投稿",
    "results": [
-    "https://en.wikipedia.org/wiki/Memphis_Riverline_Hotel",
-    "https://www.marriott.com/en-us/hotels/memdm-memphis-riverline-hotel/overview/",
-    "https://www.tripadvisor.com/Hotel_Review-g55197-d98039-Reviews-Memphis_Riverline_Hotel-Memphis_Tennessee.html",
-    "https://www.booking.com/hotel/us/memphis-riverline-hotel.html",
-    "https://www.pleasantholidays.com/usa/tennessee/memphis/memphis-riverline-hotel",
-    "https://www.memphistravel.com/hotels-lodging/memphis-riverline-hotel",
-    "https://memphishotels.info/riverline/",
-    "https://www.marriott.com/en-us/hotels/memdm-memphis-riverline-hotel/rooms/",
-    "https://www.agoda.com/memphis-riverline-hotel/hotel/memphis-tn-us.html",
-    "https://4star-hotels.com/memphis-riverline-hotel/"
+    "https://note.com/sera_sera_sera8/n/ndbfc6a154457",
+    "https://www.tiglon-partners.com/knowledge/a10bb00000055sdyaa/21453/",
+    "https://x.com/PwC_Japan",
+    "https://www.movin.co.jp/consul/consul_think/kasetsu.html",
+    "https://www.fsa.go.jp/common/about/research/20250402/20250402.html",
+    "https://www.pwc.com/jp/ja/knowledge/thoughtleadership.html",
+    "https://www.hottolink.co.jp/service/twitter/consulting/",
+    "https://sairu.co.jp/service/consulting/newbusiness/hypothesis-verification/",
+    "https://www.koho.or.jp/consulting/web/",
+    "https://ja.wikipedia.org/wiki/コンサルティング"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 19
   },
   {
    "query": "consulting desk research hypothesis expected answer association reports site:linkedin.com",
    "results": [
-    "https://www.merriam-webster.com/dictionary/consulting",
-    "https://prosidian.com/",
-    "https://centricconsulting.com/locations/charlotte/",
-    "https://consulting.com/",
-    "https://ccrconsultinggroup.com/",
-    "https://qcconsultinggroup.com/",
-    "https://cabinco.com/",
-    "https://www.croixstone.consulting/",
-    "https://www.consulthla.com/",
-    "https://www.deloitte.com/us/en/services/consulting..html"
+    "https://www.linkedin.com/top-content/consulting/writing-case-studies-for-consulting-projects/developing-case-study-hypotheses/",
+    "https://www.linkedin.com/pulse/how-develop-strong-research-hypothesis-dr-naureen-aleem-0bvnf",
+    "https://www.linkedin.com/in/smithbryce",
+    "https://www.linkedin.com/posts/tim-cahill-851700b3_heres-a-phrase-that-consultants-say-that-activity-7231419665439240192-T2gl",
+    "https://www.linkedin.com/jobs/view/consumer-insights-associate-consultant-at-hypothesis-group-4448173041",
+    "https://www.linkedin.com/posts/sehlhorst_productmanagement-hypotheses-observablechanges-activity-7355674901355089920-h-bX",
+    "https://www.linkedin.com/pulse/how-ai-actually-transforming-consulting-work-tools-your-soriano-nrjmc",
+    "https://www.linkedin.com/posts/ask-plus_askplus-marketresearch-consumerinsights-activity-7508426683709018112-ZKsi",
+    "https://business.linkedin.com/learn/resources/workplace-learning-report",
+    "https://www.linkedin.com/company/research-solutions"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 20
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 27,
+ "runs": 28,
  "first_researched_at": "2026-11-05T05:08:43.185057+00:00"
 }

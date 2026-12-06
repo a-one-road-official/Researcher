@@ -1,0 +1,429 @@
+{
+ "name": "A.A.P. farm B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T11:03:35.529481+00:00",
+ "official_url": "https://aap.farm/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A.a.p. Farm B.V. full company profile on Creditsafe",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Private Limited Liability Company (Bv) With Ordinary Structure",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-Tax Profit (Total Profit):",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Adverse payment profiles",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your business when trading in less familiar locations with comprehensive international reports.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Easily add company profile data and director information into your apps and build bespoke tools for your business.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Private Limited Liability Company (Bv) With Ordinary Structure",
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-Tax Profit (Total Profit):",
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Adverse payment profiles",
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "Best Practices for a Stronger Supply Chain",
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "A.a.p. Farm B.V. full company profile on Creditsafe — A.a.p. Farm B.V. operates within the Manufacture of other general purpose machinery and equipment (remainder) industry. It was incorporated in 2019. Its headquarters are located at Laakweg 63, 3871 LB, Hoevelaken. The company number for A.a.p. Farm B.V. is 75034867, with a safe number NL05142545.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "A.A.P.farm B.V. – Techniek dient mens en dier — Met de Autonome Asbest Platenverwijderaar (AAP) verwijdert u asbesthoudende golfplaten van het dak. Dit betekent: veilig werken, minder mankracht, kosten besparen. Beschermende kleding is (bijna) niet meer nodig.",
+    "url": "https://aap.farm/",
+    "pass": 3
+   },
+   {
+    "quote": "Producten – A.A.P.farm B.V. — Producten – A.A.P.farm B.V. Producten",
+    "url": "https://aap.farm/producten/",
+    "pass": 3
+   },
+   {
+    "quote": "A.a.p. Farm B.V. | Creditsafe — A.a.p. Farm B.V. operates within the Manufacture of other general purpose machinery and equipment (remainder) industry. It was incorporated in 2019. Its headquarters are located at Laakweg Lb, Hoevelaken 3871 63,. The company number for A.a.p. Farm B.V. is 75034867, with a safe number NL05142545.",
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "pass": 3
+   },
+   {
+    "quote": "OpenFarm 2026 Company Profile: Valuation, Funding & Investors ...A.a.p. Farm B.V. full company profile on CreditsafeOpen Farm 2026 Company Profile: Valuation, Funding ... — OpenFarm has 9 total employees. What industry is OpenFarm in? OpenFarm’s primary industry is Other Services (B2C Non-Financial). Is OpenFarm a private or public company? OpenFarm is a Private company. What is OpenFarm’s current",
+    "url": "https://pitchbook.com/profiles/company/571397-05",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aap.farm/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.a-plus-tamura.com/farm-factory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.a-plus-tamura.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alpaca.markets/ja-jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo.com/jp/ja/homepage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.generalmills.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/A.A.P.-Farm-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bvna.com/case-studyfarm-equipment-manufacturing-facility",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/insights/customer-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/appfarm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/A.A.P.-Farm-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/farm-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/american-farm-products-revenue",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "A.A.P. farm B.V. 日本 導入",
+   "results": [
+    "https://www.a-plus-tamura.com/farm-factory",
+    "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "https://aap.farm/",
+    "https://www.a-plus-tamura.com/",
+    "https://shokuhin.net/143151/2026/04/20/農水畜産業/野菜/",
+    "https://www.fipo.or.jp/htc/1/23062",
+    "https://apglobal.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A.A.P. farm B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://alpaca.markets/ja-jp/about",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.apollo.com/jp/ja/homepage",
+    "https://www.generalmills.jp/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.aiag.org/international/japan",
+    "https://international.rhythmtx.com/ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A.A.P. farm B.V. Japan",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "https://aap.farm/producten/",
+    "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "https://www.datocapital.nl/companies/A.A.P.-Farm-Bv.html",
+    "https://www.a-plus-tamura.com/farm-factory",
+    "https://aap.farm/",
+    "https://www.japan-farmproducts.com/member"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A.A.P. farm B.V. manufacturing customer case study",
+   "results": [
+    "https://www.bvna.com/case-studyfarm-equipment-manufacturing-facility",
+    "https://www.gea.com/en/insights/customer-cases/",
+    "https://www.creditsafe.com/business-index/en-ie/company/aap-farm-bv-nl05142545",
+    "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://aap.farm/",
+    "https://bmtcorp.com/wp-content/uploads/2026/03/CaseStudies_Manufacturing_2026.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A.A.P. farm B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "https://support.apple.com/en-us/118208",
+    "https://danielrosslawfirm.com/2025/10/06/white-labeling-for-manufacturers-and-resellers/",
+    "https://bluelynx.com/job-description/uncategorized/what-is-the-difference-between-a-reseller-agreement-and-a-white-label-partnership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A.A.P. farm B.V. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/appfarm",
+    "https://www.datocapital.nl/companies/A.A.P.-Farm-Bv.html",
+    "https://prospeo.io/c/farm-revenue",
+    "https://prospeo.io/c/american-farm-products-revenue",
+    "https://pitchbook.com/profiles/company/571397-05",
+    "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "https://pitchbook.com/profiles/company/224402-86"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com A.A.P. farm B.V.",
+   "results": [
+    "https://note.com/tag/赤青ルーシー",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/amekabu/n/nd51ad532b198",
+    "https://note.com/draft_candidate/n/n970d2bbf0e0f",
+    "https://note.com/molohostchu/n/n009e357ba1fa",
+    "https://note.com/2ch3ch/n/nc047b479d667",
+    "https://note.com/chokozai/n/n58f9afcff9d0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com A.A.P. farm B.V.",
+   "results": [
+    "https://x.com/AthleticsFarm",
+    "https://jf.x.com/images/media-preview/2122511096590540979",
+    "https://x.com/i/broadcasts/1lPKqMrEdQbKb",
+    "https://x.com/AAFarmServices",
+    "https://x.com/blfarmservices",
+    "https://x.com/p_farm",
+    "https://x.com/harmbeertema"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com A.A.P. farm B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com A.A.P. farm B.V.",
+   "results": [
+    "https://www.facebook.com/aandafarmservices/",
+    "https://www.facebook.com/AAFarming/",
+    "https://www.facebook.com/p/A-A-Farm-Supplies-61566359534483/",
+    "https://www.facebook.com/p/A-A-poultry-farm-100063479683245/",
+    "https://www.facebook.com/p/AA-Farms-100085168644861/",
+    "https://www.facebook.com/aapoultryfarm/",
+    "https://www.facebook.com/p/AA-Poultry-Farm-61554637200605/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A.A.P. farm B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "https://www.datocapital.nl/companies/A.A.P.-Farm-Bv.html",
+    "https://aap.farm/contact/",
+    "https://www.creditsafe.com/business-index/nl-nl/company/aap-farm-bv-nl05142545",
+    "https://nl.linkedin.com/company/aap-farm",
+    "https://aap.farm/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A.A.P. farm B.V. X 投稿",
+   "results": [
+    "https://aap.farm/contact/",
+    "https://www.datocapital.nl/companies/A.A.P.-Farm-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/aap-farm-bv-nl05142545",
+    "https://aap.farm/",
+    "https://aap.farm/aap/",
+    "https://x.com/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

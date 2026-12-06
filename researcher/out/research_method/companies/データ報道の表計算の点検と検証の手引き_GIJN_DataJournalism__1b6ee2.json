@@ -8,64 +8,8 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-03T13:34:07.963730+00:00",
+ "researched_at": "2026-12-06T10:47:15.876860+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "The time is now for journalists to halt the doom and gloom narrative around the climate crisis and instead reframe the narrative with a solutions approach. Journalist Sherry Ricchiardi examines how to tell such solutions stories with data by highlighting case studies from Unbias The News and the BBC.",
-    "url": "https://datajournalism.com/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "What can data journalists do to report on Internet shutdowns, which are becoming increasingly common by governments? This article provides a guide with real-world examples you can use to raise your voice.",
-    "url": "https://datajournalism.com/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Reporting beyond the case numbers: How to brainstorm COVID-19 data story ideas",
-    "url": "https://datajournalism.com/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "It is a free online restyler that converts a chart (Excel/Google Sheets) or, for example, a...\"",
-    "url": "https://datajournalism.com/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "\"In these chart-builder videos some common data presentation mistakes are made. for example the scatter plot in this...\"",
-    "url": "https://datajournalism.com/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The business case for data journalism",
-    "url": "https://datajournalism.com/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Journalists, human rights workers and others are constantly making use of open data, user-generated content and other open source information to produce critically important investigations of everything from conflict zones to human rights abuse cases and international corruption.",
-    "url": "https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "It’s all thanks to open source information and user-generated content. As chapters and case studies in this Handbook detail, this same material is being used by investigative journalists in Africa and by groups such as Amnesty International and WITNESS to expose fraud, document war crimes and to help the wrongly accused defend themselves in court.",
-    "url": "https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This companion to the original Verification Handbook offers detailed guidance and illustrative case studies to help journalists, human rights workers and others verify and use open source information and user-generated content in service of investigative projects.",
-    "url": "https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "The time is now for journalists to halt the doom and gloom narrative around the climate crisis and instead reframe the narrative with a solutions approach. Journalist Sherry Ricchiardi examines how to tell such solutions stories with data by highlighting case studies from Unbias The News and the BBC.",
@@ -170,6 +114,62 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "実例": [
+   {
+    "quote": "The time is now for journalists to halt the doom and gloom narrative around the climate crisis and instead reframe the narrative with a solutions approach. Journalist Sherry Ricchiardi examines how to tell such solutions stories with data by highlighting case studies from Unbias The News and the BBC.",
+    "url": "https://datajournalism.com/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "What can data journalists do to report on Internet shutdowns, which are becoming increasingly common by governments? This article provides a guide with real-world examples you can use to raise your voice.",
+    "url": "https://datajournalism.com/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Reporting beyond the case numbers: How to brainstorm COVID-19 data story ideas",
+    "url": "https://datajournalism.com/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "It is a free online restyler that converts a chart (Excel/Google Sheets) or, for example, a...\"",
+    "url": "https://datajournalism.com/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "\"In these chart-builder videos some common data presentation mistakes are made. for example the scatter plot in this...\"",
+    "url": "https://datajournalism.com/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The business case for data journalism",
+    "url": "https://datajournalism.com/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Journalists, human rights workers and others are constantly making use of open data, user-generated content and other open source information to produce critically important investigations of everything from conflict zones to human rights abuse cases and international corruption.",
+    "url": "https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "It’s all thanks to open source information and user-generated content. As chapters and case studies in this Handbook detail, this same material is being used by investigative journalists in Africa and by groups such as Amnesty International and WITNESS to expose fraud, document war crimes and to help the wrongly accused defend themselves in court.",
+    "url": "https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This companion to the original Verification Handbook offers detailed guidance and illustrative case studies to help journalists, human rights workers and others verify and use open source information and user-generated content in service of investigative projects.",
+    "url": "https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "The time is now for journalists to halt the doom and gloom narrative around the climate crisis and instead reframe the narrative with a solutions approach. Journalist Sherry Ricchiardi examines how to tell such solutions stories with data by highlighting case studies from Unbias The News and the BBC.",
@@ -189,32 +189,32 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/yosatonet/n/ne02cbf66600a",
+    "url": "https://note.com/kazukio/n/n6d006d6486c3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/everprogress/n/nde8351a93d60",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/4989er/n/n40c8fd7dc601",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/g4nm0d0k1/n/n41efba6f3051",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/red_structure/n/na2c79b00d217",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://note.com/kazukio/n/nf178e4d3f085",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/arima_planning/n/n0ab5b6e24474",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/domonjo01/n/n7b6775deeeca",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsubasatada/n/n78f386a76b0f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/narumi_ai/n/n92c935c67d6d",
     "status": "ok",
     "method": "http"
    },
@@ -249,42 +249,32 @@
     "method": "http"
    },
    {
-    "url": "https://product.sct.co.jp/blog/security/what-is-osint",
+    "url": "https://ethosrisk.com/blog/osint-best-practices/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fokfn%2Fopendatahandbook%2Fedit%2Fmaster%2Fglossary%2Fja%2Fterms%2Fdata-journalism%2Findex.md",
+    "url": "https://www.sentinelone.com/ja/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.main.whoisxmlapi.com/blog/best-free-osint-tools",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003510-att/f55m8k000000358r.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://tools.osintnewsletter.com/submission-guide",
+    "url": "https://www.largitdata.com/ja/knowledge/ai-assisted-osint-briefing/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://i-intelligence.eu/uploads/public-documents/OSINT_Handbook_2020.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://hwdream.com/about_osint/",
+    "url": "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.meti.go.jp/policy/netsecurity/wg3/2_bessatsu1_20210419.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mediatechnology.jp/entry/AllofOSINT",
+    "url": "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
     "status": "ok",
     "method": "http"
    },
@@ -309,7 +299,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.adaptivesecurity.com/blog/social-media-osint",
+    "url": "https://nationalpress.org/topic/osint-basics-any-journalist-can-use-now/",
     "status": "ok",
     "method": "http"
    },
@@ -324,18 +314,22 @@
   {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） site:note.com",
    "results": [
-    "https://note.com/yosatonet/n/ne02cbf66600a",
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://note.com/everprogress/n/nde8351a93d60",
+    "https://note.com/4989er/n/n40c8fd7dc601",
+    "https://note.com/g4nm0d0k1/n/n41efba6f3051",
+    "https://note.com/red_structure/n/na2c79b00d217",
     "https://note.com/kazukio/n/nf178e4d3f085",
+    "https://note.com/yosatonet/n/ne02cbf66600a",
     "https://note.com/arima_planning/n/n0ab5b6e24474",
-    "https://note.com/domonjo01/n/n7b6775deeeca",
-    "https://note.com/tsubasatada/n/n78f386a76b0f",
-    "https://note.com/narumi_ai/n/n92c935c67d6d",
-    "https://note.com/clean_broom590/n/n49ea7629e4c4"
+    "https://note.com/clean_broom590/n/n49ea7629e4c4",
+    "https://note.com/domonjo01/n/n7b6775deeeca"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 12
   },
   {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） note",
@@ -347,25 +341,7 @@
     "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
     "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
     "https://product.sct.co.jp/blog/security/what-is-osint",
-    "https://note.com/kazukio/n/n6d006d6486c3",
-    "https://sector035.nl/articles/2021-42"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） やり方",
-   "results": [
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://product.sct.co.jp/blog/security/what-is-osint",
-    "https://github.com/okfn/opendatahandbook/edit/master/glossary/ja/terms/data-journalism/index.md",
-    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
-    "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
-    "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003510-att/f55m8k000000358r.pdf",
-    "https://tools.osintnewsletter.com/submission-guide",
-    "https://i-intelligence.eu/uploads/public-documents/OSINT_Handbook_2020.pdf",
+    "https://note.com/4989er/n/n40c8fd7dc601",
     "https://hwdream.com/about_osint/"
    ],
    "engines": [
@@ -374,17 +350,23 @@
    "n_hits": 9
   },
   {
+   "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） やり方",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） 事例",
    "results": [
+    "https://ethosrisk.com/blog/osint-best-practices/",
     "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
-    "https://product.sct.co.jp/blog/security/what-is-osint",
-    "https://www.sun-denshi.co.jp/df/shadowdragon-news/shadowdragon-news-982/",
-    "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
-    "https://hwdream.com/about_osint/",
-    "https://www.meti.go.jp/policy/netsecurity/wg3/2_bessatsu1_20210419.pdf",
-    "https://www.mediatechnology.jp/entry/AllofOSINT"
+    "https://www.youtube.com/watch?v=lr-4eNnBKNA",
+    "https://www.sentinelone.com/ja/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
+    "https://ja.main.whoisxmlapi.com/blog/best-free-osint-tools",
+    "https://www.largitdata.com/ja/knowledge/ai-assisted-osint-briefing/",
+    "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html",
+    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
+    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/"
    ],
    "engines": [
     "yahoo_jp"
@@ -398,10 +380,10 @@
     "https://www.publicmediaalliance.org/tools/fact-checking-investigative-journalism/",
     "https://gijn.org/stories/investigating-with-databases-verifying-data-quality/",
     "https://verificationhandbook.com/downloads/verification.handbook.pdf",
-    "https://www.adaptivesecurity.com/blog/social-media-osint",
-    "https://researchguides.journalism.cuny.edu/factchecking-verification/UGC-verification",
     "https://nationalpress.org/topic/osint-basics-any-journalist-can-use-now/",
-    "https://library.oapen.org/bitstream/handle/20.500.12657/47509/9789048542079.pdf",
+    "https://researchguides.journalism.cuny.edu/factchecking-verification/UGC-verification",
+    "https://www.adaptivesecurity.com/blog/social-media-osint",
+    "https://ethicaljournalismnetwork.org/verification-handbook-for-investigative-reporting",
     "https://ejc.net/resources/verification-handbook-1",
     "https://datajournalism.com/read/handbook/verification-1"
    ],
@@ -409,84 +391,89 @@
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "site:note.com データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る）",
    "results": [
+    "https://note.com/4989er/n/n40c8fd7dc601",
+    "https://note.com/g4nm0d0k1/n/n41efba6f3051",
+    "https://note.com/red_structure/n/na2c79b00d217",
+    "https://note.com/macccoto_lab/n/n1352c0f43a97",
     "https://note.com/ikeppasan/n/ne59dda95052e",
     "https://note.com/yosatonet/n/ne02cbf66600a",
-    "https://note.com/crisp_moraea843/n/n6be55f2b06fb",
+    "https://note.com/kazukio/n/nf178e4d3f085",
+    "https://note.com/arima_planning/n/n0ab5b6e24474",
     "https://note.com/domonjo01/n/n7b6775deeeca",
-    "https://note.com/ready_clam4260/n/n5b8c1cd11954",
-    "https://note.com/clean_broom590/n/n49ea7629e4c4",
-    "https://note.com/kazukio/n/nf178e4d3f085"
+    "https://note.com/ready_clam4260/n/n5b8c1cd11954"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 11
   },
   {
    "query": "site:x.com データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る）",
    "results": [
-    "https://x.com/datajournalism",
-    "https://x.com/saito_kentaro_/status/2120151733682749780",
-    "https://x.com/nkinvestigation",
-    "https://x.com/upfjapan/status/2059257864250925248",
-    "https://x.com/saito_kentaro_/status/2036827288227217737",
-    "https://x.com/hide2951889/status/2055501292324466780",
-    "https://x.com/yuichy02/status/2126453345242276094"
+    "https://x.com/osint_news"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 1
   },
   {
    "query": "site:linkedin.com データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る）",
    "results": [
-    "https://uk.linkedin.com/in/matthew-davis-98134114",
-    "https://uk.linkedin.com/in/douwe-van-gijn",
-    "https://ch.linkedin.com/showcase/gijn-en-français/",
-    "https://www.linkedin.com/pulse/essential-strategies-verifying-data-accuracy-nokuthaba-h-z-mathema-btwvf",
-    "https://jp.linkedin.com/pulse/how-verify-data-cleaning-process-checklist-sheik-shahul-m-iktic?tl=ja",
-    "https://jp.linkedin.com/pulse/from-chaos-confidence-power-data-validation-migration-muraleedhara-luirc?tl=ja",
-    "https://www.linkedin.com/posts/global-investigative-journalism-network_gijn-masterclass-round-up-data-journalism-activity-7492856814422732800-teRe"
+    "https://www.linkedin.com/top-content/technology/cybersecurity-tools-and-testing/how-to-validate-osint-findings/",
+    "https://www.linkedin.com/top-content/technology/cybersecurity-tools-and-testing/accessing-and-verifying-osint-breach-data/",
+    "https://jp.linkedin.com/pulse/how-hackers-exploit-osint-find-vulnerabilities-sonny-sehgal-tu4te?tl=ja",
+    "https://jp.linkedin.com/pulse/what-osint-investigation-why-does-matter-ethos-risk-services-h8bfe?tl=ja",
+    "https://www.linkedin.com/top-content/technology/ethical-hacking-techniques/how-to-conduct-practical-osint-investigations/",
+    "https://jp.linkedin.com/pulse/osint-tools-investigative-journalists-vijay-gupta--jbhvc?tl=ja",
+    "https://jp.linkedin.com/pulse/how-extract-information-from-websites-automated-osint-gupta--hfi9c?tl=ja",
+    "https://jp.linkedin.com/pulse/osint-tools-you-can-practise-safely-tryhackme-frqqe?tl=ja",
+    "https://www.linkedin.com/pulse/osint-investigations-practical-guide-security-teams-getdefendis-epthe",
+    "https://jp.linkedin.com/pulse/comprehensive-osint-resources-guide-james-henning-zjn1e?tl=ja"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る）",
    "results": [
+    "https://www.facebook.com/help/warnings?locale=ja_JP",
+    "https://www.facebook.com/help/975917226081685?locale=ja_JP",
     "https://www.facebook.com/groups/498284983562174/",
     "https://www.facebook.com/WatchdogAccuracyNewsJapan/",
-    "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/editors-pick-best-of-data-journalism-from-20252025-was-defined-by-global-upheava/1271848334984265/",
     "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/events/",
-    "https://www.facebook.com/data.driven.journalism/",
-    "https://www.facebook.com/gijnAfrica/",
-    "https://www.facebook.com/WatchdogAccuracyNewsJapan/posts/お知らせファクトチェック-イニシアティブｆｉｊがnpo法人になりましたこのたび日本報道検証機構はｆｉｊの会員となり日本で初めてファクトチェックを実施してきた実績/1871285862943536/"
+    "https://www.facebook.com/groups/915424581997053/",
+    "https://www.facebook.com/ffwpu.spokesperson/posts/upf-japan-official-20260526検証インタビュー客観的データが浮き彫りにする暴走報道の真実-著述家加藤文宏氏eng-sub2022年の安倍/957840017062866/",
+    "https://www.facebook.com/WatchdogAccuracyNewsJapan/posts/お知らせファクトチェック-イニシアティブｆｉｊがnpo法人になりましたこのたび日本報道検証機構はｆｉｊの会員となり日本で初めてファクトチェックを実施してきた実績/1871285862943536/",
+    "https://www.facebook.com/afujimura/posts/日経新聞が昨日に続き力のこもったデータビジュアル調査報道売買されるあなたの居場所の実態をデータブローカーらと接触した上で検証した非購読者でも閲覧できるようなので/10165437169645842/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） note 社長",
    "results": [
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://note.com/hwtnv/n/n0ad7dbf32718",
-    "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
-    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
-    "https://product.sct.co.jp/blog/security/what-is-osint",
+    "https://www.tisi.jp/special/security-diagnosis-column-019/",
+    "https://www.youtube.com/watch?v=lr-4eNnBKNA",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://www.sentinelone.com/ja/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
+    "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html",
+    "https://www.sun-denshi.co.jp/df/shadowdragon-news/shadowdragon-news-982/",
+    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
     "https://note.com/4989er/n/n40c8fd7dc601",
-    "https://www.youtube.com/watch?v=mVzcLDKHvyc",
-    "https://osint.dev/articles",
-    "https://x.com/osint_journo"
+    "https://www.octoparse.jp/blog/what-is-osint"
    ],
    "engines": [
     "yahoo_jp"
@@ -496,15 +483,15 @@
   {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） X 投稿",
    "results": [
-    "https://ethosrisk.com/blog/osint-best-practices/",
-    "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://www.youtube.com/watch?v=lr-4eNnBKNA",
-    "https://support.site24x7.com/portal/ja/community/topic/complaince-report-in-digital-risk-analyzer",
-    "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html",
-    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
-    "https://www.octoparse.jp/blog/what-is-osint",
-    "https://www.sans.org/webcasts/nextstep-osint-practical-image-video-verification-techniques-ja",
-    "https://osint.jp/"
+    "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://product.sct.co.jp/blog/security/what-is-osint",
+    "https://www.reddit.com/r/Journalism/comments/1hj6vt8/how_do_i_get_started_in_osint/?tl=ja",
+    "https://x.com/DailyOsint",
+    "https://codebook.machinarecord.com/security-glossary/osint/",
+    "https://www.scribd.com/document/1066488984/The-X-OSINT-Investigation-Guide",
+    "https://jpsec.ai/7th-osint/",
+    "https://osint.dev/articles"
    ],
    "engines": [
     "yahoo_jp"
@@ -514,29 +501,29 @@
   {
    "query": "data journalism spreadsheet checks verification handbook OSINT best practices site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/global-investigative-journalism-network_international-research-guide-how-to-find-activity-7516062132875112448-Jc5Y",
-    "https://fr.linkedin.com/in/mariannebouchart",
+    "https://www.linkedin.com/pulse/introducing-osint-handbook-comprehensive-guide-odi4c",
     "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-xbj0f",
-    "https://www.linkedin.com/top-content/recruitment-hr/reference-checking-techniques/how-to-verify-engineering-information-sources/",
-    "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-ajkgf",
-    "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-vpv4f",
-    "https://www.linkedin.com/in/gisela-perez-de-acha",
-    "https://www.linkedin.com/posts/ayushmeshram22_cybersecurity-osint-threatintelligence-activity-7393891310157516800-U8wx",
+    "https://www.linkedin.com/top-content/technology/online-privacy-tools/osint-tools-for-digital-footprint-checks/",
+    "https://www.linkedin.com/posts/nathanielfried_verification-is-the-backbone-of-good-osint-activity-7438263480828420097-bkWm",
+    "https://fr.linkedin.com/in/mariannebouchart",
+    "https://www.linkedin.com/pulse/open-source-intelligence-osint-essential-guide-law-joshua-mcafee-iq92c",
     "https://www.linkedin.com/posts/pete-sherlock-99080a167_a-few-people-have-reached-out-on-here-recently-activity-7505667048425992194-141y",
-    "https://www.linkedin.com/top-content/technology/ethical-hacking-techniques/open-source-intelligence-osint/"
+    "https://www.linkedin.com/pulse/curated-osint-best-practices-2024-dark-watch-oid1e",
+    "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-ajkgf",
+    "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-vpv4f"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ26頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ26頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ24頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ24頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 8,
+ "runs": 9,
  "first_researched_at": "2026-11-07T23:55:56.211871+00:00"
 }

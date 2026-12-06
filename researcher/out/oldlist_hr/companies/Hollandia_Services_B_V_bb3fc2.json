@@ -1,0 +1,467 @@
+{
+ "name": "Hollandia Services B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T11:42:08.732407+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Hollandia Services BV - Company Profile and News — Hollandia Services B.V. was founded in 2019. The company's line of business includes manufacturing fabricated structural metal and steel and other metal products for structural purposes.",
+    "url": "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "pass": 3
+   },
+   {
+    "quote": "Business Directory - Dun & BradstreetHollandia BV - Company Profile and News - Bloomberg MarketsHollandia Services B.V. full company profile on CreditsafeHome - Hollandia Fuel B.V. — Use our commercial database of more than 120 million business records & industry directory for company research & industry analysis. Start sales research here. Hollandia BV constructs steel infrastructures on water an",
+    "url": "https://www.dnb.com/business-directory/company-profiles.hollandia_services_bv.0903de8e4cdb5907dfee1111c4ec9937.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hollandia Services | Krimpen aan den IJssel - FacebookHollandia Services BV - FacebookBakkerij Hollandia N.V | Paramaribo - FacebookHollandia steigerverhuur BV | Amsterdam - FacebookDirecteur bij Hollandia Services - FacebookHollandia BV - FacebookHollandia Offshore B.V. | Krimpen aan den IJssel - Facebook May 6, 2021 · Machinery B.V. de tandkransen. De beide aandrijfwerken zullen bij Hollandia Se",
+    "url": "https://www.facebook.com/hollandiaservices/",
+    "pass": 3
+   },
+   {
+    "quote": "Hollandia steigerverhuur BV | Amsterdam - FacebookDirecteur bij Hollandia Services - FacebookHollandia BV - FacebookHollandia Offshore B.V. | Krimpen aan den IJssel - Facebook May 18, 2026 · Hollandia steigerverhuur BV In samenwerking met Dodo Steigers B.V. hebben we deze kerstboom opgebouwd op verzoek van een bedrijf in Obdam. #hollandiasteigerverhuur #steigerbouw #scaffolding #christmas #kerstbo",
+    "url": "https://www.facebook.com/hollandiasteigerverhuur/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://hollandia.biz/en/home-services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hollandia.biz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hollandia_services_bv.0903de8e4cdb5907dfee1111c4ec9937.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://leaninstituut.nl/en/case-studies/hollandia-services-kaizen-event/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hollandia.biz/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.signify.com/global/case-studies/hollandia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mydatainsightspvtltd.com/case-studies/hollandia-dairy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudways.com/blog/seo-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/hollandia-services",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Hollandia+Services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/63544-78",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/hollandia-bv/399430789",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/hollandiaservices/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hollandiasteigerverhuur/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Hollandia Services B.V.",
+   "results": [
+    "https://hollandia.biz/en/home-services/",
+    "https://hollandia.biz/",
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://xk.kompass.com/c/hollandia-services-b-v/nl522605/",
+    "https://nl.linkedin.com/company/hollandia-services",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/hollandia-services-b-v-krimpen-aan-den-ijssel-59402075-000028703979",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Hollandia Services B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://hollandia.biz/en/home-services/",
+    "https://xk.kompass.com/c/hollandia-services-b-v/nl522605/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310",
+    "https://hollandia.biz/en/contact-services/",
+    "https://www.bloomberg.com/profile/company/3780752Z:NA",
+    "https://www.dnb.com/business-directory/company-profiles.hollandia_services_bv.0903de8e4cdb5907dfee1111c4ec9937.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. 株式会社",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://hollandia.biz/en/home-services/",
+    "https://hollandia.biz/en/contact-services/",
+    "https://xk.kompass.com/c/hollandia-services-b-v/nl522605/",
+    "https://www.bloomberg.com/profile/company/3780752Z:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310",
+    "https://www.dnb.com/business-directory/company-profiles.hollandia_services_bv.0903de8e4cdb5907dfee1111c4ec9937.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｈｏｌｌａｎｄｉａ　Ｓｅｒｖｉｃｅｓ　Ｂ．Ｖ．",
+   "results": [
+    "https://hollandia.biz/",
+    "https://hollandia.biz/en/home-services/",
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310",
+    "https://www.creditsafe.com/business-index/en-ie/company/hollandia-services-bv-nl03580310",
+    "https://nl.linkedin.com/company/hollandia-services",
+    "https://xk.kompass.com/c/hollandia-services-b-v/nl522605/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HollandiaServicesB.V.",
+   "results": [
+    "https://hollandia.biz/en/home-services/",
+    "https://hollandia.biz/home-services/",
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://xk.kompass.com/c/hollandia-services-b-v/nl522605/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310",
+    "https://nl.linkedin.com/company/hollandia-services",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/hollandia-services-b-v-krimpen-aan-den-ijssel-59402075-000028703979"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://hollandia.biz/en/home-services/",
+    "https://hollandia.biz/",
+    "https://www.dnb.com/business-directory/company-profiles.hollandia_services_bv.0903de8e4cdb5907dfee1111c4ec9937.html",
+    "https://www.bloomberg.com/profile/company/3780752Z:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310",
+    "https://hollandiafuel.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. 日本",
+   "results": [
+    "https://hollandia.biz/en/home-services/",
+    "https://hollandia.biz/",
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.hollandia_services_bv.0903de8e4cdb5907dfee1111c4ec9937.html",
+    "https://jp.linkedin.com/company/hollandia-b.v.",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310",
+    "https://xk.kompass.com/c/hollandia-services-b-v/nl522605/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. K.K.",
+   "results": [
+    "https://hollandia.biz/en/home-services/",
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://hollandia.biz/home-services/",
+    "https://xk.kompass.com/c/hollandia-services-b-v/nl522605/",
+    "https://www.bloomberg.com/profile/company/3780752Z:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310",
+    "https://www.dnb.com/business-directory/company-profiles.hollandia_services_bv.0903de8e4cdb5907dfee1111c4ec9937.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Hollandia Services B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://vialtopartners.com/ja/home-page"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://hollandia.biz/en/home-services/",
+    "https://hollandia.biz/",
+    "https://www.dnb.com/business-directory/company-profiles.hollandia_services_bv.0903de8e4cdb5907dfee1111c4ec9937.html",
+    "https://www.bloomberg.com/profile/company/3780752Z:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/hollandia-services-bv-nl03580310",
+    "https://hollandiafuel.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. manufacturing customer case study",
+   "results": [
+    "https://leaninstituut.nl/en/case-studies/hollandia-services-kaizen-event/",
+    "https://hollandia.biz/en/",
+    "https://www.signify.com/global/case-studies/hollandia",
+    "https://mydatainsightspvtltd.com/case-studies/hollandia-dairy",
+    "https://hollandia.biz/en/projecten-systems/",
+    "https://cape.nl/klantcase/hollandia/",
+    "https://www.fluxpower.com/download-case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.cloudways.com/blog/seo-reseller/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.vendasta.com/blog/seo-reseller-services/",
+    "https://www.vendasta.com/blog/best-white-label-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/hollandia-services",
+    "https://growjo.com/company/Hollandia+Services",
+    "https://pitchbook.com/profiles/company/63544-78",
+    "https://www.zoominfo.com/c/hollandia-bv/399430789",
+    "https://prospeo.io/c/hollandia-infra-revenue",
+    "https://rocketreach.co/hollandia-services-profile_b44be37bfcf02816",
+    "https://rocketreach.co/hollandia-corporate-profile_b5c2fd6cf42e0f07"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Hollandia Services B.V.",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tag/わたしの知らない子どもたち",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/nosuke0607/n/n09d02c47e173"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Hollandia Services B.V.",
+   "results": [
+    "https://x.com/KZRVHollandia",
+    "https://x.com/hollandiahoorn",
+    "https://jf.x.com/images/media-preview/2125534072269427022",
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://x.com/HollandiaHvv",
+    "https://x.com/hollandia_ng",
+    "https://x.com/visisoftware/status/1403266040533078017"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Hollandia Services B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/hollandia-services",
+    "https://nl.linkedin.com/company/hollandia-b.v.",
+    "https://www.linkedin.com/company/hollandia-forwarding-b.v.",
+    "https://www.linkedin.com/company/hollandia-structures",
+    "https://www.linkedin.com/company/hollandia-systems",
+    "https://nl.linkedin.com/in/andré-van-den-oever-45345ab6",
+    "https://nl.linkedin.com/in/salihaltindis"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Hollandia Services B.V.",
+   "results": [
+    "https://www.facebook.com/hollandiaservices/",
+    "https://www.facebook.com/Hollandia-Services-BV-847048281976324/",
+    "https://www.facebook.com/100089504014476/",
+    "https://www.facebook.com/hollandiasteigerverhuur/",
+    "https://www.facebook.com/Directeur-bij-Hollandia-Services-105169515977475/",
+    "https://www.facebook.com/Hollandia-BV-650856431604678/",
+    "https://www.facebook.com/pages/Hollandia-Offshore-BV/1085637348115479/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hollandia Services B.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Hollandia Services B.V. X 投稿",
+   "results": [
+    "https://x.com/Hollandiabv",
+    "https://hollandia.biz/home-services/",
+    "https://hollandia.biz/",
+    "https://www.bloomberg.com/profile/company/2387435D:NA",
+    "https://x.com/visisoftware/status/1403266040533078017",
+    "https://nl.linkedin.com/company/hollandia-services",
+    "https://reyda.ai/suppliers/hollandia-services-b-v-4d67529f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）"
+ }
+}

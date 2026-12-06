@@ -96,7 +96,7 @@
   - www.valcun.be と 3dprint.com：品目の重なり 1/1（100%）
   - 3dprintingindustry.com と www.voxelmatters.com：品目の重なり 2/2（100%）
   - www.voxelmatters.com と www.valcun.be：品目の重なり 1/2（50%）
-  - www.voxelmatters.com と www.bybit.com：品目の重なり 1/2（50%）
+  - www.voxelmatters.com と www.snowx.com：品目の重なり 1/2（50%）
   - www.voxelmatters.com と 3dprint.com：品目の重なり 1/2（50%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）

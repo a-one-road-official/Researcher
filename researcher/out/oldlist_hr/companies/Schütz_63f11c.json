@@ -1,0 +1,967 @@
+{
+ "name": "Schütz",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T11:09:43.176151+00:00",
+ "official_url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "With our Internet pages regarding our location in the Japan, we would like to provide you with dedicated information about our activities in the Japanese market.",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer a comprehensive programme of original parts and accessories for SCHÜTZ IBCs and drums.",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In Japan, the first production of IBC in Asia-Pacific region was commenced in 1998. One and a half decades later, new factory equipped with state-of-the-art facilities SCHÜTZ proud was inaugurated in Hadano, Kanagawa prefecture in 2014 …",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our comprehensive range of services and products for packaging and logistics.",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Circular Economy meets Technology: Consistently expanding our global presence",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Contamination-free, sustainable, efficient: The SCHÜTZ IMPELLER homogenises viscous products in closed IBCs",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimal force distribution, designed for automated logistics: 3-skid steel pallet goes into series production",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Better protection during forklift operation: a new composite solution for steel pallet bottom groups",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Double fire protection, easy handling: our new IBC for sensitive products",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A systematic approach to steel: Efficient load securing and a wide choice of steel drums for challenging contents",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven millions of times, continuously developed: GREEN LAYER technology for all plastic packaging",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "On-Site, just in time: SCHÜTZ invests in a state-of-the-art IBC production facility at BASF’s main plant",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In Ako in the Hyōgo prefecture, SCHÜTZ Japan is now producing new IBCs and is also preparing to commission a reconditioning line of the highest technical standards.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "The high-tech plant built on the approximately 30,000 m2 site boasts infrastructure that has been planned down to the smallest detail.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "The layout and equipment of the new SCHÜTZ site complies with the highest production requirements, and there is sufficient capacity on the spacious site for future expansion.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "With a powerful multi-layer extrusion blow-moulding line for the production of IBC inner bottles and a highly automated assembly line, the new site in Japan manufactures SCHÜTZ containers with maximum quality and efficiency.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "Eco-friendly reprocessing of used containers",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "Production meets the highest standards of cleanliness and risk minimisation, and preparations are being made for system certification according to FSSC 22000 (Food Safety System Certification). A state-of-the-art reconditioning line rounds off the local portfolio and handles the eco-friendly reprocessing of used containers, which are collected by the SCHÜTZ TICKET SERVICE (STS) after emptying.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "The new production plant enables optimisation of the supply chains of our many customers in the region, both economically and environmentally.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "JP-Hyogo Pref. 678-1231",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   },
+   {
+    "quote": "(Duration approx. 2h 40m)",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   },
+   {
+    "quote": "Option 1 (Duration approx. 4h 50m)",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   },
+   {
+    "quote": "Option 2 (Duration approx. 5h 10m)",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   },
+   {
+    "quote": "For SCHÜTZ sustainability means consistently aligning all structures and processes to ensure that long term",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Circular Economy meets Technology: Consistently expanding our global presence",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Contamination-free, sustainable, efficient: The SCHÜTZ IMPELLER homogenises viscous products in closed IBCs",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Optimal force distribution, designed for automated logistics: 3-skid steel pallet goes into series production",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Better protection during forklift operation: a new composite solution for steel pallet bottom groups",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Double fire protection, easy handling: our new IBC for sensitive products",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A systematic approach to steel: Efficient load securing and a wide choice of steel drums for challenging contents",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Proven millions of times, continuously developed: GREEN LAYER technology for all plastic packaging",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "On-Site, just in time: SCHÜTZ invests in a state-of-the-art IBC production facility at BASF’s main plant",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Modernizing logistics with smart, connected processes for Schütz",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Parenteral & solids processing",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery & process equipment",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Products & Technologies",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Reconstituted tobacco processing",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Our fundamentals in practice",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Modernizing logistics with smart, connected processes for SCHÜTZ",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Schütz implemented a modern SAP Extended Warehouse Management (EWM) system with SAP MFS and intuitive SAPUI5 interfaces, standardizing warehouse processes across sites.",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "The solution was deployed without interrupting ongoing operations, with full production and logistics capabilities immediately available from day one.",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Higher transparency and faster processing times",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "The new SAP logistics platform increased process visibility, optimized stock control, and shortened order-to-delivery times while reducing warehouse costs.",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "In other words, standard security practices remain the right course of action. However, unless you upgrade those measures from \"doing it someday\" to \"doing it today,\" you will not be in time. Now that an attacker's attempts no longer pause for human schedules, procrastination on the defender's part directly turns into a vulnerability.",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is accessible from the internet side at your home or workplace? Router admin panels, NAS devices, surveillance cameras, remote desktops, VPNs, webmail. You can safely assume that anything you haven't counted is left unprotected.",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Device default passwords left unchanged, passwords guessable from names or birthdays, or identical passwords used for admin panels and user accounts. This is precisely where AI agents strike first.",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Interview with Swiss public broadcaster SRF (November 26, 2026, Director Florian Schütz) and coverage by The Hacker News on November 27, 2026, \"Switzerland Confirms First AI-Assisted Cyberattacks Breached Critical Infrastructure Operators\":",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This article was drafted by an AI agent that researched primary sources, then reviewed and published by the human CEO.",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Fast, flexible, worldwide and efficient collection and reconditioning of used IBCs – we offer our customers a unique service in all the key industrial regions around the world.",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In Japan, the first production of IBC in Asia-Pacific region was commenced in 1998. One and a half decades later, new factory equipped with state-of-the-art facilities SCHÜTZ proud was inaugurated in Hadano, Kanagawa prefecture in 2014 …",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "On-Site, just in time: SCHÜTZ invests in a state-of-the-art IBC production facility at BASF’s main plant",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The high-tech plant built on the approximately 30,000 m2 site boasts infrastructure that has been planned down to the smallest detail.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "The new production plant enables optimisation of the supply chains of our many customers in the region, both economically and environmentally.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "Kamigori – SCS Ako plant Taxi",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   },
+   {
+    "quote": "Machine, plant and tool construction",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Model & mould manufacturing",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "On-Site, just in time: SCHÜTZ invests in a state-of-the-art IBC production facility at BASF’s main plant",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse automation & intralogistics",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse palletizing & depalletizing",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse management & control software",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Schütz implemented a modern SAP Extended Warehouse Management (EWM) system with SAP MFS and intuitive SAPUI5 interfaces, standardizing warehouse processes across sites.",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "The new SAP logistics platform increased process visibility, optimized stock control, and shortened order-to-delivery times while reducing warehouse costs.",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock the full case study",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Get the full details on the challenges and extraordinary outcomes. Download the complete case study.",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Innovating industrial efficiency – for a smarter, connected tomorrow",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Interview with Swiss public broadcaster SRF (November 26, 2026, Director Florian Schütz) and coverage by The Hacker News on November 27, 2026, \"Switzerland Confirms First AI-Assisted Cyberattacks Breached Critical Infrastructure Operators\":",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Welcome to SCHÜTZ Japan.",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With our Internet pages regarding our location in the Japan, we would like to provide you with dedicated information about our activities in the Japanese market.",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "SCHÜTZ CONTAINER SYSTEMS CO.,LTD. is the Japanese subsidiary of SCHÜTZ.",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In Japan, the first production of IBC in Asia-Pacific region was commenced in 1998. One and a half decades later, new factory equipped with state-of-the-art facilities SCHÜTZ proud was inaugurated in Hadano, Kanagawa prefecture in 2014 …",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "SCHÜTZ Japan expands network with a new site in Ako - Bulk Distributor",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ Japan expands network with a new site in Ako",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ has announced it has opened a second site in Ako, the west of Japan, in order to secure supply security for its global customers.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "In Ako in the Hyōgo prefecture, SCHÜTZ Japan is now producing new IBCs and is also preparing to commission a reconditioning line of the highest technical standards.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "With a powerful multi-layer extrusion blow-moulding line for the production of IBC inner bottles and a highly automated assembly line, the new site in Japan manufactures SCHÜTZ containers with maximum quality and efficiency.",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN – AKO // SCHÜTZ Container Systems Co. Ltd.",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   },
+   {
+    "quote": " info1japan@schuetz.net",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "SCHÜTZ CONTAINER SYSTEMS CO.,LTD. is the Japanese subsidiary of SCHÜTZ.",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Arrival from Kansai International Airport",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   },
+   {
+    "quote": "Arrival from Haneda Airport",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "シュッツ (化学メーカー) - Wikipedia — シュッツ （独: Schütz-Werke GmbH & Co. KG）は、 ドイツ ・ ゼルタース に本社を置く 化学 メーカー。 有限合資会社 である。",
+    "url": "https://ja.wikipedia.org/wiki/シュッツ_(化学メーカー)",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ JAPAN | PACKAGING SYSTEMS — In Japan, the first production of IBC in Asia-Pacific region was commenced in 1998. One and a half decades later, new factory equipped with state-of-the-art facilities SCHÜTZ proud was inaugurated in Hadano, Kanagawa prefecture in 2014 and FSSC 22000 is provided at the new factory since 2015. With the factory in Ako in Hyōgo Prefecture, which opened in 2022, SCHÜ",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/schuetz-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ Japan expands network with a new site in Ako — Jun 29, 2022 · In Ako in the Hyōgo prefecture, SCHÜTZ Japan is now producing new IBCs and is also preparing to commission a reconditioning line of the highest technical standards. The high-tech plant built on the approximately 30,000 m2 site boasts infrastructure that has been planned down to the smallest detail. The layout and equipment of the",
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN – AKO // SCHÜTZ Container Systems Co. Ltd. — SCHÜTZ Container Systems Co., Ltd. 333-3 Yamanosato Kamigori-cho Ako-gun JP-Hyogo Pref. 678-1231 Japan",
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ ジャパン | PACKAGING SYSTEMS — 日本では1998年からｱｼﾞｱ･ﾊﾟｼﾌｨｯｸ地域で初めてIBCの製造を開始しました｡ 2014年には神奈川県秦野市に工場を建設し､ｼｭｯﾂｸﾞﾙｰﾌﾟの誇る最新鋭の設備を導入しました｡ 翌2015年にはFSSC22000を取得し､従来の化学品に加え､食品･化粧品･医薬品にも今まで以上に安心して御 ...",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/ja/schuetz-シ-ャハ-ン/",
+    "pass": 3
+   },
+   {
+    "quote": "en | COMPANY - SCHÜTZ — For SCHÜTZ sustainability means consistently aligning all structures and processes to ensure that long term economic success harmonises with environmental and social responsibility. more",
+    "url": "https://www.schuetz.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ ジャパン | PACKAGING SYSTEMS — SCHÜTZ Container Systems Co., Ltd. 86-2 Soya Hadano City JP-Kanagawa Pref. 257-0031 Phone +81 463-82-1010 Fax +81 463-85-5382 info1japan@schuetz.net",
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/ja/schuetz-シ-ャハ-ン/",
+    "pass": 3
+   },
+   {
+    "quote": "Locations worldwide | COMPANY - SCHÜTZ — Japan – AKO SCHÜTZ Container Systems Co., Ltd. 333-3 Yamanosato Kamigori-cho Ako-gun JP-Hyogo Pref. 678-1231 Japan +81 791 57 2200 +81 791 52 3931 info1japan@schuetz.net Standort & Anfahrtsbeschreibung Lokale Informationen Japan – Hadano SCHÜTZ Container Systems Co. Ltd. 86-2 Soya Hadano City JP-Kanagawa Pref. 257-0031 Japan +81 463 82 ...",
+    "url": "https://www.schuetz.net/en/company/locations-worldwide/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Schütz Group as the Customer — Explore case studies featuring Schütz Group as the customer — learn how vendors and partners helped Schütz Group solve real business challenges. A family-owned global manufacturer of transport packaging and related industrial solutions, including intermediate bulk containers, plastic and steel drums, and system solutions for supply chains.",
+    "url": "https://www.casestudies.com/customer/schutz-group",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: SCHÜTZ accelerates SAP S/4HANA migration with ... — Schütz Group (Manufacturing) partnered with Valantic (Technology, Information and Internet) to solve key challenges. \"Schütz Group harmonizes 28 controlling areas with Valantic for SAP S/4HANA migration\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/valantic/case-study/schutz-group-harmonizes-28-controlling-areas-with-valantic-for-sap-s4hana-migration",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ USA | PACKAGING SYSTEMS — With SCHUETZ CONTAINER SYSTEMS, INC. we offer the collection and reconditioning of our emptied IBC all over the US and Canada. The company formerly known as Cardinal Container Services is a full-fledged subsidiary of SCHÜTZ CONTAINER SYSTEMS and has a long history as provider of sustainable services for packaging.",
+    "url": "https://www.schuetz-packaging.net/schuetz-usa/en/schuetz-usa/",
+    "pass": 3
+   },
+   {
+    "quote": "Modernizing logistics with smart, connected processes for SCHÜTZ — SCHÜTZ has implemented a powerful logistics platform using SAP EWM and MFS to seamlessly connect warehouse and production processes across its sites in Selters and Montlingen. The solution delivers shorter lead times, reduced inventory costs, and an intuitive user experience powered by SAPUI5. This case study shows how SCHÜTZ, with",
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "pass": 3
+   },
+   {
+    "quote": "Schütz GmbH & Co. KGaA Information - RocketReachSchuetz Container Revenue: Annual, Quarterly, and Historic ...SCHÜTZ Container Systems – Industry Ranking & Company Valuatio…Schütz - Overview, News & Similar companies | ZoomInfo.comSchütz (Uk) Revenue, Funding & Valuation - prospeo.io — Schütz GmbH & Co. KGaA is a Packaging and Containers Manufacturing company located in Rheinland-Pfalz, DE with $2",
+    "url": "https://rocketreach.co/schutz-gmbh-co-kgaa-profile_b4515ae8fc72c306",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ Container Systems – Industry Ranking & Company Valuatio… — SCHÜTZ Container Systems reflects growth via estimated revenue of $7.5M, team of around 200+ employees in Branchburg, with increasing traction in its field.",
+    "url": "https://compworth.com/company/schütz-container-systems",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AI Attacking \"On Its Own\"—What Changed with the 5 Attacks ... On November 26, the director of the agency, Florian Schütz, revealed the number of cases in an interview with Swiss public broadcaster SRF. Five cases were confirmed. In four of them, the attackers succeeded in breaching systems. Three of the five targeted critical infrastructure operators (including electricity, water, telecommunicatio",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AI Attacking \"On Its Own\"—What Changed with the 5 Attacks Confirmed for the First Time in Switzerland｜Phantom",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI Attacking \"On Its Own\"—What Changed with the 5 Attacks Confirmed for the First Time in Switzerland",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For Busy Readers: Key Takeaways in 3 Lines",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Swiss government agency has officially confirmed cyberattacks using AI agents for the first time. In four out of five cases, the attackers succeeded in breaching systems.",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What changed is not the \"novelty of the methods,\" but the \"speed.\" The AI searches for vulnerabilities on its own, and even if stopped, tries another tactic within seconds. The intrusion finishes before humans even notice anything amiss.",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Defensive measures can remain conventional. However, the excuse of \"let's do it next week\" no longer works. Tally externally accessible entry points, and implement updates and multifactor authentication today.",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 24, 2026, the Swiss Federal Office for Cybersecurity (BACS, and within it, the National Cyber Security Centre NCSC) announced that it had received reports of cyberattacks assisted by AI agents for the first time.",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 26, the director of the agency, Florian Schütz, revealed the number of cases in an interview with Swiss public broadcaster SRF. Five cases were confirmed. In four of them, the attackers succeeded in breaching systems. Three of the five targeted critical infrastructure operators (including electricity, water, telecommunications, etc.), and breaches succeeded in two of those as well. How",
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Markus Schütz (@m_schuetz) / X 7 48 7.6K Markus Schütz @m_schuetz Jun 19 And with brotli compression of the results, CPU utilization is now perfect",
+    "url": "https://x.com/m_schuetz",
+    "pass": 3
+   },
+   {
+    "quote": "David Schütz (@xdavidhu) / X 1 3 906 David Schütz @xdavidhu Dec 26, 2023 \"First time flying business\" - my introduction to the non-economy world:",
+    "url": "https://x.com/xdavidhu",
+    "pass": 3
+   },
+   {
+    "quote": "Hospital Puerto Montt Dr. Eduardo Schütz Schroeder Hospital Puerto Montt Dr. Eduardo Schütz Schroeder 15.4K posts Hospital Puerto Montt Dr. Eduardo Schütz Schroeder @hospitalpm Show translation 🏥 Hospital de alta complejidad 📍 Autogestionado en red 🤝 Comprometido con el cuidado y bienestar de nuestra comunidad y del sur de Chile 🇨🇱 Medical & Health",
+    "url": "https://x.com/hospitalpm",
+    "pass": 3
+   },
+   {
+    "quote": "Eva Schütz (@EvaSchutz) / Posts / X Jan 9, 2015 · Eva Schütz analysiert das neue Budget und kommt zu einem klaren Befund: Während den Bürgern neue Belastungen zugemutet werden, bleiben echte Strukturreformen aus.",
+    "url": "https://x.com/EvaSchutz",
+    "pass": 3
+   },
+   {
+    "quote": "Marcel Schütz on X: \"Mood\" / X - x.com Marcel Schütz on X: \"Mood\" / X Mood 29 Nov 2026 13:48:41",
+    "url": "https://x.com/schuetz_marcel/status/2127037030416662857",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SCHÜTZ Container Systems, Inc. - LinkedIn SCHÜTZ Container Systems, Inc. Packaging & Containers Branchburg, New Jersey 5,170 followers",
+    "url": "https://www.linkedin.com/company/schuetz-container-systems-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Schütz GmbH & Co. KGaA | LinkedIn Schütz GmbH & Co. KGaA | 11,734 followers on LinkedIn. Welcome to the world of SCHÜTZ! With our packaging systems we have revolutionised the transportation of liquid filling products and with ...",
+    "url": "https://www.linkedin.com/company/schuetz-gmbh-co-kgaa/?originalSubdomain=de",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ (Ireland) Ltd. - LinkedIn SCHÜTZ (Ireland) Ltd. | 119 followers on LinkedIn. With our Internet pages regarding our location in Ireland, we would like to provide you with dedicated information ...",
+    "url": "https://ie.linkedin.com/company/schütz-ireland-limited/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHÜTZ ELSA, S.A. de C.V. | LinkedIn SCHÜTZ ELSA es líder en el suministro de envases industriales en México. El portafolio de productos de la compañía incluyen IBCs, tambores de acero, polietileno y fibra de papel y otros envases de plástico. Como parte de la red de producción y servicio de SCHÜTZ, SCHÜTZ ELSA ofrece sistemas de envase estandarizados y con aprobación UN así como el servicio de re",
+    "url": "https://mx.linkedin.com/company/schütz-elsa-sa-de-cv",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Schutz | Aventura FL - FacebookSchuetz Dental International | Rosbach vor der Höhe - FacebookSchutz - FacebookSchuetz Dental | Rosbach vor der Höhe - FacebookGasthaus Schütz | Langgöns - FacebookSchutz Industrial Lubricants & Specialties | El Llano - FacebookSchutz Tech - Facebook Sep 20, 2025 · Schutz, Aventura. 1,981,835 followers · 368 talking about this. Welcome to the official Facebook page o",
+    "url": "https://www.facebook.com/SchutzShoes/",
+    "pass": 3
+   },
+   {
+    "quote": "Schuetz Dental International | Rosbach vor der Höhe - Facebook Nov 14, 2026 · Schuetz Dental International, Rosbach vor der Höhe. 1,018 followers · 75 talking about this · 1 was here. Schütz Dental - Your manufacturer of dental products \"Made in Germany\" Schütz Dental has been...",
+    "url": "https://www.facebook.com/schuetz.dental.international/",
+    "pass": 3
+   },
+   {
+    "quote": "Schutz - FacebookSchuetz Dental | Rosbach vor der Höhe - FacebookGasthaus Schütz | Langgöns - FacebookSchutz Industrial Lubricants & Specialties | El Llano - FacebookSchutz Tech - Facebook Nov 24, 2026 · Welcome to Schutz Surf Club. Brisa do mar, dias de sol e sandálias que traduzem o espírito leve do verão. Come with us. Schuetz Dental, Rosbach vor der Höhe. 6,028 likes · 103 talking about this ·",
+    "url": "https://www.facebook.com/schutzoficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Schuetz Dental | Rosbach vor der Höhe - FacebookGasthaus Schütz | Langgöns - FacebookSchutz Industrial Lubricants & Specialties | El Llano - FacebookSchutz Tech - Facebook Schuetz Dental, Rosbach vor der Höhe. 6,028 likes · 103 talking about this · 350 were here. Schütz Dental - Ihr Hersteller für Dental-Produkte \"Made in Germany\" Gasthaus Schütz, Langgöns. 783 followers · 96 talking about this · ",
+    "url": "https://www.facebook.com/schuetz.dental/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.schuetz-packaging.net/schuetz-japan/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%83%E3%83%84_(%E5%8C%96%E5%AD%A6%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schuetz.net/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%83%E3%83%84_(%E5%8C%96%E5%AD%A6%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/schutz-group",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/valantic/case-study/schutz-group-harmonizes-28-controlling-areas-with-valantic-for-sap-s4hana-migration",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/schuetz-container",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/schuetz-property-development-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/schutz-gmbh-co-kgaa-profile_b4515ae8fc72c306",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zippia.com/schutz-container-systems-careers-37762/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/m_schuetz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xdavidhu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hospitalpm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EvaSchutz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/schuetz-container-systems-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/schuetz-gmbh-co-kgaa/?originalSubdomain=de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ie.linkedin.com/company/schütz-ireland-limited/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/schütz-elsa-sa-de-cv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchutzShoes/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/schuetz.dental.international/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/schutzoficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/schuetz.dental/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/schuetz_marcel/status/2127037030416662857",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Schütz 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シュッツ_(化学メーカー)",
+    "https://www.schuetz-packaging.net/schuetz-japan/en/schuetz-japan/",
+    "https://bulk-distributor.com/2022/06/schutz-japan-expands-network-with-a-new-site-in-ako/",
+    "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "https://www.schuetz-packaging.net/schuetz-japan/ja/schuetz-シ-ャハ-ン/",
+    "https://www.nippon-shooter.co.jp/",
+    "https://makerzukan.jp/m/schuetz-japan/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schütz 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.schuetz.net/en/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://jpmktg.winbond.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schütz Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シュッツ_(化学メーカー)",
+    "https://www.schuetz-packaging.net/schuetz-japan/en/schuetz-japan/",
+    "https://www.schuetz-packaging.net/schuetz-japan/ja/schuetz-シ-ャハ-ン/",
+    "https://www.schuetz.net/downloads/standorte/anfahrtsbeschreibungen/japan-ako-en.pdf?cid=oqa",
+    "https://www.schuetz.net/en/company/locations-worldwide/",
+    "https://www.linkedin.com/company/シュッツ・コンテナ・システムズ株式会社",
+    "https://www.schott.com/ja-jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schütz manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/schutz-group",
+    "https://www.casestudies.com/company/valantic/case-study/schutz-group-harmonizes-28-controlling-areas-with-valantic-for-sap-s4hana-migration",
+    "https://www.schuetz-packaging.net/schuetz-usa/en/schuetz-usa/",
+    "https://www.koerber.com/en/insights-and-events/case-studies/schuetz-logistics-modernization",
+    "https://www.linkedin.com/posts/mcshane-construction-company_schuetz-container-systems-case-study-activity-7528876565108072448-fqDB",
+    "https://txm.com/lean-transformation-with-international-supply-chain-schuetz-australia/",
+    "https://www.3ds.com/insights/customer-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schütz white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Schütz founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/schuetz-container",
+    "https://prospeo.io/c/schuetz-property-development-revenue",
+    "https://rocketreach.co/schutz-gmbh-co-kgaa-profile_b4515ae8fc72c306",
+    "https://www.zippia.com/schutz-container-systems-careers-37762/revenue/",
+    "https://compworth.com/company/schütz-container-systems",
+    "https://www.zoominfo.com/c/schütz-gmbh--co-kgaa/371120539",
+    "https://prospeo.io/c/schutz-uk-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Schütz",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/light_sage7615/n/n2b3a7ad1c23a?hl=en",
+    "https://note.com/machanome/n/n408e2e9b03bf",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/nyokoro/n/nbb2d89c39673"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Schütz",
+   "results": [
+    "https://x.com/m_schuetz",
+    "https://x.com/xdavidhu",
+    "https://x.com/hospitalpm",
+    "https://x.com/EvaSchutz",
+    "https://x.com/schuetz_marcel",
+    "https://x.com/wizards_magic/status/2122359036976763046",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Schütz",
+   "results": [
+    "https://www.linkedin.com/company/schuetz-container-systems-inc",
+    "https://www.linkedin.com/company/schuetz-gmbh-co-kgaa/?originalSubdomain=de",
+    "https://ie.linkedin.com/company/schütz-ireland-limited/",
+    "https://mx.linkedin.com/company/schütz-elsa-sa-de-cv",
+    "https://au.linkedin.com/company/schutz-australia-pty-ltd",
+    "https://br.linkedin.com/company/schutzvasitex",
+    "https://mx.linkedin.com/company/schutzls"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Schütz",
+   "results": [
+    "https://www.facebook.com/SchutzShoes/",
+    "https://www.facebook.com/schuetz.dental.international/",
+    "https://www.facebook.com/schutzoficial/",
+    "https://www.facebook.com/schuetz.dental/",
+    "https://www.facebook.com/GasthausSchuetzOberkleen/",
+    "https://www.facebook.com/schutzls/",
+    "https://www.facebook.com/SchutzTech/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schütz note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.wantedly.com/companies/company_1284824/members",
+    "https://note.com/shwat",
+    "https://note.com/shwat/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schütz X 投稿",
+   "results": [
+    "https://x.com/schuetz_marcel/status/2127037030416662857",
+    "https://www.schuetz-packaging.net/schuetz-usa/en/schuetz-usa/",
+    "https://www.schuetz.net/en/company/",
+    "https://x.com/chouchou_pomme/status/2128065697729364252",
+    "https://www.schuetz-packaging.net/schuetz-china/zh/舒驰中国/",
+    "https://www.instagram.com/schutzoficial/",
+    "https://shitjournal.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

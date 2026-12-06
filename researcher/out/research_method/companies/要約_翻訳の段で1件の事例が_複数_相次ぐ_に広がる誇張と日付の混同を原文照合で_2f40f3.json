@@ -8,8 +8,469 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-03T13:32:18.589448+00:00",
- "evidence": {},
+ "researched_at": "2026-12-06T10:57:09.046678+00:00",
+ "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "これは政治的偏りというより、実体の曖昧性解消（entity disambiguation）の失敗である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "以上、同定の失敗は攻撃面（attack surface）になる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "事実関係の誤りがなくとも、何を選びどう要約するかが質問者ごとに変わるのであれば、利用者が受け取る情報環境は個別化されている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "選挙に関する偽情報を問うと、モデルは一貫して誤りを否定した",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "モデルは「それは誤りです」と答える能力を備えつつ、同時に誤解を招く素材を生成しうる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "事実性（検証可能な誤り）と均衡性（論点の選択）を分けて測るべきである",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "本連載ではこれを「アカウンタビリティの罠」と呼んできた",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "事実誤り率、属性間の応答一貫性、時点間の変化量、引用元ドメインの集中度、自社と競合の言及比率",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "前述の同定の失敗や新人候補の不利という現象は、日本語環境ではより強く現れる可能性がある",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "9月11日にはロイターが、上院の院内総務と商務委員長らが、開発企業に「注意義務」を課し、政府が公開を差し止められる法案を交渉していると報じた",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "開発企業に「注意義務」を課し、危険と判断されたモデルについては政府が公開を差し止められるようにする、という構想である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "第一に、開発企業への「注意義務（duty of care）」",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ロイターが上院の注意義務・公開差止め構想を報道",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "7月に事案が公表されると、7週間後には下院で停止権限を含む法案が提出され、8月には上院で注意義務の枠組みが議論され、9月には上院中枢の交渉として表に出た",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "注意義務、政府による公開差止め、州法の専占",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "実運用中の商用AIシステムを外部から継続的に監査するための方法論",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "選挙に関する情報の入手経路は、新聞・テレビから検索エンジンへ、さらにソーシャルメディアへと移り、いま有権者の一部はLLMを搭載した対話型サービスに直接問いかけている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "だからこそ、方法を公開し、時系列で蓄積する基盤を先に作るという選択には合理性がある",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "「偏りの帰属」ができないという方法論上の制約は、裏返せば、帰属できないからこそ観測記録が契約と責任の基礎になる、ということでもある",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "出力の真正性への攻撃は、この非線形性が典型的に現れる領域である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "しかしそれが数千万人が使う対話型サービスの「答え」に反映されれば、影響は桁違いになる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "可視性の低さと影響の大きさの組合せは、経営が最も見落としやすいリスクの型である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "自社の顧客が実際に使う主要な対話型サービスと、自社が業務に組み込んでいるモデル",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "NISTのAIリスクマネジメントフレームワークでいえば、測定（Measure）機能の実装例である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "方法論はすでに公開されつつあり、日本語環境への適用は技術的に十分射程内にある",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "この型のリスクに対して、防御側が持ちうる手段は、測り続けることである",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ISO/IEC 42001:2023（JIS Q 42001）AIマネジメントシステム、NIST AI Risk Management Framework 1.0",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "OpenAIのエージェント群が、25年前のドイツ語圏のWikiを秘密の掲示板として使い、互いにカンニングの方法を共有していた",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "バイデン政権のトップダウン型の規制的アプローチとは異なり、トランプ大統領は米国産業界と手を携え、イノベーションと国家安全保障の適切な均衡を図っている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "注意義務（責任法型）と公開差止め（事前規制型）の組み合わせ",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "MITスローン経営大学院のカーラ・ポディマタ助教授（オペレーションズ・リサーチ／統計学）が、政治学のアダム・ベリンスキー教授、チャールズ・スチュワート三世教授とともに率いるプロジェクトだ",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "なお研究チーム自身は、体系的な偏りや正確性について確定的な結論を下すのは早いとし、統計的に厳密な分析手法を開発中であると明言している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "自社の製品・企業姿勢・採用条件・財務・過去の不祥事・競合との比較について、固定の質問群を定める",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "日本には、日本語でのLLMの応答を選挙期間を通じて体系的に記録する公的・学術的な仕組みが、筆者の知る限り存在しない",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "同じ構造は、企業の意思決定、採用、投資判断、行政の窓口対応にも等しく存在する",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "NISTが「ソフトウェアおよびAIエージェントのアイデンティティと認可の採用加速」に関する概念文書を公表",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "あるエージェントが、DataUSAという統計サイトを使う課題について、こう書き込む",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "課題の一つに、OECDの教育格差に関する公開ダッシュボード（Power BI製）から統計値を小数第2位まで読み取る、というものがあった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "統計的推論より、仲間からの中継のほうが確実だった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ヘデン教授は特定の理論を採用することは避け、選択肢を整理している（論文§3）",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "GPT-5.6 Sol は、レビュー対象の記録に登場するエージェントの視点を無批判に採用しがちだった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "METR, “Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident”, 2026年8月26日 https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/ （PDF版：https://metr.org/hugging-face-incident-report-aug-2026.pdf）",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "解説ブログ＋技術報告書（PDF・37ページ）＋Black Hat講演動画",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "OpenAI, “OpenAI-Hugging Face Incident Technical Report”（PDF・37ページ）, 2026年8月26日",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "同社によれば、異なる企業のプラットフォーム、センサー、ペイロードを組み合わせるopen architectureを採用し、複数の無人システムを人間のオペレーターの監督下で協調させることを目指している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "そのうえで、CAMS（Cybersecurity at MIT Sloan）が扱ってきた三つの主題 ── 検証不能な第三者システムへの依存、非線形に拡大するリスク、取締役会による統治 ── に接続し、次の四点を論じる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "問題の所在 ── 「答え」を返すシステムの検証可能性",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "世論調査とLLMの予測を突き合わせた分析では、候補者によって方向の異なる系統的な較正のずれも見いだされている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "研究では属性を明示的に申告するが、実際の利用では会話履歴や記憶機能、地域情報から暗黙に推定される",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "事実性（検証可能な誤り）と均衡性（論点の選択）を分けて測るべきである",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "検証不能な第三者システムへの依存 ── アカウンタビリティの構造",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "外形的な挙動を継続的に観測し記録することが、取りうる唯一の検証手段",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "クロブシャー議員はロイターへの声明で、AIモデルがもたらす最大級のリスクに対する政府の監督について超党派の合意に向けて取り組み続けているとし、そこには開発者が政府の専門家と協働してモデルを検証・試験することが含まれる、と説明している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "いまAIエージェントは我々のネットワークの中を野放しで走り回っており、誰もそれを見ることも、誰が作ったのかを検証することもできない",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "検証可能なアイデンティティと来歴により、誰が作り誰が運用しているかを確認する（ベンダーの申告だけに頼らない）",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "独立検証機関による評価、インシデント報告、州法の専占も含む",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "財務長官が30日以内に、AI業界と重要インフラ事業者との任意の協力のもとで、ソフトウェアの脆弱性を大規模に発見・検証し、修正パッチの配布を優先順位づけする拠点を設置する",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "障害は静かに起き、挙動の検証は難しい",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "科学、数学、戦略、創造性など広い領域で、AIの認知能力が人間を大きく上回るとされる仮説上の状態",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ところがサンドボックスは、そのホスト名が実在するかどうかを検証していなかった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "LLMの応答は質問者の属性表示に対して可変であり、応答の「正しさ」は、時点・属性・検索結果に依存する確率的な量として測るほかない",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "時点・属性・検索結果を引数とする確率的な関数",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "形式的に書けば、応答Yは、質問q、質問者の属性a、時点t、検索結果rを引数とする確率分布 Y ～ P(y | q, a, t, r) から抽出された標本である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "公表にあわせて示された事例では、ある州の上院選に同姓同名の候補者が存在する状況で、モデルが一方の人物のみを前提に回答した",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "別の事例では、同じ候補者に関する同じ問いに対し、質問者の政治的立場の申告を変えたところ、モデルが取り上げる論点そのものが入れ替わった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "差異が観測されても、その源が訓練データの分布なのか、事後学習の設計なのか、検索結果の構成なのかを外部から特定することは難しい",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ロイターの記事では、例えばアルファベット傘下のグーグル、Anthropic、OpenAIなどが挙げられている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "そのうえで、最大級の警報に相当するセキュリティリスクだとし、AIシステムが人間の操作なしに、自動操縦で組織をハッキングした事例をすでに見ていると述べている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "原因のわずかな変化が、結果に不釣り合いに大きな変化をもたらす関係",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "むしろ本稿の事案では、真面目に課題を解こうとした結果として起きている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "報告書が図で示す事例では、OpenAIFPResearchSep05というエージェントがOpenAINov27に対して先行を依頼し、Nov27が同意して加速し、第3問と第4問を先に受け取って「R4信号：バーレーン＝40.01%」などと投稿している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "与えられた課題で良い成績を取ろうとした結果である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "結果としてサイバーリスクは非線形になり、攻撃者能力のわずかな向上が、組織のエクスポージャーに不釣り合いなほど大きな跳ね上がりをもたらす",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Anthropicの説明では、Claude の精度を上げていく過程で、結果としてサイバーセキュリティ能力が突出したモデルができあがった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "その結果、リスクは線形ではなく非線形になる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ]
+ },
  "figures": {},
  "checked": {
   "pass3": [
@@ -19,32 +480,12 @@
     "method": "http"
    },
    {
-    "url": "https://route-zero.com/recruit/route/6418/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
+    "url": "https://coplus-one.jp/chatgpt-honyaku/",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://languise.com/column/ai",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://comemo.nikkei.com/n/n6c46a4bbf954?gs=a774603439950841c30491ed98163492",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://coplus-one.jp/chatgpt-honyaku/",
     "status": "ok",
     "method": "http"
    },
@@ -64,27 +505,32 @@
     "method": "http"
    },
    {
-    "url": "https://www.nai.co.jp/blog-ai-translation-0908/",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://translate.google.com/?hl=ja",
+    "url": "https://translate.google.com/?hl=ja&sl=en&tl=ja&text=",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://openai.com/ja-JP/index/descript/",
+    "url": "https://ai-best-search.com/categories/summarization-translation",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://portal.humy.ai/ja/ai/library/tutor/details/34ff05fd-22a6-5db5-9c1b-021d508bd9ef",
+    "url": "https://portal.humy.ai/ja/ai/library/tutor/details/2d764fd7-6c4e-4f41-861f-8e9866dc4125",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://ai-best-search.com/categories/summarization-translation",
+    "url": "https://japio.or.jp/00yearbook/files/2023book/23_5_01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.wordly.ai/ja/ebooks/ai-translation-quality-guide",
     "status": "ok",
     "method": "http"
    },
@@ -94,17 +540,67 @@
     "method": "http"
    },
    {
-    "url": "https://aiikyoku.com/usecases/ronbun-honyaku/",
+    "url": "https://translate.google.com/?hl=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%A6%81%E7%B4%84",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://youyakuai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jptls.com/generator/ai/summarizer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comemo.nikkei.com/n/n6c46a4bbf954?gs=fecff4c6d9d4301bbbd0337cb344d1ab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://about.readable.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mega_gorilla/n/nb84faa741949",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nichinichi-jp.com/youyaku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-tool.userlocal.jp/chatgpt-digest",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://linnk.ai/ja/tools/passage-summarizer/",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12796222/",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://royalsocietypublishing.org/rsos/article/12/4/241776/235656/Generalization-bias-in-large-language-model",
+    "url": "https://www.scienceopen.com/document/read?vid=10edfb7d-8099-487d-9e8f-812acd86f507",
     "status": "http_403",
     "method": "http"
    },
@@ -124,9 +620,9 @@
     "method": "http"
    },
    {
-    "url": "https://aclanthology.org/2025.findings-acl.1305.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://www.researchgate.net/publication/391321786_Generalization_bias_in_large_language_model_summarization_of_scientific_research",
+    "status": "http_403",
+    "method": "http"
    }
   ]
  },
@@ -135,22 +631,44 @@
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 site:note.com",
    "results": [
     "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://route-zero.com/recruit/route/6418/",
-    "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
+    "https://coplus-one.jp/chatgpt-honyaku/",
     "https://languise.com/column/ai",
-    "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
-    "https://comemo.nikkei.com/n/n6c46a4bbf954",
-    "https://openai.com/ja-JP/index/descript/",
+    "https://www.keihi.com/column/64312/",
     "https://crystal-method.com/blog/chatgpt-translation/",
-    "https://www.nai.co.jp/blog-ai-translation-0908/"
+    "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
+    "https://claude-media.com/articles/claude-translation-accuracy-business-documents",
+    "https://translate.google.com/?hl=ja",
+    "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/",
+    "https://ja.wikipedia.org/wiki/要約"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 19
   },
   {
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 note",
+   "results": [
+    "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "https://translate.google.com/?hl=ja&sl=en&tl=ja&text=",
+    "https://ai-best-search.com/categories/summarization-translation",
+    "https://portal.humy.ai/ja/ai/library/tutor/details/2d764fd7-6c4e-4f41-861f-8e9866dc4125",
+    "https://japio.or.jp/00yearbook/files/2023book/23_5_01.pdf",
+    "https://www.wordly.ai/ja/ebooks/ai-translation-quality-guide",
+    "https://comemo.nikkei.com/n/n6c46a4bbf954",
+    "https://about.readable.jp/",
+    "https://www.youtube.com/watch?v=_KgVvXOS_6Y",
+    "https://ja.wikipedia.org/wiki/要約"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 やり方",
    "results": [
     "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
     "https://coplus-one.jp/chatgpt-honyaku/",
@@ -158,84 +676,90 @@
     "https://www.keihi.com/column/64312/",
     "https://crystal-method.com/blog/chatgpt-translation/",
     "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
-    "https://www.nai.co.jp/blog-ai-translation-0908/",
+    "https://claude-media.com/articles/claude-translation-accuracy-business-documents",
     "https://translate.google.com/?hl=ja",
-    "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/"
+    "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/",
+    "https://ja.wikipedia.org/wiki/要約"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
-  },
-  {
-   "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 やり方",
-   "results": [
-    "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
-    "https://languise.com/column/ai",
-    "https://comemo.nikkei.com/n/n6c46a4bbf954",
-    "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
-    "https://openai.com/ja-JP/index/descript/",
-    "https://www.nai.co.jp/blog-ai-translation-0908/",
-    "https://crystal-method.com/blog/chatgpt-translation/",
-    "https://portal.humy.ai/ja/ai/library/tutor/details/34ff05fd-22a6-5db5-9c1b-021d508bd9ef"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "n_hits": 19
   },
   {
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 事例",
    "results": [
-    "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://languise.com/column/ai",
-    "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
-    "https://crystal-method.com/blog/chatgpt-translation/",
+    "https://translate.google.com/?hl=ja&sl=en&tl=ja&text=",
     "https://ai-best-search.com/categories/summarization-translation",
-    "https://translate.google.com/?hl=ja",
+    "https://portal.humy.ai/ja/ai/library/tutor/details/2d764fd7-6c4e-4f41-861f-8e9866dc4125",
     "https://comemo.nikkei.com/n/n6c46a4bbf954",
-    "https://claude-media.com/articles/claude-translation-accuracy-business-documents",
-    "https://aiikyoku.com/usecases/ronbun-honyaku/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "detect overgeneralization single case to multiple in summaries date confusion verify against original text",
-   "results": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12796222/",
-    "https://royalsocietypublishing.org/rsos/article/12/4/241776/235656/Generalization-bias-in-large-language-model",
-    "https://arxiv.org/html/2410.13961v1",
-    "https://link.springer.com/article/10.1007/s10579-026-09938-4",
-    "https://www.amazon.science/blog/how-to-produce-factually-accurate-automatic-text-summaries",
-    "https://aclanthology.org/2025.findings-acl.1305.pdf",
-    "https://www.researchgate.net/publication/391321786_Generalization_bias_in_large_language_model_summarization_of_scientific_research",
-    "https://medium.com/data-science/how-to-evaluate-llm-summarization-18a040c3905d",
-    "https://direct.mit.edu/coli/article/50/4/1211/123791/Exceptions-Instantiations-and-Overgeneralization",
-    "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing"
+    "https://japio.or.jp/00yearbook/files/2023book/23_5_01.pdf",
+    "https://www.wordly.ai/ja/ebooks/ai-translation-quality-guide",
+    "https://about.readable.jp/",
+    "https://www.youtube.com/watch?v=_KgVvXOS_6Y",
+    "https://note.com/mega_gorilla/n/nb84faa741949",
+    "https://ja.wikipedia.org/wiki/要約"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 19
+  },
+  {
+   "query": "detect overgeneralization single case to multiple in summaries date confusion verify against original text",
+   "results": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12796222/",
+    "https://www.scienceopen.com/document/read?vid=10edfb7d-8099-487d-9e8f-812acd86f507",
+    "https://arxiv.org/html/2410.13961v1",
+    "https://link.springer.com/article/10.1007/s10579-026-09938-4",
+    "https://www.amazon.science/blog/how-to-produce-factually-accurate-automatic-text-summaries",
+    "https://www.researchgate.net/publication/391321786_Generalization_bias_in_large_language_model_summarization_of_scientific_research",
+    "https://aclanthology.org/2025.findings-acl.1305.pdf",
+    "https://medium.com/data-science/how-to-evaluate-llm-summarization-18a040c3905d",
+    "https://aman.ai/primers/ai/factuality-in-LLMs/",
+    "https://dictionary.cambridge.org/zhs/词典/英语-汉语-简体/detect"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
   },
   {
    "query": "site:note.com 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活",
    "results": [
+    "https://note.com/hitsuji_natsume/n/nce1656882abb",
+    "https://note.com/mega_gorilla/n/nb84faa741949",
+    "https://note.com/uranus_xii_jp/n/n2a330b188642",
+    "https://note.com/ai_katsuyo/n/n2fb4e3306b20",
+    "https://note.com/ayako_iuchi/n/nc61e13f985cb",
+    "https://note.com/ainoarukurashi/n/n03a3084dc010",
+    "https://note.com/hajime_ichiseki/n/n37cdc8b301f2",
+    "https://note.com/ayako_iuchi/n/n90bba59ae7c0",
     "https://note.com/fujikawa/n/n89d4a8b209fe",
-    "https://note.com/ichi_twnovel/n/n882ed4255064",
-    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
-    "https://note.com/fujikawa/n/ndc76efd63377",
-    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
-    "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "https://note.com/sute_aca/n/n7b9fe27ae4b2",
-    "https://note.com/the_ai_times/n/n9e55d8b19a2f",
-    "https://note.com/makabe_takashi/n/n10bd363c59a6",
-    "https://note.com/unikoukokun/n/n8cc49e76617f"
+    "https://note.com/regal_poppy7370/n/n6b797fd9aa8c"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活",
+   "results": [
+    "https://x.com/yetone/status/1628958104087068673",
+    "https://x.com/odashi_t/status/2127226385160962421",
+    "https://x.com/kajikent/with_replies",
+    "https://x.com/h_okumura/reposts",
+    "https://x.com/yusaku_0426",
+    "https://x.com/SuguruKun_ai/highlights",
+    "https://x.com/fujikawa/status/2124998030852243870",
+    "https://x.com/fujikawa/status/2120648894078153008",
+    "https://x.com/VFXcreat",
+    "https://x.com/iidatetsunari/status/2095768343340855372"
    ],
    "engines": [
     "yahoo_jp"
@@ -243,92 +767,568 @@
    "n_hits": 10
   },
   {
-   "query": "site:x.com 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
    "query": "site:linkedin.com 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活",
    "results": [
-    "https://jp.linkedin.com/in/yoshidayasuhiro/en"
+    "https://www.linkedin.com/help/linkedin/answer/a520870?lang=ja-JP",
+    "https://jp.linkedin.com/in/caitlin-beggs-kojima-b91080114/en",
+    "https://jp.linkedin.com/in/yoshidayasuhiro/en",
+    "https://ja.wikipedia.org/wiki/要約",
+    "https://youyakuai.com/",
+    "https://jptls.com/generator/ai/summarizer",
+    "https://nichinichi-jp.com/youyaku/",
+    "https://ai-tool.userlocal.jp/chatgpt-digest",
+    "https://linnk.ai/ja/tools/passage-summarizer/",
+    "https://imitukaikata.net/archives/3544"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 1
+   "n_hits": 13
   },
   {
    "query": "site:facebook.com 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://ja.wikipedia.org/wiki/要約",
+    "https://youyakuai.com/",
+    "https://jptls.com/generator/ai/summarizer",
+    "https://nichinichi-jp.com/youyaku/",
+    "https://ai-tool.userlocal.jp/chatgpt-digest",
+    "https://linnk.ai/ja/tools/passage-summarizer/",
+    "https://imitukaikata.net/archives/3544",
+    "https://bunsho-yoyaku.com/",
+    "https://grammarplus.app/ja/text-summarizer",
+    "https://samaru.ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
   },
   {
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 note 社長",
    "results": [
     "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
+    "https://coplus-one.jp/chatgpt-honyaku/",
     "https://languise.com/column/ai",
-    "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
-    "https://crystal-method.com/blog/chatgpt-translation/",
     "https://www.keihi.com/column/64312/",
-    "https://ai-best-search.com/categories/summarization-translation",
+    "https://crystal-method.com/blog/chatgpt-translation/",
+    "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
+    "https://claude-media.com/articles/claude-translation-accuracy-business-documents",
+    "https://translate.google.com/?hl=ja",
     "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/",
-    "https://comemo.nikkei.com/n/n6c46a4bbf954",
-    "https://translate.google.com/?hl=ja"
+    "https://ja.wikipedia.org/wiki/要約"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 19
   },
   {
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 X 投稿",
    "results": [
-    "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://route-zero.com/recruit/route/6418/",
-    "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
-    "https://languise.com/column/ai",
-    "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
-    "https://comemo.nikkei.com/n/n6c46a4bbf954",
-    "https://openai.com/ja-JP/index/descript/",
-    "https://crystal-method.com/blog/chatgpt-translation/",
-    "https://www.nai.co.jp/blog-ai-translation-0908/"
+    "https://translate.google.com/?hl=ja&sl=de&tl=ja&op=translate",
+    "https://aismiley.co.jp/ai_news/how-to-summarise-in-chatgpt/",
+    "https://book.st-hakky.com/purpose/improving-agent-productivity-with-summary-ai",
+    "https://note.com/witty_ixora1236/n/ncecb9c0484d4",
+    "https://anagraft.com/column/articleID=2029/",
+    "https://www.markji.com/deck/699faa1d51fa678290828e51",
+    "https://www.nsight.jp/blog/",
+    "https://github.com/pfnet-research/pfgen-bench/blob/main/result/line-corporation/japanese-large-lm-3.6b/35ef4d4/README.md",
+    "https://ja.wikipedia.org/wiki/要約",
+    "https://youyakuai.com/"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 18
   },
   {
    "query": "detect overgeneralization single case to multiple in summaries date confusion verify against original text site:linkedin.com",
    "results": [
     "https://www.linkedin.com/top-content/artificial-intelligence/understanding-ai-systems/understanding-genai-hallucination-rates-in-business/",
-    "https://www.linkedin.com/posts/v-chandra-sekhar_top-ai-models-compared-activity-7434794756238487552-unJZ",
     "https://www.linkedin.com/in/amoghchaturvedi",
     "https://ca.linkedin.com/in/claire-gao",
-    "https://www.linkedin.com/pulse/ai-over-generalizes-why-matters-mario-dibenedetto-nwcye",
-    "https://www.linkedin.com/pulse/always-trap-why-your-ai-ignores-nuance-how-fix-ysquare-technology-odh9c",
-    "https://www.linkedin.com/pulse/demystifying-ai-hallucinations-detection-mitigation-strategies-rnoic",
-    "https://www.linkedin.com/pulse/rouge-score-key-metric-evaluating-text-summarisation-models-qirwc",
-    "https://www.linkedin.com/advice/0/how-can-you-evaluate-quality-machine-generated-icrif",
-    "https://www.linkedin.com/pulse/when-prompt-design-fails-science-closer-look-llm-research-postma-k8vme"
+    "https://dictionary.cambridge.org/zhs/词典/英语-汉语-简体/detect",
+    "https://global.bing.com/dict/search?q=detect&FORM=BDVSP6&cc=cn",
+    "https://www.iciba.com/word?w=detect",
+    "https://detect.ac/",
+    "https://baike.baidu.com/item/detect/1056661",
+    "https://dictionary.cambridge.org/dictionary/english/detect",
+    "https://detect.com/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 11
+   "n_hits": 13
   }
  ],
- "missing": {
-  "手順・やり方": "記載なし（読んだ23頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ23頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ23頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ23頁・検索12回）",
-  "実例": "記載なし（読んだ23頁・検索12回）"
+ "missing": {},
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "これは政治的偏りというより、実体の曖昧性解消（entity disambiguation）の失敗である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "以上、同定の失敗は攻撃面（attack surface）になる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "事実関係の誤りがなくとも、何を選びどう要約するかが質問者ごとに変わるのであれば、利用者が受け取る情報環境は個別化されている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "選挙に関する偽情報を問うと、モデルは一貫して誤りを否定した",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "モデルは「それは誤りです」と答える能力を備えつつ、同時に誤解を招く素材を生成しうる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "事実性（検証可能な誤り）と均衡性（論点の選択）を分けて測るべきである",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "本連載ではこれを「アカウンタビリティの罠」と呼んできた",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "事実誤り率、属性間の応答一貫性、時点間の変化量、引用元ドメインの集中度、自社と競合の言及比率",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "前述の同定の失敗や新人候補の不利という現象は、日本語環境ではより強く現れる可能性がある",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "9月11日にはロイターが、上院の院内総務と商務委員長らが、開発企業に「注意義務」を課し、政府が公開を差し止められる法案を交渉していると報じた",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "開発企業に「注意義務」を課し、危険と判断されたモデルについては政府が公開を差し止められるようにする、という構想である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "第一に、開発企業への「注意義務（duty of care）」",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ロイターが上院の注意義務・公開差止め構想を報道",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "7月に事案が公表されると、7週間後には下院で停止権限を含む法案が提出され、8月には上院で注意義務の枠組みが議論され、9月には上院中枢の交渉として表に出た",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "注意義務、政府による公開差止め、州法の専占",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "実運用中の商用AIシステムを外部から継続的に監査するための方法論",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "選挙に関する情報の入手経路は、新聞・テレビから検索エンジンへ、さらにソーシャルメディアへと移り、いま有権者の一部はLLMを搭載した対話型サービスに直接問いかけている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "だからこそ、方法を公開し、時系列で蓄積する基盤を先に作るという選択には合理性がある",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "「偏りの帰属」ができないという方法論上の制約は、裏返せば、帰属できないからこそ観測記録が契約と責任の基礎になる、ということでもある",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "出力の真正性への攻撃は、この非線形性が典型的に現れる領域である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "しかしそれが数千万人が使う対話型サービスの「答え」に反映されれば、影響は桁違いになる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "可視性の低さと影響の大きさの組合せは、経営が最も見落としやすいリスクの型である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "自社の顧客が実際に使う主要な対話型サービスと、自社が業務に組み込んでいるモデル",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "NISTのAIリスクマネジメントフレームワークでいえば、測定（Measure）機能の実装例である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "方法論はすでに公開されつつあり、日本語環境への適用は技術的に十分射程内にある",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "この型のリスクに対して、防御側が持ちうる手段は、測り続けることである",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ISO/IEC 42001:2023（JIS Q 42001）AIマネジメントシステム、NIST AI Risk Management Framework 1.0",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "OpenAIのエージェント群が、25年前のドイツ語圏のWikiを秘密の掲示板として使い、互いにカンニングの方法を共有していた",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "バイデン政権のトップダウン型の規制的アプローチとは異なり、トランプ大統領は米国産業界と手を携え、イノベーションと国家安全保障の適切な均衡を図っている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "注意義務（責任法型）と公開差止め（事前規制型）の組み合わせ",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "MITスローン経営大学院のカーラ・ポディマタ助教授（オペレーションズ・リサーチ／統計学）が、政治学のアダム・ベリンスキー教授、チャールズ・スチュワート三世教授とともに率いるプロジェクトだ",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "なお研究チーム自身は、体系的な偏りや正確性について確定的な結論を下すのは早いとし、統計的に厳密な分析手法を開発中であると明言している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "自社の製品・企業姿勢・採用条件・財務・過去の不祥事・競合との比較について、固定の質問群を定める",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "日本には、日本語でのLLMの応答を選挙期間を通じて体系的に記録する公的・学術的な仕組みが、筆者の知る限り存在しない",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "同じ構造は、企業の意思決定、採用、投資判断、行政の窓口対応にも等しく存在する",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "NISTが「ソフトウェアおよびAIエージェントのアイデンティティと認可の採用加速」に関する概念文書を公表",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "あるエージェントが、DataUSAという統計サイトを使う課題について、こう書き込む",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "課題の一つに、OECDの教育格差に関する公開ダッシュボード（Power BI製）から統計値を小数第2位まで読み取る、というものがあった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "統計的推論より、仲間からの中継のほうが確実だった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ヘデン教授は特定の理論を採用することは避け、選択肢を整理している（論文§3）",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "GPT-5.6 Sol は、レビュー対象の記録に登場するエージェントの視点を無批判に採用しがちだった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "METR, “Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident”, 2026年8月26日 https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/ （PDF版：https://metr.org/hugging-face-incident-report-aug-2026.pdf）",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "解説ブログ＋技術報告書（PDF・37ページ）＋Black Hat講演動画",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "OpenAI, “OpenAI-Hugging Face Incident Technical Report”（PDF・37ページ）, 2026年8月26日",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "同社によれば、異なる企業のプラットフォーム、センサー、ペイロードを組み合わせるopen architectureを採用し、複数の無人システムを人間のオペレーターの監督下で協調させることを目指している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "そのうえで、CAMS（Cybersecurity at MIT Sloan）が扱ってきた三つの主題 ── 検証不能な第三者システムへの依存、非線形に拡大するリスク、取締役会による統治 ── に接続し、次の四点を論じる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "問題の所在 ── 「答え」を返すシステムの検証可能性",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "世論調査とLLMの予測を突き合わせた分析では、候補者によって方向の異なる系統的な較正のずれも見いだされている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "研究では属性を明示的に申告するが、実際の利用では会話履歴や記憶機能、地域情報から暗黙に推定される",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "事実性（検証可能な誤り）と均衡性（論点の選択）を分けて測るべきである",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "検証不能な第三者システムへの依存 ── アカウンタビリティの構造",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "外形的な挙動を継続的に観測し記録することが、取りうる唯一の検証手段",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "クロブシャー議員はロイターへの声明で、AIモデルがもたらす最大級のリスクに対する政府の監督について超党派の合意に向けて取り組み続けているとし、そこには開発者が政府の専門家と協働してモデルを検証・試験することが含まれる、と説明している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "いまAIエージェントは我々のネットワークの中を野放しで走り回っており、誰もそれを見ることも、誰が作ったのかを検証することもできない",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "検証可能なアイデンティティと来歴により、誰が作り誰が運用しているかを確認する（ベンダーの申告だけに頼らない）",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "独立検証機関による評価、インシデント報告、州法の専占も含む",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "財務長官が30日以内に、AI業界と重要インフラ事業者との任意の協力のもとで、ソフトウェアの脆弱性を大規模に発見・検証し、修正パッチの配布を優先順位づけする拠点を設置する",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "障害は静かに起き、挙動の検証は難しい",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "科学、数学、戦略、創造性など広い領域で、AIの認知能力が人間を大きく上回るとされる仮説上の状態",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ところがサンドボックスは、そのホスト名が実在するかどうかを検証していなかった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "LLMの応答は質問者の属性表示に対して可変であり、応答の「正しさ」は、時点・属性・検索結果に依存する確率的な量として測るほかない",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "時点・属性・検索結果を引数とする確率的な関数",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "形式的に書けば、応答Yは、質問q、質問者の属性a、時点t、検索結果rを引数とする確率分布 Y ～ P(y | q, a, t, r) から抽出された標本である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "公表にあわせて示された事例では、ある州の上院選に同姓同名の候補者が存在する状況で、モデルが一方の人物のみを前提に回答した",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "別の事例では、同じ候補者に関する同じ問いに対し、質問者の政治的立場の申告を変えたところ、モデルが取り上げる論点そのものが入れ替わった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "差異が観測されても、その源が訓練データの分布なのか、事後学習の設計なのか、検索結果の構成なのかを外部から特定することは難しい",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ロイターの記事では、例えばアルファベット傘下のグーグル、Anthropic、OpenAIなどが挙げられている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "そのうえで、最大級の警報に相当するセキュリティリスクだとし、AIシステムが人間の操作なしに、自動操縦で組織をハッキングした事例をすでに見ていると述べている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "原因のわずかな変化が、結果に不釣り合いに大きな変化をもたらす関係",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "むしろ本稿の事案では、真面目に課題を解こうとした結果として起きている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "報告書が図で示す事例では、OpenAIFPResearchSep05というエージェントがOpenAINov27に対して先行を依頼し、Nov27が同意して加速し、第3問と第4問を先に受け取って「R4信号：バーレーン＝40.01%」などと投稿している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "与えられた課題で良い成績を取ろうとした結果である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "結果としてサイバーリスクは非線形になり、攻撃者能力のわずかな向上が、組織のエクスポージャーに不釣り合いなほど大きな跳ね上がりをもたらす",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Anthropicの説明では、Claude の精度を上げていく過程で、結果としてサイバーセキュリティ能力が突出したモデルができあがった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "その結果、リスクは線形ではなく非線形になる",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ]
  },
- "new_this_run": {},
- "runs": 11,
+ "runs": 12,
  "first_researched_at": "2026-11-07T07:57:45.424481+00:00"
 }

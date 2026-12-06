@@ -1,0 +1,724 @@
+{
+ "name": "Typhoon Roertechniek B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T10:52:34.565044+00:00",
+ "official_url": "https://www.typhoongroup.eu/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precisie in elk mengproces.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Elk productieproces is uniek. Typhoon ontwikkelt meng- en roertechniek die naadloos past bij uw product, installatie en ambities. Al meer dan 80 jaar, met één doel: een betrouwbaar en beheerst mengproces.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Elk systeem ontworpen voor optimale prestaties binnen uw procesconfiguratie.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Oplossingen voor elke procesomgeving.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Precisie in elk mengproces",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "We luisteren, analyseren en adviseren vanuit uw proces.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Bekijk alle producten",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Voor grote opslagtanks en procesvaten waar mengen over een groot volume vereist is.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Homogeen mengen in de productstroom zelf, geïntegreerd in uw leidingsysteem.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Contactloze aandrijving zonder asdoorvoer, voor maximale hygiëne en procescontrole.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Maatwerk voor processen die afwijken in geometrie, condities of producteigenschappen.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Wij analyseren stromingspatronen, voeren proefnemingen uit in onze eigen testfaciliteit en valideren configuraties met CFD-modellen. Zo komen we tot het meest efficiënte procesontwerp.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Ontzorging in elke stap van het proces.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Behoud van prestaties en langere levensduur.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Preventief onderhoud, vaste responstijden, maximale zekerheid.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Advies over een nieuw proces of een bestaand roerwerk optimaliseren? Onze specialisten denken graag met u mee.",
+    "url": "https://www.typhoongroup.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Permanentmagneettechnologie en een contactloze aandrijving geven een systeem dat uitblinkt in hygiëne, betrouwbaarheid en energie-efficiëntie. Mermaid is ontwikkeld voor processen waarin maximale procescontrole en productkwaliteit essentieel zijn.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Processen met hoge kwaliteits- en hygiëne-eisen",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Mermaid is ontwikkeld voor meng- en roerprocessen waarin maximale procescontrole en productkwaliteit essentieel zijn. Door het ontbreken van asdoorvoer en afdichtingen is het systeem volledig reinigbaar en valideerbaar en voldoet het aan de strengste kwaliteits- en hygiëne-eisen in food, farmacie en cosmetica.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Dankzij de contactloze aandrijving op basis van het permanentmagneetmotorprincipe vervallen mechanische afdichtingen en slijtagepunten. Er is geen risico op lekkage of deeltjesvorming, waardoor Mermaid bij uitstek geschikt is voor processen waarbij contaminatie van het product absoluut moet worden voorkomen.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Door het sterk gereduceerde aantal componenten en het nagenoeg onderhoudsvrije ontwerp is Mermaid bij uitstek geschikt voor processen met continue of langdurige bedrijfstijden. Het systeem biedt maximale bedrijfszekerheid met een minimale stilstand voor inspectie, onderhoud of vervanging van slijtdelen en onderdelen.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Denitrificatieprocessen",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "In denitrificatieprocessen moet het medium continu en energiezuinig in beweging worden gehouden zonder onnodige zuurstofinbreng. Mermaid levert een zachte, gelijkmatige circulatie met een lage energiebehoefte en zonder afdichtingen, wat de bedrijfszekerheid in deze langdurige processen aanzienlijk verhoogt.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "De asdoorvoer is bij een conventioneel roerwerk de plek waar lekkage ontstaat en waar contaminatie het product kan bereiken. Doordat Mermaid contactloos wordt aangedreven ontbreekt die doorvoer, en daarmee ook het risico dat eraan verbonden is.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Minder onderdelen betekent minder onderhoud, minder reservedelen op voorraad en minder momenten waarop iets kan uitvallen. Dat vereenvoudigt niet alleen het onderhoudsprogramma, maar ook de kwalificatie en documentatie van de installatie.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Energiebesparing via permanentmagneetprincipe",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Uitgebreide procesmonitoring",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Toerental, koppel en bedrijfsuren zijn continu uitleesbaar. Daarmee is niet alleen te zien dat het systeem draait, maar ook hoe het proces zich gedraagt: veranderingen in het opgenomen koppel wijzen bijvoorbeeld op een wijziging in viscositeit of vulgraad.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Wilt u uw mengproces verbeteren?",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Onze specialisten denken graag mee over een oplossing die past bij uw product, proces en kwaliteitsdoelstellingen.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Bekijk alle producten",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Voor grote opslagtanks en procesvaten waar mengen over een groot volume vereist is.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Homogeen mengen in de productstroom zelf, geïntegreerd in uw leidingsysteem.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Contactloze aandrijving zonder asdoorvoer, voor maximale hygiëne en procescontrole.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Maatwerk voor processen die afwijken in geometrie, condities of producteigenschappen.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Oplossingen voor elke procesomgeving.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Ontzorging in elke stap van het proces.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Behoud van prestaties en langere levensduur.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Preventief onderhoud, vaste responstijden, maximale zekerheid.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "Advies over een nieuw proces of een bestaand roerwerk optimaliseren? Onze specialisten denken graag met u mee.",
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "pass": 1
+   },
+   {
+    "quote": "We bring you up to date at all times: Discover the latest news from the chemical industry, analytics, lab technology and process engineering. Researched by us so you don't have to.",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Companies by product category",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Who's Who of the chemical industry: Discover companies from all over the world. Here you can easily find the provider matching your search, including contact options.",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Production technology",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Discover lab products",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Discover process products",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Promote your products",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "The first stop for your procurement process: discover innovative products for lab and process that make your everyday life easier and solve even complex challenges.",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Topic Worlds & trade show previews",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Selected product categories",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Products of selected companies",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Direct comparison of products for laboratory and process: Use the comprehensive market overviews to compare products according to your requirements and obtain further information from suppliers.",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Discover process white papers",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Promote your white papers",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "What could be better than an application problem that has already been solved by others? Tap into in-depth application knowledge from proven experts. Conveniently via download to your device.",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Master Accurate Porous Material Characterization with Advanced Adsorption Methods",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Rotary Evaporation: Efficiency Through Precise Temperature Control",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "From now on, don't miss a thing: Our newsletter for the chemical industry, analytics, lab technology and process engineering brings you up to date every Tuesday and Thursday. The latest industry news, product highlights and innovations - compact and easy to understand in your inbox. Researched by us so you don't have to.",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Data protection policy",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Currently, you are not logged in to my.chemeurope.com. Therefore, you can remember a maximum of 5 contents.",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Typhoon Roertechniek B.V. | 化学サプライヤー | オランダ 化学サプ... — Typhoon Roertechniek B.V.はオランダの専門的な化学サプライヤーサプライヤーです。 +種類の化学製品を提供し、quality認証を取得。 見積もりと製品情報についてはお問い合わせください。",
+    "url": "https://jp.chemtradehub.com/suppliers/typhoon-roertechniek-bv/",
+    "pass": 3
+   },
+   {
+    "quote": "Typhoon Roertechniek B.V. - Raamsdonkveer, Netherlands — Typhoon Roertechniek B.V. - Raamsdonkveer, Netherlands chemeurope.com https://www.chemeurope.com > typh...",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Typhoon Roertechniek B.V. - FME — Typhoon Roertechniek B.V. - FME fme.nl https://www.fme.nl > Onze leden",
+    "url": "https://www.fme.nl/onze-leden/typhoon-roertechniek-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Typhoon Roertechniek B.V. • BulkTech — Typhoon Roertechniek B.V. • BulkTech bulktech.nl https://bulktech.nl > Leveranciers",
+    "url": "https://bulktech.nl/leverancier/typhoon-roertechniek-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Typhoon Roertechniek B.V. - Machevo & Bulk — Typhoon Roertechniek B.V. - Machevo & Bulk Machevo & Bulk https://www.machevo.nl > bedrijf=typ...",
+    "url": "https://www.machevo.nl/?bedrijf=typhoon-roertechniek-b-v",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Mixers: manufacturers",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Stirrers: manufacturers",
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by the best”.",
+    "url": "https://bulktech.nl/leveranciers/typhoon-roertechniek-b-v/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Typhoon Roertechniek B.V. - Facebook Typhoon Roertechniek B.V.",
+    "url": "https://www.facebook.com/Typhoon-Roertechniek-BV-383808485415458/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.typhoongroup.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.typhoongroup.eu/producten/mermaid",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.typhoon-hil.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.typhoon-hil.com/jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.typhoon-hil.com/jp/products/software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fme.nl/onze-leden/typhoon-roertechniek-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bulktech.nl/leveranciers/typhoon-roertechniek-b-v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/roderik-hol-9244b625",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.fme.nl/onze-leden/typhoon-roertechniek-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sst-software.nl/en/cases/typhoon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bulktech.nl/leveranciers/typhoon-roertechniek-b-v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://teguar.com/channel-partner-program/?srsltid=AY6E96348OUmMgtN8fa03X2ytNOjKMKU9vL6EZszofXQlSDqzKH1abu8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluip.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/typhoon-hil",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/448397-74",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/typhoon/__CDgO8r8Qae8eAIwSHzDMn0u7jfsxUtign1lFvMj4qxQ/funding-and-investors",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.clay.com/dossier",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Typhoon-Roertechniek-BV-383808485415458/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Typhoon Roertechniek B.V. 日本 導入",
+   "results": [
+    "https://www.typhoon-hil.com/jp/",
+    "https://www.typhoon-hil.com/jp/company/",
+    "https://www.typhoon-hil.com/jp/products/software/",
+    "https://www.typhoongroup.eu/",
+    "https://jp.chemtradehub.com/suppliers/typhoon-roertechniek-bv/",
+    "https://www.typhoongroup.eu/products/constructions?Lang=en-US",
+    "https://www.typhoon.be/",
+    "https://kyodonewsprwire.jp/release/202509235689",
+    "https://kyodonewsprwire.jp/release/202509235690"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Typhoon Roertechniek B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "https://www.typhoongroup.eu/specialism/innovation?Lang=en-US",
+    "https://www.fme.nl/onze-leden/typhoon-roertechniek-bv",
+    "https://bulktech.nl/leverancier/typhoon-roertechniek-b-v/",
+    "https://www.machevo.nl/?bedrijf=typhoon-roertechniek-b-v",
+    "https://www.alflow.com/product/typhoon-stirrer-programme-10/",
+    "https://www.typhoongroup.eu/about-typhoon/about-us?Lang=en-US",
+    "https://www.typhoon-hil.com/jp/",
+    "https://www.typhoon.be/",
+    "http://www.toyo-jp.com/distributors.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Typhoon Roertechniek B.V. Japan",
+   "results": [
+    "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "https://www.typhoongroup.eu/about-typhoon/about-us?Lang=en-US",
+    "https://nl.linkedin.com/in/roderik-hol-9244b625",
+    "https://www.fme.nl/onze-leden/typhoon-roertechniek-bv",
+    "https://bulktech.nl/leverancier/typhoon-roertechniek-b-v/",
+    "https://www.alflow.com/product/typhoon-stirrer-programme-10/",
+    "https://www.machevo.nl/?bedrijf=typhoon-roertechniek-b-v",
+    "https://www.typhoongroup.eu/specialism/innovation?Lang=en-US",
+    "https://www.typhoon-hil.com/global-offices/",
+    "https://www.typhoongroup.eu/contact/company-info?Lang=en-US"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Typhoon Roertechniek B.V. manufacturing customer case study",
+   "results": [
+    "https://sst-software.nl/en/cases/typhoon",
+    "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "https://www.typhoongroup.eu/specialism/mixing-and-stirring-technology?Lang=en-US",
+    "https://www.factbird.com/resources/case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://hytrol.com/information-center/case-studies/",
+    "https://tulip.co/case-studies/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.rzsoftware.com/case-studies",
+    "https://www.typhoongroup.eu/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Typhoon Roertechniek B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.typhoongroup.eu/about-typhoon/about-us?Lang=en-US",
+    "https://bulktech.nl/leverancier/typhoon-roertechniek-b-v/",
+    "https://teguar.com/channel-partner-program/?srsltid=AY6E96348OUmMgtN8fa03X2ytNOjKMKU9vL6EZszofXQlSDqzKH1abu8",
+    "https://www.bluip.com/partners",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://connect.re-plus.events/widget/event/re-mid-atlantic/exhibitor/RXhoaWJpdG9yXzE4MjkyMzE=",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.monkeybusiness.agency/reseller-partner-program",
+    "https://app-eu1.hubspot.com/commerce-products-lib/static-1.11175",
+    "https://creators.riotgames.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Typhoon Roertechniek B.V. founded funding employees revenue",
+   "results": [
+    "https://www.owler.com/company/typhoon-hil",
+    "https://pitchbook.com/profiles/company/448397-74",
+    "https://tracxn.com/d/companies/typhoon/__CDgO8r8Qae8eAIwSHzDMn0u7jfsxUtign1lFvMj4qxQ/funding-and-investors",
+    "https://www.clay.com/dossier",
+    "https://nl.linkedin.com/company/typhoon-group",
+    "https://www.owler.com/company/typhoon-int",
+    "https://www.sesamers.com/insights/",
+    "https://dealroom.co/news/",
+    "https://burklandassociates.com/client-news/",
+    "https://pitchbook.com/profiles/company/460154-53"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Typhoon Roertechniek B.V.",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/seigo77",
+    "https://note.com/wildriverpeace",
+    "https://note.com/dashboard",
+    "https://note.com/kang",
+    "https://note.com/honda_tadatoki/n/n0808ab4b70d7?hl=en",
+    "https://note.com/suika_ba/n/na03be0a42d0b?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Typhoon Roertechniek B.V.",
+   "results": [
+    "https://x.com/DeItaone/status/2122412092959727794",
+    "https://x.com/tokkianami",
+    "https://x.com/wearewater/with_replies",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/RTVECanarias/status/2119795896234004572",
+    "https://x.com/AlyDiouara/status/2127418690140307639",
+    "https://x.com/DominicWaghorn/status/2118911252910997578"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Typhoon Roertechniek B.V.",
+   "results": [
+    "https://www.linkedin.com/company/typhoon-group",
+    "https://nl.linkedin.com/in/petra-theunis-theeuwes-b342046a",
+    "https://nl.linkedin.com/in/thomas-blondeau-7904b0a3",
+    "https://nl.linkedin.com/in/keestalboom",
+    "https://nl.linkedin.com/in/peter-ordelmans-93280333",
+    "https://nl.linkedin.com/in/patrick-ten-haaf-1a009197",
+    "https://nl.linkedin.com/in/maarten-de-graauw-23817283",
+    "https://nl.linkedin.com/in/marco-van-breugel-aa-5a14364a",
+    "https://nl.linkedin.com/in/joost-vervoorn-b26b331b",
+    "https://nl.linkedin.com/company/typhoon-group"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Typhoon Roertechniek B.V.",
+   "results": [
+    "https://nl-nl.facebook.com/public/Petra-Theunis",
+    "https://www.facebook.com/Typhoon-Roertechniek-BV-383808485415458/",
+    "https://www.facebook.com/Typhoon-Roertechniek-BV-111105030312086/",
+    "https://www.facebook.com/Typhoon-roertechniek-113699668419634/",
+    "https://www.facebook.com/SSTsoftware/posts/typhoon-roertechniek-bv-uit-raamsdonksveer-is-dé-toonaangevende-naam-op-het-gebi/4054302998008012/",
+    "https://www.facebook.com/TyphoonNV/",
+    "https://www.facebook.com/petra.theunistheeuwes/",
+    "https://www.facebook.com/heelnederlandwerkt/posts/de-dagtoppers-van-woensdag-procestechnoloog-typhoon-roertechniek-bv-consulent-le/211148740992304/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Typhoon Roertechniek B.V. note 社長",
+   "results": [
+    "https://www.typhoongroup.eu/about-typhoon/about-us?Lang=en-US",
+    "https://www.partnerre.com/wp-content/uploads/2020/02/100_Years_of_Japan_Typhoon_Jebi_Ranks_4th_PartnerRe__2020.pdf",
+    "https://www.typhoongroup.eu/about-typhoon/methods?Lang=en-US",
+    "https://note.com/sumire_grareco/n/n714ba9fa9fa1?hl=en",
+    "https://bulktech.nl/leverancier/typhoon-roertechniek-b-v/",
+    "https://opentyphoon.ai/about",
+    "https://note.com/andvoce/n/ne705834cbae1?hl=en",
+    "https://be.linkedin.com/company/typhoon-nv",
+    "https://www.youtube.com/watch?v=ryOT6IFzpgY",
+    "https://www.typhoongroup.eu/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Typhoon Roertechniek B.V. X 投稿",
+   "results": [
+    "https://www.chemeurope.com/en/companies/21938/typhoon-roertechniek-b-v.html",
+    "https://www.typhoongroup.eu/specialism/innovation?Lang=en-US",
+    "https://sst-software.nl/en/cases/typhoon",
+    "https://bulktech.nl/leverancier/typhoon-roertechniek-b-v/",
+    "https://www.fme.nl/onze-leden/typhoon-roertechniek-bv",
+    "https://nl.linkedin.com/company/typhoon-group",
+    "https://www.machevo.nl/?bedrijf=typhoon-roertechniek-b-v",
+    "https://www.alflow.com/product/typhoon-stirrer-programme-10/",
+    "https://www.typhoongroup.eu/",
+    "https://www.typhoongroup.eu/contact/company-info?Lang=en-US"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

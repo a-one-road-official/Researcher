@@ -1,0 +1,356 @@
+{
+ "name": "Mettler Toledo Germany",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T10:55:38.622059+00:00",
+ "official_url": "https://www.mt.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Verifying browser environment, this process may take a few seconds, please wait...",
+    "url": "https://www.mt.com/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "America German - Service Contract Sales Specialist at Mettler ...Horácio de Jesus – Head of BA Laboratory at Mettler-Toledo ...Mettler-Toledo International Inc. | LinkedInMettler Toledo (Albstadt) GmbH - LinkedInPatrick Kaltenbach – Mettler-Toledo International, Inc | LinkedInSusan Graham-Bryce – Mettler-Toledo International, Inc | LinkedInPichai Jarungpitaksakul - Sales Manager ที่ Mettler-Toledo",
+    "url": "https://www.linkedin.com/in/america-german-6360091a",
+    "pass": 3
+   },
+   {
+    "quote": "Horácio de Jesus – Head of BA Laboratory at Mettler-Toledo ...Mettler-Toledo International Inc. | LinkedInMettler Toledo (Albstadt) GmbH - LinkedInPatrick Kaltenbach – Mettler-Toledo International, Inc | LinkedInSusan Graham-Bryce – Mettler-Toledo International, Inc | LinkedInPichai Jarungpitaksakul - Sales Manager ที่ Mettler-Toledo ... Head of BA Laboratory at Mettler-Toledo Germany · Berufserfa",
+    "url": "https://de.linkedin.com/in/horácio-de-jesus",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Mettler Toledo LAB | Greifensee - FacebookMettler Toledo - FacebookPharma production at Krewel Meuselbach. 4-in-1 solution for ...METTLER - Join us at EuroShop 2026 – the Leading Trade Fair ...Mettler - Facebook May 17, 2012 · Mettler Toledo LAB, Greifensee. 255 likes · 2 were here. METTLER TOLEDO enables faster development of robust processes for better chemical & bio-pharmaceutic METTLER TOLEDO ",
+    "url": "https://www.facebook.com/MettlerToledoAC/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mt.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.robot-digest.com/contents/?id=1757406274-725995",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuonitumlare.com/ja/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proglenth.com/en/makers/mettler-toledo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mettlertoledo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/interfacewerk/case-study/mettler-toledo-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dctrl/case-study/mettler-toledo-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://initiatives.weforum.org/global-lighthouse-network/case-study-details/mettler-toledo---changzhou---customer-centric/aJYTG0000000xRV4AY",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/mtd/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/mettler-toledo-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/america-german-6360091a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/horácio-de-jesus",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MettlerToledoAC/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mettler Toledo Germany 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "https://www.mt.com/jp/ja/home/site_content/JP_MT_INFO.html",
+    "https://www.mt.com/jp/ja/home/workplaces/dealers.html",
+    "https://www.robot-digest.com/contents/?id=1757406274-725995",
+    "https://news.mynavi.jp/techplus/article/20230801-2740365/",
+    "https://prtimes.jp/main/html/rd/p/000000117.000081567.html",
+    "https://www.jetro.go.jp/biznews/2026/11/f9c04dd8df425832.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mettler Toledo Germany 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "https://www.mt.com/my/en/home/products/Laboratory_Weighing_Solutions/moisture-analyzers/moisture-analyzer.html",
+    "https://www.mt.com/de/de/home.html",
+    "https://www.kuonitumlare.com/ja/about-us",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.metso.com/contact/locations/",
+    "https://www.goettfert.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mettler Toledo Germany Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "https://www.mt.com/er/en/home.html",
+    "https://www.proglenth.com/en/makers/mettler-toledo",
+    "https://jp.linkedin.com/company/mettlertoledo",
+    "https://www.youtube.com/watch?v=3V3rFkBVGw0",
+    "https://www.webpackaging.com/en/portals/mettlertoledo/assets/11027266/japan/",
+    "https://www.mt.com/us/en/home.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mettler Toledo Germany manufacturing customer case study",
+   "results": [
+    "https://www.mt.com/in/en/home/library/case-studies.html",
+    "https://www.casestudies.com/company/interfacewerk/case-study/mettler-toledo-customer-case-study",
+    "https://www.casestudies.com/company/dctrl/case-study/mettler-toledo-customer-case-study",
+    "https://initiatives.weforum.org/global-lighthouse-network/case-study-details/mettler-toledo---changzhou---customer-centric/aJYTG0000000xRV4AY",
+    "https://global.videojet.com/wp-content/uploads/dam/pdf/UK+-+English/Case-Studies/cs-mettler-toledo-pce-en.pdf",
+    "https://www.youtube.com/watch?v=07mJy7Ft1Yg",
+    "https://www.mt.com/us/en/home/library/collections/industrial-scales/case-study-collection.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mettler Toledo Germany white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.mt.com/us/en/home/library/technical-documentation.html",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.mt.com/us/en/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mettler Toledo Germany founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "https://stockanalysis.com/stocks/mtd/revenue/",
+    "https://prospeo.io/c/mettler-toledo-revenue",
+    "https://www.mt.com/us/en/home/your-partner-in-precision/our-history.html",
+    "https://investor.mt.com/investor-home/default.aspx?p=/annual-reports",
+    "https://www.helgilibrary.com/companies/mettler-toledo",
+    "https://investor.mt.com/financials/annual-reports/default.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Mettler Toledo Germany",
+   "results": [
+    "https://note.com/cyunnubo/n/nd000e533f425",
+    "https://note.com/syunki0910",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/seigo77",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/inuro/n/n4c0e865e210f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Mettler Toledo Germany",
+   "results": [
+    "https://x.com/mettlertoledo",
+    "https://x.com/humilliatedTina",
+    "https://x.com/hashtag/CBSE10thResult",
+    "https://x.com/BFMTV/status/2121533075834249408",
+    "https://x.com/timecaptales/status/2127906199655903318",
+    "https://x.com/jcohenap/status/2127488579702288423",
+    "https://x.com/ChrisCotillo/status/2127945178929643538"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Mettler Toledo Germany",
+   "results": [
+    "https://www.linkedin.com/in/america-german-6360091a",
+    "https://de.linkedin.com/in/horácio-de-jesus",
+    "https://de.linkedin.com/company/mettlertoledo",
+    "https://www.linkedin.com/company/mettler-toledo-albstadt-gmbh",
+    "https://ch.linkedin.com/in/patrick-kaltenbach-7813674",
+    "https://ch.linkedin.com/in/susan-graham-bryce-a0092b",
+    "https://th.linkedin.com/in/pichai-jarungpitaksakul"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Mettler Toledo Germany",
+   "results": [
+    "https://www.facebook.com/@mettlertoledo/",
+    "https://www.facebook.com/p/mettlertoledo-100083550701703/",
+    "https://www.facebook.com/MettlerToledoAC/",
+    "https://www.facebook.com/pages/Mettler-Toledo/108006115894143/",
+    "https://www.facebook.com/mettlertoledo/photos/join-us-at-euroshop-2026-the-leading-trade-fair-for-retail-technology-in-düsseld/1377317281071481/",
+    "https://www.facebook.com/AmannGroupMettler/",
+    "https://www.facebook.com/mettlertoledo/videos/pharma-production-at-krewel-meuselbach-4-in-1-solution-for-se/1063476253709778/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mettler Toledo Germany note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mettler_Toledo",
+    "https://www.mt.com/de/de/home/site_content/aboutus/management.html",
+    "https://www.insidertrades.com/mettler-toledo-international-inc-stock/patrick-kaltenbach-1/",
+    "https://kr.kompass.com/c/mettler-toledo-gmbh/de601778/",
+    "https://de.linkedin.com/in/horácio-de-jesus",
+    "https://www.mt.com/er/en/home.html",
+    "https://www.theofficialboard.de/organigramm/mettler-toledo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mettler Toledo Germany X 投稿",
+   "results": [
+    "https://www.mt.com/er/en/home.html",
+    "https://x.com/focus_fish/status/2128774968880079201",
+    "https://www.mt.com/de/de/home/site_content/contact_us.html",
+    "https://x.com/mettlertoledo",
+    "https://www.mt.com/de/en/home.html",
+    "https://www.eaglepi.com/",
+    "https://www.mt.com/de/de/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

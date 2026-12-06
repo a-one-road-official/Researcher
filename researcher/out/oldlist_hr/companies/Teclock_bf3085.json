@@ -1,0 +1,685 @@
+{
+ "name": "Teclock",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-06T10:51:48.534875+00:00",
+ "official_url": "https://www.teclock-group.co.jp/",
+ "identified_by": "search:ddgs:yahoo:Teclock 株式会社",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "株式会社Teclock 公式サイト 読み込まれました",
+    "url": "https://www.teclock-group.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社Teclockは、医療現場に寄り添いながら、",
+    "url": "https://www.teclock-group.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社Teclock 公式サイト 読み込まれました",
+    "url": "https://www.teclock-group.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "それが、私たち株式会社Teclockの原点です",
+    "url": "https://www.teclock-group.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社Teclock 執行役員 就任（現任）",
+    "url": "https://www.teclock-group.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区芝１丁目9-3 芝マツラビル4F",
+    "url": "https://www.teclock-group.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "テクロック | Bluetooth測定器と測定データの管理・分析で測定DX®を推進 | - 株式会社テクロック／株式会社テクロック・スマートソリューションズ",
+    "url": "https://teclock.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本得乐TECLOCK厚度计-硬度计-百分表-张力计-千分表-卡规-中国总代理-苏州为易德精密机械有限公司",
+    "url": "http://teclock-wisetech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "版权所有© 日本得乐TECLOCK中国总代理-苏州为易德精密机械有限公司",
+    "url": "http://teclock-wisetech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock is a well-known Japanese manufacturer of precision measuring instruments. Its main products include dial indicators, digital depth gauges, thickness gauges, and durometers for rubber and plastics. These tools are widely used in applications requiring high-accuracy dimensional and hardness measurement.",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://teclock.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "President's Message/Purpose",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock is a well-known Japanese manufacturer of precision measuring instruments. Its main products include dial indicators, digital depth gauges, thickness gauges, and durometers for rubber and plastics. These tools are widely used in applications requiring high-accuracy dimensional and hardness measurement.",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock specializes in precision gauges and durometers, holding a leading market position and strong reputation in the rubber and plastic hardness testing fields. Its products are widely used in automotive, electronics, mold manufacturing, and rubber goods industries.",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   },
+   {
+    "quote": "Product lineups succeeded to “Precision”,”Stability”",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Precautions on use of Dial Indicator / Test Indicator",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "+ Standard type dial indicators of graduation 0.001mm and bezel + Tolerance hand is provided as standard accessory for all",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "+ Durability is pursued by protecting mechanical parts like gears + Lifting lever (Option) can be mounted (Refer to page 25).",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with shock absorbing mechanism (Teclock unique shock proof + Bezel clamp (Option) can be mounted (except for",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "+ Jeweled bearing is applied for improving durability. + Measuring ability can be changed .",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "production lines and many measuring points by being + Bezel clamp (Option) can be mounted.",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・Teclock unique shock proof mechanism is built-in to all KM-121PW).",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "TECLOCK - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/teclock",
+    "pass": 3
+   },
+   {
+    "quote": "Measurement solution service provision system",
+    "url": "https://www.cbinsights.com/company/teclock",
+    "pass": 3
+   },
+   {
+    "quote": "Competitors of TECLOCK include Kitronyx, Lab Solutions, List-Magnetik, VESevo, Prolink Software and 7 more.",
+    "url": "https://www.cbinsights.com/company/teclock",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/teclock",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TECLOCK — 精密測定器メーカーとして、多くのお客様から頂いたニーズにお応えるためにTECLOCKは「測定現場の環境改善」と「測定情報の有効活用」を実現する測定デジタルトランスフォーメーションをご提案いたします。",
+    "url": "https://teclock.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Teclock 公式サイト — やるなら本気で。情熱が、そのまま成果になる。 私たちTeclockは、2023年に誕生した若い企業。 今、医療×ITのフィールドで急成長して",
+    "url": "https://www.teclock-group.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Teclock 公式サイト — 株式会社Teclock 公式サイトです 医療とデジタルを、もっと自然に。 TecIockのシステムは、 直感的な操作性とシームレスな体験で、 医院と患者様をつなぐ新しいコミュニケーションを実現します。 予約・リマインド、チャットボット、口コミ連携、アプリでの医院案内など、 多彩な機能を搭載 ...",
+    "url": "https://www.teclock-group.co.jp/service",
+    "pass": 3
+   },
+   {
+    "quote": "日本得乐TECLOCK厚度计-硬度计-百分表-张力计-千分表-卡规-中国总代理... — 其中日本TECLOCK各类产品是我们苏州为易德独家代理的优势产品。 苏州地理位置优越，是长三角的重要中心城市，交通便利，工业发达，配套服务完善，苏州公司的成立强化及深化了我们集团在此地区的发展。",
+    "url": "http://teclock-wisetech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報 アーカイブ - Teclock — We have been repeated many struggling and accumulated ideas and know-how in order to meet the needs of many customers as precision measurement equipment manufacturer. The minimum scale is 0.0005mm. Please realize this accuracy.",
+    "url": "https://teclock.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Teclock 公式サイト — 株式会社Teclockは、医療現場に寄り添いながら、 ITを活用した経営支援で医院様の未来を共に創ります。 経営改善から売上アップまで、信頼できるパートナーとしてトータルにサポートします。",
+    "url": "https://www.teclock-group.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock | A trading company specializing in imported TOOLS ... — Teclock is a well-known Japanese manufacturer of precision measuring instruments. Its main products include dial indicators, digital depth gauges, thickness gauges, and durometers for rubber and plastics.",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報 アーカイブ - Teclock — SmartTester is a very useful measuring instrument that can measure rubber hardness with automatic or semi-automatic. Compared to measuring by hand, it can be highly stable and accurate measurement. It also can be output the measured data to the outside. (GX-02, GX-700 series)",
+    "url": "https://teclock.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "TECLOCK - TTS — Copyright (c) TTS Unlimited, Inc.. All rights reserved.",
+    "url": "https://www.ttsjapan.com/product/category/?id=23",
+    "pass": 3
+   },
+   {
+    "quote": "Dial Indicator - TECLOCK — • Durability is pursued by protecting mechanical parts like gears with shock absorbing mechanism (Teclock unique shock proof mechanism). • Jeweled bearing is applied for improving durability. • Stable repeatability accuracy is realized with lever enlargement mechanism built-in.",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "TECLOCK - Products, Competitors, Financials, Employees ... — TECLOCK operates within the manufacturing sector and provides precision measuring instruments. The company offers products including dial gauges, hardness testers, and automated systems for rubber hardness testing, as well as Bluetooth-enabled digital measuring devices.",
+    "url": "https://www.cbinsights.com/company/teclock",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Teclock is a well-known Japanese manufacturer of precision measuring instruments. Its main products include dial indicators, digital depth gauges, thickness gauges, and durometers for rubber and plastics. These tools are widely used in applications requiring high-accuracy dimensional and hardness measurement.",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock specializes in precision gauges and durometers, holding a leading market position and strong reputation in the rubber and plastic hardness testing fields. Its products are widely used in automotive, electronics, mold manufacturing, and rubber goods industries.",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   },
+   {
+    "quote": "Drawing from traditional watchmaking craftsmanship, Teclock has developed highly accurate, stable, and durable measurement mechanisms. The company continues to expand digital and data-management functions to support smart factories and modern quality-control systems.",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   },
+   {
+    "quote": "Click here for the manufacturer site",
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "pass": 3
+   },
+   {
+    "quote": "production lines and many measuring points by being + Bezel clamp (Option) can be mounted.",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "are suitable to measure at the narrow setting space of available in spite of small size.",
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "TECLOCK - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/teclock",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社テクロック (@TECLOCK_JAPAN) / X 彼のオリジナルエプロンは「TEGLOCK 」になっており、CがGになっている所は見逃してください🙇 Cのワッペンが数が足りなかったそうです (>ω<) 素敵な愛社精神です😊 #TECLOCK",
+    "url": "https://x.com/TECLOCK_JAPAN",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TECLOCK / 株式会社テクロック | LinkedIn TECLOCK / 株式会社テクロック | LinkedInのフォロワー数16人。 各種ダイヤルゲージ、Bluetoothデジタル測定器、ゴム・プラスチック硬さ計等の精密測定機器メーカーです。 ものづくり現場の「測定DX®」をお手伝いいたします。",
+    "url": "https://jp.linkedin.com/company/teclock-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Brad Morris - Owner at TECLOCK, LTD | LinkedInTECLOCK / 株式会社テクロック’s Post - LinkedInTECLOCK / 株式会社テクロックさんの投稿Teclock Viet Nam - Regional Sales Manager at Khang Kien ...Tsinat Mulugeta Gebre - Medical Doctor| AHA Instructor| Chief ...Silvia Maican - Head of Business Administration and Marketing ... TECLOCK is a Disabled Veteran Owned Small Business located in Findlay Ohio. We specialize in the sales ",
+    "url": "https://www.linkedin.com/in/brad-morris-aa78b810",
+    "pass": 3
+   },
+   {
+    "quote": "TECLOCK / 株式会社テクロックさんの投稿 【プレスリリース】慶應義塾大学との共同研究により「測定DX システム」のAI機能バージョンアップを開始 - テクロック | Bluetooth測定器と測定データの管理・分析で測定DX®を推進 | https://teclock.co.jp/ja",
+    "url": "https://jp.linkedin.com/posts/teclock-corp_プレスリリース慶應義塾大学との共同研究により測定dx-システムのai機能バージョンアップ-activity-7368828091965607936--qG4",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock Viet Nam - Regional Sales Manager at Khang Kien ... Regional Sales Manager at Khang Kien Scientific Equipment Co ., LTD · Kinh nghiệm: Khang Kien Scientific Equipment Co ., LTD · Vị trí: Ho Chi Minh City. Xem Teclock Viet Nam hồ sơ trên...",
+    "url": "https://vn.linkedin.com/in/teclock-viet-nam-703094203",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Teclock - FacebookTeclock - As a veteran-owned, licensed company with years ...Teclock - TECLOCK Ltd is the go-to company for all your ...Teclock Segurança Eletrônica | Brumadinho MG - Facebook株式会社テクロック - FacebookTeclock - A strong security plan starts with a thorough ...Teclock - TECLOCK Ltd offers access control system repairs ... Mar 4, 2026 · TECLOCK Ltd supplies commercial door hardware desig",
+    "url": "https://www.facebook.com/TECLOCKLTD/",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock - As a veteran-owned, licensed company with years ... Jul 12, 2023 · Protect your commercial property with TECLOCK Ltd.'s state-of-the-art access control system installations tailored to companies in Findlay, OH. We help you restrict unauthorized access and track entry data efficiently.",
+    "url": "https://www.facebook.com/TECLOCKLTD/posts/as-a-veteran-owned-licensed-company-with-years-of-experience-we-offer-top-notch-/603389025239580/",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock - TECLOCK Ltd is the go-to company for all your ... Sep 9, 2024 · TECLOCK Ltd is the go-to company for all your physical security needs. From consultations to hardware installation, we have you covered. Keep your...",
+    "url": "https://www.facebook.com/TECLOCKLTD/posts/teclock-ltd-is-the-go-to-company-for-all-your-physical-security-needs-from-consu/837336858511461/",
+    "pass": 3
+   },
+   {
+    "quote": "Teclock Segurança Eletrônica | Brumadinho MG - Facebook Aug 14, 2020 · A Teclock apresenta o monitoramento com vizinha colaborativa para Brumadinho e toda região, apresente para seus vizinhos e tenha um bairro monitorado mais seguro e acessivel para todos, maiores detalhes ligue 31 3571-1366 ou 31 999552105 ou envie uma mensagem pelo Facebook.",
+    "url": "https://www.facebook.com/Teclock/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.teclock-group.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.teclock-group.co.jp/company",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://teclock.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://teclock-wisetech.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://teclock.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vtec.co.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ttec.com/about-us/global-locations",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technoport-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://teclock.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kiichi.co.jp/english/products/teclock.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://teclock.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.te.com/en/industries/medical-technologies/medical-resources/medical-case-studies.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/TTEC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/teclock",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/te-connectivity/h1iibbausppzqwh58",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/tekever.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TECLOCK_JAPAN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/teclock-corp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/brad-morris-aa78b810",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/posts/teclock-corp_プレスリリース慶應義塾大学との共同研究により測定dx-システムのai機能バージョンアップ-activity-7368828091965607936--qG4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://vn.linkedin.com/in/teclock-viet-nam-703094203",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TECLOCKLTD/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TECLOCKLTD/posts/as-a-veteran-owned-licensed-company-with-years-of-experience-we-offer-top-notch-/603389025239580/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TECLOCKLTD/posts/teclock-ltd-is-the-go-to-company-for-all-your-physical-security-needs-from-consu/837336858511461/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Teclock/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Teclock",
+   "results": [
+    "https://ja.wikipedia.org/wiki/THE_LOCK"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "株式会社Teclock",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Teclock 株式会社",
+   "results": [
+    "https://www.teclock-group.co.jp/",
+    "https://www.teclock-group.co.jp/company",
+    "https://teclock.co.jp/about-us/",
+    "https://jp.linkedin.com/company/teclock-corp",
+    "https://www.toyokohan.com/teclock/index.html",
+    "http://www.teclock.com/",
+    "https://teclock.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Teclock 日本 導入",
+   "results": [
+    "https://teclock.co.jp/",
+    "https://www.teclock-group.co.jp/",
+    "https://www.teclock-group.co.jp/service",
+    "http://teclock-wisetech.com/",
+    "https://teclock.co.jp/en/product/",
+    "https://www.monotaro.com/g/06140999/",
+    "https://www.teco-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Teclock 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://teclock.co.jp/contact/",
+    "https://www.vtec.co.jp/en/index.html",
+    "https://www.ttec.com/about-us/global-locations",
+    "https://www.technoport-jp.com/",
+    "https://intertekjp.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.funclock.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Teclock Japan",
+   "results": [
+    "https://teclock.co.jp/",
+    "https://www.teclock-group.co.jp/",
+    "https://www.kiichi.co.jp/english/products/teclock.html",
+    "https://teclock.co.jp/en/product/",
+    "https://www.ttsjapan.com/product/category/?id=23",
+    "https://www.teclock-group.co.jp/company",
+    "http://www.teclock-japan.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Teclock manufacturing customer case study",
+   "results": [
+    "https://www.te.com/en/industries/medical-technologies/medical-resources/medical-case-studies.html",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://teclock.co.jp/pdf/en/01E_DialIndicator.pdf",
+    "https://www.contec.com/case-studies/manufacturing/",
+    "https://www.talkdesk.com/customers/teka/",
+    "https://www.ttec.com/client-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Teclock white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://nebius.com/nebius-partner-program",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Teclock founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/TTEC",
+    "https://www.cbinsights.com/company/teclock",
+    "https://www.thecompanycheck.com/company/b/te-connectivity/h1iibbausppzqwh58",
+    "https://getlatka.com/companies/tekever.com",
+    "https://corpdigest.com/company/te-connectivity",
+    "https://stockanalysis.com/stocks/ttec/revenue/",
+    "https://tracxn.com/d/companies/teconnectivity/__yB7r-SIV4WvMxZn3JtKW6XKUaTb24D0l8j43XDJpgMc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Teclock",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/ngtlegal/n/n7cc5468f3ab1",
+    "https://note.com/draft_bancho/n/n3bc0227529fd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Teclock",
+   "results": [
+    "https://x.com/TECLOCK_JAPAN",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://x.com/PTetlock",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/jcohenap/status/2127488579702288423",
+    "https://x.com/OMAN_MSC"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Teclock",
+   "results": [
+    "https://jp.linkedin.com/company/teclock-corp",
+    "https://www.linkedin.com/in/brad-morris-aa78b810",
+    "https://jp.linkedin.com/posts/teclock-corp_プレスリリース慶應義塾大学との共同研究により測定dx-システムのai機能バージョンアップ-activity-7368828091965607936--qG4",
+    "https://vn.linkedin.com/in/teclock-viet-nam-703094203",
+    "https://www.linkedin.com/posts/teclock-corp_各種ダウンロード-テクロック-bluetooth測定器と測定データの管理-activity-7277550119804137472-Xoik",
+    "https://et.linkedin.com/in/tsinat-mulugeta-gebre",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Teclock",
+   "results": [
+    "https://www.facebook.com/TECLOCKLTD/",
+    "https://www.facebook.com/TECLOCKLTD/posts/as-a-veteran-owned-licensed-company-with-years-of-experience-we-offer-top-notch-/603389025239580/",
+    "https://www.facebook.com/TECLOCKLTD/posts/teclock-ltd-is-the-go-to-company-for-all-your-physical-security-needs-from-consu/837336858511461/",
+    "https://www.facebook.com/Teclock/",
+    "https://www.facebook.com/teclockjapan/",
+    "https://www.facebook.com/TECLOCKLTD/posts/a-strong-security-plan-starts-with-a-thorough-assessment-teclock-ltd-specializes/1090172846561193/",
+    "https://www.facebook.com/TECLOCKLTD/posts/teclock-ltd-offers-access-control-system-repairs-to-ensure-that-your-system-oper/854687533443060/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Teclock note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.buffett-code.com/company/5243/governance",
+    "https://teclock.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Teclock X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索15回）"
+ }
+}

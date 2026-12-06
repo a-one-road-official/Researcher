@@ -1,0 +1,515 @@
+{
+ "name": "SALVAGNINI GROUP",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T10:47:51.320349+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "japan@salvagninigroup.com",
+    "url": "https://www.salvagninigroup.com/ja-JP/company/salvagnini-japan",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日本法人 - Salvagnini Group — Salvagnini Scandinavia AB grundades 1988 och är ett helägt dotterbolag inom Salvagnini Gruppen.",
+    "url": "https://www.salvagninigroup.com/ja-JP/company/salvagnini-japan",
+    "pass": 3
+   },
+   {
+    "quote": "サービス - サルバニーニ - Salvagnini Group — Salvagniniは 60年 以上にわたり、板金加工用のフレキシブルなシステムを設計、製造、販売してきました。Salvagniniのパネルベンダー、パンチングマシン、ファイバーレーザー、プレスブレーキ、FMSシステム、自動倉庫、ソフトウェアは幅広い産業で使用されています。",
+    "url": "https://www.salvagninigroup.com/ja-JP/products/services",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Salvagnini - LinkedIn Salvagnini provides innovative solutions in the field of machine tools and automation for flexible sheet metal processing. The Group’s state-of-the-art technologies are implemented in smart ...",
+    "url": "https://www.linkedin.com/company/salvagnini/",
+    "pass": 3
+   },
+   {
+    "quote": "Salvagnini | LinkedIn Salvagnini provides innovative solutions in the field of machine tools and automation for flexible sheet metal processing. The Group’s state-of-the-art technologies are implemented in smart systems such as punching/shearing machines, panel benders, press-brakes, fiber laser systems, integrated FMS/FMC and automatic storage systems. Handling automation devices and proprietary ",
+    "url": "https://in.linkedin.com/company/salvagnini",
+    "pass": 3
+   },
+   {
+    "quote": "Andrea Scarpari - President / CEO - Salvagnini America | LinkedInGiulio Farina - Chief Executive Officer - Salvagnini Robotica ...Salvagnini Group CEO And Leadership: Executives and ... - ZippiaSergio Avallone, Salvagnini Industriale Spa: Profile and ... President / CEO - Salvagnini America · Education: CUOA Business School · Location: Hamilton · 500+ connections on LinkedIn. View Andrea Scarpari’",
+    "url": "https://www.linkedin.com/in/andrea-scarpari-3b0616135",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Salvagnini Group | Hamilton OH - FacebookSalvagnini Group - FacebookSalvagnini Group | Łódź - FacebookSalvagnini Group | Shah Alam - FacebookSalvagnini Group | Échirolles - FacebookSalvagnini Group | Albettone - FacebookSalvagnini Group | Ross on Wye - Facebook Salvagnini Group, Hamilton. 1,417 followers · 996 talking about this · 80 were here. Salvagnini provides innovative solutions in the field",
+    "url": "https://www.facebook.com/SalvagniniAmerica/",
+    "pass": 3
+   },
+   {
+    "quote": "Salvagnini Group - FacebookSalvagnini Group | Łódź - FacebookSalvagnini Group | Shah Alam - FacebookSalvagnini Group | Échirolles - FacebookSalvagnini Group | Albettone - FacebookSalvagnini Group | Ross on Wye - Facebook Sep 24, 2026 · Salvagnini Group. 11,858 followers · 80 talking about this · 191 were here. Salvagnini provides innovative solutions in the field of machine tools and automation fo",
+    "url": "https://www.facebook.com/SalvagniniGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Salvagnini Group | Łódź - Facebook Jan 15, 2019 · Salvagnini Group, Łódź. 106 likes · 1 was here. Salvagnini provides innovative solutions in the field of machine tools and automation for flexible sh",
+    "url": "https://www.facebook.com/SalvagniniPolska/",
+    "pass": 3
+   },
+   {
+    "quote": "Salvagnini Group | Shah Alam - FacebookSalvagnini Group | Échirolles - FacebookSalvagnini Group | Albettone - FacebookSalvagnini Group | Ross on Wye - Facebook Jan 15, 2019 · Salvagnini Group, Shah Alam. 13 followers · 1 talking about this. Salvagnini provides innovative solutions in the field of machine tools and automation for flexible sheet metal processing. Jan 15, 2019 · Salvagnini Group, Éch",
+    "url": "https://www.facebook.com/SalvagniniSouthAsia/",
+    "pass": 3
+   },
+   {
+    "quote": "Salvagnini Group - Facebook Sep 24, 2026 · Salvagnini Group. 11,858 followers · 80 talking about this · 191 were here. Salvagnini provides innovative solutions in the field of machine tools and automation for flexible sheet metal processing.",
+    "url": "https://www.facebook.com/SalvagniniGroup/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.salvagninigroup.com/en-INT/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salvagninigroup.com/en-US/products/services/spare-parts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salvagninigroup.com/ja-JP/company/salvagnini-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salvagninigroup.com/en-INT/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salvagninigroup.com/ja-JP/products/services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salvagninigroup.com/en-INT/company-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salvagninigroup.com/en-US/resources/case-study-salva-industrial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salvagninigroup.com/en-INT/resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/general/molex-salvagnini-case-study.pdf?inline",
+    "status": "network_error:ReadTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/molex/case-study/salvagnini-and-molex-collaborate-to-fuel-development-of-flexible-industrial-automation-solutions",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/salvagnini/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/salvagnini",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SalvagniniAmerica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SalvagniniGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SalvagniniPolska/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SalvagniniSouthAsia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/andrea-scarpari-3b0616135",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SalvagniniGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SALVAGNINI GROUP",
+   "results": [
+    "https://it.wikipedia.org/wiki/Salvagnini",
+    "https://www.salvagninigroup.com/",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://www.salvagnini.jobs/locations/usa",
+    "https://www.facebook.com/SalvagniniAmerica/",
+    "https://www.facebook.com/SalvagniniGroup/",
+    "https://mysalvagnini.salvagninigroup.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SALVAGNINI GROUP",
+   "results": [
+    "https://www.salvagnini.jobs/company",
+    "https://www.facebook.com/SalvagniniAmerica/",
+    "https://www.facebook.com/SalvagniniGroup/",
+    "https://www.salvagninigroup.com/",
+    "https://www.linkedin.com/company/salvagnini/",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://mysalvagnini.salvagninigroup.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP 株式会社",
+   "results": [
+    "https://www.salvagninigroup.com/ja-JP/company",
+    "https://jp.linkedin.com/company/salvagnini",
+    "https://www.salvagnini.jobs/company",
+    "https://www.facebook.com/SalvagniniAmerica/",
+    "https://www.salvagninigroup.com/ja-JP",
+    "https://www.salvagnini.com.cn/zh-CN/",
+    "https://www.salvagnini.com.cn/zh-CN/company-profile"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＡＬＶＡＧＮＩＮＩ　ＧＲＯＵＰ",
+   "results": [
+    "https://it.wikipedia.org/wiki/Salvagnini",
+    "https://www.salvagninigroup.com/",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://mysalvagnini.salvagninigroup.com/",
+    "https://www.facebook.com/SalvagniniAmerica/",
+    "https://www.facebook.com/SalvagniniGroup/",
+    "https://www.youtube.com/@salvagninigroup"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINIGROUP",
+   "results": [
+    "https://www.instagram.com/salvagninigroup/",
+    "https://mysalvagnini.salvagninigroup.com/",
+    "https://www.salvagninigroup.com/",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://software.salvagninigroup.com/",
+    "https://salesapps.salvagninigroup.com/",
+    "https://www.facebook.com/SalvagniniAmerica/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP Japan",
+   "results": [
+    "https://www.salvagninigroup.com/ja-JP/company/salvagnini-japan",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://www.salvagninigroup.com/ja-JP/products/services",
+    "https://www.salvagninigroup.com/en-INT/company-profile",
+    "https://www.salvagnini.jobs/japan",
+    "https://www.salvagninigroup.com/ja-JP/contact-us",
+    "https://www.salvagninigroup.com/ja-JP"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP 日本",
+   "results": [
+    "https://www.salvagninigroup.com/ja-JP/company/salvagnini-japan",
+    "https://www.salvagninigroup.com/ja-JP/products/services",
+    "https://www.salvagninigroup.com/ja-JP/company/our-history",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://www.salvagninigroup.com/ja-JP",
+    "https://www.salvagninigroup.com/ja-JP/company",
+    "https://www.salvagninigroup.com/ja-JP/contact-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP K.K.",
+   "results": [
+    "https://www.salvagninigroup.com/",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://www.kkgroup.com/home?/Default.aspx",
+    "https://www.salvagnini.jobs/company",
+    "https://www.linkedin.com/company/salvagnini/",
+    "https://www.salvagnini.jobs/locations/usa",
+    "https://mysalvagnini.salvagninigroup.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SALVAGNINI GROUP 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://www.salvagninigroup.com/en-US/products/services/spare-parts",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://salvagninishare.salvagninigroup.com/",
+    "https://software.salvagninigroup.com/login",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP Japan",
+   "results": [
+    "https://www.salvagninigroup.com/ja-JP/company/salvagnini-japan",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://www.salvagninigroup.com/ja-JP/products/services",
+    "https://www.salvagninigroup.com/en-INT/company-profile",
+    "https://www.salvagnini.jobs/japan",
+    "https://www.salvagninigroup.com/ja-JP/contact-us",
+    "https://www.salvagninigroup.com/ja-JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP manufacturing customer case study",
+   "results": [
+    "https://www.salvagninigroup.com/en-US/resources/case-study-salva-industrial",
+    "https://www.salvagninigroup.com/en-INT/resources",
+    "https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/general/molex-salvagnini-case-study.pdf?inline",
+    "https://www.casestudies.com/company/molex/case-study/salvagnini-and-molex-collaborate-to-fuel-development-of-flexible-industrial-automation-solutions",
+    "https://nexgenmade.com/articles/case-study-precision-in-manufacturing-with-the-salvagnini-p4",
+    "https://meet.salvagninigroup.com/",
+    "https://www.linkedin.com/posts/salvagnini_casestudy-salvagnini-beyondmanufacturing-activity-7298359598766301184-VeUH"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.druva.com/partners/value-added-resellers/partner-program",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SALVAGNINI GROUP",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/brave_raven4464",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SALVAGNINI GROUP",
+   "results": [
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/lilyslynch/status/2114460317845422573",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/jcohenap/status/2127488579702288423",
+    "https://x.com/EvanDrellich/status/2127917349617746191"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SALVAGNINI GROUP",
+   "results": [
+    "https://www.linkedin.com/company/salvagnini/",
+    "https://in.linkedin.com/company/salvagnini",
+    "https://it.linkedin.com/company/salvagnini",
+    "https://www.linkedin.com/company/salvagniniamerica/",
+    "https://se.linkedin.com/company/salvagnini",
+    "https://pl.linkedin.com/company/salvagnini",
+    "https://in.linkedin.com/company/salvagnini/life"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SALVAGNINI GROUP",
+   "results": [
+    "https://www.facebook.com/SalvagniniAmerica/",
+    "https://www.facebook.com/SalvagniniGroup/",
+    "https://www.facebook.com/SalvagniniPolska/",
+    "https://www.facebook.com/SalvagniniSouthAsia/",
+    "https://www.facebook.com/SalvagniniFrance/",
+    "https://www.facebook.com/SalvagniniItaliaOff/",
+    "https://www.facebook.com/SalvagniniUK/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP note 社長",
+   "results": [
+    "https://www.salvagninigroup.com/en-INT/company-profile",
+    "https://rocketreach.co/salvagnini-management_b5cd9fdef42e0b1e",
+    "https://www.salvagninigroup.com/",
+    "https://www.linkedin.com/in/andrea-scarpari-3b0616135",
+    "https://it.linkedin.com/in/giulio-farina-b155326",
+    "https://www.zippia.com/salvagnini-group-careers-61843/executives/",
+    "https://www.bloomberg.com/profile/person/21482877"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SALVAGNINI GROUP X 投稿",
+   "results": [
+    "https://www.instagram.com/salvagninigroup/",
+    "https://www.salvagninigroup.com/",
+    "https://www.salvagninigroup.com/en-INT/",
+    "https://www.facebook.com/SalvagniniGroup/",
+    "https://www.facebook.com/SalvagniniAmerica/",
+    "https://www.salvagninigroup.com/ja-JP",
+    "https://mysalvagnini.salvagninigroup.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

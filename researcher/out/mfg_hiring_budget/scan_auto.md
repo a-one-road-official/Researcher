@@ -965,7 +965,7 @@
   - 調査会社 と marugotoinc.jp：品目の重なり 3/4（75%）
   - www.saiyo-doda.jp と marugotoinc.jp：品目の重なり 3/4（75%）
   - marugotoinc.jp と www.persol-bd.co.jp：品目の重なり 2/3（67%）
-  - www.saiyo-doda.jp と 調査会社：品目の重なり 3/5（60%）
+  - 調査会社 と www.saiyo-doda.jp：品目の重なり 3/5（60%）
   - www.saiyo-doda.jp と www.neo-career.co.jp：品目の重なり 3/5（60%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）

@@ -1,0 +1,521 @@
+{
+ "name": "Kampers Holding B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T11:51:25.505552+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Kampers Holding B.V. full company profile on Creditsafe",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   },
+   {
+    "quote": "Private Limited Liability Company (Bv) With Ordinary Structure",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-Tax Profit (Total Profit):",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   },
+   {
+    "quote": "Adverse payment profiles",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   },
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your business when trading in less familiar locations with comprehensive international reports.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   },
+   {
+    "quote": "Easily add company profile data and director information into your apps and build bespoke tools for your business.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Kampers Holding B.V. full company profile on Creditsafe — Kampers Holding B.V. operates within the Activities of trust, estate and agency accounts industry. It was incorporated in 1905. Its headquarters are located at Oosthavenzijde 5, 3297 LD, Puttershoek. The company number for Kampers Holding B.V. is 23033679, with a safe number NL01148836.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "pass": 3
+   },
+   {
+    "quote": "KAMPERS HOLDING B.V. - Company Information - 6sense.com — Explore frequently asked questions about KAMPERS HOLDING B.V.’s business, including founding details, header quarters, information on technology stack, industry listing, and other details.",
+    "url": "https://6sense.com/company/kampers-holding-bv/deeac91c862a0",
+    "pass": 3
+   },
+   {
+    "quote": "Just Kampers 2026 Company Profile: Valuation, Investors ...KAMPERS SHIPYARD B.V. - Crunchbase Company Profile & FundingKampers B.V., Puttershoek, Netherlands - North DataKampers Holding B.V. full company profile on CreditsafeKampers Bv 24388233 - datocapital.nl — Information on acquisition, funding, investors, and executives for Just Kampers. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/578064-61",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://kampers.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kampers.com/en/over-kampers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kampers-bv-nl01292843",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jac-recruitment.jp/market/multi-national-company/gaishi-japanese-corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kampers.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kampers.com/en/over-kampers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/mrs-digital/case-study/just-kampers-doubles-ppc-revenue-in-3-months-with-mrs-digital",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/mrs-digital/case-study/just-kampers-boosts-ecommerce-conversion-rate-by-57-with-mrs-digital",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://proof3.co/work/just-kampers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mrs.digital/our-work/just-kampers-ppc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.campaigner.com/partner-program/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/578064-61",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/kampers-shipyard-b-v",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Kampers+B%C2%B7V%C2%B7,+Puttershoek/KVK+24388233",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kampers Holding B.V.",
+   "results": [
+    "https://kampers.com/",
+    "https://kampers.com/en/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://www.datocapital.nl/companies/Kamper-Holding-Bv.html",
+    "https://www.northdata.com/Kampers+B·V·,+Puttershoek/KVK+24388233",
+    "https://www.creditsafe.com/business-index/en-ie/company/kampers-holding-bv-nl01148836"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Kampers Holding B.V.",
+   "results": [
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://6sense.com/company/kampers-holding-bv/deeac91c862a0",
+    "https://www.datocapital.nl/companies/Kamper-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-ie/company/kampers-holding-bv-nl01148836",
+    "https://kampers.com/en/over-kampers/",
+    "http://kampers.com/en/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. 株式会社",
+   "results": [
+    "http://kampers.com/en/",
+    "https://kampers.com/en/over-kampers/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://6sense.com/company/kampers-holding-bv/deeac91c862a0",
+    "https://www.info-clipper.com/en/company/netherlands/kampers-bv.nld6e385t.html",
+    "https://www.datocapital.nl/companies/Kamper-Holding-Bv.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｋａｍｐｅｒｓ　Ｈｏｌｄｉｎｇ　Ｂ．Ｖ．",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KampersHoldingB.V.",
+   "results": [
+    "https://kampers.com/",
+    "https://kampers.com/en/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://www.northdata.com/Kampers+B·V·,+Puttershoek/KVK+24388233",
+    "https://www.creditsafe.com/business-index/en-ie/company/kampers-holding-bv-nl01148836",
+    "https://bedrijvenopdekaart.nl/kampers-holding-bv-185857.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. Japan",
+   "results": [
+    "https://kampers.com/",
+    "https://kampers.com/en/over-kampers/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://6sense.com/company/kampers-holding-bv/deeac91c862a0",
+    "https://www.japancampers.com/",
+    "https://www.creditsafe.com/business-index/de-at/company/kampers-holding-bv-nl01148836"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. 日本",
+   "results": [
+    "http://kampers.com/en/",
+    "https://kampers.com/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kampers-bv-nl01292843",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://www.datocapital.nl/companies/Kamper-Holding-Bv.html",
+    "https://6sense.com/company/kampers-holding-bv/deeac91c862a0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. K.K.",
+   "results": [
+    "https://kampers.com/",
+    "http://kampers.com/en/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://www.datocapital.nl/companies/Kamper-Holding-Bv.html",
+    "https://www.northdata.com/Kampers+B·V·,+Puttershoek/KVK+24388233",
+    "https://www.info-clipper.com/en/company/netherlands/kampers-bv.nld6e385t.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. 日本 導入",
+   "results": [
+    "http://kampers.com/en/",
+    "https://kampers.com/en/over-kampers/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kampers-bv-nl01292843",
+    "https://www.camper.com/en_JP",
+    "https://www.camper.com/ja_JP/content/bcorp",
+    "https://www.camper-japan.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://www.jac-recruitment.jp/market/multi-national-company/gaishi-japanese-corporation/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://www.moj.go.jp/MINJI/minji07_00275.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. Japan",
+   "results": [
+    "https://kampers.com/",
+    "https://kampers.com/en/over-kampers/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://6sense.com/company/kampers-holding-bv/deeac91c862a0",
+    "https://www.japancampers.com/",
+    "https://www.creditsafe.com/business-index/de-at/company/kampers-holding-bv-nl01148836"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/mrs-digital/case-study/just-kampers-doubles-ppc-revenue-in-3-months-with-mrs-digital",
+    "https://www.casestudies.com/company/mrs-digital/case-study/just-kampers-boosts-ecommerce-conversion-rate-by-57-with-mrs-digital",
+    "https://proof3.co/work/just-kampers",
+    "https://mrs.digital/our-work/just-kampers-ppc/",
+    "https://mrs.digital/our-work/just-kampers-cro/",
+    "https://kampers.com/",
+    "https://kampers.com/en/over-kampers/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://www.campaigner.com/partner-program/resellers/",
+    "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.resellerclub.com/blog/what-is-white-label-reseller-hosting-and-how-does-it-work/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. founded funding employees revenue",
+   "results": [
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://pitchbook.com/profiles/company/578064-61",
+    "https://www.crunchbase.com/organization/kampers-shipyard-b-v",
+    "https://www.northdata.com/Kampers+B·V·,+Puttershoek/KVK+24388233",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://www.datocapital.nl/companies/Kampers-Bv.html",
+    "https://compworth.com/company/camper"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Kampers Holding B.V.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tag/子どもの主体性",
+    "https://note.com/tag/わたしの知らない子どもたち",
+    "https://note.com/tag/CVE-2026-123007",
+    "https://note.com/mounting_p/n/nf67b085fd09c",
+    "https://note.com/thomasnano/n/nf976333576bb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kampers Holding B.V.",
+   "results": [
+    "https://x.com/keenkampers",
+    "https://jf.x.com/images/media-preview/2115407913393242185",
+    "https://x.com/KentKampers",
+    "https://x.com/MelissaKampers",
+    "https://x.com/WayneKampers",
+    "https://x.com/KampersMarena",
+    "https://x.com/Kamper"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Kampers Holding B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/kampers-pumps-shipyard",
+    "https://nl.linkedin.com/in/bob-kampers-0787937",
+    "https://www.linkedin.com/company/campers-eu",
+    "https://www.linkedin.com/pub/dir/+/Kampers/nl-5668-Brabantine-City-Row",
+    "https://be.linkedin.com/in/seb-kampers-24b6b1140",
+    "https://be.linkedin.com/in/eva-kampers-1b666a5b",
+    "https://ca.linkedin.com/company/kampergroup"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Kampers Holding B.V.",
+   "results": [
+    "https://www.facebook.com/kampersshipyard/",
+    "https://www.facebook.com/bvecampers/",
+    "https://www.facebook.com/campers.eu/",
+    "https://www.facebook.com/kkirental/",
+    "https://www.facebook.com/Kampers-Shipyard-BV-235223249974215/",
+    "https://www.facebook.com/justkampers/",
+    "https://www.facebook.com/GocampersNL/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. note 社長",
+   "results": [
+    "https://kampers.com/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://kampers.com/en/over-kampers/",
+    "https://www.creditsafe.com/business-index/nl-nl/company/kampers-holding-bv-nl01148836",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://6sense.com/company/kampers-holding-bv/deeac91c862a0",
+    "https://www.northdata.com/Campers·eu+B·V·,+Naarden/KVK+76829650"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kampers Holding B.V. X 投稿",
+   "results": [
+    "https://kampers.com/",
+    "https://kampers.com/en/",
+    "https://www.datocapital.nl/companies/Kampers-Holding-Bv.html",
+    "https://6sense.com/company/kampers-holding-bv/deeac91c862a0",
+    "https://www.creditsafe.com/business-index/en-gb/company/kampers-holding-bv-nl01148836",
+    "https://x.com/MelissaKampers/status/2127704526324982003",
+    "https://x.com/samuel_kampers/status/2087209220101771600"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

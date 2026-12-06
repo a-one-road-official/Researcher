@@ -8,35 +8,55 @@
  ],
  "context": "手法",
  "kind": "market",
- "researched_at": "2026-12-03T11:05:51.550834+00:00",
+ "researched_at": "2026-12-06T10:38:23.193725+00:00",
  "evidence": {
-  "実例": [
+  "失敗・落とし穴": [
    {
-    "quote": "本記事では「初めて統計データを扱う公務員」を想定し、Python の知識がゼロでも結果が出せる手順を、e-Stat 実データを例にコピペで動く実装付きで解説します",
+    "quote": "単位・年度・地域コードの罠を人間が検証すべき勘所",
     "url": "https://note.com/stats47/n/naf04e81afb7b",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "基幹系システム (住基・税・福祉) からのエクスポートが固定長テキストや独自 CSV で出力され、列定義書が紙のみという事例",
+    "quote": "6. 注意すべき欠損値表現 (\"-\" \"***\" \"X\" \"秘匿\" 等)",
     "url": "https://note.com/stats47/n/naf04e81afb7b",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "議会答弁用に紙資料を OCR した PDF データで、表構造が崩れて数値が文字化けする事例",
+    "quote": "Step 5: 統計データの「単位の罠」 — 人間の責務",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Claude Code を使えば、データ前処理 (クリーニング・整形・集計・検証) の大部分を自然言語で指示できます",
     "url": "https://note.com/stats47/n/naf04e81afb7b",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "複数年度の月報を Excel ブックの別シートに保管しており、シート名が「2025_04」「H25.4」と表記揺れする事例",
+    "quote": "e-Stat 実データを例に、クリーニング・整形・集計・検証を Claude Code に任せる手順",
     "url": "https://note.com/stats47/n/naf04e81afb7b",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "部署間で共有される集計表がメール添付の Excel で、保存版数が複数並走して原典特定ができない事例",
+    "quote": "単位・年度・地域コードの罠を人間が検証すべき勘所",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "1. ファイルの文字コード (chardet で推定)",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Step 4: 集計と「必ず検証」",
     "url": "https://note.com/stats47/n/naf04e81afb7b",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -48,13 +68,37 @@
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "単位ミスの典型ヒヤリ事例として、首長レクで「県内市町村の財政力指数比較」を提示した際に、人口列を「千人」と気付かずに「人」のまま比較表に載せてしまい、",
+    "quote": "# === 検証: 全国合計が原典の値と一致するか ===",
     "url": "https://note.com/stats47/n/naf04e81afb7b",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "別事例では、議会答弁原稿で「歳出予算 1,200 億円」のはずが「1,200 万円」と単位を取り違えて起案が回ってしまい、上司の最終チェックで止まったという例も典型的です",
+    "quote": "必ず原典との突合検証コードを最後に置きます",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Claude Code への指示にも「検証コードを付けてください」と明記します",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "原典との突合検証コードを必ず最後に置きます",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Claude Code を使えば「目的を 1 行言語化 → 構造把握 → Tidy 化 → 集計 → 検証 → 可視化」のサイクルを高速で回せます",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "単位確認・合計突合・原典との照合は人間の責任です",
     "url": "https://note.com/stats47/n/naf04e81afb7b",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -152,6 +196,56 @@
     "first_seen": "2026-11-08"
    }
   ],
+  "実例": [
+   {
+    "quote": "本記事では「初めて統計データを扱う公務員」を想定し、Python の知識がゼロでも結果が出せる手順を、e-Stat 実データを例にコピペで動く実装付きで解説します",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "基幹系システム (住基・税・福祉) からのエクスポートが固定長テキストや独自 CSV で出力され、列定義書が紙のみという事例",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "議会答弁用に紙資料を OCR した PDF データで、表構造が崩れて数値が文字化けする事例",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "複数年度の月報を Excel ブックの別シートに保管しており、シート名が「2025_04」「H25.4」と表記揺れする事例",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "部署間で共有される集計表がメール添付の Excel で、保存版数が複数並走して原典特定ができない事例",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "最重要は 「集計結果が原典と一致するか」の検証 です",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "単位ミスの典型ヒヤリ事例として、首長レクで「県内市町村の財政力指数比較」を提示した際に、人口列を「千人」と気付かずに「人」のまま比較表に載せてしまい、",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "別事例では、議会答弁原稿で「歳出予算 1,200 億円」のはずが「1,200 万円」と単位を取り違えて起案が回ってしまい、上司の最終チェックで止まったという例も典型的です",
+    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "統計データ加工: 公務員のための Claude Code × データ前処理入門｜統計で見る都道府県",
@@ -243,164 +337,105 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Claude Code を使えば、データ前処理 (クリーニング・整形・集計・検証) の大部分を自然言語で指示できます",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "e-Stat 実データを例に、クリーニング・整形・集計・検証を Claude Code に任せる手順",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "単位・年度・地域コードの罠を人間が検証すべき勘所",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "1. ファイルの文字コード (chardet で推定)",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Step 4: 集計と「必ず検証」",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "最重要は 「集計結果が原典と一致するか」の検証 です",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "# === 検証: 全国合計が原典の値と一致するか ===",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "必ず原典との突合検証コードを最後に置きます",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Claude Code への指示にも「検証コードを付けてください」と明記します",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "原典との突合検証コードを必ず最後に置きます",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Claude Code を使えば「目的を 1 行言語化 → 構造把握 → Tidy 化 → 集計 → 検証 → 可視化」のサイクルを高速で回せます",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "単位確認・合計突合・原典との照合は人間の責任です",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "単位・年度・地域コードの罠を人間が検証すべき勘所",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "6. 注意すべき欠損値表現 (\"-\" \"***\" \"X\" \"秘匿\" 等)",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Step 5: 統計データの「単位の罠」 — 人間の責務",
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/stats47/n/n527e817995e9",
+    "url": "https://www.e-stat.go.jp/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
+    "url": "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/estat/html/Notation_method.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/nihon/index2-1.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/viking/n/n57a21b5fb742",
+    "url": "http://noteboko.tiddlyspot.com/download",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/stats47/n/n23262330a5e5",
+    "url": "https://www.e-stat.go.jp/stat-search/files",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kinari_iro/n/nefb277cd4124",
+    "url": "https://www.e-stat.go.jp/api/api-info/e-stat-manual2-1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "url": "https://officekaisuiyoku.com/estat/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/en",
+    "url": "https://www.data.jma.go.jp/argo/data/bfrdata/epl5907128.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mext.go.jp/content/20240522-mxt_chousa01-100000172_04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://zenn.dev/tyasuakwa/articles/3f6a1394323275",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ehrlinger.github.io/hvtiRtables/index.html",
+    "url": "https://www.meti.go.jp/statistics/tyo/seidou/information/2022yoshiki.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ehrlinger.github.io/hvtiRtables/reference/hvtiRtables-package.html",
+    "url": "https://www.danieldsjoberg.com/gtsummary/news/index.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/english/",
+    "url": "https://shannonpileggi.github.io/gtreg/articles/table-modifications.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://smgriffin.github.io/estatr/",
+    "url": "https://emu.axiell.com/downloads/EMu/documents/statistics/Statistics.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://fchartsoftware.com/ees/eeshelp/1ofgtg..htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://github.com/ajtgjmdjp/estat-mcp",
+    "url": "https://epidata.org/commands.html",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://docs.oracle.com/cd/E13228_01/fscm9pbr0/eng/psbooks/famp/chapter.htm?File=famp/htm/famp12.htm",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
@@ -408,63 +443,108 @@
   {
    "query": "e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手） site:note.com",
    "results": [
+    "https://www.e-stat.go.jp/",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "https://www.e-stat.go.jp/estat/html/Notation_method.pdf",
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://www.stat.go.jp/data/nihon/index2-1.html",
+    "http://noteboko.tiddlyspot.com/download",
     "https://note.com/stats47/n/n527e817995e9",
-    "https://note.com/stats47/n/n7e4572d23a1b",
     "https://note.com/viking/n/n57a21b5fb742",
     "https://note.com/stats47/n/n23262330a5e5",
-    "https://note.com/kinari_iro/n/nefb277cd4124",
-    "https://note.com/stats47/n/naf04e81afb7b",
-    "https://note.com/stats47/n/nfb3e5e44f7ed"
+    "https://note.com/stats47/n/n7ba7ee560bbb"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.e-stat.go.jp/estat/html/Notation_method.pdf",
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "https://www.stat.go.jp/data/nihon/index2-1.html",
+    "https://www.e-stat.go.jp/stat-search/files",
+    "https://www.e-stat.go.jp/api/api-info/e-stat-manual2-1",
+    "https://officekaisuiyoku.com/estat/",
+    "https://www.e-stat.go.jp/",
+    "https://www.data.jma.go.jp/argo/data/bfrdata/epl5907128.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.e-stat.go.jp/estat/html/Notation_method.pdf",
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "https://www.mext.go.jp/content/20240522-mxt_chousa01-100000172_04.pdf",
+    "https://www.stat.go.jp/data/nihon/index2-1.html",
+    "https://zenn.dev/tyasuakwa/articles/3f6a1394323275",
+    "https://www.youtube.com/watch?v=ETC4aALShPE",
+    "https://www.e-stat.go.jp/stat-search/files",
+    "https://www.meti.go.jp/statistics/tyo/seidou/information/2022yoshiki.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.e-stat.go.jp/estat/html/Notation_method.pdf",
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "https://www.stat.go.jp/data/nihon/index2-1.html",
+    "https://www.e-stat.go.jp/stat-search/files",
+    "https://www.e-stat.go.jp/api/api-info/e-stat-manual2-1",
+    "https://www.e-stat.go.jp/",
+    "https://www.data.jma.go.jp/argo/data/bfrdata/epl5907128.html",
+    "https://officekaisuiyoku.com/estat/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "e-Stat table preprocessing unit row merged header footnotes missing symbols japanese era year verify totals",
    "results": [
-    "https://www.e-stat.go.jp/en",
-    "https://ehrlinger.github.io/hvtiRtables/index.html",
-    "https://ehrlinger.github.io/hvtiRtables/reference/hvtiRtables-package.html",
-    "https://www.stat.go.jp/english/",
-    "https://smgriffin.github.io/estatr/",
-    "https://github.com/ajtgjmdjp/estat-mcp",
-    "https://www.e-stat.go.jp/"
+    "https://www.danieldsjoberg.com/gtsummary/news/index.html",
+    "https://shannonpileggi.github.io/gtreg/articles/table-modifications.html",
+    "https://emu.axiell.com/downloads/EMu/documents/statistics/Statistics.pdf",
+    "https://fchartsoftware.com/ees/eeshelp/1ofgtg..htm",
+    "https://epidata.org/commands.html",
+    "https://docs.oracle.com/cd/E13228_01/fscm9pbr0/eng/psbooks/famp/chapter.htm?File=famp/htm/famp12.htm",
+    "https://support.sas.com/resources/papers/proceedings09/225-2009.pdf",
+    "https://docs.snowflake.com/en/migrations/aim-for-datawarehouses/code-conversion/issues-and-troubleshooting/conversion-issues/teradataEWI",
+    "https://www.stat.wisc.edu/~yandell/etd/umi.doc",
+    "https://www.e-stat.go.jp/en"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:note.com e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手）",
    "results": [
     "https://note.com/stats47/n/n527e817995e9",
     "https://note.com/s_v_s/n/n9d6328633b83",
-    "https://note.com/stats47/n/n7e4572d23a1b",
+    "https://note.com/tabino4ori/n/n196bd379345c",
+    "https://note.com/arima_planning/n/n851c719dc777",
     "https://note.com/stats47/n/n23262330a5e5",
     "https://note.com/viking/n/n57a21b5fb742",
-    "https://note.com/stats47/n/naf04e81afb7b",
-    "https://note.com/stats47/n/nfb3e5e44f7ed"
+    "https://note.com/stats47/n/naf04e81afb7b"
    ],
    "engines": [
     "ddgs:google"
@@ -483,13 +563,13 @@
     "https://jp.linkedin.com/posts/uchidamizuki_jpstatで始めるe-stat-api入門-activity-7517936160812425216-VgZn",
     "https://jp.linkedin.com/posts/典寿-有馬-b5b689352_japan-dashboard-e-stat日本の統計サービスはどう変-activity-7353940406360834049-JtKv",
     "https://ca.linkedin.com/in/e-stat-engineering-72824296",
-    "https://www.linkedin.com/company/societem",
+    "https://www.linkedin.com/help/linkedin/answer/a701208/combined-post-analytics?lang=ja-JP",
     "https://www.linkedin.com/posts/satoru-yoshida_ときどき言及している事業所単位の集計の話e-statをはじめ様々なところで調査-activity-7205767132658233344-5gwS",
-    "https://jp.linkedin.com/learning/indesign-cc-2019-essential-training-fonts-tables-styles/2910220",
-    "https://jp.linkedin.com/pulse/text-preprocessing-101-tokenization-stemming-stop-words-panpatil-vwwjf?tl=ja"
+    "https://jp.linkedin.com/learning/cert-prep-information-processing-for-fundamental-information-technology-engineer-examination/3013661",
+    "https://jp.linkedin.com/learning/excel-tips-and-tricks-microsoft-365/3385172"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -498,38 +578,76 @@
    "results": [
     "https://www.facebook.com/stat.japan/",
     "https://www.facebook.com/statagent/photos/excelの分析とspssのソフトによる分析の違いについて総論excelとspssの立ち位置の違い-excelは表計算業務処理を起点とする汎用ツールspssは統/1946288229421586/",
-    "https://www.facebook.com/electonestation/photos/stageaワンポイントノウハウels-02シリーズのバンクとユニット②テーマは前回に引き続きバンクとユニットですが前回のおさらいをちょっとするとユニット1バン/1452115905063641/",
     "https://www.facebook.com/stat.japan/photos/統計局からのお知らせ本日13時00分から統計ダッシュボードのアドレスurlが変わりました新httpsdashboarde-statgojp旧urlでアクセスいた/1505660842846741/",
+    "https://www.facebook.com/stat.japan/photos/総合報告書刊行について都道府県別の主な指標値に順位を付けた統計でみる都道府県のすがた-2026を2月20日に刊行しました是非ご覧ください統計でみる都道府県のすが/1340887678075257/",
     "https://www.facebook.com/fmuDiRECT/posts/-2024年度実践臨床統計学特論演習ii-臨床データ解析学演習授業評価-臨床疫学分野-栗田-宜明-が担当した本講義の-受講者の声-をご紹介します2025年度の受/1062730755665177/",
-    "https://www.facebook.com/groups/OpenUnivJapan/posts/8325462397516120/",
-    "https://www.facebook.com/fmuDiRECT/posts/-2024年度実践臨床統計学特論演習i-臨床データ解析学特講授業評価-臨初代の部長長谷川毅先生が構築された本講義の-受講者の声-をご紹介します-来年度の受講を検/1062712342333685/"
+    "https://www.facebook.com/fmuDiRECT/posts/-2024年度実践臨床統計学特論演習i-臨床データ解析学特講授業評価-臨初代の部長長谷川毅先生が構築された本講義の-受講者の声-をご紹介します-来年度の受講を検/1062712342333685/",
+    "https://www.facebook.com/electonestation/photos/stageaワンポイントノウハウels-02シリーズのバンクとユニット②テーマは前回に引き続きバンクとユニットですが前回のおさらいをちょっとするとユニット1バン/1452115905063641/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.e-stat.go.jp/estat/html/Notation_method.pdf",
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "https://www.stat.go.jp/data/nihon/index2-1.html",
+    "https://www.e-stat.go.jp/stat-search/files",
+    "https://www.e-stat.go.jp/api/api-info/e-stat-manual2-1",
+    "https://www.e-stat.go.jp/",
+    "https://www.data.jma.go.jp/argo/data/bfrdata/epl5907128.html",
+    "https://officekaisuiyoku.com/estat/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.e-stat.go.jp/estat/html/Notation_method.pdf",
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "https://www.stat.go.jp/data/nihon/index2-1.html",
+    "https://www.e-stat.go.jp/stat-search/files",
+    "https://www.e-stat.go.jp/api/api-info/e-stat-manual2-1",
+    "https://www.e-stat.go.jp/",
+    "https://officekaisuiyoku.com/estat/",
+    "https://www.data.jma.go.jp/argo/data/bfrdata/epl5907128.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "e-Stat table preprocessing unit row merged header footnotes missing symbols japanese era year verify totals site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/posts/ericfmyers_dataintegrity-leadership-digitaltransformation-activity-7459595678168690688-kxxo",
+    "https://www.linkedin.com/in/akkumerium",
+    "https://www.linkedin.com/in/yixuan-he-sheryl",
+    "https://www.linkedin.com/in/xialin-sang-b59620194",
+    "https://www.linkedin.com/in/shakilrafi",
+    "https://www.linkedin.com/in/william-xiao-shi-data",
+    "https://www.linkedin.com/in/yunyuhe7ba134a",
+    "https://www.linkedin.com/in/vanshika-gupta-2b274a237",
+    "https://www.linkedin.com/in/jeff-beck-6b5085196",
+    "https://www.linkedin.com/in/sumonigupta"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-07T17:47:00.410432+00:00"
 }

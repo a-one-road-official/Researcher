@@ -1,0 +1,421 @@
+{
+ "name": "R&R Mechatronics International B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T10:40:34.180390+00:00",
+ "official_url": "https://rrmechatronics.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We’re most proud of our ability to stay innovative. Our commitment to innovation is reflected by the fact that over one in four of our employees work in Research & Development. Thanks to innovation, not a day has been the same for us since our establishment in 1986.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our products and knowledge make a difference in the operations of our customers, which enables them to help their patients better. However, our work is never done. RR Mechatronics develops better products by applying new insights and knowledge. Our developers are committed to achieving breakthrough innovations, their further development, and, ultimately, implementation in our products.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At RR Mechatronics we understand the critical role that testing has in the healthcare industry, where precision and reliability are paramount for patient care. Our commitment to delivering precise and dependable test results underlineour dedication to supporting the healthcare professionals who rely on our medical devices.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At RR Mechatronics quality isn’t just a goal – it’s ingrained in our culture, driving us to continuously improve and innovate. We are proud to partner with healthcare professionals worldwide, providing them with the confidence and assurance they need to deliver exceptional patient care.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Back in 1987, the UN-committee Brundtland defined sustainability as “Meeting the needs of the present without compromising the ability of the future generations to meet their own needs.” Almost three decades later it remains the best definition there is. Every company has the moral obligation to contribute to sustainability.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "RR Mechatronics takes this responsibility very seriously and approaches it in two ways.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "What we create: we build high-quality products that are future proof.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "How we create: our production process makes smart and efficient use of raw materials and energy. We strive for the highest quality at the lowest level of waste",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about our instruments and products",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Original Equipment Manufacturer",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We’re most proud of our ability to stay innovative. Our commitment to innovation is reflected by the fact that over one in four of our employees work in Research & Development. Thanks to innovation, not a day has been the same for us since our establishment in 1986.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Inspiration and innovation go hand in hand. Therefore, our communication is open and direct, we value teamwork and we continuously push our boundaries. We are part of the world at large, which we invite inside to inspire us with new ideas and insights, as well as test our own assumptions.",
+    "url": "https://rrmechatronics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Starrsed ILXS - RR Mechatronics",
+    "url": "https://rrmechatronics.com/products/starrsed/starrsed-ilxs/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "R&R Mechatronics International B.V. - FME — R&R Mechatronics International B.V. - FME fme.nl https://www.fme.nl > Onze leden",
+    "url": "https://www.fme.nl/onze-leden/rr-mechatronics-international-bv",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rrmechatronics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rrmechatronics.com/your-business/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rrmechatronics.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rrmechatronics.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rrmechatronics.com/products/starrsed/starrsed-ilxs/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.npex.nl/en/effectenbeurs/rr-mechatronics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/rrmechatronics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://r-rtele.com/ja/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://randr.co.jp/after-sales-support-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/RNRRecruitment/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.r-i.co.jp:443/eng/mainmenu.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/rrmechatronics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.npex.nl/en/effectenbeurs/rr-mechatronics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rr-mfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.npex.nl/en/effectenbeurs/rr-mechatronics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manuals.plus/category/rr-mechatronics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensflo.ai/partnerships/partner-programs/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/rrmechatronics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aletracapitalpartners.com/rr-mechatronics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/mechatronics-inc/42681758",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "R&R Mechatronics International B.V. 日本 導入",
+   "results": [
+    "https://rrmechatronics.com/",
+    "https://www.npex.nl/en/effectenbeurs/rr-mechatronics/",
+    "https://www.linkedin.com/company/rrmechatronics",
+    "https://rrmechatronics.com/privacy-policy/",
+    "https://www.fme.nl/onze-leden/rr-mechatronics-international-bv",
+    "https://aletracapitalpartners.com/rr-mechatronics/",
+    "https://www.jmp.com/support/help/ja/18.2/jmp/about-the-gauge-rr-method.shtml",
+    "https://www.cct-inc.co.jp/koto-online/archives/784",
+    "https://rrjapan-kobe.com/",
+    "https://rrmechatronics.com/your-business/partners/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "R&R Mechatronics International B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://r-rtele.com/ja/home/",
+    "https://randr.co.jp/after-sales-support-en/",
+    "https://www.facebook.com/RNRRecruitment/",
+    "http://www.r-i.co.jp/eng/mainmenu.html",
+    "https://mrm-japan.com/agent/",
+    "https://rr-partners.co.jp/",
+    "https://rrjapan-kobe.com/",
+    "https://security-rr.com/company",
+    "https://www.rohde-schwarz.com/jp/about-japan/partners-distributors/page_251018.html",
+    "https://www.rittal.com/jp-ja/Unternehmen/Portraet/Rittal-Japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "R&R Mechatronics International B.V. Japan",
+   "results": [
+    "https://rrmechatronics.com/",
+    "https://www.linkedin.com/company/rrmechatronics",
+    "https://www.npex.nl/en/effectenbeurs/rr-mechatronics/",
+    "https://rrmechatronics.com/privacy-policy/",
+    "https://nl.linkedin.com/in/thijs-van-der-meer-22021146",
+    "https://www.rolls-royce.com/",
+    "https://rrmechatronics.com/about-us/",
+    "https://randr.co.jp/after-sales-support-en/",
+    "https://www.rrd.com/global/japan/contact",
+    "https://discovery.patsnap.com/company/rr-mechatronics-international/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "R&R Mechatronics International B.V. manufacturing customer case study",
+   "results": [
+    "https://rr-mfg.com/case-studies/",
+    "https://rrmechatronics.com/",
+    "https://www.npex.nl/en/effectenbeurs/rr-mechatronics/",
+    "https://rrmechatronics.com/products/rd-projects/",
+    "https://www.rrobotics.co/case-studies/",
+    "https://nl.linkedin.com/in/joostspelt",
+    "https://dokumen.pub/mechatronics-in-action-case-studies-in-mechatronics-applications-and-education-1849960798-9781849960793.html",
+    "https://www.sciencedirect.com/science/article/pii/S2468227622001260",
+    "https://www.linkedin.com/company/rrmechatronics",
+    "https://discovery.patsnap.com/company/rr-mechatronics-international/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "R&R Mechatronics International B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://rrmechatronics.com/",
+    "https://rrmechatronics.com/contact/",
+    "https://manuals.plus/category/rr-mechatronics",
+    "https://www.sensflo.ai/partnerships/partner-programs/reseller",
+    "https://www.remofirst.com/reseller",
+    "https://www.mycompanyworks.com/reseller",
+    "https://partner2b.com/directory?type=OEM%20or%20white%20label",
+    "https://www.bluip.com/partners",
+    "https://www.rohde-schwarz.com/us/solutions/critical-infrastructure/mobile-network-testing/certified-partner-program/certified-partner-programm_250854.html",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "R&R Mechatronics International B.V. founded funding employees revenue",
+   "results": [
+    "https://rrmechatronics.com/privacy-policy/",
+    "https://www.linkedin.com/company/rrmechatronics",
+    "https://aletracapitalpartners.com/rr-mechatronics/",
+    "https://www.zoominfo.com/c/mechatronics-inc/42681758",
+    "https://www.npex.nl/en/category/rr-mechatronics/",
+    "https://www.creditsafe.com/business-index/en-ie/company/rr-mechatronics-manufacturing-bv-nl04111242",
+    "https://rrmechatronics.com/",
+    "https://revenuebase.ai/companies/browse/mechatronics-manufacturers",
+    "https://rocketreach.co/mechatronics-inc-profile_b5c17daaf42e08ea",
+    "https://www.crunchbase.com/organization/rr-mechatronics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com R&R Mechatronics International B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com R&R Mechatronics International B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com R&R Mechatronics International B.V.",
+   "results": [
+    "https://www.linkedin.com/company/rrmechatronics",
+    "https://nl.linkedin.com/in/thijs-van-der-meer-22021146",
+    "https://www.linkedin.com/posts/rrmechatronics_home-rr-mechatronics-activity-7256594522036482048-hcur",
+    "https://nl.linkedin.com/in/sandorsnoeijers",
+    "https://nl.linkedin.com/in/joostspelt",
+    "https://nl.linkedin.com/in/maurice-de-boer-0a115721",
+    "https://www.linkedin.com/in/verenablokker/",
+    "https://nl.linkedin.com/in/jan-de-zoeten-a92a291",
+    "https://lu.linkedin.com/company/r&rmechatronic",
+    "https://nl.linkedin.com/company/rrmechatronics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com R&R Mechatronics International B.V.",
+   "results": [
+    "https://nl-nl.facebook.com/pages/rrmechatronics/333484587183204",
+    "https://www.facebook.com/pages/RR-Mechatronics/189356627913836?locale=mt_MT",
+    "https://www.facebook.com/media/set/?set=a.132047013491141&type=3",
+    "https://www.facebook.com/glasstec/?locale=de_DE",
+    "https://www.facebook.com/Machineseeker/posts/seller-update-machineseekercom-is-europes-leading-online-marketplace-for-machin/1445270787621681/",
+    "https://www.facebook.com/p/R-R-Maschinenbau-GmbH-100067474743748/",
+    "https://www.facebook.com/OmegaSeikiMobility/posts/day-2-of-the-ev-auto-show-riyadh-the-big-3-of-osms-scv-and-mhcv-at-our-stall-we/750491800088069/",
+    "https://www.facebook.com/cnbctv18india/videos/stocks-on-the-move-sonia-shenoy-is-here-with-the-trending-stocks-to-watch-out-fo/3499612993684525/",
+    "https://www.facebook.com/KLSGITBelagavi/posts/explore-opportunities-in-machine-design-with-kls-gits-mtech-program-embark-on-a/685406170359770/",
+    "https://www.facebook.com/RR-Mechatronics-Zwaag-641778092541743/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "R&R Mechatronics International B.V. note 社長",
+   "results": [
+    "https://rrmechatronics.com/privacy-policy/",
+    "https://note.com/rr_partners",
+    "https://www.youtube.com/watch?v=2XqFs7w0wEM",
+    "https://cirse-summit.meta-dcr.com/speakers/104910",
+    "https://note.com/geeorgey",
+    "https://pubs.acs.org/esthag/article/53/21/12529/879339/Improved-Inversion-of-Monthly-Ammonia-Emissions-in",
+    "https://eventory.cc/event/infoshare-2018/speaker/29473",
+    "https://randr.co.jp/dfj/",
+    "https://discovery.patsnap.com/company/rr-mechatronics-international/",
+    "https://rrmechatronics.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "R&R Mechatronics International B.V. X 投稿",
+   "results": [
+    "https://rrmechatronics.com/privacy-policy/",
+    "https://rrmechatronics.com/",
+    "https://m.x.com/RepSchneider?launch_app_store=true",
+    "https://www.youtube.com/watch?v=rF6bXLvcSaE",
+    "https://www.sec.gov/Archives/edgar/data/1674335/000167433518000098/0001674335-18-000098.txt",
+    "https://www.defenceprocurementinternational.com/news/land/milrems-type-x-robotic-combat-vehicle-at-dsei-2021",
+    "https://www.instagram.com/reel/DYMpNJTACT1/",
+    "https://www.instagram.com/randr_event/",
+    "https://patents.justia.com/assignee/r-r-mechatronics-international-b-v",
+    "https://synapse.patsnap.com/organization/b6a0bc889725a7d241e24aa3da7749ef"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部15頁・検索12回）"
+ }
+}

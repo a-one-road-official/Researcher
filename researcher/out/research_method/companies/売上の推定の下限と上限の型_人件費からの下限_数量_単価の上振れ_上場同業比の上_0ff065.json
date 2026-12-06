@@ -8,143 +8,45 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-03T13:29:03.682611+00:00",
+ "researched_at": "2026-12-06T10:43:31.638109+00:00",
  "evidence": {
-  "失敗・落とし穴": [
-   {
-    "quote": "実務では「企業価値」という言葉が株式価値や譲渡希望額の意味で使われることもありますが、計算の入口を曖昧にすると、現預金や借入金を二重に足し引きする誤りが起きます",
-    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "一方、売場運営会社、実際のバイヤー、帳合先、物流センターが別であることがあり、請求先だけを顧客と見なすと商流を誤ります",
-    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "社長と一人のバイヤーの関係だけで維持されている場合は、承継後の再現性に注意します",
-    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "事故や表示誤りがないことだけでなく、問題が起きた際のロット追跡、連絡先、出荷停止、回収判断、再発防止の体制が評価対象です",
-    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "一方、棚卸数量の誤り、廃棄未計上、製造間接費の配賦変更、仕掛品評価の変更により、費用が在庫へ繰り延べられた可能性もあります",
-    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "実現には譲受企業の人材、資金、既存組織の協力が必要で、失敗リスクもあります",
-    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「業種と投資時点を分散して投資価値の棄損を防ぐ」「失敗すると多くの人に迷惑をかけるので、迷惑をかけないことをいの一番に大事にする」",
-    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ウィナーズカース（勝者の呪い）とオークション評価バイアス",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Winner&#x27;s Curse and Valuation Bias in Auctions",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "監査の失敗により生じた損害について監査人が負う民事・行政上の責任の範囲と、その限定を巡る制度的論点",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "共同編集やクラウド保存に強い一方、関数・ショートカットの互換性に注意が必要",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "倒産手続で管財人等が旧経営陣の善管注意義務違反を調査し、簡易な裁判所手続で賠償責任を確定する制度",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "数式の誤りによる桁違いの誤答を素早く発見できる",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "上限内に収めても、長い文脈の中ほどの情報は結果に反映されにくく、「入れれば安心」ではない点が実務上の注意点であること",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "上場廃止・統合・清算で途中で消えた対象がデータから抜け落ち、残った対象だけを見るため成績が過大に見える誤り",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "監査人が経営者の説明や証憑を鵜呑みにせず、虚偽表示の可能性を常に問い直しながら監査証拠を評価すべきとする、監査業務の基本姿勢を定めた概念",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "単位が混在すると計算自体は動くため発見が遅れやすい重大な誤りにつながる",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "評価額を引き下げて新株を発行するダウンラウンドを取締役会が承認するにあたり、算定根拠の合理性や既存株主との公平性について求められる善管注意義務",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "次に来る語を確率的に選ぶ仕組みに由来し、財務数値では連鎖的な誤りにつながること",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "戦略評価やVaRの超過回数の検定に用い、過剰適合に注意する",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "どの位置に挟むかによって、誤りの検出率と作業工数が大きく変わること",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "成功・現状維持・失敗など複数シナリオごとに評価額を算定し、それぞれの実現確率で加重平均して企業価値を求める評価手法",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "要員管理の計算方法｜人件費は利益の何%？必要人数を逆算する手順と計算例",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "この記事では、人件費をどの指標と比べるべきか、必要人数を逆算する計算式と計算例、見落としやすい費目までを順番に整理します",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "人件費から必要人数を逆算する計算手順【計算例つき】",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "必要人数の計算方法は、人件費の上限から逆算する「トップダウン方式」と、現場の業務量から積み上げる「ボトムアップ方式」の2つに分かれます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "業務量の見積もりが甘いと人数が膨らむため、部署ごとの申告値は必ず実績と突き合わせます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "実務では、トップダウン方式で出した「上限」とボトムアップ方式で出した「必要数」を突き合わせ、差分を業務効率化・配置転換・採用・外注のどれで埋めるかを決めます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "直近の繁忙月だけで判断せず、月別・販路別の実績と、今後も継続できる契約を照合します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
@@ -416,279 +318,479 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "一次情報の探し方": [
+  "実例": [
    {
-    "quote": "ブランドは歴史の長さだけではなく、商標の権利、指名検索、定番採用、リピート、価格維持力などの証拠で評価する",
+    "quote": "案件情報、保有スキル、現在の稼働状況を同じ画面で見られる状態にしておくと、計算結果をそのまま配置に落とし込めます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "実際の価格は、対象範囲、財務状況、譲受候補企業、契約条件、調査結果、交渉によって異なります",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "中小企業の決算書は税務申告、金融機関対応、日常の管理を主目的に作られていることが多く、M&A後の経営実態をそのまま示すとは限りません",
+    "quote": "成約価格は計算結果ではなく、条件を含む合意",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "社有車や保険の一部に事業外の要素がある一方、設備修繕や採用、商品撮影、システム更新が長く先送りされ、見かけ上の利益が高くなっていることもあります",
+    "quote": "一方、計画と割引率、最終年度以降の価値の置き方で結果が大きく変わります",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "そこで、譲受企業は決算利益から一過性・属人的・事業外の項目を分け、承継後も継続すると考えられる収益力に直します",
+    "quote": "ここで用いる倍率は相場提示ではなく、前提の違いが結果へ与える影響を示すための仮定です",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "勤務実態、時間、技能、代替採用費",
+    "quote": "主要取引終了、原料高、観光需要減の下方ケースも作る",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "駅・空港は観光客との接点が分かりやすく、定番採用されればブランド認知にも寄与します",
+    "quote": "粗利率の改善が実力か、在庫評価の結果かを分ける",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します",
+    "quote": "土産菓子は個数、箱、ケース、重量など単位が混在します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "「道の駅にあるから地場産品として公的に認定された」とは限りません",
+    "quote": "下方ケースは悲観を演出するためではありません",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "催事は新規顧客獲得や卸先開拓に役立つ場合もあるため、単回利益だけで否定せず、その後のEC購入や定番採用につながったかを確認します",
+    "quote": "複数の悪化が同時に起こるケースも一度は確認します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "一方、小規模でも指名検索が増え、定番採用が続き、値引きせずリピートされる商品は、再現可能なブランド資産を持つと説明しやすくなります",
+    "quote": "上方ケースでは、成長率より制約解除の費用を見ます",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "駅・空港・百貨店等での定番採用年数と棚位置",
+    "quote": "例えば新規売場の成長を利益計画に織り込んだうえで、同じ成長を理由に倍率も上げると二重評価になることがあります",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "土産会社の経営者は、商品開発、餡や生地の最終判断、バイヤー営業、催事販売、資金繰り、採用、クレーム対応、地域団体との関係まで担っていることがあります",
+    "quote": "例えば販路別売上に店舗レジ売上だけを入れ、本部一括請求や送料を除いているなら、その差を説明します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "譲渡企業計画をそのまま採用せず、既存取引の継続、新規商談の確度、製造能力、人員、広告費、値上げ、原材料、設備投資と整合させます",
+    "quote": "最大額ではなく、各達成水準の確率、支払時期、譲渡企業が結果へ影響できる範囲、未払いリスクを検討します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "三期分の決算書、申告書、勘定明細、月次試算表を揃える",
+    "quote": "例えば価格四〇点、確実性二〇点、雇用一五点、ブランド・地域一五点、統合能力一〇点とする方法があります",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "三～五期分の決算書、法人税申告書、勘定科目明細、総勘定元帳",
+    "quote": "数字の変化を「外部環境・意思決定・結果」に分ける",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "また、ファンドサイズ依存の管理報酬額でフロント社員の採用数が決まることから1件に割ける人員リソースが小さくなるため、",
+    "quote": "バイアウトのケーススタディから投資について学びたい方",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "カイロス単独の訪問看護では夜間や看取りの看護供給が不安定で、ナースコールの運営ノウハウと看護師の採用・教育の仕組みを首都圏に持ち込んで供給を安定させる",
+    "quote": "J-STARが売った2023年が結果的に高値圏だった",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "訪問看護は看護師の稼働が売上に直結し、採用が続く限り利益は施設数に比例して増える",
+    "quote": "結果として、",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "仮説3：上場で看護師採用と施設開発の両方に信用が付き、出口はIPOが最も高い",
+    "quote": "結果指標として営業利益率に加えEBITDAマージンを並べる",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "アンビスの人件費率は53.7%で、日本ホスピスは決算FAQで「非請求の訪問枠で人件費率が高かった」と自認している",
+    "quote": "例えば、ファンドの出資4億円とLBOローン6億円で創業者の株を10億円で買えば、創業者は10億円を受け取るが、会社には成長資金が1円も入らず、6億円の返済が会社に乗る",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "3施設74室の規模、看護師の採用力、創業者2人の体制",
+    "quote": "そして、ここからが少しややこしいのだが、右列のバイアウトをやった後に、真ん中の増資をするケースがあり、その時の",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "①3大都市圏での施設開発速度②看護師の採用と定着③施設開設から満室までの期間",
+    "quote": "比率低下はエンタメ・ホビーが伸びた結果で、ファッションが縮んだわけではない",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "入口は非公開だが、持株会社の官報から払込資本を逆算できる",
+    "quote": "例えば、原価率35%の商品を100万円販売する例を考える",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "転換を支えたのはオンワードの資本で、在庫を十分に構えられるようになり販売機会ロスが減った（オンワード決算説明会）",
+    "quote": "悲観の1.4倍は、事業が痛まずFC本部の収益が10年で現金を積むという仮定の結果である",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "両社の決算短信・決算説明資料、WWD、Business Insider Japan（瀬川直寛氏、2026/1）",
+    "quote": "ジャパンウェイスト社長の中西広幸氏は、単独上場より“レナタスに参画して上場を目指す方が結果的に事業価値を高めることができる”と判断した",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ホットパレットの2021年以降の決算は官報に公告がなく、",
+    "quote": "／ 焼津水産化学工業 公開買付けの結果に関するお知らせ（2023/10/19、不成立、応募3,018,668株＜下限7,628,600株、1,137円）",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ホットパレットHDの2022年12月期決算公告にある資本剰余金60.9億円（2022年12月、持株会社設立時の計上）は参考値で、2020年の出資額とは限らない",
+    "quote": "／ 結果（2025/8/14）",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "2023年に取得したSFBIを統合した決算が3期揃うのは2026年以降で、売却準備に入れるのはそれからと見る",
+    "quote": "プリマジェスト J-STARケーススタディ（116→170億円）",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "注3：決算説明資料のしんぱち食堂の項にある数字で、しんぱち単体の目標とは明記されていない",
+    "quote": "アポプラスステーション：J-STARケーススタディ（垂直型追加買収、2010年投資）",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "https://www.j-star.co.jp/wp-content/uploads/2007/12/20071211fund.pdf",
+    "quote": "中井工業：J-STARケーススタディ（グループ一体経営、外部から後継社長）",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "営業循環過程にある売掛金・棚卸資産等は正常営業循環基準で流動、それ以外は決算日の翌日から1年以内に期限が来るかで分ける",
+    "quote": "多数の入札者が競うオークションでは、最も高い評価をした者が落札しやすく、結果として過大評価になりやすいという現象",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "同一の土地に対し公示地価・都道府県基準地価・相続税路線価・固定資産税評価額という4つの異なる公的評価額が存在する日本特有の現象",
+    "quote": "ブックビルディング方式のIPO・POで、ロードショー等の需要調査結果を踏まえて仮条件（価格レンジ）を設定する実務プロセス",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ブランド力・特許・スイッチングコスト・ネットワーク効果等により、競合他社の参入や模倣から高収益性を長期的に守る構造的な競争優位性",
+    "quote": "監査人が財務諸表監査の結果として表明する意見の区分",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "個人投資家向け商品化の流れで採用が増えている",
+    "quote": "母集団の一部を抽出して検証し、その結果から母集団全体に関する結論を推定する監査手続上の技法",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "定例の採用時期（オンサイクル）とその前後で行われる不定期採用（オフサイクル）",
+    "quote": "AIは処理内容と引数を判断するだけで実行は外部に委ね、同じ入力なら同じ結果が返る再現性を確保できること",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "説明変数と被説明変数の関係を数式で推定する統計手法",
+    "quote": "主要な前提条件を段階的に変化させ、結果指標がどう変動するかをデータテーブル等で検証する分析",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "会社法上、決算後一定期間内に開催が義務付けられる、株主が議決権を行使する最高意思決定機関の会議体",
+    "quote": "起こりうる各結果の値にその発生確率を掛けて合計した確率加重平均",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "返済期日が決算日後1年以内なら短期借入金、1年超なら長期借入金に区分され、有利子負債の中心項目となる",
+    "quote": "数式ではなく計算結果の数値だけをコピー先に貼り付ける操作",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "個別取引の決済リスク（トランザクション）、連結決算上の換算リスク（トランスレーション）、競争力への長期的影響（エコノミック）という為替リスクの3分類",
+    "quote": "詳細な計算結果を提出する前に、概算値と比べて桁数や規模感が妥当かをざっくり確認する検証手法",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "為替や原材料価格が1円・1%動いた場合の営業利益への影響額を試算し決算説明資料で開示する実務",
+    "quote": "S&P CoreLogic Case-Shiller Home Price Index",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "有価証券報告書において監査証明業務・非監査業務それぞれの報酬額を区分開示することを求める制度",
+    "quote": "上限内に収めても、長い文脈の中ほどの情報は結果に反映されにくく、「入れれば安心」ではない点が実務上の注意点であること",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "外貨建の債権債務を決算日レートで円換算し、取引時レートとの差額を為替差損益として当期の損益に計上する処理",
+    "quote": "社債・株式の引受人に対し、監査人が財務情報の正確性等について一定の手続的確認結果を報告する書面",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "キャッシュフローが期中平均で発生すると仮定する調整と、決算期変更等で生じる変則的な端数期間の扱い",
+    "quote": "シナリオのスナップショット保存（結果アーカイブ設計）",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Merger Control Filing",
+    "quote": "シナリオやケースを切り替えるたびに変わる出力結果を、後から比較できるようスナップショットとして保存・記録する設計手法",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Asset-Based Filing Thresholds for Merger Control Notification in Japan",
+    "quote": "強気・基準・弱気など複数の前提の組み合わせで結果を比較検討する分析手法",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "採用費や研修費を別勘定にしている会社でも、要員管理の計算では実質コストとして合算しておくと、採用後の負担を見誤りにくくなります",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "実務では「企業価値」という言葉が株式価値や譲渡希望額の意味で使われることもありますが、計算の入口を曖昧にすると、現預金や借入金を二重に足し引きする誤りが起きます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、売場運営会社、実際のバイヤー、帳合先、物流センターが別であることがあり、請求先だけを顧客と見なすと商流を誤ります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "社長と一人のバイヤーの関係だけで維持されている場合は、承継後の再現性に注意します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事故や表示誤りがないことだけでなく、問題が起きた際のロット追跡、連絡先、出荷停止、回収判断、再発防止の体制が評価対象です",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、棚卸数量の誤り、廃棄未計上、製造間接費の配賦変更、仕掛品評価の変更により、費用が在庫へ繰り延べられた可能性もあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実現には譲受企業の人材、資金、既存組織の協力が必要で、失敗リスクもあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「業種と投資時点を分散して投資価値の棄損を防ぐ」「失敗すると多くの人に迷惑をかけるので、迷惑をかけないことをいの一番に大事にする」",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ウィナーズカース（勝者の呪い）とオークション評価バイアス",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Winner&#x27;s Curse and Valuation Bias in Auctions",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "監査の失敗により生じた損害について監査人が負う民事・行政上の責任の範囲と、その限定を巡る制度的論点",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "共同編集やクラウド保存に強い一方、関数・ショートカットの互換性に注意が必要",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "倒産手続で管財人等が旧経営陣の善管注意義務違反を調査し、簡易な裁判所手続で賠償責任を確定する制度",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "数式の誤りによる桁違いの誤答を素早く発見できる",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "上限内に収めても、長い文脈の中ほどの情報は結果に反映されにくく、「入れれば安心」ではない点が実務上の注意点であること",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "上場廃止・統合・清算で途中で消えた対象がデータから抜け落ち、残った対象だけを見るため成績が過大に見える誤り",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "監査人が経営者の説明や証憑を鵜呑みにせず、虚偽表示の可能性を常に問い直しながら監査証拠を評価すべきとする、監査業務の基本姿勢を定めた概念",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "単位が混在すると計算自体は動くため発見が遅れやすい重大な誤りにつながる",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "評価額を引き下げて新株を発行するダウンラウンドを取締役会が承認するにあたり、算定根拠の合理性や既存株主との公平性について求められる善管注意義務",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "次に来る語を確率的に選ぶ仕組みに由来し、財務数値では連鎖的な誤りにつながること",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "戦略評価やVaRの超過回数の検定に用い、過剰適合に注意する",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "どの位置に挟むかによって、誤りの検出率と作業工数が大きく変わること",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "成功・現状維持・失敗など複数シナリオごとに評価額を算定し、それぞれの実現確率で加重平均して企業価値を求める評価手法",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "要員管理の計算方法｜人件費は利益の何%？必要人数を逆算する手順と計算例",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ITエンジニアや社員のスキル管理ツールfapi（ファピー）を提供する株式会社エフ・ディー・シーのDXサービス事業推進部 佐々木舞美が、要員管理で使う人件費と必要人数の計算方法を解説します",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "人件費から必要人数を逆算する計算手順【計算例つき】",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "要員計画の算出方法・人件費に関するよくある質問（FAQ）",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "売上高人件費率は、情報通信業や専門・技術サービス業のように人が価値を生む労働集約型の業種ほど高く、卸売業や製造業のように仕入れや設備の比率が大きい業種ほど低くなります",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "必要人数の計算方法は、人件費の上限から逆算する「トップダウン方式」と、現場の業務量から積み上げる「ボトムアップ方式」の2つに分かれます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "この記事では、人件費と利益の関係が見えやすいトップダウン方式を中心に計算手順を解説します",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "要員数や適正人員数を算出・計算する方法にはどのような種類がありますか？",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "情報通信業や飲食サービス業のような労働集約型の業種は高く、卸売業や製造業は低くなる傾向があります",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
@@ -960,273 +1062,339 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "実例": [
+  "一次情報の探し方": [
    {
-    "quote": "実際の価格は、対象範囲、財務状況、譲受候補企業、契約条件、調査結果、交渉によって異なります",
+    "quote": "「人件費は利益の何パーセントまでなら健全なのか」「来期は何人まで採用できるのか」",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "人件費の範囲は、財務省の法人企業統計では「役員給与＋役員賞与＋従業員給与＋従業員賞与＋福利厚生費」です",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "他社や統計と比較するときは、この集計範囲をそろえてください",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "財務省「法人企業統計調査 年次別調査（令和6年度）」",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "実務では、トップダウン方式で出した「上限」とボトムアップ方式で出した「必要数」を突き合わせ、差分を業務効率化・配置転換・採用・外注のどれで埋めるかを決めます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "計算式は「年間給与＋賞与＋法定福利費＋各種手当＋採用費の按分＋教育費の按分」です",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "採用費や研修費を別勘定にしている会社でも、要員管理の計算では実質コストとして合算しておくと、採用後の負担を見誤りにくくなります",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "人数の計算とあわせて、職種・スキル・配属時期まで落とし込むことで、採用・育成・再配置のどれで埋めるかを判断できます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "売上と稼働率を「強気・標準・保守」の3パターンで置くと、採用上限のぶれ幅が見えます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "採用費・教育費・待機コストまで含めて計算すれば、人数計画と利益計画のずれを小さくできます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "要員計画は事業計画の達成に必要な「量（何人必要か）」を重視して決定するのに対し、人員計画は要員計画をもとにどのような人材を採用・配置するかという「質（どんな人材が必要か）」を計画します",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ブランドは歴史の長さだけではなく、商標の権利、指名検索、定番採用、リピート、価格維持力などの証拠で評価する",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "成約価格は計算結果ではなく、条件を含む合意",
+    "quote": "中小企業の決算書は税務申告、金融機関対応、日常の管理を主目的に作られていることが多く、M&A後の経営実態をそのまま示すとは限りません",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "一方、計画と割引率、最終年度以降の価値の置き方で結果が大きく変わります",
+    "quote": "社有車や保険の一部に事業外の要素がある一方、設備修繕や採用、商品撮影、システム更新が長く先送りされ、見かけ上の利益が高くなっていることもあります",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ここで用いる倍率は相場提示ではなく、前提の違いが結果へ与える影響を示すための仮定です",
+    "quote": "そこで、譲受企業は決算利益から一過性・属人的・事業外の項目を分け、承継後も継続すると考えられる収益力に直します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "主要取引終了、原料高、観光需要減の下方ケースも作る",
+    "quote": "勤務実態、時間、技能、代替採用費",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "粗利率の改善が実力か、在庫評価の結果かを分ける",
+    "quote": "駅・空港は観光客との接点が分かりやすく、定番採用されればブランド認知にも寄与します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "土産菓子は個数、箱、ケース、重量など単位が混在します",
+    "quote": "地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "下方ケースは悲観を演出するためではありません",
+    "quote": "「道の駅にあるから地場産品として公的に認定された」とは限りません",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "複数の悪化が同時に起こるケースも一度は確認します",
+    "quote": "催事は新規顧客獲得や卸先開拓に役立つ場合もあるため、単回利益だけで否定せず、その後のEC購入や定番採用につながったかを確認します",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "上方ケースでは、成長率より制約解除の費用を見ます",
+    "quote": "一方、小規模でも指名検索が増え、定番採用が続き、値引きせずリピートされる商品は、再現可能なブランド資産を持つと説明しやすくなります",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "例えば新規売場の成長を利益計画に織り込んだうえで、同じ成長を理由に倍率も上げると二重評価になることがあります",
+    "quote": "駅・空港・百貨店等での定番採用年数と棚位置",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "例えば販路別売上に店舗レジ売上だけを入れ、本部一括請求や送料を除いているなら、その差を説明します",
+    "quote": "土産会社の経営者は、商品開発、餡や生地の最終判断、バイヤー営業、催事販売、資金繰り、採用、クレーム対応、地域団体との関係まで担っていることがあります",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "最大額ではなく、各達成水準の確率、支払時期、譲渡企業が結果へ影響できる範囲、未払いリスクを検討します",
+    "quote": "譲渡企業計画をそのまま採用せず、既存取引の継続、新規商談の確度、製造能力、人員、広告費、値上げ、原材料、設備投資と整合させます",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "例えば価格四〇点、確実性二〇点、雇用一五点、ブランド・地域一五点、統合能力一〇点とする方法があります",
+    "quote": "三期分の決算書、申告書、勘定明細、月次試算表を揃える",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "数字の変化を「外部環境・意思決定・結果」に分ける",
+    "quote": "三～五期分の決算書、法人税申告書、勘定科目明細、総勘定元帳",
     "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "バイアウトのケーススタディから投資について学びたい方",
+    "quote": "また、ファンドサイズ依存の管理報酬額でフロント社員の採用数が決まることから1件に割ける人員リソースが小さくなるため、",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "J-STARが売った2023年が結果的に高値圏だった",
+    "quote": "カイロス単独の訪問看護では夜間や看取りの看護供給が不安定で、ナースコールの運営ノウハウと看護師の採用・教育の仕組みを首都圏に持ち込んで供給を安定させる",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "結果として、",
+    "quote": "訪問看護は看護師の稼働が売上に直結し、採用が続く限り利益は施設数に比例して増える",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "結果指標として営業利益率に加えEBITDAマージンを並べる",
+    "quote": "仮説3：上場で看護師採用と施設開発の両方に信用が付き、出口はIPOが最も高い",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "例えば、ファンドの出資4億円とLBOローン6億円で創業者の株を10億円で買えば、創業者は10億円を受け取るが、会社には成長資金が1円も入らず、6億円の返済が会社に乗る",
+    "quote": "アンビスの人件費率は53.7%で、日本ホスピスは決算FAQで「非請求の訪問枠で人件費率が高かった」と自認している",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "そして、ここからが少しややこしいのだが、右列のバイアウトをやった後に、真ん中の増資をするケースがあり、その時の",
+    "quote": "3施設74室の規模、看護師の採用力、創業者2人の体制",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "比率低下はエンタメ・ホビーが伸びた結果で、ファッションが縮んだわけではない",
+    "quote": "①3大都市圏での施設開発速度②看護師の採用と定着③施設開設から満室までの期間",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "例えば、原価率35%の商品を100万円販売する例を考える",
+    "quote": "入口は非公開だが、持株会社の官報から払込資本を逆算できる",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "悲観の1.4倍は、事業が痛まずFC本部の収益が10年で現金を積むという仮定の結果である",
+    "quote": "転換を支えたのはオンワードの資本で、在庫を十分に構えられるようになり販売機会ロスが減った（オンワード決算説明会）",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ジャパンウェイスト社長の中西広幸氏は、単独上場より“レナタスに参画して上場を目指す方が結果的に事業価値を高めることができる”と判断した",
+    "quote": "両社の決算短信・決算説明資料、WWD、Business Insider Japan（瀬川直寛氏、2026/1）",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "／ 焼津水産化学工業 公開買付けの結果に関するお知らせ（2023/10/19、不成立、応募3,018,668株＜下限7,628,600株、1,137円）",
+    "quote": "ホットパレットの2021年以降の決算は官報に公告がなく、",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "／ 結果（2025/8/14）",
+    "quote": "ホットパレットHDの2022年12月期決算公告にある資本剰余金60.9億円（2022年12月、持株会社設立時の計上）は参考値で、2020年の出資額とは限らない",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "プリマジェスト J-STARケーススタディ（116→170億円）",
+    "quote": "2023年に取得したSFBIを統合した決算が3期揃うのは2026年以降で、売却準備に入れるのはそれからと見る",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "アポプラスステーション：J-STARケーススタディ（垂直型追加買収、2010年投資）",
+    "quote": "注3：決算説明資料のしんぱち食堂の項にある数字で、しんぱち単体の目標とは明記されていない",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "中井工業：J-STARケーススタディ（グループ一体経営、外部から後継社長）",
+    "quote": "https://www.j-star.co.jp/wp-content/uploads/2007/12/20071211fund.pdf",
     "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "多数の入札者が競うオークションでは、最も高い評価をした者が落札しやすく、結果として過大評価になりやすいという現象",
+    "quote": "営業循環過程にある売掛金・棚卸資産等は正常営業循環基準で流動、それ以外は決算日の翌日から1年以内に期限が来るかで分ける",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ブックビルディング方式のIPO・POで、ロードショー等の需要調査結果を踏まえて仮条件（価格レンジ）を設定する実務プロセス",
+    "quote": "同一の土地に対し公示地価・都道府県基準地価・相続税路線価・固定資産税評価額という4つの異なる公的評価額が存在する日本特有の現象",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "監査人が財務諸表監査の結果として表明する意見の区分",
+    "quote": "ブランド力・特許・スイッチングコスト・ネットワーク効果等により、競合他社の参入や模倣から高収益性を長期的に守る構造的な競争優位性",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "母集団の一部を抽出して検証し、その結果から母集団全体に関する結論を推定する監査手続上の技法",
+    "quote": "個人投資家向け商品化の流れで採用が増えている",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "AIは処理内容と引数を判断するだけで実行は外部に委ね、同じ入力なら同じ結果が返る再現性を確保できること",
+    "quote": "定例の採用時期（オンサイクル）とその前後で行われる不定期採用（オフサイクル）",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "主要な前提条件を段階的に変化させ、結果指標がどう変動するかをデータテーブル等で検証する分析",
+    "quote": "説明変数と被説明変数の関係を数式で推定する統計手法",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "起こりうる各結果の値にその発生確率を掛けて合計した確率加重平均",
+    "quote": "会社法上、決算後一定期間内に開催が義務付けられる、株主が議決権を行使する最高意思決定機関の会議体",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "数式ではなく計算結果の数値だけをコピー先に貼り付ける操作",
+    "quote": "返済期日が決算日後1年以内なら短期借入金、1年超なら長期借入金に区分され、有利子負債の中心項目となる",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "詳細な計算結果を提出する前に、概算値と比べて桁数や規模感が妥当かをざっくり確認する検証手法",
+    "quote": "個別取引の決済リスク（トランザクション）、連結決算上の換算リスク（トランスレーション）、競争力への長期的影響（エコノミック）という為替リスクの3分類",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "S&P CoreLogic Case-Shiller Home Price Index",
+    "quote": "為替や原材料価格が1円・1%動いた場合の営業利益への影響額を試算し決算説明資料で開示する実務",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "上限内に収めても、長い文脈の中ほどの情報は結果に反映されにくく、「入れれば安心」ではない点が実務上の注意点であること",
+    "quote": "有価証券報告書において監査証明業務・非監査業務それぞれの報酬額を区分開示することを求める制度",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "社債・株式の引受人に対し、監査人が財務情報の正確性等について一定の手続的確認結果を報告する書面",
+    "quote": "外貨建の債権債務を決算日レートで円換算し、取引時レートとの差額を為替差損益として当期の損益に計上する処理",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "シナリオのスナップショット保存（結果アーカイブ設計）",
+    "quote": "キャッシュフローが期中平均で発生すると仮定する調整と、決算期変更等で生じる変則的な端数期間の扱い",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "シナリオやケースを切り替えるたびに変わる出力結果を、後から比較できるようスナップショットとして保存・記録する設計手法",
+    "quote": "Merger Control Filing",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "強気・基準・弱気など複数の前提の組み合わせで結果を比較検討する分析手法",
+    "quote": "Asset-Based Filing Thresholds for Merger Control Notification in Japan",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -1242,19 +1410,14 @@
     "method": "http"
    },
    {
-    "url": "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
     "url": "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://release.nikkei.co.jp/attach_file/0535029_03.pdf",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
@@ -1265,6 +1428,11 @@
     "url": "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
@@ -1287,12 +1455,22 @@
     "method": "http"
    },
    {
-    "url": "https://roumunews.jp/minimum-wage-business-model-design/",
+    "url": "https://note.com/alpha_career_jp/n/n9fd031099fd6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/alpha_career_jp/n/n9fd031099fd6",
+    "url": "https://www.issoh.co.jp/column/details/17955/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://release.nikkei.co.jp/attach_file/0528804_02.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://roumunews.jp/minimum-wage-business-model-design/",
     "status": "ok",
     "method": "http"
    },
@@ -1302,14 +1480,34 @@
     "method": "http"
    },
    {
-    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
-    "status": "http_403",
+    "url": "https://renue.co.jp/posts/operating-profit-labor-cost-relationship-guide",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://otemachiprep.com/fp-014-profitability-analysis/",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://note.com/miraikyoso/n/n71f274a532d8",
@@ -1317,47 +1515,32 @@
     "method": "http"
    },
    {
-    "url": "https://www.issoh.co.jp/column/details/11219/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://catalog.monex.co.jp/article/?p=65962",
+    "url": "https://bizminer.com/revenue-per-employee-benchmarks/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://businessfinance.wixsite.com/nakau20/fermi-estimation-1",
+    "url": "https://www.klipfolio.com/kpis/financial/payroll-to-revenue-ratio",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sciencedirect.com/science/article/am/pii/S0922142523000324",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.annebrockmeyer.com/uploads/1/2/1/4/121485108/etr_and_global_min_tax_cepr_dp_published.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/esri/content/e_dis389.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.infotreeglobal.com/employer-of-record-japan/",
+    "url": "https://www.greatplacetowork.com/resources/blog/understanding-revenue-per-employee-what-is-a-good-revenue-per-employee-ratio-how-to-calculate-it",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://iariw.org/wp-content/uploads/2025/02/Li_Tokyo.pdf",
+    "url": "https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.aqpartners.jp/blog/japan-singapore-hong-kong-back-office-costs",
+    "url": "https://www.indinero.com/blog/financial-benchmarking-for-private-businesses/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thesaascfo.com/arr-per-employee-benchmarks/",
     "status": "ok",
     "method": "http"
    }
@@ -1368,14 +1551,14 @@
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） site:note.com",
    "results": [
     "https://otemachiprep.com/glossary/",
-    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
-    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
     "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
+    "https://release.nikkei.co.jp/attach_file/0535029_03.pdf",
     "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
     "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
     "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
-    "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf",
-    "https://www.mcgc.com/ir/pdf/02351/02627.pdf"
+    "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
+    "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -1386,11 +1569,11 @@
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） note",
    "results": [
     "https://otemachiprep.com/glossary/",
-    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
-    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
-    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
     "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
+    "https://release.nikkei.co.jp/attach_file/0535029_03.pdf",
+    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
     "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
     "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
     "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
     "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf",
@@ -1406,18 +1589,18 @@
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） やり方",
    "results": [
     "https://otemachiprep.com/glossary/",
-    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
-    "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
-    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
-    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
+    "https://release.nikkei.co.jp/attach_file/0528804_02.pdf",
     "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
+    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
     "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
     "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
     "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf",
     "https://m-assets.com/lp/clinic-opening/blog/business-plan-key-figures"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1425,15 +1608,15 @@
   {
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） 事例",
    "results": [
-    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
+    "https://www.morihamada.com/ja/insights/newsletters/o66093",
     "https://otemachiprep.com/glossary/",
     "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
-    "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
-    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
+    "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
     "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
-    "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
-    "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
-    "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf",
+    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
+    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
+    "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
+    "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
     "https://m-assets.com/lp/clinic-opening/blog/business-plan-key-figures"
    ],
    "engines": [
@@ -1445,22 +1628,23 @@
   {
    "query": "private company revenue estimate lower bound payroll upper bound proxy Japan SME labor cost ratio",
    "results": [
-    "https://www.sciencedirect.com/science/article/am/pii/S0922142523000324",
-    "https://www.annebrockmeyer.com/uploads/1/2/1/4/121485108/etr_and_global_min_tax_cepr_dp_published.pdf",
-    "https://www.esri.cao.go.jp/jp/esri/content/e_dis389.pdf",
-    "https://www.infotreeglobal.com/employer-of-record-japan/",
-    "https://iariw.org/wp-content/uploads/2025/02/Li_Tokyo.pdf",
-    "https://www.aqpartners.jp/blog/japan-singapore-hong-kong-back-office-costs",
+    "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "https://www.klipfolio.com/kpis/financial/payroll-to-revenue-ratio",
+    "https://www.greatplacetowork.com/resources/blog/understanding-revenue-per-employee-what-is-a-good-revenue-per-employee-ratio-how-to-calculate-it",
+    "https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/",
+    "https://www.indinero.com/blog/financial-benchmarking-for-private-businesses/",
+    "https://www.thesaascfo.com/arr-per-employee-benchmarks/",
+    "https://www.xero.com/us/guides/price-to-earnings-ratio/",
+    "https://cepr.org/voxeu/columns/reasons-behind-poor-earning-power-japanese-firms",
     "https://taxsummaries.pwc.com/japan/corporate/taxes-on-corporate-income",
-    "https://www.meti.go.jp/english/statistics/tyo/gaisikei/pdf/h2c200re.pdf",
-    "https://www.rsm.global/japan/shiodome/en/insights/category/accounting-taxes/how-japans-sme-corporation-rules-affect-foreign-affiliated-companies-criteria-and-tax-implications",
     "https://www.jfc.go.jp/n/english/institute/survey.html"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 18
   },
   {
    "query": "site:note.com 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）",
@@ -1470,14 +1654,14 @@
     "https://note.com/amane_bombaye/n/nc8363068aab9",
     "https://note.com/amane_bombaye/n/n2495afd69a74",
     "https://note.com/marukiyo/n/n14d5084cb896",
+    "https://note.com/jinjiman2/n/ndabfab2fc5ee",
     "https://note.com/miraikyoso/n/n71f274a532d8",
-    "https://note.com/koemusubi/n/n2f52db8e57d1",
-    "https://note.com/problem_solution/n/n522912a9780d",
-    "https://note.com/fin_fhi/n/n35134159803f",
-    "https://note.com/nb_biztech/n/n6d337e027299"
+    "https://note.com/nb_biztech/n/n6d337e027299",
+    "https://note.com/constdx/n/n36547ce33935",
+    "https://note.com/miraikyoso/n/nc396ca4c3047"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 12
@@ -1485,13 +1669,13 @@
   {
    "query": "site:x.com 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）",
    "results": [
+    "https://x.com/genkaidokusho/status/2081673439002435591",
     "https://x.com/alpstax/status/2110330095785406503",
     "https://x.com/AShinotada/status/2031694123720225218",
     "https://x.com/nocodetaiga/status/2101808746137829865",
-    "https://x.com/su_kigyoshindan/status/2108201134888546664",
-    "https://x.com/bluecatscats15/status/2119927384048836712",
     "https://x.com/datamkting/status/2112304031288930663",
-    "https://x.com/keiei_lab/status/2125802946797744504"
+    "https://x.com/bluecatscats15/status/2119927384048836712",
+    "https://x.com/su_kigyoshindan/status/2108201134888546664"
    ],
    "engines": [
     "ddgs:google"
@@ -1501,18 +1685,20 @@
   {
    "query": "site:linkedin.com 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）",
    "results": [
-    "https://es.linkedin.com/jobs/remoto-empleos",
-    "https://www.linkedin.com/posts/青山恒夫経営管理会計の伝道師_モンテカルロシミュレーション-activity-6973802435827961856-vUKR",
+    "https://in.linkedin.com/company/persevex",
+    "https://jp.linkedin.com/posts/青山恒夫経営管理会計の伝道師_モンテカルロシミュレーション-activity-6973802435827961856-vUKR",
     "https://jp.linkedin.com/pulse/スーパーマーケットの人件費予算のつくりかた-光博-山口-juoyc",
     "https://www.linkedin.com/posts/真二-山内-b5288844_計数計画の策定5計数計画の作成手順とは-事業再生シリーズno76-計数計画-activity-7245556425823846401--AnG",
-    "https://jp.linkedin.com/posts/幸治-古谷-476521133_プロジェクト型ビジネスのための予算作成の極意年度予算の仕組みと作り方事業別部署別-activity-7522972665729441794-tNx5",
+    "https://www.linkedin.com/pulse/利益か売上か-市場縮小時代における戦略の誤解-michio-okazaki-csiec",
     "https://jp.linkedin.com/posts/弦-田中-6261_人的資本roiの複数事業での指標化を再考する-1かそうでないかから始まる-activity-7475137316345503744-v7xH",
-    "https://jp.linkedin.com/posts/友輔-稲葉-9889aa2aa_社員の給与いくらが妥当基準額と上限下限の決め方3代目経営者向上委員会-activity-7520998397118705664-U4YE"
+    "https://jp.linkedin.com/posts/takahiro-sawada-99a598261_利益率を伸ばしながら売上を伸ばす方法-利益率を最大化するために不可欠な変動費と固定費-activity-7394158251002691584-Aupi",
+    "https://jp.linkedin.com/pulse/ビッグマック500円から考える人件費と生産性-信輔-望月-ebufc"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）",
@@ -1520,13 +1706,13 @@
     "https://www.facebook.com/shogo.takeya.0711/videos/月商原価人件費家賃ここから逆算すると席数客単価営業時間必要なスタッフの人数は自動で決まります食を通じて社会課題の解決をという想いで実務に即したノウハウや再現性あ/941958405558898/",
     "https://www.facebook.com/casaproject/videos/成長する工務店は何が違うのか/2171223760134865/",
     "https://www.facebook.com/aaai.kyaaan.huraaai/videos/売上差は22980円でも売上から原価と人件費を引いて比べると残る金額は99702円違いました売上だけ見ていたらたぶんほぼ同じ月で終わっていました6月7月の実際の/1599227771599422/",
+    "https://www.facebook.com/61591806662582/videos/3237629419769475/",
     "https://www.facebook.com/promanagercoach/videos/人件費で損する店の特徴3選店長ほど見落とすシフトの落とし穴人件費が高いからシフト減らさなあかんそう考えてる店長ちょっと待ってやその削り方人件費だけやなくてお客さ/1036988835382709/",
-    "https://www.facebook.com/strainerjp/photos/国内アパレル主要企業の売上原価率ランキング原価率の違いから各社の戦略が垣間見えるspa製造小売り型のユニクロは原価率が低く人件費や家賃の高い都市部への出店しやす/4256029867782906/",
-    "https://www.facebook.com/keigo.nakajima/videos/売上が伸びているのになぜかお金が足りないそんな経験はありませんか実は会社が成長すると広告費人件費仕入れなどの支払いが先に増えるため増加運転資金が必要になります利/2298874314182108/",
-    "https://www.facebook.com/kajimaya.asako/posts/物価高売上減少人件費増と重なる金利上昇リスクに注意-資金繰りに不安が募るも借入金利上昇に4割が無対策大同生命サーベイ-2026年6月度レポート当社は中小企業の景/1542340647905268/"
+    "https://www.facebook.com/kajimaya.asako/posts/物価高売上減少人件費増と重なる金利上昇リスクに注意-資金繰りに不安が募るも借入金利上昇に4割が無対策大同生命サーベイ-2026年6月度レポート当社は中小企業の景/1542340647905268/",
+    "https://www.facebook.com/keigo.nakajima/videos/売上が伸びているのになぜかお金が足りないそんな経験はありませんか実は会社が成長すると広告費人件費仕入れなどの支払いが先に増えるため増加運転資金が必要になります利/2298874314182108/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1535,13 +1721,13 @@
    "results": [
     "https://otemachiprep.com/glossary/",
     "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
-    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
-    "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/1584",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LYJW.pdf",
     "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
     "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
-    "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
-    "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf",
-    "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
+    "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "https://zukan365.com/semiconductor-trading-company/",
+    "https://report.jbaudit.go.jp/org/h29/YOUSEI2/2017-h29-Y2023-0.htm",
     "https://m-assets.com/lp/clinic-opening/blog/business-plan-key-figures"
    ],
    "engines": [
@@ -1555,7 +1741,7 @@
    "results": [
     "https://otemachiprep.com/glossary/",
     "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
-    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
+    "https://release.nikkei.co.jp/attach_file/0528804_02.pdf",
     "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
     "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
     "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
@@ -1565,7 +1751,7 @@
     "https://m-assets.com/lp/clinic-opening/blog/business-plan-key-figures"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1573,26 +1759,205 @@
   {
    "query": "private company revenue estimate lower bound payroll upper bound proxy Japan SME labor cost ratio site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/pulse/japan-inc-must-avoid-americas-astronomical-executive-pay-kobayashi-yz9vc",
+    "https://www.linkedin.com/posts/takenaka-partners-llc_rising-us-costs-what-japanese-firms-should-activity-7495908959158054912-nWYb",
+    "https://www.linkedin.com/posts/shigenori-tanaka-59902b130_executive-managementleadershipver04-activity-7438057725919477760-xy8d",
+    "https://www.linkedin.com/pulse/reading-company-financials-japanese-adam-pode",
+    "https://www.linkedin.com/posts/mogami-partners_63-of-japanese-companies-plan-to-expand-activity-7505400259271999488-1_a4",
+    "https://www.linkedin.com/pulse/hidden-cost-global-business-examining-wage-gap-between-lim-ecihc",
+    "https://www.linkedin.com/posts/premier-kaikei-llp_%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%AE%E7%B1%B3%E5%9B%BD%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%8C%E5%8E%9F%E6%B2%B9%E9%AB%98%E3%81%AE%E3%81%A8%E3%81%8D%E3%81%AB%E8%80%83%E3%81%88%E3%82%8B%E3%81%B9%E3%81%8D%E4%BC%9A%E8%A8%88%E7%A8%8E%E5%8B%99%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88-premier-activity-7472432372840300544-M-yh",
+    "https://www.linkedin.com/posts/markets-group_marketsgroupnews-privateequity-privatewealth-activity-7385867534790672384-be33",
     "https://www.linkedin.com/company/eu-japan-centre-for-industrial-cooperation/",
-    "https://www.linkedin.com/company/dun-&-bradstreet",
-    "https://www.linkedin.com/company/uncdf",
-    "https://www.linkedin.com/in/ayako-yasuda",
-    "https://www.linkedin.com/in/andrewyng",
-    "https://www.linkedin.com/in/bentwright",
-    "https://www.linkedin.com/company/u-s-department-of-commerce",
-    "https://www.linkedin.com/company/digitalrealty",
-    "https://uk.linkedin.com/company/vestd",
-    "https://www.linkedin.com/company/uscib-united-states-council-for-international-business"
+    "https://www.linkedin.com/company/ifclinkedin"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 10,
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "要員管理の計算方法｜人件費は利益の何%？必要人数を逆算する手順と計算例",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "この記事では、人件費をどの指標と比べるべきか、必要人数を逆算する計算式と計算例、見落としやすい費目までを順番に整理します",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "人件費から必要人数を逆算する計算手順【計算例つき】",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "必要人数の計算方法は、人件費の上限から逆算する「トップダウン方式」と、現場の業務量から積み上げる「ボトムアップ方式」の2つに分かれます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "業務量の見積もりが甘いと人数が膨らむため、部署ごとの申告値は必ず実績と突き合わせます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "実務では、トップダウン方式で出した「上限」とボトムアップ方式で出した「必要数」を突き合わせ、差分を業務効率化・配置転換・採用・外注のどれで埋めるかを決めます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "案件情報、保有スキル、現在の稼働状況を同じ画面で見られる状態にしておくと、計算結果をそのまま配置に落とし込めます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "採用費や研修費を別勘定にしている会社でも、要員管理の計算では実質コストとして合算しておくと、採用後の負担を見誤りにくくなります",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "要員管理の計算方法｜人件費は利益の何%？必要人数を逆算する手順と計算例",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "ITエンジニアや社員のスキル管理ツールfapi（ファピー）を提供する株式会社エフ・ディー・シーのDXサービス事業推進部 佐々木舞美が、要員管理で使う人件費と必要人数の計算方法を解説します",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "人件費から必要人数を逆算する計算手順【計算例つき】",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "要員計画の算出方法・人件費に関するよくある質問（FAQ）",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "売上高人件費率は、情報通信業や専門・技術サービス業のように人が価値を生む労働集約型の業種ほど高く、卸売業や製造業のように仕入れや設備の比率が大きい業種ほど低くなります",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "必要人数の計算方法は、人件費の上限から逆算する「トップダウン方式」と、現場の業務量から積み上げる「ボトムアップ方式」の2つに分かれます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "この記事では、人件費と利益の関係が見えやすいトップダウン方式を中心に計算手順を解説します",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "要員数や適正人員数を算出・計算する方法にはどのような種類がありますか？",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "情報通信業や飲食サービス業のような労働集約型の業種は高く、卸売業や製造業は低くなる傾向があります",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "「人件費は利益の何パーセントまでなら健全なのか」「来期は何人まで採用できるのか」",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "人件費の範囲は、財務省の法人企業統計では「役員給与＋役員賞与＋従業員給与＋従業員賞与＋福利厚生費」です",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "他社や統計と比較するときは、この集計範囲をそろえてください",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "財務省「法人企業統計調査 年次別調査（令和6年度）」",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "実務では、トップダウン方式で出した「上限」とボトムアップ方式で出した「必要数」を突き合わせ、差分を業務効率化・配置転換・採用・外注のどれで埋めるかを決めます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "計算式は「年間給与＋賞与＋法定福利費＋各種手当＋採用費の按分＋教育費の按分」です",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "採用費や研修費を別勘定にしている会社でも、要員管理の計算では実質コストとして合算しておくと、採用後の負担を見誤りにくくなります",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "人数の計算とあわせて、職種・スキル・配属時期まで落とし込むことで、採用・育成・再配置のどれで埋めるかを判断できます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "売上と稼働率を「強気・標準・保守」の3パターンで置くと、採用上限のぶれ幅が見えます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "採用費・教育費・待機コストまで含めて計算すれば、人数計画と利益計画のずれを小さくできます",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "要員計画は事業計画の達成に必要な「量（何人必要か）」を重視して決定するのに対し、人員計画は要員計画をもとにどのような人材を採用・配置するかという「質（どんな人材が必要か）」を計画します",
+    "url": "https://www.fdc-inc.co.jp/fapi/workforce_planning_calculation/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ]
+ },
+ "runs": 11,
  "first_researched_at": "2026-11-07T12:08:48.004615+00:00"
 }

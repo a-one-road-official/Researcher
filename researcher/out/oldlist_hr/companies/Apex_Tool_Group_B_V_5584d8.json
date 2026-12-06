@@ -1,0 +1,430 @@
+{
+ "name": "Apex Tool Group B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T11:43:19.764760+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Netherlands - EMEA Hand Tools | Apex Tool Group — May 3, 2023 · Address Apex Tool Group B.V. Phileas Foggstraat 16 7821 AK Emmen Netherlands Category Commercial Office Phone",
+    "url": "https://www.apextoolgroup.com/netherlands-emea-hand-tools",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.apextoolgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.laplace.co.jp/apex-tool-product-page-202505/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apexgroup.com/locations/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.raptorsupplies.com/b/apex-tools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apextoolgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apexgroup.com/locations/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.laplace.co.jp/apex/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.laplace.co.jp/en/apex/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apexgroup.com/our-story/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilepoint.com/case-study/apex-tool-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1641485.fs1.hubspotusercontent-na1.net/hubfs/1641485/Case+Studies/Apex+Tool+Group+7_13_2020+.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.lucasware.com/wp-content/uploads/2024/09/Apex-Tools-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.apextoolgroup.com/reseller-policies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apextoolgroup.com/sites/apextoolgroup/files/2024-09/ATG_NAHT_Authorized_Seller_Program_Authorized_Reseller_Packet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/apextoolgroup-sparks-md/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/54122-86",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zippia.com/apex-tool-group-careers-15082/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/apex-tool-group/7c6lrk8yybqsarouo",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Apex Tool Group B.V.",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.apextoolgroup.com/netherlands-emea-hand-tools",
+    "https://www.apex-tools.com/",
+    "https://www.bloomberg.com/profile/company/0346736D:NA",
+    "https://www.linkedin.com/company/apex-tool-group-bv",
+    "https://www.apextoolgroup.com.br/",
+    "https://careers.apextoolgroup.com/content/Who-is-ATG/?locale=en_US"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Apex Tool Group B.V.",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.apextoolgroup.com/netherlands-emea-hand-tools",
+    "https://www.bloomberg.com/profile/company/0346736D:NA",
+    "https://www.linkedin.com/company/apex-tool-group-bv",
+    "https://chemdmart.com/company-profile/apex-tool-group-bv",
+    "https://www.laplace.co.jp/apex/",
+    "https://www.satatools.eu/sata/imprint"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. 株式会社",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.apextoolgroup.com/netherlands-emea-hand-tools",
+    "https://www.laplace.co.jp/apex/",
+    "https://www.linkedin.com/company/apex-tool-group-bv",
+    "https://www.bloomberg.com/profile/company/0346736D:NA",
+    "https://www.apex-tools.com/",
+    "https://www.laplace.co.jp/apex-tool-product-page-202505/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ａｐｅｘ　Ｔｏｏｌ　Ｇｒｏｕｐ　Ｂ．Ｖ．",
+   "results": [
+    "https://en.wikipedia.org/wiki/Apex_Tool_Group",
+    "https://www.apextoolgroup.com/",
+    "https://www.apextoolgroup.com/contact-us",
+    "https://www.apex-tools.com/",
+    "https://www.bloomberg.com/profile/company/0346736D:NA",
+    "https://www.apex-tools.com/products",
+    "https://www.satatools.eu/sata/imprint"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ApexToolGroupB.V.",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.apextoolgroup.com/user/login",
+    "https://atgcustomerlink.com/",
+    "https://www.bloomberg.com/profile/company/0346736D:NA",
+    "https://careers.apextoolgroup.com/",
+    "https://www.apextool.com/",
+    "https://www.apex-tools.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Apex Tool Group B.V. 日本",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.laplace.co.jp/apex/",
+    "https://www.mouser.jp/c/?m=Apex+Tool+Group",
+    "https://jp.raptorsupplies.com/b/apex-tools",
+    "https://www.laplace.co.jp/apex-tool-product-page-202505/",
+    "https://www.mouser.jp/ja/manufacturer/apex-tool-group/",
+    "https://www.apexgroup.com/locations/japan/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Apex_Tool_Group",
+    "https://www.apextoolgroup.com/",
+    "https://www.apextoolgroup.com/netherlands-emea-hand-tools",
+    "https://www.apex-tools.com/",
+    "https://www.bloomberg.com/profile/company/0346736D:NA",
+    "https://www.apex-tools.com/products",
+    "https://www.linkedin.com/company/apex-tool-group-bv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. 日本 導入",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.laplace.co.jp/apex-tool-product-page-202505/",
+    "https://www.apexgroup.com/locations/japan/",
+    "https://jp.raptorsupplies.com/b/apex-tools",
+    "https://www.mouser.jp/c/?m=Apex+Tool+Group",
+    "https://www.unisco.com/ja/importers/apex-tool-group-llc",
+    "https://www.laplace.co.jp/apex/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Apex Tool Group B.V. Japan",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.apexgroup.com/locations/japan/",
+    "https://www.laplace.co.jp/apex/",
+    "https://www.laplace.co.jp/en/apex/",
+    "https://www.apextoolgroup.com/netherlands-emea-hand-tools",
+    "https://jp.raptorsupplies.com/b/apex-tools",
+    "https://panjiva.com/Apex-Tool-Group-BV/114761012"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. manufacturing customer case study",
+   "results": [
+    "https://www.apexgroup.com/our-story/case-studies/",
+    "https://www.agilepoint.com/case-study/apex-tool-group",
+    "https://1641485.fs1.hubspotusercontent-na1.net/hubfs/1641485/Case+Studies/Apex+Tool+Group+7_13_2020+.pdf",
+    "https://www.lucasware.com/wp-content/uploads/2024/09/Apex-Tools-Case-Study.pdf",
+    "https://www.miva.com/case-studies/apex-tools",
+    "https://www.scribd.com/document/1029844980/Case-Study-Predictive-Maintenance-at-Apex-Manufacturing-1",
+    "https://widelly.com/case-studies/apex-manufacturing-group/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.apextoolgroup.com/reseller-policies",
+    "https://www.apextoolgroup.com/sites/apextoolgroup/files/2024-09/ATG_NAHT_Authorized_Seller_Program_Authorized_Reseller_Packet.pdf",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.apextoolgroup.com/sites/apextoolgroup/files/2024-09/Apex_Tool-Online_Seller_Application_with_Terms_and_Conditions_Editable_rev.pdf",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.business.att.com/industries/partner-solutions/att-partner-exchange.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. founded funding employees revenue",
+   "results": [
+    "https://incfact.com/company/apextoolgroup-sparks-md/",
+    "https://pitchbook.com/profiles/company/54122-86",
+    "https://www.zippia.com/apex-tool-group-careers-15082/revenue/",
+    "https://www.thecompanycheck.com/company/b/apex-tool-group/7c6lrk8yybqsarouo",
+    "https://compworth.com/company/apex-tool-group",
+    "https://prospeo.io/c/apex-tool-group-westhausen-revenue",
+    "https://www.zoominfo.com/c/apex-tool-group-llc/354123830"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Apex Tool Group B.V.",
+   "results": [
+    "https://note.com/hisashi_apex/n/n55b4c505bb5f",
+    "https://note.com/winracingclub",
+    "https://note.com/kentabright",
+    "https://note.com/kawanet/n/n593756d77c7e",
+    "https://note.com/100syousetuka/n/n17334e14bf60",
+    "https://note.com/6035roxymusic/n/nd7617f9d338f",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Apex Tool Group B.V.",
+   "results": [
+    "https://x.com/ApexGlobalGroup",
+    "https://x.com/apextools",
+    "https://jf.x.com/images/media-preview/2124764613673926754",
+    "https://x.com/Apex_Group",
+    "https://x.com/apextools/status/2109954802654572861",
+    "https://x.com/apextools/status/2054807672348676588",
+    "https://x.com/apextools/status/2057737125379080370"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Apex Tool Group B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Apex Tool Group B.V.",
+   "results": [
+    "https://www.facebook.com/ApexToolGroup/",
+    "https://www.facebook.com/APEXToolsGlobal/",
+    "https://www.facebook.com/apextoolgroupmexico/",
+    "https://www.facebook.com/pages/Apex-Tool-Group/141244155949122/",
+    "https://www.facebook.com/ApexToolGroupBrasil/about/",
+    "https://www.facebook.com/Apex-Tool-Group-LLC-422984411145056/",
+    "https://www.facebook.com/Apex-Tool-Group-1426784940870395/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. note 社長",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.apextoolgroup.com/management",
+    "https://www.theofficialboard.com/org-chart/apex-tool-group",
+    "https://www.linkedin.com/in/waburke3",
+    "https://www.linkedin.com/in/ben-szostek-58720a11",
+    "https://www.comparably.com/companies/apex-tool-group/executive-team",
+    "https://www.apexgroup.com/our-story/leadership-team/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apex Tool Group B.V. X 投稿",
+   "results": [
+    "https://www.apextoolgroup.com/",
+    "https://www.apextoolgroup.com/inventor-connect/submit-your-idea",
+    "https://www.instagram.com/apextoolgroupllc/",
+    "https://www.104.com.tw/company/d29ropk",
+    "https://www.bloomberg.com/profile/company/0346736D:NA",
+    "https://www.apex-tools.com/",
+    "https://www.linkedin.com/company/apex-tool-group-bv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

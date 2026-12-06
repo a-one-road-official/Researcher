@@ -1,0 +1,462 @@
+{
+ "name": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T11:27:03.333602+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Advertising and Sponsorship",
+    "url": "https://www.konmakfair.com/exhibitor-list/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "pass": 3
+   },
+   {
+    "quote": "Represented Companies",
+    "url": "https://www.konmakfair.com/exhibitor-list/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "pass": 3
+   },
+   {
+    "quote": "No product info found.",
+    "url": "https://www.konmakfair.com/exhibitor-list/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "pass": 3
+   },
+   {
+    "quote": "No represented companies found.",
+    "url": "https://www.konmakfair.com/exhibitor-list/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "pass": 3
+   },
+   {
+    "quote": "Established in 1971, Shin-IL Machinery Company is located in Busan, South Korea. We specialize in manufacturing high-quality deep hole drilling machines and tools, including gun drills and BTA tools. Our services encompass comprehensive deep hole drilling solutions, tailored to meet the unique requirements of our clients.",
+    "url": "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. | Konmak Fair — You can examine Maktek Eurasia Fair where domestic and foreing author, publication and press associations take part in.",
+    "url": "https://www.konmakfair.com/exhibitor-list/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "pass": 3
+   },
+   {
+    "quote": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. | Konya Makine ... — KONMAK Fuarının iletişim bilgilerine ulaşabilir ve bizlere karşı görüşlerinizi iletebilirsiniz.",
+    "url": "https://www.konmakfuari.com/katilimci-listesi/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "pass": 3
+   },
+   {
+    "quote": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. - Maktek Konya — MAKTEK Konya - 4. Takım Tezgâhları, Metal - Sac İşleme Makineleri, Tutucular – Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı",
+    "url": "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. - maktekfuari.com — 1971 yılında kurulan Shin-IL Machinery Company, Güney Kore’nin Busan şehrinde faaliyet göstermektedir. Gundrill ve BTA takımları dahil olmak üzere yüksek kaliteli derin delik delme makineleri ve takımlarının üretiminde uzmanlaşmıştır. Türkiye fabrikamız 2023 yılı istanbulda kurulmuş bulunmaktadır. Müşterilerimizin özel ihtiyaçlarına uygun, kap",
+    "url": "https://www.maktekfuari.com/product-detail/brand/shinil-stark-makine-san-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. - Maktek Konya — 4th MAKTEK Konya – Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair",
+    "url": "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Established in 1971, Shin-IL Machinery Company is located in Busan, South Korea. We specialize in manufacturing high-quality deep hole drilling machines and tools, including gun drills and BTA tools. Our services encompass comprehensive deep hole drilling solutions, tailored to meet the unique requirements of our clients.",
+    "url": "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.shin-il.com/about-us/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/shinil-stark-makine-san-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://starkmakine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konmakfair.com/exhibitor-list/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starkmakine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/shinil-stark-makine-san-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shin-il.com/about-us/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://starkmakine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntbglobal.com/haberler/savunma-sanayii-ve-kalip-uretiminin-gorunmeyen-gucu-shin-il-stark-makine-san-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shin-il.com/about-us/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社SHİNİL STARK MAKİNE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://starkmakine.com/",
+    "https://yandex.com.tr/maps/org/shinil_stark_makine/201297560646/",
+    "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/product-detail/brand/shinil-stark-makine-san-ltd-sti",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://starkmakine.com/",
+    "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/product-detail/brand/shinil-stark-makine-san-ltd-sti",
+    "https://yandex.com/maps/org/shinil_stark_makine_sanayi_ltd_stark_gundrill/201297560646/",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＨİＮİＬ　ＳＴＡＲＫ　ＭＡＫİＮＥ　ＳＡＮ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://starkmakine.com/",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/brand/shinil-stark-makine-san-ltd-sti",
+    "https://shinilstark.en.made-in-china.com/",
+    "https://www.shin-il.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİLSTARKMAKİNESAN.LTD.ŞTİ.",
+   "results": [
+    "https://www.find.com.tr/Company/shinilstarkmakinesanayilimitedsirketi",
+    "http://www.sahinisimakina.com.tr/",
+    "https://starkmakine.com/",
+    "https://www.drycargomag.com/starlinger-opens-branch-office-in-türkiye",
+    "https://www.seckinmakine.com.tr/",
+    "https://www.sahinlermetal.com/",
+    "https://www.sekermaksan.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. Japan",
+   "results": [
+    "https://starkmakine.com/",
+    "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/product-detail/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/about-us/",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. 日本",
+   "results": [
+    "https://starkmakine.com/",
+    "https://shinilstark.en.made-in-china.com/",
+    "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "https://yandex.com/maps/org/shinil_stark_makine_sanayi_ltd_stark_gundrill/201297560646/",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://starkmakine.com/",
+    "https://yandex.com.tr/maps/org/shinil_stark_makine/201297560646/",
+    "https://yandex.com/maps/org/shinil_stark_makine_sanayi_ltd_stark_gundrill/201297560646/",
+    "https://tr.linkedin.com/company/shinil-stark-makine-san-ltd",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.shin-il.com/about-us/",
+    "https://tr.linkedin.com/company/shinil-stark-makine-san-ltd",
+    "https://starkmakine.com/",
+    "https://www.konmakfair.com/exhibitor-list/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "https://www.konmakfuari.com/katilimci-listesi/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "https://www.shin-il.com/",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. Japan",
+   "results": [
+    "https://starkmakine.com/",
+    "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/product-detail/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/about-us/",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://starkmakine.com/",
+    "https://www.ntbglobal.com/haberler/savunma-sanayii-ve-kalip-uretiminin-gorunmeyen-gucu-shin-il-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/about-us/",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/",
+    "https://www.maktekfuari.com/en/product-detail/derin-delik-delme-makinesi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.konmakfair.com/exhibitor-list/shinil-stark-makine-san-ltd-sti-150134-3156",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SHİNİL STARK MAKİNE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/urumaicizhi",
+    "https://note.com/vibaz/n/ne071db27c391",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/nagi_cpa_tax/n/n2da5d7bf2698",
+    "https://note.com/nagi_cpa_tax/n/n8548798a1c5e",
+    "https://note.com/mounting_p/n/n729c50630c3b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SHİNİL STARK MAKİNE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/NeonMakine",
+    "https://x.com/_stark_inc_/status/2112895575679025185",
+    "https://jf.x.com/images/media-preview/2118819426548273594",
+    "https://x.com/sandlerstark",
+    "https://x.com/FerhatStark18/status/2109246007607169174",
+    "https://x.com/shibaruirui/status/2086954728328765519",
+    "https://x.com/AtronmacMakine"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SHİNİL STARK MAKİNE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/shinil-stark-makine-san-ltd",
+    "https://tr.linkedin.com/company/shin-il-stark-makina-sanayi-limited-şirketi",
+    "https://www.linkedin.com/company/shin-il-stark-deep-hole-gun-drilling-machinery",
+    "https://www.linkedin.com/posts/shin-il-stark-makina-sanayi-limited-şirketi_gundrill-matkap-uç-değişimi-shin-il-stark-activity-7203809655788154881-o3yq",
+    "https://in.linkedin.com/company/shinil-pns-corporation",
+    "https://tr.linkedin.com/in/abdullah-ö-837352139",
+    "https://www.linkedin.com/posts/shinil-stark-makine-san-ltd_gundrill-cnc-makinasanayi-activity-7366381786236358658-Irv9"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SHİNİL STARK MAKİNE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/shinil.stark/",
+    "https://www.facebook.com/shinilsnc/",
+    "https://www.facebook.com/SHINILGLOBAL/",
+    "https://www.facebook.com/Stark-Metall-Makina-Sanayi-TicLtd-Şti-110707864711508/",
+    "https://www.facebook.com/suthemmakine/",
+    "https://www.facebook.com/schtec/",
+    "https://www.facebook.com/smtmakina.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SHİNİL STARK MAKİNE SAN. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://starkmakine.com/",
+    "https://maktekkonya.com/brand/shinil-stark-makine-san-ltd-sti",
+    "https://yandex.com.tr/maps/org/shinil_stark_makine/201297560646/",
+    "https://yandex.com/maps/org/shinil_stark_makine_sanayi_ltd_stark_gundrill/201297560646/",
+    "https://maktekkonya.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/shinil-stark-makine-san-ltd-sti",
+    "https://www.shin-il.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

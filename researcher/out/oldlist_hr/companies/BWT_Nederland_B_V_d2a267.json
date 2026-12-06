@@ -1,0 +1,520 @@
+{
+ "name": "BWT Nederland B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T10:57:59.078947+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "BWT Nederland B.V. | Waddinxveen - Facebook — BWT Nederland B.V. | Waddinxveen - Facebook Facebook https://www.facebook.com > ... > Water Treatment Service",
+    "url": "https://www.facebook.com/BWTNederlandbv/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bwt.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/BWTNederlandbv/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bwt-water-more-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://japan.box.com/bw-digest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9201",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jcc-holland.nl/nemoto-europe-b-v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.venetex.biz/about%20us.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://beagent.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bwt.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bwt-pharma.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bwt-wam.com/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://at.linkedin.com/company/bwtgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bwt.com/en-gb/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.fujitsu/en-global/customer-stories/cs-botanical-water-technologies-20230717",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://zwitterco.com/customer-success-stories-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dupont.com/water/resources/case-studies-and-references.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pro.bwt.com/en/partner-registration/partner-registration-request-sent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bwtshop.co.uk/bwt-partners/?srsltid=AY6E960fCVt9OTfEQJ6asTo4A-MVSTeaeT1_oOlgv6Cwro13V8ACP-FR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bwt.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://repagroup.com/partnership/bwt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bwt.com/en/about-bwt/financial-publications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/BWT_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/bwt-co/9733945",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bwt-wam.com/en/company/about-bwt/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BWT Nederland B.V.",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.linkedin.com/company/bwt-nederland-bv",
+    "https://www.bwt.com/nl-nl/",
+    "https://www.fme.nl/onze-leden/bwt-nederland-bv",
+    "https://www.facebook.com/BWTNederlandbv/",
+    "https://en.wikipedia.org/wiki/BWT_(company)",
+    "https://wateralliance.nl/members/bwt-nederland/",
+    "https://www.bwt-pharma.com/",
+    "https://www.dnb.com/business-directory/company-profiles.bwt_nederland_bv.cecfbb63a76f37968829b6b2ab7779a8.html",
+    "https://xk.kompass.com/c/bwt-nederland-b-v/nl335302/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "株式会社BWT Nederland B.V.",
+   "results": [
+    "https://www.bwt.com/en/about-bwt/",
+    "https://www.bwt-wam.com/en-us/company/",
+    "https://business.gov.nl/running-your-business/legal-forms-and-governance/private-limited-company-in-the-netherlands/",
+    "https://www.facebook.com/BWTNederlandbv/",
+    "https://tgopartners.com/bvsetup/",
+    "https://www.fme.nl/onze-leden/bwt-nederland-bv",
+    "https://en.wikipedia.org/wiki/BWT_(company)",
+    "https://bwt-industries.com/en",
+    "https://www.voestalpine.com/welding/us-en/contact/locations/voestalpine-boehler-welding-nederland-bv/",
+    "https://www.bwt.com/nl-nl/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BWT Nederland B.V. 株式会社",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.bwt-pharma.com/en/about-bwt/",
+    "https://www.bwt-wam.com/en-us/company/",
+    "https://2013.oiml.org/certificates/infos.html?data=1476",
+    "https://www.facebook.com/BWTNederlandbv/",
+    "https://tgopartners.com/bvsetup/",
+    "https://at.linkedin.com/company/bwtgroup",
+    "https://business.gov.nl/running-your-business/legal-forms-and-governance/private-limited-company-in-the-netherlands/",
+    "https://en.wikipedia.org/wiki/BWT_(company)",
+    "https://www.bwt.com/nl-nl/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＢＷＴ　Ｎｅｄｅｒｌａｎｄ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.linkedin.com/company/bwt-nederland-bv",
+    "https://www.fme.nl/onze-leden/bwt-nederland-bv",
+    "https://www.bwt.com/nl-nl/",
+    "https://www.facebook.com/BWTNederlandbv/",
+    "https://www.bwt-pharma.com/",
+    "https://www.klantenvertellen.nl/reviews/1038538/bwt_nederland_b.v.",
+    "https://www.vereniging-bwt.nl/",
+    "https://www.bwt-wam.com/nl/host/bwt-water-dispensers/",
+    "https://www.dnb.com/business-directory/company-profiles.bwt_nederland_bv.cecfbb63a76f37968829b6b2ab7779a8.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "BWTNederlandB.V.",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.facebook.com/BWTNederlandbv/",
+    "https://www.bwt.com/nl-nl/",
+    "https://www.fme.nl/onze-leden/bwt-nederland-bv",
+    "https://en.wikipedia.org/wiki/BWT_(company)",
+    "https://www.vereniging-bwt.nl/",
+    "https://nl.linkedin.com/company/bwt-nederland-bv",
+    "https://wateralliance.nl/members/bwt-nederland/",
+    "https://www.cybo.com/NL-biz/bwt-nederland-b-v",
+    "https://www.dnb.com/business-directory/company-profiles.bwt_nederland_bv.cecfbb63a76f37968829b6b2ab7779a8.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "BWT Nederland B.V. Japan",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.bwt-pharma.com/",
+    "https://www.bwt-wam.com/en/company/",
+    "https://at.linkedin.com/company/bwtgroup",
+    "https://www.bwt.com/nl-nl/",
+    "https://en.wikipedia.org/wiki/BWT_(company)",
+    "https://wateralliance.nl/members/bwt-nederland/",
+    "https://bwt-industries.com/en",
+    "https://www.instagram.com/bwtglobal/",
+    "https://www.dnb.com/business-directory/company-profiles.bwt_nederland_bv.cecfbb63a76f37968829b6b2ab7779a8.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BWT Nederland B.V. 日本",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.linkedin.com/company/bwt-water-more-usa",
+    "https://www.trustpilot.com/review/bwt.com",
+    "https://www.facebook.com/BWTNederlandbv/",
+    "https://tgopartners.com/bvsetup/",
+    "https://japan.box.com/bw-digest",
+    "https://www.bwt-bj.com/en/about/",
+    "https://www.nl.emb-japan.go.jp/itprtop_ja/index.html",
+    "https://www.cabotcorp.com/company/worldwide-locations/europe-middle-east-and-africa/netherlands-botlek",
+    "https://www.bwt.com/nl-nl/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BWT Nederland B.V. K.K.",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.facebook.com/BWTNederlandbv/",
+    "https://www.bwt.com/nl-nl/",
+    "https://www.fme.nl/onze-leden/bwt-nederland-bv",
+    "https://en.wikipedia.org/wiki/BWT_(company)",
+    "https://www.vereniging-bwt.nl/",
+    "https://nl.linkedin.com/company/bwt-nederland-bv",
+    "https://www.trustpilot.com/review/bwt.com",
+    "https://www.dnb.com/business-directory/company-profiles.bwt_nederland_bv.cecfbb63a76f37968829b6b2ab7779a8.html",
+    "https://www.linkedin.com/company/bwt-nederland-bv"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BWT Nederland B.V. 日本 導入",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.facebook.com/BWTNederlandbv/",
+    "https://www.linkedin.com/company/bwt-water-more-usa",
+    "https://japan.box.com/bw-digest",
+    "https://www.bwt-wam.com/en/host/",
+    "https://www.fme.nl/onze-leden/bwt-nederland-bv",
+    "https://tgopartners.com/bvsetup/",
+    "https://www.vereniging-bwt.nl/",
+    "https://stjapan.jugem.jp/?eid=4",
+    "https://www.bwt.com/nl-nl/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BWT Nederland B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9201",
+    "https://www.jcc-holland.nl/nemoto-europe-b-v/",
+    "https://www.venetex.biz/about%20us.html",
+    "https://beagent.co.jp/",
+    "https://www.drew-marine.com/",
+    "https://www.torrents.jp/dealer-shop/dealer-list/",
+    "https://www.bloomvik.com/ja/products/bwt-bestaqua-14-membran-omvendt-osmose-ro",
+    "https://rsv.nta.co.jp/Affiliate/set/AF100101.aspx",
+    "https://www.aperza.com/company/page/6544/",
+    "https://ja.wikipedia.org/wiki/ベクテル"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BWT Nederland B.V. Japan",
+   "results": [
+    "https://www.bwt.com/en/",
+    "https://www.bwt-pharma.com/",
+    "https://www.bwt-wam.com/en/company/",
+    "https://at.linkedin.com/company/bwtgroup",
+    "https://www.bwt.com/nl-nl/",
+    "https://en.wikipedia.org/wiki/BWT_(company)",
+    "https://wateralliance.nl/members/bwt-nederland/",
+    "https://bwt-industries.com/en",
+    "https://www.instagram.com/bwtglobal/",
+    "https://www.dnb.com/business-directory/company-profiles.bwt_nederland_bv.cecfbb63a76f37968829b6b2ab7779a8.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BWT Nederland B.V. manufacturing customer case study",
+   "results": [
+    "https://www.bwt.com/en-gb/case-study/",
+    "https://global.fujitsu/en-global/customer-stories/cs-botanical-water-technologies-20230717",
+    "https://zwitterco.com/customer-success-stories-case-studies/",
+    "https://www.dupont.com/water/resources/case-studies-and-references.html",
+    "https://corporate.dow.com/content/dam/corp/documents/science-sustainability/066-00202-01-industrial-water-reuse-case-study.pdf",
+    "https://www.brenntag.com/en-us/industries/water-treatment/case-studies/",
+    "https://www.h2o-de.com/us/case-studies",
+    "https://www.globalfilter.com/case-studies/",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.bwt.com/en-gb/business-customers/commercial-industry/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BWT Nederland B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://pro.bwt.com/en/partner-registration/partner-registration-request-sent/",
+    "https://www.bwtshop.co.uk/bwt-partners/?srsltid=AY6E960fCVt9OTfEQJ6asTo4A-MVSTeaeT1_oOlgv6Cwro13V8ACP-FR",
+    "https://www.bwt.com/en/",
+    "https://repagroup.com/partnership/bwt/",
+    "https://mentors-in-photonics.com/",
+    "https://www.rvo.nl/sites/default/files/2025-01/Hoofdblad-IE-0525-29-januari-2025.pdf",
+    "https://www.sec.gov/Archives/edgar/data/36966/0000036966-20-000036.txt",
+    "https://www.bwt.com/en/business-divisions/",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B8B4CDBF23BB00FA85258C370031F5D8/$FILE/Feinberg%2C%20Stephen%20A.%20%20final278%20(with%20attachments).pdf",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "BWT Nederland B.V. founded funding employees revenue",
+   "results": [
+    "https://www.bwt.com/en/about-bwt/financial-publications/",
+    "https://en.wikipedia.org/wiki/BWT_(company)",
+    "https://www.zoominfo.com/c/bwt-co/9733945",
+    "https://www.bwt-wam.com/en/company/about-bwt/",
+    "https://pitchbook.com/profiles/company/59878-45",
+    "https://tracxn.com/d/companies/bwt/__kIuloyLXdtRf2JbV4GEWa2w2mguBVCR8XFaW6-rD980",
+    "https://bullfincher.io/",
+    "https://www.annualreports.com/Company/bwt-ag",
+    "https://www.seniorplc.com/~/media/Files/S/Senior-PLC/reports-and-presentations/annual-report-2025.pdf",
+    "https://prospeo.io/c/bwt-water-more-nederland-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com BWT Nederland B.V.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/brave_raven4464",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/wasemenblog/n/nc462e4b30e46",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BWT Nederland B.V.",
+   "results": [
+    "https://x.com/rFactor2",
+    "https://x.com/Olav_Mol",
+    "https://x.com/VerenigingBWT",
+    "https://jf.x.com/images/media-preview/2103139415023353857",
+    "https://jf.x.com/images/media-preview/2122680496702566461",
+    "https://x.com/BWTUKLtd",
+    "https://x.com/waboadvies",
+    "https://x.com:8443/Watercampus",
+    "https://x.com/wildstersxo/status/2113466760275886224"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com BWT Nederland B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BWT Nederland B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BWT Nederland B.V. note 社長",
+   "results": [
+    "https://www.bwt.com/nl-nl/",
+    "https://rocketreach.co/bwt-nederland-bv-management_b5e138aef42e6a72",
+    "https://in.kompass.com/c/bwt-nederland-b-v/nl335302/",
+    "https://www.bwt.com/en/",
+    "https://www.linkedin.com/company/bwt-nederland-bv",
+    "https://www.theofficialboard.com/org-chart/bwt",
+    "https://www.pappers.be/nl/company/bwt-nederland-0648889517"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BWT Nederland B.V. X 投稿",
+   "results": [
+    "https://www.bwt.com/nl-nl/",
+    "https://www.bwt.com/en/",
+    "https://x.com/VerenigingBWT",
+    "https://x.com/BWTLtd",
+    "https://www.facebook.com/BWTNederlandbv/photos/",
+    "https://www.linkedin.com/company/bwt-nederland-bv",
+    "https://www.instagram.com/bwt_nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

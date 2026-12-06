@@ -1,0 +1,466 @@
+{
+ "name": "Machinefabriek G. Olthof N.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T11:11:55.743520+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Machinefabriek G. Olthof N.V. - The Shipmarket Directory — ADDRESS & CONTACT Country Netherlands Company name Machinefabriek G. Olthof N.V. Address Nijverheidstraat 120 Capelle aan den IJssel 2901 AR GPS",
+    "url": "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "pass": 3
+   },
+   {
+    "quote": "Machinefabriek G. Olthof N.V. - LinkedIn — Originally Olthof is an engine company, succesfully evolved through maintenance and repair of Brons machines. Yet engines still are an important part within the Olthofgroup, Olthof is an...",
+    "url": "https://nl.linkedin.com/company/olthof-scheepsservice",
+    "pass": 3
+   },
+   {
+    "quote": "Machinefabriek G. Olthof N.V. | LinkedIn — Originally Olthof is an engine company, succesfully evolved through maintenance and repair of Brons machines. Yet engines still are an important part within the Olthofgroup, Olthof is an...",
+    "url": "https://na.linkedin.com/company/olthof-scheepsservice",
+    "pass": 3
+   },
+   {
+    "quote": "Machinefabriek G. Olthof N.V. Information - RocketReachOlthof N.V., Bakkeveen, Netherlands, Kamer van Koophandel ...Machinefabriek G. Olthof N.V. Financial Overview, Employee ...Machinefabriek Barth Revenue, Funding & ValuationMachinefabriek G. Olthof N.V. | Company.info — Machinefabriek G. Olthof N.V. is a Shipbuilding, Boats & Submarines, and Mitsubishi official distributor company located in Ca",
+    "url": "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "pass": 3
+   },
+   {
+    "quote": "Machinefabriek G. Olthof N.V. Financial Overview, Employee ... — View Machinefabriek G. Olthof N.V. location in South Holland, Netherlands, revenue, competitors and contact information. Find and reach Machinefabriek G. Olthof N.V.'s employees by department, seniority, title, and much more.",
+    "url": "https://www.apollo.io/companies/Machinefabriek-G--Olthof-N-V-/54a25daf7468692e71b69e1d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Machinefabriek G. Olthof N.V. | LinkedIn Originally Olthof is an engine company, succesfully evolved through maintenance and repair of Brons machines. Yet engines still are an important part within the Olthofgroup, Olthof is an...",
+    "url": "https://na.linkedin.com/company/olthof-scheepsservice",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.trademo.com/companies/machinefabriek-g-olthof-nv/57004788",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/537135-85",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://olthof.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "status": "http_520",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.siasun.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyota-shokki.co.jp/company/location/overseas_partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trademo.com/companies/machinefabriek-g-olthof-nv/57004788",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://na.linkedin.com/company/olthof-scheepsservice",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://homebuilderone.saglobal.com/customer-story/olthof-homes/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/537135-85",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://danielrosslawfirm.com/2025/10/06/white-labeling-for-manufacturers-and-resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/assets",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/537135-85",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/machinefabriek-g-olthof-nv/430121751",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Olthof+N%C2%B7V%C2%B7,+Bakkeveen/KVK+01051861",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://na.linkedin.com/company/olthof-scheepsservice",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Machinefabriek G. Olthof N.V.",
+   "results": [
+    "https://nl.linkedin.com/company/olthof-scheepsservice",
+    "https://olthof.eu/",
+    "https://companyinfo.nl/organisatieprofiel/reparatie-en-onderhoud-van-machines-voor-algemeen-gebruik-en-van-machine-onderdelen/machinefabriek-g-olthof-n-v-capelle-aan-den-ijssel-24047451-000003756173",
+    "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "https://olthof.eu/over-ons/",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://www.fme.nl/onze-leden/machinefabriek-g-olthof-nv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Machinefabriek G. Olthof N.V.",
+   "results": [
+    "https://na.linkedin.com/company/olthof-scheepsservice",
+    "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "https://olthof.eu/",
+    "https://companyinfo.nl/organisatieprofiel/reparatie-en-onderhoud-van-machines-voor-algemeen-gebruik-en-van-machine-onderdelen/machinefabriek-g-olthof-n-v-capelle-aan-den-ijssel-24047451-000003756173",
+    "https://www.europages.co.uk/MACHINEFABRIEK-G-OLTHOF-NV/NLD065792-00101.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. 株式会社",
+   "results": [
+    "https://na.linkedin.com/company/olthof-scheepsservice",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "https://olthof.eu/",
+    "https://www.europages.co.uk/MACHINEFABRIEK-G-OLTHOF-NV/NLD065792-00101.html",
+    "https://olthof.eu/over-ons/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｍａｃｈｉｎｅｆａｂｒｉｅｋ　Ｇ．　Ｏｌｔｈｏｆ　Ｎ．Ｖ．",
+   "results": [
+    "https://na.linkedin.com/company/olthof-scheepsservice",
+    "https://olthof.eu/",
+    "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "https://companyinfo.nl/organisatieprofiel/reparatie-en-onderhoud-van-machines-voor-algemeen-gebruik-en-van-machine-onderdelen/machinefabriek-g-olthof-n-v-capelle-aan-den-ijssel-24047451-000003756173",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "https://www.cylex.nl/bedrijf/machinefabriek-g--olthof-10639654.html",
+    "https://www.europages.co.uk/MACHINEFABRIEK-G-OLTHOF-NV/NLD065792-00101.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachinefabriekG.OlthofN.V.",
+   "results": [
+    "https://nl.linkedin.com/company/olthof-scheepsservice",
+    "https://companyinfo.nl/organisatieprofiel/reparatie-en-onderhoud-van-machines-voor-algemeen-gebruik-en-van-machine-onderdelen/machinefabriek-g-olthof-n-v-capelle-aan-den-ijssel-24047451-000003756173",
+    "https://www.fme.nl/onze-leden/machinefabriek-g-olthof-nv",
+    "https://olthof.eu/",
+    "https://nlfind.com/sic/683045/machinefabriek-g-olthof-nv/",
+    "https://www.cylex.nl/bedrijf/machinefabriek-g--olthof-10639654.html",
+    "https://gb.kompass.com/c/machinefabriek-g-olthof-n-v/nl474014/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. Japan",
+   "results": [
+    "https://na.linkedin.com/company/olthof-scheepsservice",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "https://olthof.eu/",
+    "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://www.trademo.com/companies/machinefabriek-g-olthof-nv/57004788",
+    "https://companyinfo.nl/organisatieprofiel/reparatie-en-onderhoud-van-machines-voor-algemeen-gebruik-en-van-machine-onderdelen/machinefabriek-g-olthof-n-v-capelle-aan-den-ijssel-24047451-000003756173"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. 日本",
+   "results": [
+    "https://na.linkedin.com/company/olthof-scheepsservice",
+    "https://olthof.eu/",
+    "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://www.trademo.com/companies/machinefabriek-g-olthof-nv/57004788",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "https://olthof.eu/over-ons/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. K.K.",
+   "results": [
+    "https://na.linkedin.com/company/olthof-scheepsservice",
+    "https://olthof.eu/",
+    "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://companyinfo.nl/organisatieprofiel/reparatie-en-onderhoud-van-machines-voor-algemeen-gebruik-en-van-machine-onderdelen/machinefabriek-g-olthof-n-v-capelle-aan-den-ijssel-24047451-000003756173",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "https://olthof.eu/over-ons/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. 日本 導入",
+   "results": [
+    "https://www.trademo.com/companies/machinefabriek-g-olthof-nv/57004788",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://olthof.eu/",
+    "https://theshipmarket.com/directory/company/machinefabriek-g-olthof-n-v",
+    "https://nl.linkedin.com/company/olthof-scheepsservice",
+    "https://olthof.eu/over-ons/",
+    "https://www.grobgroup.com/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://en.siasun.com/ja/",
+    "https://www.toyota-shokki.co.jp/company/location/overseas_partners/",
+    "https://www.generalmills.jp/",
+    "https://www.imasen.co.jp/en/company/profile_office/",
+    "https://www.parker.com/jp/ja/home.html",
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.linkedin.com/company/olthof-scheepsservice",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. manufacturing customer case study",
+   "results": [
+    "https://www.trademo.com/companies/machinefabriek-g-olthof-nv/57004788",
+    "https://na.linkedin.com/company/olthof-scheepsservice",
+    "https://homebuilderone.saglobal.com/customer-story/olthof-homes/",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer",
+    "https://machinefabriek.nl/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://danielrosslawfirm.com/2025/10/06/white-labeling-for-manufacturers-and-resellers/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://devicepartner.microsoft.com/en-us/assets",
+    "https://www.altova.com/reseller-partners",
+    "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://www.zoominfo.com/c/machinefabriek-g-olthof-nv/430121751",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "https://www.northdata.com/Olthof+N·V·,+Bakkeveen/KVK+01051861",
+    "https://www.apollo.io/companies/Machinefabriek-G--Olthof-N-V-/54a25daf7468692e71b69e1d",
+    "https://prospeo.io/c/machinefabriek-barth-revenue",
+    "https://companyinfo.nl/organisatieprofiel/reparatie-en-onderhoud-van-machines-voor-algemeen-gebruik-en-van-machine-onderdelen/machinefabriek-g-olthof-n-v-capelle-aan-den-ijssel-24047451-000003756173"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Machinefabriek G. Olthof N.V.",
+   "results": [
+    "https://note.com/syunki0910",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/michiruf",
+    "https://note.com/muratamika2021",
+    "https://note.com/keib_analytics/n/ne4a266e59691",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/nosuke0607/n/n09d02c47e173"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Machinefabriek G. Olthof N.V.",
+   "results": [
+    "https://x.com/olthofhomes",
+    "https://about.x.com/en",
+    "https://x.com/fransolthof",
+    "https://x.com/DeItaone/status/2122412092959727794",
+    "https://x.com/netflix/status/2114056173167214838",
+    "https://x.com/hashtag/HighandLowSeries",
+    "https://x.com/JHWeissmann/status/2127522874420273280"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Machinefabriek G. Olthof N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Machinefabriek G. Olthof N.V.",
+   "results": [
+    "https://www.facebook.com/Machinefabriek-Olthof-1418956448347018/",
+    "https://www.facebook.com/MachinefabriekPage/",
+    "https://www.facebook.com/wim.olthoff/",
+    "https://www.facebook.com/bieolthof/about/",
+    "https://www.facebook.com/tractor112/",
+    "https://www.facebook.com/people/Olthof-Marine-Group/61552018275950/",
+    "https://www.facebook.com/Machinefabriek-gvd-ploeg-734082253271906/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Machinefabriek G. Olthof N.V. X 投稿",
+   "results": [
+    "https://na.linkedin.com/company/olthof-scheepsservice",
+    "https://olthof.eu/",
+    "https://pitchbook.com/profiles/company/537135-85",
+    "https://eorichecker.eu/eori/NL002052362",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-profile_b5e1ae60f42e6bcc",
+    "https://rocketreach.co/machinefabriek-g-olthof-nv-management_b5e1ae60f42e6bcc",
+    "https://companyinfo.nl/organisatieprofiel/reparatie-en-onderhoud-van-machines-voor-algemeen-gebruik-en-van-machine-onderdelen/machinefabriek-g-olthof-n-v-capelle-aan-den-ijssel-24047451-000003756173"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）"
+ }
+}

@@ -4079,6 +4079,10 @@
 - 「For information about our sales partners in Japan please contact our headquarters in Germany.」（https://rineck.de/e/international_info/Japan.html）
 - 「Hakodate, Hakodate-shi, Hokkaido, Japan」（https://www.findagrave.com/memorial/209424096/meiko-rineck）
 
+## RUIHUI（http://en.rihuivip.com/）
+- 「Officially signed a strategic cooperation agreement with Japan's Yabuki Seiki」（https://www.ruihui.cn/en/gsjj）
+- 「Sino-i Technology Limited is a listed company on the stock exchange of Hong Kong (Stock Code: 00250.HK, referred to as "Sino-I"), which is committed to providing e-commerce and information-based operation services for Chinese small and medium-sized enterprises with advanced technology.」（http://en.rihuivip.com/）
+
 ## SAMAG（https://www.italianforklifttrucks.com/）
 - 「Toujiki Building 7F, Iwamotocho 3-10-7, Chiyoda, Tokyo, Japan 101-0032.」（https://carfromjapan.com/cheap-used-samag-for-sale）
 - 「Japanese Government License No. Tokyo 305561505308」（https://carfromjapan.com/cheap-used-samag-for-sale）
@@ -4376,6 +4380,12 @@
 - 「Kräuchi joined in March 2012 after decades of experience with the likes of UBS, AIG and Clariden Leu in Switzerland, Luxembourg, Japan and the U.S.」（https://www.finews.asia/people/35696-hsz-group-founder-retires）
 - 「Citi appoints financial sector analyst Japan」（https://www.finews.asia/people/35696-hsz-group-founder-retires）
 
+## Schütz（https://www.schuetz-packaging.net/schuetz-japan/en/）
+- 「Welcome to SCHÜTZ Japan.」（https://www.schuetz-packaging.net/schuetz-japan/en/）
+- 「With our Internet pages regarding our location in the Japan, we would like to provide you with dedicated information about our activities in the Japanese market.」（https://www.schuetz-packaging.net/schuetz-japan/en/）
+- 「SCHÜTZ CONTAINER SYSTEMS CO.,LTD. is the Japanese subsidiary of SCHÜTZ.」（https://www.schuetz-packaging.net/schuetz-japan/en/）
+- 「SCHÜTZ CONTAINER SYSTEMS CO.,LTD. is the Japanese subsidiary of SCHÜTZ.」（https://www.schuetz-packaging.net/schuetz-japan/en/）
+
 ## Voss Automotive（https://www.voss.net/de/）
 - 「Von den USA über Europa bis nach Indien, Südkorea, Japan und China – unsere Vertriebspartner für hydraulische Verbindungstechnik sind in über 50 Ländern präsent und bilden ein dichtes Netzwerk, das schnelle Lieferzeiten und lokal angepasste, erstklassige Services ermöglicht.」（https://www.voss.net/de/vertriebspartner-finden/）
 - 「The center of attention was the miniature VOSS car display, which was shipped in from Japan just in time for the start of the event. The 24/7 availability from the on-site Exponents Supervision team added to the seamless event experience for the exhibitor.」（https://www.exponents.com/case-study/voss-automotive/）
@@ -4445,6 +4455,14 @@
 - 「As a practical recording device, it is said that the motorcycle engine sounds in the Japanese film "Dirty Hero" were recorded by placing an SN inside the cowl.」（https://note.com/large_swift1218/n/nc715749b6657?hl=en）
 - 「実用の録音機材としても、日本映画「汚れた英雄」のバイク走行音はSNをカウル内に納めて録音したらしい」（https://note.com/large_swift1218/n/nc715749b6657）
 
+## Tanis Machinebouw B.V.（https://tanis.com/）
+- 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/tanis-machinebouw-bv-nl05242522）
+- 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/tanis-machinebouw-bv-nl05242522）
+
+## De Koningh Coding & Labeling B.V.（https://dekoningh.nl/）
+- 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/de-koningh-coding-labeling-bv-nl00459394）
+- 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/de-koningh-coding-labeling-bv-nl00459394）
+
 ## Marel Poultry B.V.（）
 - 「MAREL POULTRY B.V. Japan Export Data | Customs Records and Trade Data Analysis」（https://www.tradeindata.com/exporter/jp/marel-poultry-b.v./）
 
@@ -4483,6 +4501,11 @@
 - 「Ventura Systems Japan」（https://www.venturasystems.com/）
 - 「Ventura Systems expands with new sales and service office in Japan – Ventura Systems | Innovative door systems」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/）
 - 「Ventura Systems Japan」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/）
+
+## NPK Europe (Holland) B.V.（）
+- 「NPK Europe Holding B.V. - 在蘭日本商工会議所」（https://www.jcc-holland.nl/npk-europe-holding-bv/）
+- 「(The Japanese Chamber of Commerce and Industry in the Netherlands)」（https://www.jcc-holland.nl/npk-europe-holding-bv/）
+- 「A worldwide Sales- and Service network consisting of NPK Japan, NPK Construction Equipment (USA), NPK Middle East and NPK Europe ensures optimal conditions for all our users.」（https://prospeo.io/c/npk-europe-holland-revenue）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）
