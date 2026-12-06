@@ -1369,7 +1369,7 @@
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：12件／数字のある品目 12件（100%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - jsite.mhlw.go.jp と yumesuta.com：品目の重なり 5/9（56%）
   - note.com と jsite.mhlw.go.jp：品目の重なり 6/11（55%）
-  - seizo-web.com と lp.man-to-man-g.com：品目の重なり 2/4（50%）
+  - seizo-web.com と kaminashi.jp：品目の重なり 2/4（50%）
   - note.com と yumesuta.com：品目の重なり 5/10（50%）
   - jsite.mhlw.go.jp と seizo-web.com：品目の重なり 4/8（50%）
 

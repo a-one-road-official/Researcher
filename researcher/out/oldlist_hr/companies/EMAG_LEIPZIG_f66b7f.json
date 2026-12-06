@@ -1,0 +1,363 @@
+{
+ "name": "EMAG LEIPZIG",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T03:20:29.527357+00:00",
+ "official_url": "http://www.emag.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Emag Leipzig - Facebook Emag Leipzig - Facebook ... Emag Leipzig",
+    "url": "https://www.facebook.com/Emag-Leipzig-523283404414284/",
+    "pass": 3
+   },
+   {
+    "quote": "EMAG Leipzig Maschinenfabrik GmbH - Facebook EMAG Leipzig Maschinenfabrik GmbH",
+    "url": "https://www.facebook.com/EMAG-Leipzig-Maschinenfabrik-GmbH-328154834527305/",
+    "pass": 3
+   },
+   {
+    "quote": "EMAG Group | Salach - FacebookMYPEGASUS GmbH - EMAG Transfergesellschaft: Trotz Krise ...Tube Exhibitors Product Presentation... - wire & Tube China ...Absolventenmesse Mitteldeutschland - FacebookAndreas Klein - Facebook Nov 19, 2026 · EMAG Group, Salach. 10,947 followers · 223 talking about this · 233 were here. Technology. Connected. Sep 12, 2025 · EMAG Transfergesellschaft: Trotz Krise hohe Ve",
+    "url": "https://www.facebook.com/EMAGGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "MYPEGASUS GmbH - EMAG Transfergesellschaft: Trotz Krise ... Sep 12, 2025 · EMAG Transfergesellschaft: Trotz Krise hohe Vermittlungsquote von 89% Die EMAG Leipzig Maschinenfabrik GmbH produzierte am Standort Leipzig einzelne Werkzeugmaschinen, aber auch ganze...",
+    "url": "https://www.facebook.com/mypegasus.de/posts/-emag-transfergesellschaft-trotz-krise-hohe-vermittlungsquote-von-89die-emag-lei/1284219856833377/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.emag.de",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.emag.com/contact/locations/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locokau.com/magazine/howto-emag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://physicalainews.jp/news/tesla-doku-seizou-shisutemu-kaisha-emag-no-baishuu-keikaku-w-0c6c53",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ServiceNow",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/docprocess_emag_767508.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.emag.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/blog/en/interview-industry-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.knapp.com/en/insights/case-studies/automated_e-commerce_fulfillment_at_emag/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kymtrcs.com/startups/emag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/emag/financials",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/emag/__9b0YXD3INtBPxl9q1D9SQo3vFOxC501BNwvwMBKZRFk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/emag/ld1o66ixd6jrs52yj",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Emag-Leipzig-523283404414284/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EMAG-Leipzig-Maschinenfabrik-GmbH-328154834527305/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EMAGGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mypegasus.de/posts/-emag-transfergesellschaft-trotz-krise-hohe-vermittlungsquote-von-89die-emag-lei/1284219856833377/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Emag-Leipzig-523283404414284/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EMAG-Leipzig-Maschinenfabrik-GmbH-328154834527305/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EMAG LEIPZIG 日本 導入",
+   "results": [
+    "https://www.emag.com/contact/locations/japan/",
+    "https://www.emag.com/",
+    "https://locokau.com/magazine/howto-emag",
+    "https://physicalainews.jp/news/tesla-doku-seizou-shisutemu-kaisha-emag-no-baishuu-keikaku-w-0c6c53",
+    "https://www.takamaz.co.jp/productother/other1/",
+    "https://exawizards.com/column/ai-trend/news-12-03-2026-2/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03352/112800032/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG LEIPZIG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ServiceNow",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.nokia.com/ja_jp/about-us/data/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG LEIPZIG Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EMAG LEIPZIG manufacturing customer case study",
+   "results": [
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/docprocess_emag_767508.pdf",
+    "https://www.emag.com/",
+    "https://www.emag.com/blog/en/interview-industry-4-0/",
+    "https://www.knapp.com/en/insights/case-studies/automated_e-commerce_fulfillment_at_emag/",
+    "https://www.obrela.com/resources/case-studies/emag-case-study",
+    "https://mtdcnc.com/case-studies/mtdcnc/rotor-shaft-manufacturing-with-emag/",
+    "https://rysagency.com/case-studies/portfolio-emag/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG LEIPZIG white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://www.seoreseller.com/",
+    "https://www.techtarget.com/searchitchannel/definition/reseller",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.merriam-webster.com/dictionary/reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG LEIPZIG founded funding employees revenue",
+   "results": [
+    "https://www.kymtrcs.com/startups/emag",
+    "https://craft.co/emag/financials",
+    "https://tracxn.com/d/companies/emag/__9b0YXD3INtBPxl9q1D9SQo3vFOxC501BNwvwMBKZRFk",
+    "https://www.thecompanycheck.com/company/b/emag/ld1o66ixd6jrs52yj",
+    "https://www.emis.com/php/company-profile/RO/Emag_Retail_SRL_en_14156546.html",
+    "https://incfact.com/company/emag-farmingtonhills-mi/",
+    "https://pitchbook.com/profiles/company/443000-44"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EMAG LEIPZIG",
+   "results": [
+    "https://note.com/cyunnubo/n/nd000e533f425",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EMAG LEIPZIG",
+   "results": [
+    "https://x.com/EMAGGROUPUSA",
+    "https://x.com/",
+    "https://x.com/emag",
+    "https://x.com/RBLeipzig",
+    "https://x.com/teddyriner/status/2128221860366291403",
+    "https://x.com/netflix/status/2125982919294398833",
+    "https://x.com/canapensante/status/2127687540433985658"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EMAG LEIPZIG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com EMAG LEIPZIG",
+   "results": [
+    "https://www.facebook.com/Emag-Leipzig-523283404414284/",
+    "https://www.facebook.com/EMAG-Leipzig-Maschinenfabrik-GmbH-328154834527305/",
+    "https://www.facebook.com/EMAGGroup/",
+    "https://www.facebook.com/mypegasus.de/posts/-emag-transfergesellschaft-trotz-krise-hohe-vermittlungsquote-von-89die-emag-lei/1284219856833377/",
+    "https://www.facebook.com/events/congress-center-leipzig/absolventenmesse-mitteldeutschland/396014187193395/",
+    "https://www.facebook.com/p/Andreas-Klein-61565356681316/",
+    "https://www.facebook.com/wireandTubeChina/posts/tube-exhibitors-product-presentation-will-be-held-on-28-sept-emag-leipzig-efd-ma/2180742845544583/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG LEIPZIG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/lgritceo/all",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.emag.com/",
+    "https://www.note-ems.com/en/press-release/note-announces-management-changes-2/",
+    "https://www.theofficialboard.com/org-chart/emag",
+    "https://note.com/lgritceo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG LEIPZIG X 投稿",
+   "results": [
+    "https://www.facebook.com/Emag-Leipzig-523283404414284/",
+    "https://www.emag.com/de/",
+    "https://www.emag.com/",
+    "https://www.facebook.com/EMAG-Leipzig-Maschinenfabrik-GmbH-328154834527305/",
+    "https://x.com/emagzx",
+    "https://www.youtube.com/EMAGGVS",
+    "https://x.com/herbertong/status/2127073852908089562"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

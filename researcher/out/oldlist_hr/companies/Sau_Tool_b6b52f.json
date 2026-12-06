@@ -1,0 +1,846 @@
+{
+ "name": "Sau Tool",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-06T03:47:27.568691+00:00",
+ "official_url": "https://www.sautool.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Scopri il nostro blog",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Customized processing",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We are versatile and have a deep knowledge of the various production chains, this is the reason why we are the ideal partners of a wide range of industrial sectors.",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to the know-how consolidated in 40 years of experience, with our services we always guarantee an innovative approach and a high-level performance.",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Production • Consultancy • Calibration • Sharpening • Design • Storage and warehouse • Special customized tools",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you want to order our products, ask for a custom design or receive a specific consultancy? We are here at your complete disposal.",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "is a precision metal working and mechanical engineering company founded in Polinago (MO) in 1982, specialized in tool making and sharpening and renowned worldwide for the excellence of its products.",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "To meet the demands for ever faster production methods, SAU S.p.A. decided to invest in innovation and research, setting up a cutting edge rapid prototyping and 3D printing department that in next to no time, and with the best technologies available, created prototypes and small samples with exactly the same care and attention to detail that is the trademark of the rest of its production.",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SAU product includes:",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SCUPA00110 A0608H SCUPR-05",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SCUPA00130 A0810J SCUPR-05",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SCUPA00150 A1012K SCUPR-05",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SCUPA00170 A1216M SCUPR-05",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "MDABZ60480 AUR LPR 5L",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "DPAURLPR10 AUR LPS 1L",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTFP000002 CTFPR 10CA-11",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTFP000010 CTFPR 12CA-16",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTGP000006 CTGPR 10CA-11",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTGP000011 CTGPR 12CA-16",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTSP000004 CTSPR 10CA-11",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTSP000009 CTSPR 12CA-16",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTTP000003 CTTPR 10CA-11",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTTP000005 CTTPR 12CA-16",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTWP000004 CTWPR 10CA-11",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "CTWP000009 CTWPR 12CA-16",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SCUPE00110 E0608H SCUPR-05",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SCUPE00130 E0810J SCUPR-05",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SCUPE00150 E1012K SCUPR-05",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "SCUPE00170 E1216M SCUPR-05",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "MDAKA61001 HSK.063.PRL063.100",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "BLPRL02727 PRL.027.027.045",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/sau-tool",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/sau-tool",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/sau-tool",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/sau-tool",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/sau-tool",
+    "pass": 3
+   },
+   {
+    "quote": "What benefits does SAU offer in terms of products? What benefits does SAU offer in terms of services? Read more below",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "is a precision mechanical engineering company",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "Sau is the only Italian production company by",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "internal development of the entire program with a catalogue of tools",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "Sau production Made in Italy, the mission is to guarantee the highest quality",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "optimize industrial machining processes",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": ", transferring knowledge and providing the highest quality tools.",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "Throughout the production process, targeted quality controls are performed to provide the greatest guarantee of performance.",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "All Sau production is strictly Made in Italy, always synonymous with quality and reliability.",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "From Producer to Consumer: short supply chain – great advantages",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "Sau is a 360-degree production entity, with its",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "divided into 7 floors, producing tools with a",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "robotization of processes",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": ", directly from the producer to the consumer,",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "allows for products of the highest quality",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "and performance with an unparalleled quality-price ratio.",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "The importance of product availability",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "- Large availability of products in stock",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "- Immediate order processing",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "- Possibility of finding the product directly in resales in Modena and Turin",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "solutions for the processes",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "saves processing time",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to an internal department with great flexibility and dynamism for the production of the “Special material”, Sau guarantees:",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "- an appropriate study with ad hoc advice",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Before, during and after the purchase, our technicians are always by your side.",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We are versatile and have a deep knowledge of the various production chains, this is the reason why we are the ideal partners of a wide range of industrial sectors.",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive • food industry • Packaging • hydraulic sector • Aerospace • Moulds • Automation • Automatic machines",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Production • Consultancy • Calibration • Sharpening • Design • Storage and warehouse • Special customized tools",
+    "url": "https://www.sautool.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "optimize industrial machining processes",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "The support of technicians, a fundamental weapon for companies",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "specialized technicians",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "in various industrial fields. The goal is to provide",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "Trust those who have been serving Europe's most important manufacturing industries for more than 40 years.",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   },
+   {
+    "quote": "Contact SAU technicians here:",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SAU - Home - SAU Tool — SAU develops and manufactures your Special Tool in record time. Take advantage of our 40+ years of experience!",
+    "url": "https://www.sautool.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "SAU TOOL S.p.A.のすべてのカタログと技術パンフレット — SAU TOOL S.p.A.のカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/sau-tool-spa-69544.html",
+    "pass": 3
+   },
+   {
+    "quote": "Insert drilling tool - SAU TOOL S.p.A. - multi-purpose ... — Find out all of the information about the SAU TOOL S.p.A. product: insert drilling tool . Contact a supplier or the parent company directly to get a quote or to find out a price or your closest point of sale.",
+    "url": "https://www.directindustry.com/prod/sau-tool-spa/product-69544-552687.html",
+    "pass": 3
+   },
+   {
+    "quote": "Solid milling tool - SAU TOOL S.p.A. - roughing / carbide ... — The Modular Tool System by SAU is mainly designed with a very multi-functional capabilities. It is built with a wide variety of steel and solid carbide extensions integrated with a cylindrical connection meant to be used for the threaded modular unit. Through combining the extensions with a right...",
+    "url": "https://www.directindustry.com/prod/sau-tool-spa/product-69544-606438.html",
+    "pass": 3
+   },
+   {
+    "quote": "SAU tools - lemorn.pro — SAU S.p.A. is a precision metal working and mechanical engineering company founded in Polinago (MO) in 1982, specialized in tool making and sharpening and renowned worldwide for the excellence of its products.",
+    "url": "https://lemorn.pro/sau",
+    "pass": 3
+   },
+   {
+    "quote": "Sau Tool — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/sau-tool",
+    "pass": 3
+   },
+   {
+    "quote": "SAU Tools | Toollang — Toollang supplies a complete range of SAU cutting tools for precision CNC machining. Whether you’re turning, milling, drilling, threading, or broaching, our tooling solutions are designed to improve machining accuracy, productivity, and tool life across aerospace, automotive, electronics, and general manufacturing industries.",
+    "url": "https://www.toollang.com/sau",
+    "pass": 3
+   },
+   {
+    "quote": "ST SAU TOOL SOLUTIONS - We believe on win-win situation — High-quality drilling tools improve accuracy, reduce tool wear, and increase production efficiency. In industries such as automotive, aerospace, engineering, hydraulics, and manufacturing, drilling is widely used for making holes in various components.",
+    "url": "https://stsautoolsolutions.com/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "- fountains for distributing water to employees, no plastic",
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SAU tool (@SAU_tool) / Posts / X Jan 14, 2015 · SAU tool (@SAU_tool) - Posts - | X (formerly Twitter) 📦Consegna in 24 ore in Italia e 48 nel resto del mondo 🚚Sau, grazie ad una elevata flessibilità e una organizzazione curata nei dettagli, riesce a garantire ai propri clienti la consegna in 24 ore in tutta Italia e 48 per il resto del globo #sautool #qualitytools #cncmachining",
+    "url": "https://x.com/SAU_tool",
+    "pass": 3
+   },
+   {
+    "quote": "sau (@saumotion) / X sau @saumotion Nov 20 Please don't add animations to your website or tool if you're sexually attracted to animations everyone can tell and it makes your website unusable and gross 5 510 sau",
+    "url": "https://x.com/saumotion",
+    "pass": 3
+   },
+   {
+    "quote": "sau on X: \"Tool for retards\" / X Sep 13, 2026 · Tool for retards Tools for rich… or dumb people tbh. Token maxing for motion design 🫠",
+    "url": "https://x.com/saumotion/status/2099218149069451359",
+    "pass": 3
+   },
+   {
+    "quote": "Mini utensili SAU per la lavorazione di precisione di ... Jan 22, 2026 · SAU toolSAU_tool Jan 22 📢 Mini utensili SAU per la lavorazione di precisione di piccoli componenti📢 Mini Tools for precision machining of small componentsvisit our website:👉 hubs.ly/Q03YhXwq0 #sautool #turning #metalcutting #cuttingtools #metalworking #madeinitaly 💬0 🔄0 🤍0 📊49 📎",
+    "url": "https://x.com/SAU_tool/status/2014307054479982682",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SAU TOOL | LinkedIn SAU Tool è un’azienda metalmeccanica di precisione fondata a Polinago (Mo) nel 1982, specializzata nella costruzione di utensili, rinomata a livello globale per l’eccellenza dei suoi prodotti. Nata nel 1982 come azienda di servizio e di supporto alla commercializzazione di prodotti di utensileria standard, ben presto SAU Tool si è trasformata in vera entità produttiva progettua",
+    "url": "https://it.linkedin.com/company/sau-tool",
+    "pass": 3
+   },
+   {
+    "quote": "SAU TOOL su LinkedIn: #sau #passione #sautool #qualità # ... SAU GROUP MADE IN ITALY SAU Group rappresenta da sempre il radicamento con il proprio territorio, le proprie radici e il tessuto sociale. La policy…",
+    "url": "https://www.linkedin.com/posts/sau-tool_sau-group-made-in-italy-sau-group-rappresenta-activity-6728637055368347648-qfrs",
+    "pass": 3
+   },
+   {
+    "quote": "SAU TOOL on LinkedIn: #sau #passione #sautool #qualità # ... FRESE DI ALTA QUALITA’ CON SAU TOOL Dal 1982 SAU produce e commercializza frese di altissima qualità con un occhio sempre rivolto all’innovazione. Un…",
+    "url": "https://www.linkedin.com/posts/sau-tool_sau-passione-sautool-activity-6754729035718373376-n87m",
+    "pass": 3
+   },
+   {
+    "quote": "#sautool #cncmachining #metalcutting #cuttingtools - LinkedIn 📔 Sabato 11 giugno Open House a Polinago SAU organizza, in occasione dei 40 anni di attività, l’evento Open House a Polinago l’11 giugno riservato ai clienti, partner, dipendenti, collaboratori e istituzioni, un momento per ringraziare tutte le persone che con il loro apporto hanno fatto diventare SAU una azienda leader di mercato. A pa",
+    "url": "https://au.linkedin.com/posts/sau-tool_sautool-cncmachining-metalcutting-activity-6928302170932944896-jfPb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SAU TOOL | Polinago - FacebookFacebookSAU TOOL - Videos - FacebookSAU TOOL - SAU, UN MONDO DI INSERTI La SAU propone ai...SAU TOOL - UTENSILI DI PERFORAZIONE RACCOMANDATI S656W ...SAU TOOL - BARENI SPECIALI Bareno speciale per lamatura in...SAU TOOL - Nuova gamma di utensili per ... - Facebook Oct 20, 2026 · SAU TOOL, Polinago. 1,045 followers · 6 talking about this · 47 were here. Punti di Forza ",
+    "url": "https://www.facebook.com/SauToolOfficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook SAU QUALITY TOOLS ENGINEERING Public Founded in 1986 as a company providing service and support for the distribution of standard tooling, SAU tool soon became established as an autonomous production and engineering company.",
+    "url": "https://www.facebook.com/media/set/?set=a.701748536558525.1073741830.666791813387531",
+    "pass": 3
+   },
+   {
+    "quote": "SAU TOOL - Videos - Facebook SAU TOOL - Videos",
+    "url": "https://www.facebook.com/watch/SauToolOfficial/",
+    "pass": 3
+   },
+   {
+    "quote": "SAU TOOL - SAU, UN MONDO DI INSERTI La SAU propone ai... SAU, UN MONDO DI INSERTI La SAU propone ai propri clienti e partner una vastissima gamma di inserti per ogni esigenza. Potrete trovare, nella filiale commerciale in via Mozart 47 a Modena o presso...",
+    "url": "https://www.facebook.com/SauToolOfficial/posts/sau-un-mondo-di-inserti-la-sau-propone-ai-propri-clienti-e-partner-una-vastissim/3747270478671846/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sautool.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/sau-tool-spa-69544.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/prod/sau-tool-spa/product-69544-552687.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suizan.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.supertool.co.jp/english/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lemorn.pro/sau",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/sau-tool",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.baileytool.com/about/case-study.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/sau-16",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/sau-16-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sau-7bd2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sau/__WSdd3eFNBYh5PKJnHFN1kKET9OlABdvUOB_nklMtF4U",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SAU_tool",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/saumotion",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/saumotion/status/2099218149069451359",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SAU_tool/status/2014307054479982682",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/sau-tool",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/sau-tool_sau-group-made-in-italy-sau-group-rappresenta-activity-6728637055368347648-qfrs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/sau-tool_sau-passione-sautool-activity-6754729035718373376-n87m",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/posts/sau-tool_sautool-cncmachining-metalcutting-activity-6928302170932944896-jfPb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SauToolOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/media/set/?set=a.701748536558525.1073741830.666791813387531",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/watch/SauToolOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SauToolOfficial/posts/sau-un-mondo-di-inserti-la-sau-propone-ai-propri-clienti-e-partner-una-vastissim/3747270478671846/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SAU_tool",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sau Tool 日本 導入",
+   "results": [
+    "https://www.sautool.com/en/tools",
+    "https://www.sautool.com/en",
+    "https://pdf.directindustry.com/ja/pdf/sau-tool-spa-69544.html",
+    "https://www.directindustry.com/prod/sau-tool-spa/product-69544-552687.html",
+    "https://www.directindustry.com/prod/sau-tool-spa/product-69544-606438.html",
+    "https://jp.linkedin.com/company/sau-tool",
+    "https://www.smarttools.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sau Tool 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.sautool.com/en/download",
+    "https://www.suizan.net/",
+    "https://www.supertool.co.jp/english/index.php",
+    "https://sawahb.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sau Tool Japan",
+   "results": [
+    "https://www.sautool.com/en",
+    "https://www.sautool.com/en/tools",
+    "https://lemorn.pro/sau",
+    "https://www.maktekfuari.com/en/brand/sau-tool",
+    "https://www.toollang.com/sau",
+    "https://www.directindustry.com/prod/sau-tool-spa/product-69544-552687.html",
+    "https://www.tpc-tools.com/en/sau"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sau Tool manufacturing customer case study",
+   "results": [
+    "https://www.sautool.com/en",
+    "https://www.sautool.com/en/tools",
+    "https://blog.sautool.com/en/why-should-we-choose-sau-as-a-partner",
+    "http://www.baileytool.com/about/case-study.htm",
+    "https://stsautoolsolutions.com/",
+    "https://www.industrial-tool.com/case-studies",
+    "https://stsautoolsolutions.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sau Tool white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.sap.com/partners/partner-program",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sau Tool founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/sau-16",
+    "https://prospeo.io/c/sau-16-revenue",
+    "https://www.crunchbase.com/organization/sau-7bd2",
+    "https://tracxn.com/d/companies/sau/__WSdd3eFNBYh5PKJnHFN1kKET9OlABdvUOB_nklMtF4U",
+    "https://www.crunchbase.com/organization/sau",
+    "https://prospeo.io/c/sau2do-revenue",
+    "https://growjo.com/company/SAU_16"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Sau Tool",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/hirokimiyano",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Sau Tool",
+   "results": [
+    "https://x.com/SAU_tool",
+    "https://x.com/saumotion",
+    "https://x.com/saumotion/status/2099218149069451359",
+    "https://x.com/SAU_tool/status/2014307054479982682",
+    "https://x.com/bysau_",
+    "https://x.com/i/status/2079353570457964698",
+    "https://x.com/journo_ben/status/2112143647726858635"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Sau Tool",
+   "results": [
+    "https://it.linkedin.com/company/sau-tool",
+    "https://www.linkedin.com/posts/sau-tool_sau-group-made-in-italy-sau-group-rappresenta-activity-6728637055368347648-qfrs",
+    "https://www.linkedin.com/posts/sau-tool_sau-passione-sautool-activity-6754729035718373376-n87m",
+    "https://au.linkedin.com/posts/sau-tool_sautool-cncmachining-metalcutting-activity-6928302170932944896-jfPb",
+    "https://it.linkedin.com/in/alessio-bernardi-770686285",
+    "https://au.linkedin.com/posts/sau-tool_sautool-milling-facemilling-activity-7034794562598379520-Tk9E",
+    "https://in.linkedin.com/in/dipak-patil-3704722b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Sau Tool",
+   "results": [
+    "https://www.facebook.com/SauToolOfficial/",
+    "https://www.facebook.com/media/set/?set=a.701748536558525.1073741830.666791813387531",
+    "https://www.facebook.com/watch/SauToolOfficial/",
+    "https://www.facebook.com/SauToolOfficial/posts/sau-un-mondo-di-inserti-la-sau-propone-ai-propri-clienti-e-partner-una-vastissim/3747270478671846/",
+    "https://www.facebook.com/SauToolOfficial/posts/utensili-di-perforazione-raccomandatis656w-s659wpunti-di-forzaideale-per-lamatur/4141518059247084/",
+    "https://www.facebook.com/SauToolOfficial/posts/bareni-specialibareno-speciale-per-lamatura-in-tiro-a-90special-boring-barsspeci/2454959741236266/",
+    "https://www.facebook.com/SauToolOfficial/posts/-nuova-gamma-di-utensili-per-scanalatura-e-troncatura-inserti-bilateralilunghezz/1126189932840511/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sau Tool note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.sautool.com/en",
+    "https://www.sautool.com/en/tools",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://rocketreach.co/sau-tool-management_b47b1dfefc3a7fc8",
+    "https://www.instagram.com/sau_tool_official/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sau Tool X 投稿",
+   "results": [
+    "https://x.com/SAU_tool",
+    "https://www.xtool.com/",
+    "https://www.sautool.com/",
+    "https://www.sautool.com/en",
+    "https://zhuanlan.zhihu.com/p/706460135",
+    "https://www.cnblogs.com/wzzkaifa/p/19122437"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

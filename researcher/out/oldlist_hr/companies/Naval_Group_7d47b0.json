@@ -1,0 +1,1107 @@
+{
+ "name": "Naval Group",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T04:01:16.929308+00:00",
+ "official_url": "https://www.naval-group.com/",
+ "identified_by": "search:ddgs:google:Naval Group",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our products and services",
+    "url": "https://www.naval-group.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Present throughout the entire life cycle of vessels, Naval Group designs, produces, equips, integrates, supports and upgrades submarines and surface ships, as well as their systems and equipment, right up to the final phases of dismantling and deconstruction.",
+    "url": "https://www.naval-group.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "High-performance, reliable and scalable, the surface ships built by Naval Group integrate cutting-edge technology, enabling navies to protect their nation’s sovereignty in seas around the world.",
+    "url": "https://www.naval-group.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Naval Group designs, manufactures and maintains underwater weapons systems providing navies with deterrence or fire power.",
+    "url": "https://www.naval-group.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Naval Group and Van Halteren Technologies sign contract to collaborate on international submarine programme",
+    "url": "https://www.naval-group.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Start the video FDI: a family of frigates designed for high-intensity combat",
+    "url": "https://www.naval-group.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "浸水は複雑な現象であり、同時進行する段階的浸水（progressive flooding）から非水密境界の崩壊まで、さまざまなシナリオが存在します",
+    "url": "https://www.napa.fi/ja/case/naval-group-operating-safe-and-stable-navy-vessels/",
+    "pass": 3
+   },
+   {
+    "quote": "Simplify and standardize processes",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Facilitate access to process",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Reinforce efficiency of process",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Business processes simplification",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Better process control and",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "HOPEX Business Process Analysis",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group is Europe’s leading provider of naval defense",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "series of operating problems and quality issues resulting from",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processes. More specifically, the processes were not being",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and there were missing processes in certain critical areas.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Simplify and standardize its business processes, in way",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Make process documentation more readily available",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with the help of business process modeling. The recent",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "quality manuals or procedures but rather “documented",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and paved the way to a process-modeling approach.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Boost the effectiveness of process implementation",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "out in the field. By monitoring whether processes are",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "spot any failures and update the processes if needed.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Describe all the company’s business processes in a",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Business Process Analysis solution to model all the company’s",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processes. Until then, the company had 1,200 instructions",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "BMS project team decided to start from scratch and redefine",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "all the processes needed for the company’s operations.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "They then mapped the processes, depicting the upper",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "layers, the process end-points, the main rules to follow, and",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "RE-INVENTING NAVAL PROGRAMS",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Investing more than $90 billion, Australia is looking to regenerate and modernize its Navy fleet and in the process, establish a",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "sustainable, modern naval shipbuilding program, create shipbuilding jobs, and secure growth opportunities for the country.",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In order to fulfil its ambitions, and to improve global competitiveness and readiness to participate in future opportunities,",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Naval programs are synonymous with complexity. Ships and submarines are complicated products, with thousands of parts that",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A completed product can take anywhere between three to eight years to build from when it was first commissioned. Maintenance,",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "design, engineering and production need to happen concurrently in order to ensure products are delivered in a timely and cost-",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "To enable the entire ecosystem to collaborate effectively across design, production, maintenance, repair and operations;",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "representation of vessels that embraces the full traceability, from requirements to systems specifications and final definition.",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing techniques – it is a profound holistic transformation endeavour that encompasses technology as well as business,",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "skills and workforce development.",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tools or adopting digital manufacturing techniques - it is a profound holistic endeavour that",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "encompasses technology as well as business, skills and workforce development.”",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "inventing, learning, producing and training can be aligned to",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "provide fulfilling customer experiences and not just as-expected",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "products and services.",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "perform preventive and predictive maintenance can be generated,",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "providing a new level of operational reliability and efficiency for",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Future workforce training can already begin : By using virtual",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "worlds on a virtual experience platform, the workforce has ready",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "process for marine and offshore industry. This approach",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "has enabled them to accelerate the classification process",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "by improving the quality and speed of their exchanges,",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "dropping the production of 2D drawings and reducing the",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "reduced the cycle time of product design and development,",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group Company Profile, Products, Employees and Revenue",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "This premium space is reserved for your brand · global coverage in 5 languages",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "What Are Naval Group’s Main Products?",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "With nearly 5,000 employees in France and abroad, the Services Department supports Naval Group’s customer navies throughout the life cycle of their ships as well as port and nuclear infrastructures.",
+    "url": "https://www.naval-group.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "revenue in 2018 and had 14,860 employees at year-end.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "not stored in a way that employees could find them easily,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "employees, where process descriptions could be stored and",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "teach employees about the processes related to their particular",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "130 employees around France are responsible for overseeing",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "our employees can see",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "company generated revenue of €3.6 billion and employed 14,860",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The company now has an intranet where all employees can",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "intranet to employees worldwide as part of its international",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "It is all part of the Industry Renaissance, a societal transformation being driven by the use of virtual worlds to capture, grow and",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "integral part of digital transformation of the naval industry,",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group Company Profile, Products, Employees and Revenue",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group is a French state-controlled naval defence company headquartered in Paris that designs, builds and supports nuclear and conventional submarines, frigates, corvettes and aircraft carriers, including the Suffren-class attack submarines, the FDI frigate and the Scorpène export submarine.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "The group employed 17,170 people at 31 December 2025 and reported revenue of about €4.7 billion for the year, up 7.5%, with 33.0% of it coming from international customers, according to its 2025 annual report. Its main customer is the French Navy, and its order book stood at a record €32.0 billion at the end of 2025. The French State owns 62.25% of the capital and Thales 35%.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Employees, 31 Dec 2025",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue in 2025",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "How Many Employees Does Naval Group Have?",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group Revenue and Financial Results",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Its range runs from the nuclear ballistic missile submarines that have kept France at sea without interruption for 50 years to Barracuda attack submarines, Scorpène conventional submarines, the",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "carrier, FDI and FREMM frigates, Mistral-class amphibious ships, Gowind corvettes, mine warfare systems, drones and torpedoes.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda/Suffren SSN, 3G SSBN, PA-NG carrier, FDI frigate, Scorpène, Gowind",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group had 17,170 employees on 31 December 2025, according to its annual report, which calls this the group’s “exceptional human capital.” Wikipedia lists 15,261 employees across 17 countries for 2024. Its subsidiaries and branches include units in Brazil, India, Malaysia, Belgium, Greece and the United Arab Emirates.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Source: Naval Group 2025 annual report. Revenue for 2021 to 2024 is the parent company Naval Group SA, excluding taxes.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda / Suffren class",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Nuclear-powered aircraft carrier",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Conventional submarine, Barracuda-derived",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "On 24 June 2026 Naval Group delivered De Grasse, the fourth Barracuda-class submarine, after four months of sea trials that began on 24 February, per Naval News. In Europe, the Netherlands is buying Orka-class submarines while its ASW frigate programme slips, as covered in our",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group expects 2026 revenue and operating profit to exceed 2025, according to its annual report. Milestones due in 2026 include the Dutch Orka system design review, the Brazilian Amiral Karam sea trials and the first sailings of Greek frigates HN2 and HN3, while the next French SSN, Rubis, is scheduled by the end of the decade.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Naval Group have?",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "What was Naval Group revenue in 2025?",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group delivers 4th Barracuda type submarine",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Which Countries Have Aircraft Carriers in 2026? A Country-by-Country Guide",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Leonardo DRS Completes $450 Million Acquisition of Mission Software Firm Raft",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Naval Group Company Profile, Products, Employees and Revenue\" share the content titled.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Homepage | Naval Group — Nov 25, 2026 · Present throughout the entire life cycle of vessels, Naval Group designs, produces, equips, integrates, supports and upgrades submarines and surface ships, as well as their systems and equipment, right up to the final phases of dismantling and deconstruction.",
+    "url": "https://www.naval-group.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Discover the group - Naval Group — In an uncertain world, where the sea is more than ever at the centre of strategic issues, Naval Group stands alongside its client navies and has enshrined in its ‘raison d’être’ the values that guide its strategy and inspire its day-to-day actions: delivering power at sea.",
+    "url": "https://www.naval-group.com/en/discover-group",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group：安全で安定した軍艦運航を実現する取り組み - NAPA — Oct 2, 2025 · 信頼できる唯一の情報源を活用することで、NAPAはNaval Group社に、設計および運航プロセスの効率化、革新、安全で最先端の軍艦の提供を可能にします。 これは、Naval Group社にとって、海軍防衛および世界中の海軍の厳しい要求に応えることを意味します。",
+    "url": "https://www.napa.fi/ja/case/naval-group-operating-safe-and-stable-navy-vessels/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group - Wikipedia — Naval Group is a French industrial group specialising in naval defense design, development and construction. Its headquarters are located in Paris, France. Heir to the French naval dockyards initiated in 1631 by Cardinal Richelieu and to the Direction des Constructions et Armes Navales (DCAN), which became Direction des Constructions Navales (DCN) in 1991 and then DCNS in",
+    "url": "https://en.wikipedia.org/wiki/Naval_Group",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage | Naval Group — Nov 25, 2026 · Powerful, stealthy and scalable, Naval Group submarines have earned their reputation in the world’s oceans for over 125 years. They command respect and are the best assets for navies, guaranteeing sovereignty at sea.",
+    "url": "https://www.naval-group.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Submarines - Naval Group — Meeting the highest standards of excellence, operational performance and innovation, Naval Group’s submarines are renowned for their stealth, acoustic discretion and superiority in combat.",
+    "url": "https://www.naval-group.com/en/submarines",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Naval Group achieves faster, standardized vessel ... — Naval Group (Defense and Space Manufacturing) partnered with Dassault Systemes (Software Development) to solve key challenges. \"Naval Group - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/naval-group-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group - Customer Case Study — Naval Group (Defense and Space) partnered with Polyglot Group (Human Resources) to solve key challenges. \"Naval Group - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/polyglot-group/case-study/naval-group-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "NAVAL GROUP — The company’s success as an advanced technology company with a global reach is built on meeting customer needs by deploying exceptional know-how, unique industrial resources, and an ability to develop innovative strategic partnerships.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY: NAVAL GROUP 3D - Dassault Systèmes — Investing more than $90 billion, Australia is looking to regenerate and modernize its Navy fleet and in the process, establish a sustainable, modern naval shipbuilding program, create shipbuilding jobs, and secure growth opportunities for the country.",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bureau Veritas / Naval Group - Dassault SystèmesBUREAU VERITAS NAVAL GROUP - Dassault SystèmesNaval Group Implements a High-Performance Quality Management ... — Facing limitations with the standard classification process of vessels based on 2D drawings, Bureau Veritas and Naval Group joined forces to define pragmatic solutions that would enhance the competitiveness of both companies. Facing limita",
+    "url": "https://www.3ds.com/insights/customer-stories/bureau-veritas-naval-group",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group - Wikipedia — Naval Group is a French industrial group specialising in naval defense design, development and construction. Its headquarters are located in Paris, France.",
+    "url": "https://en.wikipedia.org/wiki/Naval_Group",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group Company Profile, Products, Employees and Revenue — Sep 30, 2026 · It traces its origins to French royal dockyards founded in 1631, according to Wikipedia. The group employed 17,170 people at 31 December 2025 and reported revenue of about €4.7 billion for the year, up 7.5%, with 33.0% of it coming from international customers, according to its 2025 annual report.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group revenue, results and funding - alion.io — 3 days ago · Naval Group revenue, results and funding Naval Group filed revenue of €4.3B for 2024.",
+    "url": "https://alion.io/company/naval-group/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group - 2026 Company Profile, Team, Funding ... - TracxnNaval Group — Company Profile | The Company CheckNaval Group Company Profile: Revenue, Employees ...Naval Group - Wikipedia — Feb 4, 2026 · Naval Group is a funded company based in Paris (France), founded in 1631. It operates as a Builds ships and submarines for the military. Naval Group has raised an undisclosed amount in funding. The ",
+    "url": "https://tracxn.com/d/companies/naval-group/__JaTzpdhXkz9zxLw9tmiGRV_jYt82RYZDsWMidMSSHO8",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group — Company Profile | The Company Check — Naval Group was established in 1631 and is headquartered in Paris, France. Focus is placed on the defense sector, where naval vessels including ships and submarines are designed, constructed, and maintained for military applications.",
+    "url": "https://www.thecompanycheck.com/company/b/naval-group/wvq3i7i2g1jyus35b",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "exceptional know-how, unique industrial resources, and an ability",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing techniques – it is a profound holistic transformation endeavour that encompasses technology as well as business,",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tools or adopting digital manufacturing techniques - it is a profound holistic endeavour that",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY: NAVAL GROUP",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY: NAVAL GROUP AND BUREAU VERITAS",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "them to optimize their internal design and manufacturing processes to adopt new concepts.",
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "This premium space is reserved for your brand · global coverage in 5 languages",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand, in front of the defense world.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "The Type 12 SSM: Japan’s Standoff Strike Revolution",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Defense Industry",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Your email address will not be published.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Save my name, email, and website in this browser for the next time I comment.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Your email stays private. Unsubscribe anytime.",
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Naval Group (@navalgroup) / X On 4th November 2026, Naval Group and @Saab signed a contract for the delivery and integration of Weapon Control Systems and sensors onboard the four defence and intervention frigates (FDI) ordered by Sweden to Naval Group, in the frame of the YSF Luleå project.",
+    "url": "https://x.com/navalgroup",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group on X: \"Yesterday, Naval Group and HALCON, part of ... Yesterday, Naval Group and HALCON, part of @_edgegroup, signed an agreement to conduct live-fire trials of HALCON’s SkyKnight short-range air defence missile from Rampart.",
+    "url": "https://x.com/navalgroup/status/2067205108908032484",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group IN (@navalgroup_IN) / Posts / X As part of the India-France Year of Innovation, Naval Group highlights the importance of joint R&D, knowledge exchange and technology partnerships that empower both nations industrial ecosystems.",
+    "url": "https://x.com/navalgroup_IN",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group on X: \"#FDI Because high intensity demands high ... In a world facing new challenges, Naval Group offers high-performance, reliable and scalable vessels to enable navies to preserve their sovereignty in seas around the world.",
+    "url": "https://x.com/navalgroup/status/2117626337263600013",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group (@navalgroup) / X Sep 15, 2010 · On 4th November 2026, Naval Group and @Saab signed a contract for the delivery and integration of Weapon Control Systems and sensors onboard the four defence and intervention frigates (FDI) ordered by Sweden to Naval Group, in the frame of the YSF Luleå project.",
+    "url": "https://x.com/navalgroup",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "NAVAL GROUP | LinkedIn NAVAL GROUP | 482,938 followers on LinkedIn. As an international naval defence player, Naval Group is a partner for countries seeking to maintain control of their maritime sovereignty.",
+    "url": "https://in.linkedin.com/company/naval-group",
+    "pass": 3
+   },
+   {
+    "quote": "NAVAL GROUP: Jobs | LinkedIn NAVAL GROUP | 482,951 followers on LinkedIn. As an international naval defence player, Naval Group is a partner for countries seeking to maintain control of their maritime sovereignty.",
+    "url": "https://www.linkedin.com/company/naval-group/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "NAVAL GROUP INDIA | LinkedIn Naval Group India is the Indian subsidiary of Naval Group, an international player in naval defence. Naval Group India is supporting the Indian Navy’s modernisation and self-reliance...",
+    "url": "https://in.linkedin.com/company/navalgroup-india-pvt-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Naval Group - FacebookNaval Group IN - FacebookNaval Construction Group TWO | Gulfport MS - FacebookNavy Talent Acquisition Group San Antonio - FacebookCommander, Naval Surface Group Western Pacific - FacebookUS Naval Security Group (NSGA) - FacebookCommander, Submarine Group 9 | Silverdale WA - Facebook Nov 20, 2026 · As drone attacks and asymmetric threats proliferate, Naval Group offers new sol",
+    "url": "https://www.facebook.com/navalgroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Group IN - FacebookNaval Construction Group TWO | Gulfport MS - FacebookNavy Talent Acquisition Group San Antonio - FacebookCommander, Naval Surface Group Western Pacific - FacebookUS Naval Security Group (NSGA) - FacebookCommander, Submarine Group 9 | Silverdale WA - Facebook Nov 7, 2026 · With six Kalvari-class submarines successfully delivered to the Indian Navy, the MDL–Naval Group partn",
+    "url": "https://www.facebook.com/navalgroup.IN/",
+    "pass": 3
+   },
+   {
+    "quote": "Naval Construction Group TWO | Gulfport MS - FacebookNavy Talent Acquisition Group San Antonio - FacebookCommander, Naval Surface Group Western Pacific - FacebookUS Naval Security Group (NSGA) - FacebookCommander, Submarine Group 9 | Silverdale WA - Facebook Naval Construction Group TWO, Gulfport. 5,228 followers · 32 talking about this · 15 were here. NCG 2 serves as administrative Immediate Supe",
+    "url": "https://www.facebook.com/NavalConstructionGroupTWO/",
+    "pass": 3
+   },
+   {
+    "quote": "Navy Talent Acquisition Group San Antonio - FacebookCommander, Naval Surface Group Western Pacific - FacebookUS Naval Security Group (NSGA) - FacebookCommander, Submarine Group 9 | Silverdale WA - Facebook Oct 29, 2026 · We’re looking for qualified musicians to audition for U. S. Navy Fleet Bands. Scan the QR code for application details and audition requirements. #keyboard #bass #guitar #audition",
+    "url": "https://www.facebook.com/NTAGSanAntonio/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.naval-group.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%90%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.napa.fi/ja/case/naval-group-operating-safe-and-stable-navy-vessels/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Naval_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japan_Maritime_Self-Defense_Force",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_air_groups_of_the_Imperial_Japanese_Navy",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/naval-group-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/polyglot-group/case-study/naval-group-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Naval_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alion.io/company/naval-group/financials",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/naval-group/__JaTzpdhXkz9zxLw9tmiGRV_jYt82RYZDsWMidMSSHO8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/navalgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/navalgroup/status/2067205108908032484",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/navalgroup_IN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/navalgroup/status/2117626337263600013",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/naval-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/naval-group/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/navalgroup-india-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/navalgroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/navalgroup.IN/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NavalConstructionGroupTWO/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NTAGSanAntonio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/navalgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Naval Group",
+   "results": [
+    "https://en.wikipedia.org/wiki/Naval_Group",
+    "https://grokipedia.com/page/Naval_Group",
+    "https://www.naval-group.com/en",
+    "https://www.naval-group.com/en/discover-group",
+    "https://navalgroup.biz/",
+    "https://naval-group.com.au/",
+    "https://grupo-naval.com/",
+    "https://www.navalnews.com/tag/naval-group/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Naval Group 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ナバル・グループ",
+    "https://www.naval-group.com/en",
+    "https://www.naval-group.com/en/discover-group",
+    "https://www.napa.fi/ja/case/naval-group-operating-safe-and-stable-navy-vessels/",
+    "https://www.surfpac.navy.mil/cnsgwp/",
+    "https://www.napa.fi/ja/case/navalgroup/",
+    "https://naval-tokyo.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Naval Group 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Naval_Group",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Naval Group Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Japan_Maritime_Self-Defense_Force",
+    "https://en.wikipedia.org/wiki/List_of_air_groups_of_the_Imperial_Japanese_Navy",
+    "https://www.naval-group.com/en",
+    "https://www.naval-group.com/en/submarines",
+    "https://www.surfpac.navy.mil/cnsgwp/",
+    "https://www.navycthistory.com/kami_intro.html",
+    "https://cnrj.cnic.navy.mil/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Naval Group manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/naval-group-customer-case-study",
+    "https://www.casestudies.com/company/polyglot-group/case-study/naval-group-customer-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Customer_story___Naval_Group__EN_.pdf",
+    "https://blog-assets.3ds.com/uploads/2022/04/navy-outlook-2019-edition-re-inventing-naval-programs.pdf",
+    "https://www.3ds.com/insights/customer-stories/bureau-veritas-naval-group",
+    "https://www.3ds.com/sites/default/files/2020-03/bureau-veritas-naval-group-case-study-2019.pdf",
+    "https://bizzdesign.com/customers/customer-stories/naval-group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Naval Group white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.seoreseller.com/",
+    "https://partners.spectrum.com/",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.nutanix.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Naval Group founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Naval_Group",
+    "https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/",
+    "https://alion.io/company/naval-group/financials",
+    "https://tracxn.com/d/companies/naval-group/__JaTzpdhXkz9zxLw9tmiGRV_jYt82RYZDsWMidMSSHO8",
+    "https://www.thecompanycheck.com/company/b/naval-group/wvq3i7i2g1jyus35b",
+    "https://primodato.com/companies/naval-group-6273",
+    "https://www.naval-group.com/en/publications/annual-report-2025"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Naval Group",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/diparururun",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/octstrategic/n/nf659f134e143?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Naval Group",
+   "results": [
+    "https://x.com/navalgroup",
+    "https://x.com/navalgroup/status/2067205108908032484",
+    "https://x.com/navalgroup_IN",
+    "https://x.com/navalgroup/status/2117626337263600013",
+    "https://x.com/navalgroup_IN/status/2118925164486480234",
+    "https://x.com/navalgroup/status/2117656857279906000",
+    "https://x.com/navalgroup/status/2118652238511980838"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Naval Group",
+   "results": [
+    "https://in.linkedin.com/company/naval-group",
+    "https://www.linkedin.com/company/naval-group/jobs",
+    "https://www.linkedin.com/company/dcns",
+    "https://in.linkedin.com/company/navalgroup-india-pvt-ltd",
+    "https://ao.linkedin.com/company/grupo-naval",
+    "https://fr.linkedin.com/in/pierre-eric-pommellet",
+    "https://sa.linkedin.com/in/radi-boulamaize-b9a11a4a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Naval Group",
+   "results": [
+    "https://www.facebook.com/navalgroup/",
+    "https://www.facebook.com/navalgroup.IN/",
+    "https://www.facebook.com/NavalConstructionGroupTWO/",
+    "https://www.facebook.com/NTAGSanAntonio/",
+    "https://www.facebook.com/CNSGWP/",
+    "https://www.facebook.com/groups/27567382869530821/",
+    "https://www.facebook.com/SubGru9/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Naval Group note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Naval_Group",
+    "https://ja.wikipedia.org/wiki/ナバル・グループ",
+    "https://www.naval-group.com/en",
+    "https://www.theofficialboard.com/org-chart/naval-group",
+    "https://www.theofficialboard.com/biography/pierre-eric-pommellet-1701g",
+    "https://www.cbinsights.com/company/naval-group/people",
+    "https://www.naval-group.com/en/publications/annual-report-2025"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Naval Group X 投稿",
+   "results": [
+    "https://x.com/navalgroup",
+    "https://www.naval-group.com/en",
+    "https://www.navalx.com/",
+    "https://www.naval-group.com/en/systems",
+    "https://x.com/navalgroup/status/2117656857279906000",
+    "https://x.com/navalgroup/status/2113661730878320838",
+    "https://www.navalx.com/nx.core"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索13回）"
+ }
+}

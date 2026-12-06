@@ -1,0 +1,535 @@
+{
+ "name": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T03:35:48.578513+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. | Tube Eurasia — TubeandSteel İstanbul Fuarının iletişim bilgilerine ulaşabilir ve bizlere karşı görüşlerinizi iletebilirsiniz.",
+    "url": "https://tubeeurasia.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-136951-3083",
+    "pass": 3
+   },
+   {
+    "quote": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. | Maktek ... — As METROPOLSOFT INFORMATION TECHNOLOGIES, with more than ten years of experience and dynamic staff, we offer advanced manufacturing technology solutions in the CAD / CAM / CAE sector to more than a thousand active customers. METROPOLSOFT, which was established to develop powerful solutions that can be planned against the challenges in",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "pass": 3
+   },
+   {
+    "quote": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. | Maktek ... — As METROPOLSOFT INFORMATION TECHNOLOGIES, with more than ten years of experience and dynamic staff, we offer advanced manufacturing technology solutions in the CAD / CAM / CAE sector to more than a thousand active customers.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial software technologies (IoT, CAD, CAM, PLM, MES, RPA, AI, AR/VR, sensor fusion, machine vision, ERP/MRP, etc.)",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Metropolis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Metropole",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://metropolrestaurant.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/metropolis",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tubeandwireeurasia.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-136951-3083",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metropolsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/metropolsoft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.metropolsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otomotivsanayi.com/en/firmalar/metropolsoft-bilgi-teknolojileri-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/en/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Metropolis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Metropole",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://metropolrestaurant.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/metropolis",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.metropolsoft.com/",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://metropolbilisim.com.tr/",
+    "https://kimuretir.com/en/company/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/product-detail/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://ja.m.wikipedia.org/wiki/株式会社",
+    "https://ja.m.wikipedia.org/wiki/株式会社_(日本)",
+    "https://en.m.wikipedia.org/wiki/Kabushiki_gaisha",
+    "https://zh.m.wikipedia.org/zh-hans/株式会社",
+    "https://www.mizuhobank.co.jp/corporate/account/tips/topic_61.html",
+    "https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kabushiki/",
+    "https://www.ht-tax.or.jp/kigyou-guide/brief-explanation-stock-company",
+    "https://kotobank.jp/word/株式会社-2416",
+    "https://baike.baidu.com/item/株式会社/88309",
+    "https://en.m.wiktionary.org/wiki/株式会社"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.metropolsoft.com/",
+    "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "https://www.linkedin.com/company/metropolsoft",
+    "https://www.otomotivsanayi.com/en/companies/metropolsoft-bilgi-teknolojileri-san-ve-tic-ltd-sti",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.isfirmarehberi.com/firma/310387/metropolsoft-bilgi-teknolojileri-san.-ve-tic.-ltd.-sti.",
+    "https://www.firmarehberitr.com.tr/firma/metropolsoft-bilgi-teknolojileri-san-ve-tic-ltd-sti-711/",
+    "https://www.maktekfuari.com/en/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ＭＥＴＲＯＰＯＬ　ＳＯＦＴ　ＢİＬＧİ　ＴＥＫＮ．　ＳＡＮ．　ＶＥ　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.metropolsoft.com/",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://metropolbilisim.com.tr/",
+    "https://kimuretir.com/en/company/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/product-detail/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROPOLSOFTBİLGİTEKN.SAN.VETİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "https://www.metropolsoft.com/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://www.maktekfuari.com/en/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://www.otomotivsanayi.com/en/companies/metropolsoft-bilgi-teknolojileri-san-ve-tic-ltd-sti",
+    "https://kimuretir.com/en/company/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://en.wikipedia.org/wiki/Metropolis",
+    "https://en.wikipedia.org/wiki/Metropole",
+    "https://metropolrestaurant.com/en/",
+    "https://www.merriam-webster.com/dictionary/metropolis",
+    "https://app.metropolis.io/",
+    "https://metropolrestaurant.com/",
+    "https://www.carehospitals.com/medicine-detail/metoprolol",
+    "https://v3.analytics.metropol.co.ug/sign-in",
+    "https://metropol.co.ke/service/crb-status/",
+    "https://www.drugs.com/metoprolol.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Metropolis",
+    "https://en.wikipedia.org/wiki/Metropole",
+    "https://metropolrestaurant.com/en/",
+    "https://www.merriam-webster.com/dictionary/metropolis",
+    "https://app.metropolis.io/",
+    "https://metropolrestaurant.com/",
+    "https://www.carehospitals.com/medicine-detail/metoprolol",
+    "https://v3.analytics.metropol.co.ug/sign-in",
+    "https://metropol.co.ke/service/crb-status/",
+    "https://www.drugs.com/metoprolol.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Metropolis",
+    "https://en.wikipedia.org/wiki/Metropole",
+    "https://metropolrestaurant.com/en/",
+    "https://www.merriam-webster.com/dictionary/metropolis",
+    "https://app.metropolis.io/",
+    "https://metropolrestaurant.com/",
+    "https://www.carehospitals.com/medicine-detail/metoprolol",
+    "https://v3.analytics.metropol.co.ug/sign-in",
+    "https://metropol.co.ke/service/crb-status/",
+    "https://www.drugs.com/metoprolol.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カーライル・グループ",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://tubeeurasia.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-136951-3083",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "https://www.metropolsoft.com/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://www.maktekfuari.com/en/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://www.otomotivsanayi.com/en/companies/metropolsoft-bilgi-teknolojileri-san-ve-tic-ltd-sti",
+    "https://kimuretir.com/en/company/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/exhibitor-list/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti-145409-3162",
+    "https://www.linkedin.com/company/metropolsoft",
+    "https://www.metropolsoft.com/",
+    "https://www.otomotivsanayi.com/en/companies/metropolsoft-bilgi-teknolojileri-san-ve-tic-ltd-sti",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.maktekfuari.com/en/product-detail/metropolapps"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Reseller",
+    "https://en.m.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://www.sap.com/partners/partner-program",
+    "https://dictionary.cambridge.org/pt/dicionario/ingles/reseller",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "https://incentiveguide.partner.microsoft.com/en-US/csp-indirect-reseller-incentives/microsoft-365-csp-incentive-indirect-reseller/",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Metropolis",
+    "https://en.wikipedia.org/wiki/Metropole",
+    "https://metropolrestaurant.com/en/",
+    "https://www.merriam-webster.com/dictionary/metropolis",
+    "https://app.metropolis.io/",
+    "https://metropolrestaurant.com/",
+    "https://www.carehospitals.com/medicine-detail/metoprolol",
+    "https://v3.analytics.metropol.co.ug/sign-in",
+    "https://metropol.co.ke/service/crb-status/",
+    "https://www.drugs.com/metoprolol.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.metropolsoft.com/",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://metropolbilisim.com.tr/",
+    "https://kimuretir.com/en/company/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/product-detail/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.metropolsoft.com/",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://metropolbilisim.com.tr/",
+    "https://kimuretir.com/en/company/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/product-detail/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://en.wikipedia.org/wiki/Metropolis",
+    "https://en.wikipedia.org/wiki/Metropole",
+    "https://metropolrestaurant.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.metropolsoft.com/",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://metropolbilisim.com.tr/",
+    "https://kimuretir.com/en/company/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/product-detail/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.metropolsoft.com/",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://metropolbilisim.com.tr/",
+    "https://kimuretir.com/en/company/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/product-detail/brand/metropol-soft-bilgi-tekn-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.cbinsights.com/company/metropolsoft-bilgi-teknolojileri/people",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://contactout.com/company/Metropolsoft-Bilgi-Teknolojileri-42502",
+    "https://www.linkedin.com/company/metropolsoft",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://tr.linkedin.com/in/azizbaran"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROPOL SOFT BİLGİ TEKN. SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.metropolsoft.com/",
+    "https://www.emis.com/php/company-profile/TR/Metropolsoft_Bilgi_Teknolojileri_San_Ve_Tic_Ltd_Sti_en_3747351.html",
+    "https://www.linkedin.com/company/metropolsoft",
+    "https://www.metropolsoft.com/iletisim/",
+    "https://www.dnb.com/business-directory/company-profiles.metropolsoft_bilgi_teknolojileri_sanayi_ve_ticaret_limited_sirketi.959cd14cb810083bbeda8c8e4c929546.html",
+    "https://www.isfirmarehberi.com/firma/310387/metropolsoft-bilgi-teknolojileri-san.-ve-tic.-ltd.-sti.",
+    "https://www.firmarehberitr.com.tr/firma/metropolsoft-bilgi-teknolojileri-san-ve-tic-ltd-sti-711/",
+    "https://www.metropolsoft.com/hakkimizda/",
+    "https://www.facebook.com/metropolsoft/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

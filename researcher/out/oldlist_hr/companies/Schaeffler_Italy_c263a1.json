@@ -1,0 +1,495 @@
+{
+ "name": "Schaeffler Italy",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-06T03:53:32.641726+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Schaeffler Group Italy - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Schaeffler-Group-Italy-109540502403765/",
+    "pass": 3
+   },
+   {
+    "quote": "Schaeffler - FacebookSchaeffler Italia S.r.l. - FacebookFacebookSchaeffler - ♀️ Anche quest’anno un team di Schaeffler ...This year, Schaeffler is exhibiting its new portfolio of ...EMAS | Schaeffler Sustainable Sites | plastic, Italy ... Nov 25, 2026 · At CES 2027, Schaeffler presents vehicle technologies that connect mechanics, electronics, software, and intelligent control. From centralized mot",
+    "url": "https://www.facebook.com/SchaefflerGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Schaeffler - FacebookSchaeffler Italy - YouTubeSerenity on X: \"Yup, Schaeffler $SHA0 is the ideal example ...Schaeffler Italia S.r.l. (via Public) / Silvia Trevisan nuova ... Nov 25, 2026 · Linda presenta il SES Bearing Housing e il cuscinetto orientabile a rulli in due metà – due innovazioni che riducono i tempi di fermo, semplificano la manutenzione e migliorano le prestazioni in numerosi settor",
+    "url": "https://www.facebook.com/SchaefflerGroup/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%A7%E3%83%95%E3%83%A9%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/ja/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.it/it/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.it/it/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.com/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.com/en/divisions-products/products/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/ja/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.it/it/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://medias.schaeffler.de/en/success-stories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/korber-ag/case-study/schaeffler-italia-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://medias.schaeffler.it/it/success-stories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ssi-schaefer/case-study/schaeffler-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schaeffler_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/schaeffler",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/schaeffler/__IUflQzdkUE-xxM9q1bkRXsI_KdL7hTi4xGq8VPD1L8k",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stockanalysis.com/quote/etr/SHA0/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Schaeffler-Group-Italy-109540502403765/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchaefflerGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchaefflerGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Schaeffler Italy",
+   "results": [
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.it/it/azienda/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=81248208",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://vehiclelifetimesolutions.schaeffler.it/it/catalog",
+    "https://medias.schaeffler.it/it",
+    "https://www.ssi-schaefer.com/it-it"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Schaeffler Italy",
+   "results": [
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=81248208",
+    "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.mx/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler-engineering.com/content.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.it/it/azienda/",
+    "https://www.schaeffler.co.jp/ja/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy 株式会社",
+   "results": [
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.it/it/azienda/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=81248208",
+    "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler-engineering.com/content.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.mx/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｓｃｈａｅｆｆｌｅｒ　Ｉｔａｌｙ",
+   "results": [
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.us/us/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.com/en/",
+    "https://www.schaeffler.de/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=88607",
+    "https://www.schaeffler.it/it/meta/nel-mondo/località-nel-mondo/località_nel_mondo_dettaglio/?companyids=41720",
+    "https://www.schaeffler.us/us/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=81248208"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SchaefflerItaly",
+   "results": [
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.us/us/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.mx/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.it/it/meta/nel-mondo/località-nel-mondo/località_nel_mondo_dettaglio/?companyids=41720",
+    "https://medias.schaeffler.it/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy Japan",
+   "results": [
+    "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.co.jp/en/",
+    "https://www.schaeffler.co.jp/ja/",
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.co.jp/en/company/group/",
+    "https://www.schaeffler.co.jp/en/company/",
+    "https://www.schaeffler.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シェフラー",
+    "https://www.schaeffler.co.jp/en/",
+    "https://www.schaeffler.co.jp/ja/",
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=41586",
+    "https://www.schaeffler.it/it/meta/nel-mondo/località-nel-mondo/",
+    "https://medias.schaeffler.jp/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy K.K.",
+   "results": [
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.it/it/azienda/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=81248208",
+    "https://www.schaeffler.com/en/",
+    "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.mx/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.ien-italia.eu/elenco/azienda/schaeffler-italia/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シェフラー",
+    "https://www.schaeffler.co.jp/ja/",
+    "https://www.schaeffler.co.jp/en/",
+    "https://www.schaeffler.it/it/",
+    "https://medias.schaeffler.jp/ja/",
+    "https://www.schaeffler.com/en/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03584/050800008/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.com/en/",
+    "https://www.schaeffler.com/en/divisions-products/products/",
+    "https://schaeffler.ptplace.com/",
+    "https://about.netflix.com/impact/netflix-in-japan",
+    "https://manuals.plus/m/ba030c05c2a38979b9202c3ad8a07aa2aca8613ac9fe621c10191020afda9ecd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy Japan",
+   "results": [
+    "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=41720",
+    "https://www.schaeffler.co.jp/en/",
+    "https://www.schaeffler.co.jp/ja/",
+    "https://www.schaeffler.it/it/",
+    "https://www.schaeffler.co.jp/en/company/group/",
+    "https://www.schaeffler.co.jp/en/company/",
+    "https://www.schaeffler.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy manufacturing customer case study",
+   "results": [
+    "https://medias.schaeffler.de/en/success-stories",
+    "https://www.casestudies.com/company/korber-ag/case-study/schaeffler-italia-customer-case-study",
+    "https://medias.schaeffler.it/it/success-stories",
+    "https://www.casestudies.com/company/ssi-schaefer/case-study/schaeffler-customer-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Schaeffler_EN.pdf",
+    "https://www.koerber.com/en/insights-and-events/case-studies/schaeffler-european-distribution-center",
+    "https://www.ssi-schaefer.com/en-gb/trends-insights/case-studies/the-schaeffler-success-story-1143896"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.seoreseller.com/",
+    "https://www.sap.com/partners/partner-program.html",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.cisco.com/site/us/en/partners/index.html",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.merriam-webster.com/dictionary/reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Schaeffler_Group",
+    "https://compworth.com/company/schaeffler",
+    "https://tracxn.com/d/companies/schaeffler/__IUflQzdkUE-xxM9q1bkRXsI_KdL7hTi4xGq8VPD1L8k",
+    "https://stockanalysis.com/quote/etr/SHA0/financials/",
+    "https://stats-data.com/en/brands/schaeffler/",
+    "https://stockanalysis.com/quote/etr/SHA0/revenue/",
+    "https://www.crunchbase.com/organization/schaeffler-italia-s-r-l"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Schaeffler Italy",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Schaeffler Italy",
+   "results": [
+    "https://x.com/SchaefflerGroup",
+    "https://x.com/schaefflerde",
+    "https://x.com/AGkorthos",
+    "https://x.com/FalkTG",
+    "https://x.com/ChrisCotillo/status/2127945178929643538",
+    "https://x.com/geenstijl/status/2110010535815102609",
+    "https://x.com/jcohenap/status/2127488579702288423"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Schaeffler Italy",
+   "results": [
+    "https://it.linkedin.com/company/schaeffler",
+    "https://www.linkedin.com/company/schaeffler",
+    "https://it.linkedin.com/jobs/schaeffler-offerte-di-lavoro",
+    "https://ca.linkedin.com/company/schaeffler",
+    "https://hk.linkedin.com/company/schaeffler",
+    "https://sg.linkedin.com/company/schaeffler",
+    "https://www.linkedin.com/jobs/schaeffler-italy-manufacturing-plant-office-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Schaeffler Italy",
+   "results": [
+    "https://www.facebook.com/Schaeffler-Group-Italy-109540502403765/",
+    "https://www.facebook.com/SchaefflerGroup/",
+    "https://www.facebook.com/Schaeffler-Italia-Srl-110954958923192/",
+    "https://www.facebook.com/SchaefflerGroup/posts/️-anche-questanno-un-team-di-schaeffler-in-italia-ha-partecipato-con-entusiasmo-/1259096572929702/",
+    "https://www.facebook.com/SchaefflerGroup/videos/mind-set-future-schaeffler-x-eicma/1769524857198833/",
+    "https://www.facebook.com/SchaefflerGroup/posts/6034920289851416/",
+    "https://www.facebook.com/people/TEAM-SCHAEFFLER-ITALIA/100064895396589/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy note 社長",
+   "results": [
+    "https://www.schaeffler.it/it/news-media/comunicati-stampa/press_releases_detail.jsp?id=88177408",
+    "https://www.onroadmag.com/schaeffler-silvia-trevisan-ceo-e-presidente/",
+    "https://www.techmec.it/silvia-trevisan-neo-presidente-e-a-d-di-schaeffler-italia/",
+    "https://pneusnews.it/2026/03/27/silvia-trevisan-presidente-e-a-d-di-schaeffler-italia-e-ceo-della-subregion-italy-spain-portugal/",
+    "https://www.publicnow.com/view/79B96319B995BD54C30B2DAE592C2A16F8BD865A",
+    "https://www.meccanicanews.com/2026/03/11/silvia-trevisan-nuova-presidente-e-a-d-di-schaeffler-italia-e-ceo-della-subregion-italy-spain-portugal/",
+    "https://it.linkedin.com/posts/schaeffler_schaeffler-ha-nominato-silvia-trevisan-presidente-activity-7437459818837172225-MEuk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Italy X 投稿",
+   "results": [
+    "https://x.com/SchaefflerGroup",
+    "https://www.instagram.com/schaefflergroup/",
+    "https://www.schaeffler.it/it/",
+    "https://www.facebook.com/SchaefflerGroup/",
+    "https://x.com/aleabitoreddit/status/2071164721299112316",
+    "https://www.publicnow.com/view/79B96319B995BD54C30B2DAE592C2A16F8BD865A",
+    "https://www.youtube.com/playlist?list=PLCy8vnxcr2Kc38aM9DDgPcfKWOCHAlRAX"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）"
+ }
+}

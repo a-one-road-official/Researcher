@@ -1,0 +1,494 @@
+{
+ "name": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T03:10:03.812358+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Manus Software has been a supplier of software solutions for the CNC machining industry since 2008. We develop advanced CNC post processor developer software, CNC simulation software, and NC program optimization solutions. Our main focus is on customer requirements while developing our solutions, and we continuously work on new revolutionary technologies to push the industry forward.",
+    "url": "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial software technologies (IoT, CAD, CAM, PLM, MES, RPA, AI, AR/VR, sensor fusion, machine vision, ERP/MRP, etc.)",
+    "url": "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. — We develop advanced CNC post processor developer software, CNC simulation software, and NC program optimization solutions. Our main focus is on customer requirements while developing our solutions, and we continuously work on new revolutionary technologies to push the industry forward.",
+    "url": "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Manus_Island",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manus.im/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manus.im/app",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.manus-meta.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manusnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manusnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portswigger.net/findareseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incentiveguide.partner.microsoft.com/en-US/csp-indirect-reseller-incentives/microsoft-365-csp-incentive-indirect-reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://play.kahoot.it/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/@justinresells",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Manus_Island",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manus.im/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manus.im/app",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.manus-meta.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş.",
+   "results": [
+    "https://manusnc.com/",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://maktekkonya.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://firmapanel.com/products/manussim-jb4JKK",
+    "https://www.maktekfuari.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "株式会社MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. 株式会社",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1/products",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://manusnc.com/",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html",
+    "https://firmapanel.com/vendors/manus-yazilim-mak-elektronik-dan-muh-san-tic-as-FY2fEa",
+    "https://tr.linkedin.com/company/manus-yazilim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ＭＡＮＵＳ　ＹＡＺＩＬＩＭ　ＭＡＫ．　ＥＬＥＫＴＲＯＮİＫ　ＤＡＮ．　ＭÜＨ．　ＳＡＮ．　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://manusnc.com/",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html",
+    "https://maktekkonya.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MANUSYAZILIMMAK.ELEKTRONİKDAN.MÜH.SAN.TİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. Japan",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://maktekkonya.com/en/exhibitor-list/manus-yazilim-mak-elektronik-dan-muh-san-tic-as-137306-3093",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1/products",
+    "https://firmapanel.com/vendors/manus-yazilim-mak-elektronik-dan-muh-san-tic-as-FY2fEa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. 日本",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html",
+    "https://manusnc.com/",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1/products"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. K.K.",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1/products",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Manus_Island",
+    "https://manus.im/",
+    "https://manus.im/app",
+    "https://www.manus-meta.com/",
+    "https://www.manus.net/",
+    "https://open.manus.ai/docs/v2/introduction",
+    "https://www.manus-meta.com/robotics",
+    "https://help.manus.im/en/",
+    "https://www.manusbio.com/",
+    "https://manus.api.br/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. Japan",
+   "results": [
+    "https://manusnc.com/",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1/products",
+    "https://maktekkonya.com/en/exhibitor-list/manus-yazilim-mak-elektronik-dan-muh-san-tic-as-137306-3093",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://manusnc.com/",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://firmapanel.com/vendors/manus-yazilim-mak-elektronik-dan-muh-san-tic-as-FY2fEa",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://portswigger.net/findareseller",
+    "https://incentiveguide.partner.microsoft.com/en-US/csp-indirect-reseller-incentives/microsoft-365-csp-incentive-indirect-reseller/",
+    "https://play.kahoot.it/",
+    "https://www.youtube.com/@justinresells",
+    "https://www.google.com/",
+    "https://app.powerbi.com/dashboard",
+    "https://www.youtube.com/@justinresells-extra",
+    "https://www.meesho.com/",
+    "https://www.cnn.com/cnn-underscored/deals/amazon-black-friday-2026-11-24",
+    "https://delta-hotels.marriott.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Manus_Island",
+    "https://manus.im/",
+    "https://manus.im/app",
+    "https://www.manus-meta.com/",
+    "https://www.manus.net/",
+    "https://open.manus.ai/docs/v2/introduction",
+    "https://www.manus-meta.com/robotics",
+    "https://help.manus.im/en/",
+    "https://www.manusbio.com/",
+    "https://manus.api.br/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş.",
+   "results": [
+    "https://manusnc.com/",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://maktekkonya.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://firmapanel.com/products/manussim-jb4JKK",
+    "https://www.maktekfuari.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş.",
+   "results": [
+    "https://manusnc.com/",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://maktekkonya.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://firmapanel.com/products/manussim-jb4JKK",
+    "https://www.maktekfuari.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş.",
+   "results": [
+    "https://manusnc.com/",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://maktekkonya.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://firmapanel.com/products/manussim-jb4JKK",
+    "https://www.maktekfuari.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş.",
+   "results": [
+    "https://manusnc.com/",
+    "https://maktekkonya.com/en/product-detail/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://maktekkonya.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://firmapanel.com/products/manussim-jb4JKK",
+    "https://www.maktekfuari.com/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as",
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. note 社長",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.manus_yazilim_makina_elektronik_danismanlik_muhendislik_sanayi_ve_ticaret_anonim_sirketi.777f27f3daea3c9d50f945c256e9d2a5.html",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.ostimsavunma.org/firmalar/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as/iletisim",
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://etbis.ticaret.gov.tr/tr/SiteSorgulamaSonuc?siteId=73e83c44-4e58-4217-8a60-091aec2ea21d",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MANUS YAZILIM MAK. ELEKTRONİK DAN. MÜH. SAN. TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://manusnc.com/",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1",
+    "https://www.sahaistanbul.org.tr/tr/firma/manus-yazilim-makina-elektronik-dan-muh-san-ve-tic-a-s",
+    "https://www.ostimsavunma.org/companies/manus-yazilim-makine-elektronik-dan-muh-san-ve-tic-as-1/products",
+    "https://maktekkonya.com/en/product-detail/manussim-1",
+    "https://www.maktekfuari.com/en/brand/manus-yazilim-mak-elektronik-dan-muh-san-tic-as"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

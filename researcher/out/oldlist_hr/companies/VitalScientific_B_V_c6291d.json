@@ -1,0 +1,383 @@
+{
+ "name": "VitalScientific B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T03:04:27.859946+00:00",
+ "official_url": "https://vitalscientific.com/",
+ "identified_by": "search:ddgs:yahoo:株式会社VitalScientific B.V.",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "hardware/software, system reagents, ISE, service, and training",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Selectra Pro and Mach systems",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ". European design and manufactured reagents are based on proven methodologies, referenced, and traceable to industry standards for assured quality and laboratory peace of mind.",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "VitalScientific has a wide network of over a hundred country-specific exclusive distributors, providing laboratories with chemistry solutions, even in the most challenging geographical locations.",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", there is a distinct Selectra Family member that will provide an efficient and cost-effective solution.",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We improve global healthcare by delivering high-quality, cost-efficient",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Clinical Chemistry benchtop solutions, benefiting healthcare providers and",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": ", VitalScientific’s chemistry systems have built a strong heritage of reliability and performance in the design and manufacturing of benchtop laboratory analyzers for in-vitro diagnostics (IVD) testing. Selectra Systems empower laboratories to grow with confidence.",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ". The Selectra reagent line, consisting of liquid stable ready-to-use reagents, calibrators, controls, and consumables, is an integral part of the",
+    "url": "https://vitalscientific.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Maurice Verdaasdonk - VitalScientific | LinkedInHans Oliekan - Procurement Manager at VitalScientific B.V ...Vital Science | LinkedInWe are transforming into VitalScientific! | VitalScientific Helping private equity investors, boards and executive teams accelerate growth, lead… · Ervaring: VitalScientific · Locatie: Breda-Tilburg Area · 500+ connecties op LinkedIn. Bekijk het profiel... Procuremen",
+    "url": "https://nl.linkedin.com/in/mauriceverdaasdonk",
+    "pass": 3
+   },
+   {
+    "quote": "Maurice Verdaasdonk - VitalScientific | LinkedInWe are transforming into VitalScientific! - LinkedInVital Scientific BV Management Team | Org Chart - RocketReachVitalScientific B.V. | Company.info Helping private equity investors, boards and executive teams accelerate growth, lead… · Ervaring: VitalScientific · Locatie: Breda-Tilburg Area · 500+ connecties op LinkedIn. Bekijk het profiel... May 1,",
+    "url": "https://nl.linkedin.com/in/mauriceverdaasdonk",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://vitalscientific.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vitalscientific.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vitalscientific.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.vital-j.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hiropharmaconsulting.com/wp-content/uploads/2026/12/HPC_AI-PV_2026_Report_v1.0_20261201.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://vialtopartners.com/ja/home-page",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vialtopartners.com/ja/%E4%BC%9A%E7%A4%BE%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vitaldesign.com/resources/manufacturing-marketing-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vitalfindings.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/vitalscientific",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/VitalScientific",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/126829-09",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/vitalscientific",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/mauriceverdaasdonk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/mauriceverdaasdonk",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VitalScientific B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社VitalScientific B.V.",
+   "results": [
+    "https://vitalscientific.com/",
+    "https://vitalscientific.com/about-us/",
+    "https://www.bloomberg.com/profile/company/2689619Z:NA",
+    "https://www.linkedin.com/company/vitalscientific/",
+    "https://rocketreach.co/vital-scientific-bv-profile_b5c29576f42e0ecf",
+    "https://www.northdata.com/VitalScientific+B·V·,+Spankeren/KVK+84455853",
+    "https://bbs.fobshanghai.com/company/17j8y56l8fg7478.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalScientific B.V. 日本 導入",
+   "results": [
+    "https://vitalscientific.com/",
+    "https://vitalscientific.com/documentation/",
+    "http://www.vital-j.co.jp/en/",
+    "https://hiropharmaconsulting.com/wp-content/uploads/2026/12/HPC_AI-PV_2026_Report_v1.0_20261201.pdf",
+    "http://www.vital-j.co.jp/",
+    "https://www.bureauveritas.jp/",
+    "https://www.3bs.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalScientific B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://vialtopartners.com/ja/home-page",
+    "https://vialtopartners.com/ja/会社情報",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://primevigilance.com/",
+    "https://www.dsm-firmenich.com/ja-jp/home.html",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalScientific B.V. Japan",
+   "results": [
+    "https://vitalscientific.com/",
+    "https://vitalscientific.com/about-us/",
+    "https://vitalscientific.com/vitalscientific/",
+    "https://vitalscientific.com/contact-us/",
+    "http://www.vital-j.co.jp/en/",
+    "http://www.vital-j.co.jp/en/company/",
+    "https://www.bloomberg.com/profile/company/2689619Z:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalScientific B.V. manufacturing customer case study",
+   "results": [
+    "https://vitalscientific.com/",
+    "https://vitalscientific.com/about-us/",
+    "https://vitaldesign.com/resources/manufacturing-marketing-case-study/",
+    "https://vitalfindings.com/case-studies/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.linkedin.com/company/vitalscientific/",
+    "https://customer.learn.vitalscientific.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalScientific B.V. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VitalScientific B.V. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/vitalscientific",
+    "https://growjo.com/company/VitalScientific",
+    "https://pitchbook.com/profiles/company/126829-09",
+    "https://www.crunchbase.com/organization/vitalscientific",
+    "https://rocketreach.co/vital-scientific-bv-profile_b5c29576f42e0ecf",
+    "https://www.cbinsights.com/company/vital-scientific/financials",
+    "https://vitalscientific.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com VitalScientific B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/sikakusiken/n/nc6e4f43a9299",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/aatoku/n/n129df4db50ba",
+    "https://note.com/mounting_p/n/nf67b085fd09c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VitalScientific B.V.",
+   "results": [
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2094751254060949525",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/VPScientific",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/hashtag/HighandLowSeries",
+    "https://x.com/davidlisnard/status/2127750826315731382"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VitalScientific B.V.",
+   "results": [
+    "https://www.linkedin.com/company/vitalscientific/",
+    "https://fr.linkedin.com/company/vitalscientific",
+    "https://www.linkedin.com/pulse/we-transforming-vitalscientific-vitalscientific-bpwde",
+    "https://nl.linkedin.com/in/mauriceverdaasdonk",
+    "https://nl.linkedin.com/in/hans-oliekan-59889a16",
+    "https://in.linkedin.com/company/vital-science",
+    "https://www.linkedin.com/posts/vitalscientific_we-are-transforming-into-vitalscientific-activity-7191390937703481345-71oT"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com VitalScientific B.V.",
+   "results": [
+    "https://www.facebook.com/vitalscientific.org/",
+    "https://www.facebook.com/VitalScientific-296459440224387/",
+    "https://www.facebook.com/VitalScientificMedicine/",
+    "https://www.facebook.com/OfficialBiocare/posts/congratulations-to-vitalscientific-on-celebrating-70-years-of-innovation-and-exc/1327859139413998/",
+    "https://www.facebook.com/vitalscientific.org/posts/2007337516042192/",
+    "https://www.facebook.com/vitalscience/",
+    "https://www.facebook.com/VitalLifescientificwellnesscenter/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalScientific B.V. note 社長",
+   "results": [
+    "https://vitalscientific.com/",
+    "https://vitalscientific.com/about-us/",
+    "https://www.linkedin.com/company/vitalscientific/",
+    "https://nl.linkedin.com/in/mauriceverdaasdonk",
+    "https://www.linkedin.com/pulse/we-transforming-vitalscientific-vitalscientific-bpwde",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-medische-instrumenten-en-benodigdheden-niet-tandheelkundig/vitalscientific-b-v-spankeren-84455853-000050573705",
+    "https://rocketreach.co/vital-scientific-bv-management_b5c29576f42e0ecf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalScientific B.V. X 投稿",
+   "results": [
+    "https://vitalscientific.com/",
+    "https://vitalscientific.com/documentation/",
+    "https://www.linkedin.com/company/vitalscientific/",
+    "https://www.northdata.com/VitalScientific+B·V·,+Spankeren/KVK+84455853",
+    "https://webportal.vitalscientific.com/Identity/Account/Login",
+    "https://webportal.vitalscientific.com/",
+    "https://www.bloomberg.com/profile/company/2689619Z:NA"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索14回）"
+ }
+}

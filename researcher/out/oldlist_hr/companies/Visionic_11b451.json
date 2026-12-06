@@ -1,0 +1,642 @@
+{
+ "name": "Visionic",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜AI送信済み",
+ "researched_at": "2026-12-06T03:20:00.049498+00:00",
+ "official_url": "https://www.visionic.fr/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Proud of our Customer base",
+    "url": "https://www.visionic.fr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Projects managed each year",
+    "url": "https://www.visionic.fr/en/",
+    "pass": 1
+   },
+   {
+    "quote": ", deployment, distribution, software development, installation, configuration, maintenance, support, and training.",
+    "url": "https://www.visionic.fr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact a Visionic advisor for your project — they will get back to you as soon as possible.",
+    "url": "https://www.visionic.fr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading in both technological innovation and practical application",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Optimized for applications such as obstacle avoidance and navigation in robot vacuums, altitude control and mapping in drones, laser autofocus in smartphones, and sensing-based interaction in smart home devices. It enables precise distance measurement even under strong ambient light and low-power conditions.",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "With autonomous driving blind-spot detection as its core application, it leverages SPAD dToF technology to achieve precise ranging and strong interference resistance, providing 360° blind-spot coverage and reliable perception support for driving safety and intelligent mobility.",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Becoming a key driver for optimizing production processes and improving efficiency. In industrial automation and logistics, it supports precise navigation and obstacle avoidance for automated guided vehicles (AGVs) and autonomous mobile robots (AMRs).",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Providing high-precision 3D visual perception for artificial intelligence, enabling robots to perform object recognition, grasping, and path planning, thereby enhancing the level of automation and intelligence in industrial production.",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Narrow-Slot 3-in-1 Sensor，Proximity & Ambient Light Sensor，High-Performance Illuminance & Flicker Sensor",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise-Grade Solutions",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive technology solutions to power your business growth and innovation",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive enterprise-grade digital transformations",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise-grade security with industry best practices",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Agile methodologies ensuring timely project completion",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Skilled professionals with years of industry experience",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Rigorous testing and quality assurance processes",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A proven methodology for delivering successful projects that exceed expectations",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn More About Our Process",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "IT Consultant & Training",
+    "url": "https://visionic.co.id/studi-kasus/",
+    "pass": 3
+   },
+   {
+    "quote": "Studi kasus dari beberapa proyek yang telah kami kerjakan dan mendapatkan dampak yang sangat luar biasa.",
+    "url": "https://visionic.co.id/studi-kasus/",
+    "pass": 3
+   },
+   {
+    "quote": "Ingin mengembangkan website, aplikasi, atau kebutuhan digital marketing lainnya?",
+    "url": "https://visionic.co.id/studi-kasus/",
+    "pass": 3
+   },
+   {
+    "quote": "Jl. Pramuka Raya Kav. 150, Utan Kayu Utara, Matraman, Kota Adm. Jakarta Timur, DKI Jakarta, 13120",
+    "url": "https://visionic.co.id/studi-kasus/",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Marketing Consultant",
+    "url": "https://visionic.co.id/studi-kasus/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Visionic - Development and integration of industrial optic solutions",
+    "url": "https://www.visionic.fr/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Electronics",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Becoming a key driver for optimizing production processes and improving efficiency. In industrial automation and logistics, it supports precise navigation and obstacle avoidance for automated guided vehicles (AGVs) and autonomous mobile robots (AMRs).",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Providing high-precision 3D visual perception for artificial intelligence, enabling robots to perform object recognition, grasping, and path planning, thereby enhancing the level of automation and intelligence in industrial production.",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by businesses worldwide for excellence, innovation, and unmatched reliability",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Inibaru.id adalah sebuah portal berita yang dikhususkan untuk anak muda. Case study ini cukup menarik. Inibaru.id berkembang mulai dari media kecil hingga sekarang menjadi salah satu media lokal terbaik di Jawa Tengah dengan A",
+    "url": "https://visionic.co.id/studi-kasus/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Narrow-Slot 3-in-1 Sensor，Proximity & Ambient Light Sensor，High-Performance Illuminance & Flicker Sensor",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Visionics Microelectronics Technology Co., Ltd. Website — With autonomous driving blind-spot detection as its core application, it leverages SPAD dToF technology to achieve precise ranging and strong interference resistance, providing 360° blind-spot coverage and reliable perception support for driving safety and intelligent mobility.",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Vision Inc. -- more Vision, more Success. | VisionVisionics Microelectronics Technology Co., Ltd. WebsiteGLOBAL WiFi Service | VisionViXion株式会社｜ホームIR Information | VisionVision Inc. -- more Vision, more Success. | Vision — Official Site of Vision Inc. listed on the first section of the Tokyo Stock Exchange. Vision Group provides Telecommunication services and more. Providing high-precision 3D visu",
+    "url": "https://www.vision-net.co.jp/en/company/com_data.html",
+    "pass": 3
+   },
+   {
+    "quote": "Visionics Microelectronics Technology Co., Ltd. Website — Providing high-precision 3D visual perception for artificial intelligence, enabling robots to perform object recognition, grasping, and path planning, thereby enhancing the level of automation and intelligence in industrial production.",
+    "url": "http://www.evisionics.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Industry Machine Vision: Case Study - Visionic — Industrial vision technology is vital to automation in the automotive industry and deployed in all stages of the manufacturing process. The result is higher productivity and enhanced quality as inspections take place during assembly and not simply on the components.",
+    "url": "https://www.visionic.fr/en/vision-automotive-industry/",
+    "pass": 3
+   },
+   {
+    "quote": "Visionic Technologies - Vision. Innovation. Reality. — Let's discuss how Visionic can help you achieve your goals with cutting-edge technology solutions.",
+    "url": "https://visionictech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Studi kasus dari Klien Kami - Visionic — Studi kasus dari beberapa proyek yang telah tim Visionic kerjakan dan mendapatkan dampak yang sangat luar biasa.",
+    "url": "https://visionic.co.id/studi-kasus/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Vision of the Cosmetics Sector: Case Study - Visionic — Our detailed knowledge of machine vision technology backed up by our in-house R&D gives you access to the expert knowledge that is key to the future of this industry. Speed and precision of treatment allow the cosmetic industry to improve their productivity by keeping a constant quality.",
+    "url": "https://www.visionic.fr/en/cosmetics-industrial-vision/",
+    "pass": 3
+   },
+   {
+    "quote": "Visionic - 2026 Company Profile & Competitors - Tracxn — Visionic is an acquired company based in Saint-etienne-du-rouvray (France), founded in 2004. It operates as a Manufacturer of custom machines integrating vision systems and robotic solutions.",
+    "url": "https://tracxn.com/d/companies/visionic/__LYD8YNXl-o1EKH9jGIZBfHSDhxId2fE7utM58-1ePqQ",
+    "pass": 3
+   },
+   {
+    "quote": "Visionic 2026 Company Profile: Valuation, Investors ...ViewSonic - 2026 Company Profile, Team, Funding, Competitors ...Photosonic Funding, Revenue & Investors — $2.6M Raised (2026 ...Visonic 2026 Company Profile: Valuation, Investors ...Visaic: Funding, Investors & Team (Nov 2026) | FundedIQVisonic union since 1989 Revenue, Funding & Valuation — Information on acquisition, funding, investors, and ",
+    "url": "https://pitchbook.com/profiles/company/216735-49",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Visionic (@VisionicGG) / X Fortress is the worst CoD map of all time, and it's not close 2 54 Visionic @VisionicGG Feb 18, 2023 I lost it @ xKiernanx #ModernWarfare2 #funny",
+    "url": "https://x.com/VisionicGG",
+    "pass": 3
+   },
+   {
+    "quote": "MedioWorks (@Medioworks) / X Here is the other Fantastic HTML template: Visionic: themeforest.net/item/visionic-…",
+    "url": "https://x.com/medioworks",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Visionic - LinkedIn Visionic | 119 followers on LinkedIn. We are your next Design & Development Partner | Visionic is a digital design agency focused on creating clean, user-centered experiences for modern...",
+    "url": "https://www.linkedin.com/company/visionic-agency",
+    "pass": 3
+   },
+   {
+    "quote": "Studio Visionic - LinkedIn Reconnue pour son expertise, sa créativité, ses solutions interactives innovatrices, la qualité de ses produits et son service personnalisé, l’équipe de Visionic développe constamment de...",
+    "url": "https://ca.linkedin.com/company/3dvisionic",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Visionic Agency | Kushtia - Facebook Visionic Agency, Kushtia. 3,283 followers · 38 talking about this. Visionic Agency is your creative partner for modern UI/UX design, mobile/web...",
+    "url": "https://www.facebook.com/visionic.agency/",
+    "pass": 3
+   },
+   {
+    "quote": "Visionic informatique | Saint-Georges QC - FacebookVisionic Visuals - FacebookVisionic Agency - Visionic Agency updated their profile...Visionic Photography - FacebookVisionic Agency - The wait is over Visonic Agency is ...Visionic Agency - 𝐌𝐞𝐝𝐢𝐩𝐥𝐮𝐬 | 𝐅𝐞𝐫𝐭𝐢𝐥𝐢𝐭𝐲 𝐂𝐚𝐫𝐞 ... May 26, 2026 · Visionic informatique, Saint-Georges. 1,514 followers · 11 were here. Nous sommes la référence en informatique de ",
+    "url": "https://www.facebook.com/visionic/",
+    "pass": 3
+   },
+   {
+    "quote": "Visionic Visuals - Facebook May 23, 2026 · Visionic Visuals. 2 followers · 2 talking about this. We create powerful visuals for creators, brands & businesses. Cinematic Editing • Reels • Ads •...",
+    "url": "https://www.facebook.com/p/Visionic-Visuals-61590371730144/",
+    "pass": 3
+   },
+   {
+    "quote": "Visionic Agency - Visionic Agency updated their profile... Nov 2, 2025 · Visionic Agency 2d · Public Avenor Health is a website concept we designed for a multi- specialty healthcare provider. Most hospital sites expect patients to know which department they need. We designed this one around what patients actually say. A search bar sits right in the hero, and a “tell us what you need” section guide",
+    "url": "https://www.facebook.com/visionic.agency/photos/819550180887010/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.visionic.fr/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.evisionics.com/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vicivision.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vixion.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000014.000174602.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.viconjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.vicon.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.visionnav.co.jp/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensitech.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vision-net.co.jp/en/company/com_data.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.evisionics.com/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vision-net.co.jp/en/solution/globalwifi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vision-net.co.jp/en/ir_information.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visionictech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visionic.co.id/studi-kasus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nebius.com/nebius-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/visionic/__LYD8YNXl-o1EKH9jGIZBfHSDhxId2fE7utM58-1ePqQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/216735-49",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/viewsonic/__P5HHmah9lwDbYHW97NWTR1KYCXEytC2caYsslMswDFE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tooljunction.io/ai-tools/photosonic/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/VisionicGG",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/medioworks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/visionic-agency",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/3dvisionic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/visionic.agency/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/visionic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Visionic-Visuals-61590371730144/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/visionic.agency/photos/819550180887010/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/VisionicGG",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Visionic 日本 導入",
+   "results": [
+    "http://www.evisionics.com/en/index.html",
+    "https://www.vicivision.com/ja/",
+    "https://vixion.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000014.000174602.html",
+    "https://visionsecurity.jp/",
+    "https://www.visonic.com/",
+    "https://www.viconjapan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visionic 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.viconjapan.com/",
+    "http://www.vicon.jp/",
+    "https://www.visionnav.co.jp/",
+    "https://www.sensitech.com/jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://corporate.evonik.jp/ja/company",
+    "https://visic-tech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visionic Japan",
+   "results": [
+    "https://www.vision-net.co.jp/en/company/com_data.html",
+    "http://www.evisionics.com/en/index.html",
+    "https://www.vision-net.co.jp/en/solution/globalwifi.html",
+    "https://www.vision-net.co.jp/en/ir_information.html",
+    "https://www.vision-net.co.jp/en",
+    "https://vixion.jp/?wovn=en",
+    "https://www.vision-net.co.jp/en/company/board_member.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visionic manufacturing customer case study",
+   "results": [
+    "https://www.visionic.fr/en/vision-automotive-industry/",
+    "https://visionictech.com/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://visionic.co.id/studi-kasus/",
+    "https://www.visionic.fr/en/cosmetics-industrial-vision/",
+    "https://visionictech.com/process",
+    "https://www.visonic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visionic white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.vizrt.com/partner-program/",
+    "https://nebius.com/nebius-partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.logicmonitor.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visionic founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/visionic/__LYD8YNXl-o1EKH9jGIZBfHSDhxId2fE7utM58-1ePqQ",
+    "https://pitchbook.com/profiles/company/216735-49",
+    "https://tracxn.com/d/companies/viewsonic/__P5HHmah9lwDbYHW97NWTR1KYCXEytC2caYsslMswDFE",
+    "https://www.tooljunction.io/ai-tools/photosonic/company",
+    "https://pitchbook.com/profiles/company/103069-90",
+    "https://fundediq.co/visaic-visaic-com-funding/",
+    "https://prospeo.io/c/visonic-union-since-1989-revenue"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Visionic",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/イラン情勢",
+    "https://note.com/tag/COP31",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tag/秋冬ファッション",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Visionic",
+   "results": [
+    "https://x.com/VisionicGG",
+    "https://x.com/",
+    "https://x.com/medioworks",
+    "https://x.com/visonicdome",
+    "https://x.com/Thelostpl4yer21/status/2127599315090595979",
+    "https://x.com/safealarms",
+    "https://x.com/canapensante/status/2127687540433985658"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Visionic",
+   "results": [
+    "https://www.linkedin.com/company/visionic-agency",
+    "https://www.linkedin.com/company/visonic",
+    "https://in.linkedin.com/company/visonic",
+    "https://ca.linkedin.com/company/3dvisionic",
+    "https://ca.linkedin.com/in/studiovisionic",
+    "https://it.linkedin.com/in/davide-musso-97b89b33",
+    "https://id.linkedin.com/in/attok"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Visionic",
+   "results": [
+    "https://www.facebook.com/visionic.agency/",
+    "https://www.facebook.com/visionic/",
+    "https://www.facebook.com/p/Visionic-Visuals-61590371730144/",
+    "https://www.facebook.com/visionic.agency/photos/819550180887010/",
+    "https://www.facebook.com/visionicphotography/",
+    "https://www.facebook.com/visionic.agency/posts/the-wait-is-over-visonic-agency-is-officially-livea-new-era-of-creativity-begins/821294050712623/",
+    "https://www.facebook.com/visionic.agency/posts/𝐌𝐞𝐝𝐢𝐩𝐥𝐮𝐬-𝐅𝐞𝐫𝐭𝐢𝐥𝐢𝐭𝐲-𝐂𝐚𝐫𝐞-𝐋𝐚𝐧𝐝𝐢𝐧𝐠-𝐏𝐚𝐠𝐞-𝐔𝐈a-modern-healthcare-landing-page-crafted-/903952942446733/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visionic note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visionic X 投稿",
+   "results": [
+    "https://x.com/VisionicGG",
+    "https://www.sponichi.co.jp/entertainment/news/2026/12/04/kiji/20261204s00041000087000c.html",
+    "https://www.pixiv.help/hc/ja/categories/360001064114-作品の投稿-管理について",
+    "https://www.pixiv.net/",
+    "https://www.visonic.com/",
+    "https://x.com/vixen_japan/status/2128768770676310027",
+    "https://x.com/1stVideoFes"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

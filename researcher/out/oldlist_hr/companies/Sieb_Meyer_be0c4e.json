@@ -1,0 +1,882 @@
+{
+ "name": "Sieb & Meyer",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信失敗",
+ "researched_at": "2026-12-06T03:26:39.171817+00:00",
+ "official_url": "https://www.sieb-meyer.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Direkt zum Inhalt springen",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Schrauben/Pressen/Clinchen",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Produktbereiche im Überblick",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Antriebs- und Steuerungslösungen nach Maß - von der Projektierungsphase bis zur Serienproduktion erhalten Sie bei uns alles aus einer Hand. Nutzen Sie unser Know-how und Produktportfolio als Grundlage für Ihr Projekt.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Servomotorisch angetriebene Systeme sind im Sondermaschinenbau der Schlüssel für eine weitere Erhöhung des Automatisierungsgrads. Die Vorteile liegen in der flexibleren Prozessgestaltung sowie der Möglichkeit zur genaueren Überwachung und Dokumentation.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Frequenzumrichter von SIEB & MEYER sind speziell für Hochgeschwindigkeitsmotoren entwickelt worden. Sie stellen die für diese Anwendungen erforderlichen Drehfeldfrequenzen zur Verfügung und gewährleisten durch spezielle Regelungs- und Ansteuertechnologien eine geringe Erwärmung der Antriebe. Nutzen Sie unser Know-how und unsere Frequenzumrichter als Grundlage für Ihr Projekt.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Servoverstärker von SIEB & MEYER treiben Ihr System hochdynamisch an und bieten gleichzeitig auch die Steuerungsplattform für Ihre Applikationssoftware. Nutzen Sie unser Know-how und unsere Servoverstärker, sowie Motion Controller als Grundlage für Ihr Projekt.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit den CNC-Steuerungen von SIEB & MEYER und die dazugehörige Antriebselektronik - optimiert für die mechanische Bearbeitung von Leiterplatten erhalten Sie eine Systemlösung, die höchste Genauigkeit, Produktivität und Prozesssicherheit Ihrer Maschine gewährleistet. Nutzen Sie unser Know-how und unsere Systemlösung, sowie Motion Controller als Grundlage für Ihr Projekt.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "SIEB & MEYER ist für Ihre Projekte der richtige Partner. Mit unserer Erfahrung aus mittlerweile in Großserie produzierten kundenspezifischen Antriebssystemen stehen wir Ihnen von der Projektierungsphase bis zur Serienproduktion in unserem Hause mit Rat und Tat zur Seite.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Was gibt es Neues bei SIEB & MEYER? Neben aktuellen News aus unserem Unternehmensalltag finden Sie hier die von uns veröffentlichten Pressemitteilungen sowie Messe- und Eventtermine.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie haben Fragen zu unseren Produkten, Leistungen oder unserem Service? Unsere jeweiligen Experten helfen Ihnen gern weiter.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Produkt- und Applikationserfahrungen und der enge Austausch mit den Kunden von der Projektierungsphase bis zur Serienproduktion gewähleisten erfolgreiche Kundenprojekte.",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "„SIEB & MEYER entwickelt und produziert Elektronik und Software. Mit unseren Produkten wollen wir den Nutzen für spezifisch definierte Kundengruppen erhöhen. Für diese Kunden wollen wir die beste am Markt verfügbare Lösung bieten.“",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bei unserem neuen Azubiprojekt wurde das Kürbisschnitzen modernisiert: statt Messer zum Schnitzen und Kerzenlicht zum Ausleuchten, haben wir es mit…",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "SIEB & MEYER hat seinen neuen Produktionsstandort im Lüneburger Hafen in Betrieb genommen. Dort erfolgen ab sofort die Montage und Endprüfung der…",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Direkt zum Inhalt springen",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Schrauben/Pressen/Clinchen",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Produktbereiche im Überblick",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Antriebs- und Steuerungslösungen nach Maß - von der Projektierungsphase bis zur Serienproduktion erhalten Sie bei uns alles aus einer Hand. Nutzen Sie unser Know-how und Produktportfolio als Grundlage für Ihr Projekt.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Servomotorisch angetriebene Systeme sind im Sondermaschinenbau der Schlüssel für eine weitere Erhöhung des Automatisierungsgrads. Die Vorteile liegen in der flexibleren Prozessgestaltung sowie der Möglichkeit zur genaueren Überwachung und Dokumentation.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Frequenzumrichter von SIEB & MEYER sind speziell für Hochgeschwindigkeitsmotoren entwickelt worden. Sie stellen die für diese Anwendungen erforderlichen Drehfeldfrequenzen zur Verfügung und gewährleisten durch spezielle Regelungs- und Ansteuertechnologien eine geringe Erwärmung der Antriebe. Nutzen Sie unser Know-how und unsere Frequenzumrichter als Grundlage für Ihr Projekt.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Die Servoverstärker von SIEB & MEYER treiben Ihr System hochdynamisch an und bieten gleichzeitig auch die Steuerungsplattform für Ihre Applikationssoftware. Nutzen Sie unser Know-how und unsere Servoverstärker, sowie Motion Controller als Grundlage für Ihr Projekt.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Mit den CNC-Steuerungen von SIEB & MEYER und die dazugehörige Antriebselektronik - optimiert für die mechanische Bearbeitung von Leiterplatten erhalten Sie eine Systemlösung, die höchste Genauigkeit, Produktivität und Prozesssicherheit Ihrer Maschine gewährleistet. Nutzen Sie unser Know-how und unsere Systemlösung, sowie Motion Controller als Grundlage für Ihr Projekt.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "SIEB & MEYER ist für Ihre Projekte der richtige Partner. Mit unserer Erfahrung aus mittlerweile in Großserie produzierten kundenspezifischen Antriebssystemen stehen wir Ihnen von der Projektierungsphase bis zur Serienproduktion in unserem Hause mit Rat und Tat zur Seite.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Was gibt es Neues bei SIEB & MEYER? Neben aktuellen News aus unserem Unternehmensalltag finden Sie hier die von uns veröffentlichten Pressemitteilungen sowie Messe- und Eventtermine.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Sie haben Fragen zu unseren Produkten, Leistungen oder unserem Service? Unsere jeweiligen Experten helfen Ihnen gern weiter.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Via Priv. Battista De Rolandi, 5",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Amptec Automations-, Mess- und Prüfsysteme GmbH",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Principle Engineering Ltd.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Hampshire, S020 6BA",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "www.principle-eng.co.uk/",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Compressed Air Production",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tightening/Pressing/Clinching",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Direct Imaging, 3D Printing, Laser Processing",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Controls/PCB production",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Overview of all products",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Customized drive and control solutions - from the project planning phase to series production, you get everything from a single source. Use our know-how and product portfolio as the basis for your project.",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER is the right partner for your projects. With our experience from customer-specific drive systems, which have meanwhile been produced in large series, we are at your side with advice and support from the project planning phase to series production in our company.",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "What's new at SIEB & MEYER? In addition to the latest news from our day-to-day business, you will find press releases published by us as well as trade fair and event dates here. And why not also take a look at our specialist articles with their interesting reports and information. It's worth it.",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have questions about our products, services or our service? Then please contact us and our experts will be happy to help you.",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our product and application experience and the close exchange with customers from the project planning phase to series production guarantee successful customer projects.",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "„SIEB & MEYER develops and produces electronics and software. Our products are designed to increase the benefit for specially defined customer groups. Our goal is to provide these customers with the best solution available on the market.“",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "For 15 years now, the spindle experts from Amptec have been representing SIEB & MEYER drive technology in Switzerland. What began as a sales…",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER expands production capacity for multilevel drive controllers",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER has begun operations at its new production facility located at Lueneburg harbor. From now on, assembly and final inspection of the…",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "At SPS 2026 in Nuremberg, SIEB & MEYER will present the complete SD4S series. The SD4S devices will be complemented by the SD4B and SD4M series. This…",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "I have read and accepted the privacy policy and accept it. By submitting the contact form I agree to my data being transmitted to SIEB & MEYER AG and to SIEB & MEYER AG contacting me.",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Via Priv. Battista De Rolandi, 5",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Hampshire, S020 6BA",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   },
+   {
+    "quote": "www.principle-eng.co.uk/",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Official SIEB & MEYER representative for high-speed frequency converters in USA, Canada and Mexico",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Official SIEB & MEYER representative for servo drives and motion controllers in USA/Canada",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Compressed Air Production",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "Tightening/Pressing/Clinching",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "Direct Imaging, 3D Printing, Laser Processing",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Controls/PCB production",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "Overview of all products",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "Customized drive and control solutions - from the project planning phase to series production, you get everything from a single source. Use our know-how and product portfolio as the basis for your project.",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER is the right partner for your projects. With our experience from customer-specific drive systems, which have meanwhile been produced in large series, we are at your side with advice and support from the project planning phase to series production in our company.",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "What's new at SIEB & MEYER? In addition to the latest news from our day-to-day business, you will find press releases published by us as well as trade fair and event dates here. And why not also take a look at our specialist articles with their interesting reports and information. It's worth it.",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Karriere und Ausbildung",
+    "url": "https://www.sieb-meyer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Karriere und Ausbildung",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "SIEB and MEYER AG: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "VHE Industrial Automation B.V.",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "B-16/2, Meerut Road, Industrial Area",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "B-16/2, Meerut Road, Industrial Area",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   },
+   {
+    "quote": "In the event of service or repair of SIEB & MEYER products, your machine manufacturer is always the first point of contact. The machine manufacturer is responsible for the interaction of mechanics and electronics in your machine.",
+    "url": "https://www.sieb-meyer.com/support",
+    "pass": 3
+   },
+   {
+    "quote": "If no machine manufacturer or one of its representatives is available, you are welcome to contact our service staff. Here you will find more detailed contact information.",
+    "url": "https://www.sieb-meyer.com/support",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER USA has an in house repair department. Some drives are also repaired in the original factory in Germany.",
+    "url": "http://www.sieb-meyerusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Controls for America's Manufacturing Industry",
+    "url": "http://www.sieb-meyerusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC for Original Equipment Manufacturers (OEM)",
+    "url": "http://www.sieb-meyerusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER's high speed spindle drives have the features for the future's manufacturing demands.",
+    "url": "http://www.sieb-meyerusa.com/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "104-0044, Tokyo",
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "pass": 1
+   },
+   {
+    "quote": "SIEB & MEYER（ジーブアンドマイヤー）[ドイツ]の購入・販売｜商品情報：ブランドから探す｜福田交易株式会社",
+    "url": "https://www.fukudaco.co.jp/products/brands/sieb-meyer/",
+    "pass": 3
+   },
+   {
+    "quote": "104-0044, Tokyo",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Do you have questions about our products, services or our service? Then please contact us and our experts will be happy to help you.",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have questions about our products, services or our service? Then please contact us and our experts will be happy to help you.",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have questions about our products, services or our service? Then please contact us and our experts will be happy to help you.",
+    "url": "https://www.sieb-meyer.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have questions about our products, services or our service? Then please contact us and our experts will be happy to help you.",
+    "url": "https://www.sieb-meyer.com/support",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SIEB & MEYER — Nov 20, 2026 · SIEB & MEYER was founded in 1962 and is a successful company in the field of industrial electronics. With around 450 employees worldwide today, we develop and manufacture a broad spectrum of CNC and drive technology products.",
+    "url": "https://www.sieb-meyer.com/",
+    "pass": 3
+   },
+   {
+    "quote": "高周波インバータの購入・販売｜ SIEB & MEYER ｜福田交易株式会社 — 高周波インバータ SIEB & MEYER ジーブアンドマイヤー イノベーティブなインバータとサーボアンプは、6,000Hzの出力周波数をカバーし360,000min -1 の回転周波数に対応します。",
+    "url": "https://www.fukudaco.co.jp/products/types/attachments/high-frequency-inverter/high-frequency-inverter01.html",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER AGのすべてのカタログと技術パンフレット — SIEB & MEYER AGのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/sieb-meyer-ag-4595060.html",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER（ジーブアンドマイヤー） [ドイツ]の購入・販売｜商品情... — SIEB & MEYER ジーブアンドマイヤー ドイツ 半世紀以上にわたりSIEB&MEYERはモータ駆動装置の開発・製造を続けてきました。 特に、高周波を必要とする高速モータ駆動において様々な業界で採用いただいております。",
+    "url": "https://www.fukudaco.co.jp/products/brands/sieb-meyer/",
+    "pass": 3
+   },
+   {
+    "quote": "Offices and Sales Partners - SIEB & MEYER — SIEB & MEYER Asia Co. Ltd. 5 Fl, No. 578, Sec. 1 Min-Sheng N. Road Kwei-Shan Hsiang Guishan Dist., Taoyuan City 33393 TAIWAN Phone: +886 3 311 5560 E-Mail: info @sieb-meyer.tw",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Offices and Sales Partners - SIEB & MEYER — SIEB & MEYER is represented worldwide. Where exactly, you can find out here!",
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Service persons - SIEB & MEYER — You would like to contact the SIEB & MEYER service team? You are at the right place!",
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "pass": 3
+   },
+   {
+    "quote": "Products - SIEB & MEYER — The CNC controls by SIEB & MEYER and the corresponding drive technology, optimized for mechanical PCB drilling, offer a system solution with the highest precision, productivity and process reliability for your machine.",
+    "url": "https://www.sieb-meyer.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "The right product for every application - SIEB & MEYER — From the initial idea to series production: SIEB & MEYER supports your project with high-performance control systems and innovative drive technology – ideally suited to your individual requirements.",
+    "url": "https://www.sieb-meyer.com/applications",
+    "pass": 3
+   },
+   {
+    "quote": "Support - SIEB & MEYER — SIEB & MEYER is the right partner for your projects. With our experience from customer-specific drive systems, which have meanwhile been produced in large series, we are at your side with advice and support from the project planning phase to series production in our company.",
+    "url": "https://www.sieb-meyer.com/support",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER USA - VFDs & PMC 9 CNC — SIEB & MEYER USA designs, manufactures and services a complete line of motion control products including our newest full-featured CNC, the PMC 9, which provides power and flexibility for the most demanding applications in the industry today.",
+    "url": "http://www.sieb-meyerusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB and MEYER AG: Revenue, Competitors, Alternatives — SIEB & MEYER was founded in 1962 and has been an internationally successful company in the field of industrial electronics since then. With around 250 employees we develop and manufacture control and drive technology.",
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "pass": 3
+   },
+   {
+    "quote": "SIEB & MEYER AG Information - RocketReachSIEB & MEYERSieb & Meyer - Overview, News & Similar companies | ZoomInfo.comSIEB and MEYER - Crunchbase Company Profile & FundingSieb & Meyer OHG., Hamburg, Germany - North Data — SIEB & MEYER was founded in 1962 and has been an internationally successful company in the field of industrial electronics since then. With around 450 employees we develop and man",
+    "url": "https://rocketreach.co/sieb-meyer-ag-profile_b455d342fc8b007e",
+    "pass": 3
+   },
+   {
+    "quote": "Sieb & Meyer - Overview, News & Similar companies | ZoomInfo.com — SIEB & MEYER AG is a successful company specializing in industrial electronics, founded in 1962, with around 290 employees worldwide. They develop and manufacture control technology and drive electronics, focusing on control systems for machine engineering and automation technology, servo amplifiers for various drives, and frequenc",
+    "url": "https://www.zoominfo.com/c/sieb--meyer-ag/207290636",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "CNC for Original Equipment Manufacturers (OEM)",
+    "url": "http://www.sieb-meyerusa.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sieb & Meyer AG - Facebook 12 people checked in here http://www.sieb-meyer.de/ +49 4131 2030 info@sieb-meyer.de Commercial & Industrial",
+    "url": "https://www.facebook.com/Sieb-Meyer-AG-206970512690375/",
+    "pass": 3
+   },
+   {
+    "quote": "Sebi Meyer - FacebookSieb Meijer Profiles - FacebookHANS CNC Drilling machine-6 spindles system: Sieb & Meyer ...Siobhan Meyer - FacebookSibyl Rhymes Meyer (@sibylmeyer) • Facebook, Connect with friendsMeyer | Siegen - Facebook Jan 23, 2025 · Neuer Remix für EntzugszKlinique & Cracky Koksberg Online! EntzugszKlinique & Cracky Koksberg - Saufen, Ficken, Drogen Nehmen (Sebi Meyer Remix) [Black... Di",
+    "url": "https://www.facebook.com/SebiMeyerMusic/",
+    "pass": 3
+   },
+   {
+    "quote": "HANS CNC Drilling machine-6 spindles system: Sieb & Meyer ... Sep 1, 2022 · HANS CNC Drilling machine-6 spindles system: Sieb & Meyer CNC84 Spindle: 180k rpm process area: 530×660mm power: 380VAC 50/60 Hz More details, please...",
+    "url": "https://www.facebook.com/keweipcb/videos/pcb-cnc-drilling-machine/756539625743371/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sieb-meyer.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sieb-meyer.de/kontakt/vertretungen-partner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sieb-meyer.de/fileadmin/08_Icon-Logos/trust_logo-fe064f96.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sieb-meyer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukudaco.co.jp/products/types/attachments/high-frequency-inverter/high-frequency-inverter01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/sieb-meyer-ag-4595060.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fukudaco.co.jp/products/brands/sieb-meyer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sieb-meyer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sieb-meyer.com/contact/service-persons",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sieb-meyer.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sieb-meyer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sieb.com/hospitality/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sieb-meyer.com/support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sieb-meyerusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/sieb-and-meyer-ag",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/sieb-meyer-ag-profile_b455d342fc8b007e",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sieb-meyer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Sieb-Meyer-AG-206970512690375/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SebiMeyerMusic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/keweipcb/videos/pcb-cnc-drilling-machine/756539625743371/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sieb & Meyer 日本 導入",
+   "results": [
+    "https://www.sieb-meyer.com/",
+    "https://www.fukudaco.co.jp/products/types/attachments/high-frequency-inverter/high-frequency-inverter01.html",
+    "https://pdf.directindustry.com/ja/pdf/sieb-meyer-ag-4595060.html",
+    "https://www.fukudaco.co.jp/products/brands/sieb-meyer/",
+    "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "https://www.fukudaco.co.jp/support/documents/uploads/docs/SD4x_20250604.pdf",
+    "https://www.fukudaco.co.jp/support/documents/uploads/docs/SD2x_20190204.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sieb & Meyer 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.netapp.com/ja/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sieb & Meyer Japan",
+   "results": [
+    "https://www.sieb-meyer.com/",
+    "https://www.sieb-meyer.com/contact/offices-and-sales-partners",
+    "https://www.sieb-meyer.com/contact/service-persons",
+    "https://www.sieb-meyer.com/products",
+    "https://www.sieb-meyer.com/applications",
+    "https://www.fukudaco.co.jp/products/brands/sieb-meyer/",
+    "https://www.fukudaco.co.jp/products/types/attachments/high-frequency-inverter/high-frequency-inverter01.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sieb & Meyer manufacturing customer case study",
+   "results": [
+    "https://www.sieb-meyer.com/",
+    "https://sieb.com/hospitality/case-studies/",
+    "https://www.sieb-meyer.com/support",
+    "http://www.sieb-meyerusa.com/",
+    "https://sieb.com/case-study/sieb-proprietary-hospitality-initiatives/",
+    "http://www.sieb-meyerusa.com/servo-amplifiers-for-customized-solutions",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sieb & Meyer white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partner.vw.com/partner",
+    "https://www.shopify.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sieb & Meyer founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/SIEB_and_MEYER_AG",
+    "https://compworth.com/company/sieb-and-meyer-ag",
+    "https://rocketreach.co/sieb-meyer-ag-profile_b455d342fc8b007e",
+    "https://www.sieb-meyer.com/",
+    "https://www.zoominfo.com/c/sieb--meyer-ag/207290636",
+    "https://www.crunchbase.com/organization/sieb-and-meyer",
+    "https://www.northdata.com/Sieb+&+Meyer+OHG.,+Hamburg/HRA+64288"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Sieb & Meyer",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/inuro/n/n4c0e865e210f",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Sieb & Meyer",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Sieb & Meyer",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Sieb & Meyer",
+   "results": [
+    "https://www.facebook.com/Sieb-Meyer-AG-206970512690375/",
+    "https://www.facebook.com/SebiMeyerMusic/",
+    "https://www.facebook.com/public/Sieb-Meijer/",
+    "https://www.facebook.com/keweipcb/videos/pcb-cnc-drilling-machine/756539625743371/",
+    "https://www.facebook.com/siobhan.meyer/",
+    "https://www.facebook.com/sibylmeyer/",
+    "https://www.facebook.com/MeyerSiegen/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sieb & Meyer note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.sieb-meyer.com/",
+    "https://www.bloomberg.com/profile/person/25802274",
+    "https://www.sieb-meyer.com/contact/service-persons",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://de.linkedin.com/in/markus-meyer-9237a7208",
+    "https://de.linkedin.com/in/markus-meyer-099393115"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sieb & Meyer X 投稿",
+   "results": [
+    "https://www.sieb-meyer.com/",
+    "https://www.sieb-meyer.com/fileadmin/04_Downloads/Downloads/CNC_Public/CNC_xx/Englisch/Interpreter_SIEB-MEYER.pdf",
+    "http://www.sieb-meyerusa.com/",
+    "https://www.sieb-meyer.de/",
+    "https://www.sieb-meyer.cn/",
+    "https://www.automation-fair.com/sieb-meyer-sd4x-drive-range-sps-2026/",
+    "https://x.com/simonmeyer_/status/2104635206439198880"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部27頁・検索12回）"
+ }
+}

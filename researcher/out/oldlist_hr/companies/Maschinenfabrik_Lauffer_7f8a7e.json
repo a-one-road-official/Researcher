@@ -1,0 +1,640 @@
+{
+ "name": "Maschinenfabrik Lauffer",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-06T03:11:34.341176+00:00",
+ "official_url": "https://lauffer.de/unternehmen/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Contact",
+    "value": "Mr. Chen Bin",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "label": "Email",
+    "value": "chen.bin@delon.cn",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Plastic Processing Technology",
+    "url": "https://lauffer.de/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "1872 legte Johann Martin Lauffer mit der Gründung seiner mechanischen Werkstatt und Schmiede in Mühlen am Neckar den Grundstein für die erfolgreiche Entwicklung von LAUFFER PRESSEN. Zunächst auf die Wartung und den Vertrieb landwirtschaftlicher Nutzmaschinen spezialisiert, stellte LAUFFER in den 1920er Jahren die erste selbstkonstruierte wasserhydraulische Presse her.",
+    "url": "https://lauffer.de/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Heute gehören wir zu den weltweit führenden Herstellern von hydraulischen und elektrischen Pressen sowie automatisierten Anlagen in den Bereichen Laminier- und Composittechnik, Kunststoff- und Umhülltechnik sowie Umformtechnik und Pulvertechnologie. Tausende unserer Maschinen und Anlagen weltweit beweisen, dass sich höchste Qualität und großes Prozesswissen im Markt durchsetzen.",
+    "url": "https://lauffer.de/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir sind international ausgerichtet und fest verwurzelt in der Region. Von unserer Firmenzentrale in Horb am Neckar aus koordinieren wir die weltweiten Vertriebs- und Serviceaktivitäten. Und hier produzieren wir auch: Über 280 Mitarbeiter entwickeln und fertigen auf über 10.000m² Fläche modernste Press- und Automatisierungslösungen für unsere Kunden auf der ganzen Welt.",
+    "url": "https://lauffer.de/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Maschinenfabrik Lauffer GmbH & Co. KG ist ein international aufgestellter Mittelständler mit starker, familiärer Prägung. Und das wollen wir auch bleiben:",
+    "url": "https://lauffer.de/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Geschäftsführer Vertrieb/Services/Marketing",
+    "url": "https://lauffer.de/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "LAUFFER PRESSEN – Forming your ideas",
+    "url": "https://lauffer.de/unternehmen/",
+    "pass": 1
+   },
+   {
+    "quote": "Plastic Processing Technology",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit unseren bundesweiten und internationalen Standorten sowie unseren Kooperationspartnern erarbeiten wir Komplettlösungen rund um die moderne Pressen-Technologie. So liefern wir Produkte für viele Branchen. Und das weltweit.",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Durch den Ausbau unserer globalen Präsenz stärken wir unsere Position auf dem internationalen Markt",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "ARBURG ist einer der weltweit führenden Hersteller von Spritzgießmaschinen. Seit über 30 Jahren kooperieren ARBURG und LAUFFER bei der Herstellung von Rundtisch Spritzgussmaschinen, die weltweit von ARBURG vertrieben werden. Ferner bietet Lauffer mit den Duroplast-Pressen der Baureihe KPA ein Maschinenprogramm, das in Kooperation mit ARBURG entwickelt wurde.",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Während MackSmaTec auf Personalisierungsmaschinen spezialisiert ist, steht Lauffer für leistungsstarke Laminierpressen und Tiepner für präzise Lösungen im Kunststoffschweißen. Durch diese enge Zusammenarbeit entstehen leistungsfähige Synergien, die es ermöglichen, ganzheitliche und individuell zugeschnittene Maschinenlösungen anzubieten.",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Die IDTech Alliance deckt damit die gesamte Prozesskette ab – von der Herstellung von Inlays und Prelams über Laminierprozesse bis hin zur Personalisierung fertiger ID-Karten sowie der Produktion von PC-Halterpages. Kunden profitieren von abgestimmten Technologien, hoher Prozesssicherheit und einem zentralen Ansprechpartner für komplexe Anforderungen.",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "The Tabernacle (PCB) Products Pte Ltd",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "#04-97 Enterprise Hub",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "No 123 Ziyun Road, Hefei, 230601, Anhui Province, China /",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "christian.preuss@intermach.de",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Technologies International / PTI",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Primorskiy prospect 137 – 1 office 352N",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "LAUFFER PRESSEN – Forming your ideas",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "harryschneider@cantv.net",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email: chen.bin@delon.cn",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail Kanadisches Büro:",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "info@bergengroupindia.com",
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Representations and Sales Partners - Maschinenfabrik Lauffer — Representations and Sales Partners - Maschinenfabrik Lauffer Maschinenfabrik Lauffer https://lauffer.de > representations-par...",
+    "url": "https://lauffer.de/en/representations-partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn — Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co.KG - Terrapinn — Maschinenfabrik Lauffer GmbH & Co.KG - Terrapinn Terrapinn https://www.terrapinn.com > exhibition",
+    "url": "https://www.terrapinn.com/exhibition/identity-week/exhibitor-maschinenfabrik-lauffer-gmbh--cokg.stm",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co. KG - Directory Detail — Maschinenfabrik Lauffer GmbH & Co. KG - Directory Detail Metal Powder Industries Federation https://my.mpif.org > Directory-Detail",
+    "url": "https://my.mpif.org/MPIF/Directory-Detail?accountid={EC330D6E-1041-EA11-A812-000D3A3B7D4E}",
+    "pass": 3
+   },
+   {
+    "quote": "Services - Maschinenfabrik Lauffer — Services - Maschinenfabrik Lauffer Maschinenfabrik Lauffer https://lauffer.de > services",
+    "url": "https://lauffer.de/en/services/",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn — Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn LinkedIn https://www.linkedin.com > posts > maschinenfabrik-lauff...",
+    "url": "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-lamination-system-activity-7270028982853488640-uk7A",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn — Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn LinkedIn https://uk.linkedin.com > company",
+    "url": "https://uk.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Company - Maschinenfabrik Lauffer — Company - Maschinenfabrik Lauffer Maschinenfabrik Lauffer https://lauffer.de > company",
+    "url": "https://lauffer.de/en/company/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn Maschinenfabrik Lauffer GmbH & Co. KG - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg?viewAsMember=true",
+    "pass": 3
+   },
+   {
+    "quote": "lauffer #formingyourideas #lamination #pcb #presssystem lauffer #formingyourideas #lamination #pcb #presssystem LinkedIn https://www.linkedin.com > posts > maschinenfabrik-lauff...",
+    "url": "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-lamination-activity-7465348197700304896-oNbQ",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co. KG | Horb am Neckar Maschinenfabrik Lauffer GmbH & Co. KG | Horb am Neckar Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/LaufferPressen/",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Lauffer GmbH & Co. KG - Facebook Maschinenfabrik Lauffer GmbH & Co. KG - Facebook Facebook https://www.facebook.com > LaufferPressen > photos",
+    "url": "https://www.facebook.com/LaufferPressen/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "FAKUMA 2026 - Maschinenfabrik Lauffer GmbH & Co. KG FAKUMA 2026 - Maschinenfabrik Lauffer GmbH & Co. KG Facebook https://www.facebook.com > LaufferPressen > posts > fak...",
+    "url": "https://www.facebook.com/LaufferPressen/posts/fakuma-2026-noch-kein-ticketdie-fakuma-steht-kurz-bevor-und-wir-freuen-uns-schon/1973822586870354/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://lauffer.de/unternehmen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lauffer.de/vertretungen-partner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.directindustry.com/ja/prod/lauffer-pressen-gmbh-co-kg-maschinenfabrik-74126.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://jglobal.jst.go.jp/public/200902043404571756",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://medias.schaeffler.jp/en/p/2905255",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://new.express.adobe.com/webpage/5FUrfX8pgsRLI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.fudohsan.jp/company/11424",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nipponen.co.jp/gaiyou.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F4839",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.directindustry.com/ja/prod/lauffer-pressen-gmbh-co-kg-maschinenfabrik/product-74126-1356149.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terrapinn.com/exhibition/identity-week/exhibitor-maschinenfabrik-lauffer-gmbh--cokg.stm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962_BZRy-1sOGWTn-Sm1oRiXlwAMKxxI511jU2NrLe-RFFIw1VwT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.terrapinn.com/exhibition/identity-week/exhibitor-maschinenfabrik-lauffer-gmbh--cokg.stm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-lamination-system-activity-7270028982853488640-uk7A",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-lamination-system-activity-7270028982853488640-uk7A",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://all4-pcb.us/lauffer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg?viewAsMember=true",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-lamination-activity-7465348197700304896-oNbQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LaufferPressen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LaufferPressen/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LaufferPressen/posts/fakuma-2026-noch-kein-ticketdie-fakuma-steht-kurz-bevor-und-wir-freuen-uns-schon/1973822586870354/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-lamination-activity-7465348197700304896-oNbQ",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Maschinenfabrik Lauffer 日本 導入",
+   "results": [
+    "https://www.directindustry.com/ja/prod/lauffer-pressen-gmbh-co-kg-maschinenfabrik-74126.html",
+    "http://jglobal.jst.go.jp/public/200902043404571756",
+    "https://medias.schaeffler.jp/en/p/2905255",
+    "https://new.express.adobe.com/webpage/5FUrfX8pgsRLI",
+    "https://www.youtube.com/watch?v=FuirSGKEJZY",
+    "https://www.youtube.com/watch?v=vkhm9QC4_zc",
+    "https://www.hatebur.com/fileadmin/Files/downloads/magazine/JP/_fileadmin_downloads_downloadbereich_netshape_jp_Hatebur_Netshape_17_1_jp.pdf",
+    "https://multivac-jp.com/lic/",
+    "https://haken.en-japan.com/stl_P023003/machineoperator/?sorttype=12",
+    "https://lauffer.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Maschinenfabrik Lauffer 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.fudohsan.jp/company/11424",
+    "https://www.nipponen.co.jp/gaiyou.htm",
+    "https://www.yolo-japan.com/ja/work/company/4839",
+    "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "https://next.gaishishukatsu.com/companies/2878",
+    "https://www.jimtof.org/search/jp/ExhibitorDetails?b=E6012",
+    "https://www.aeroexpo.online/ja/seizomoto-aero/kiwado-2522.html",
+    "https://axel-search.as-1.co.jp/asone/maker/MH16161/",
+    "https://jobtalk.jp/company_archives/5960009",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Maschinenfabrik Lauffer Japan",
+   "results": [
+    "https://lauffer.de/en/representations-partners/",
+    "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "https://www.directindustry.com/ja/prod/lauffer-pressen-gmbh-co-kg-maschinenfabrik/product-74126-1356149.html",
+    "https://www.terrapinn.com/exhibition/identity-week/exhibitor-maschinenfabrik-lauffer-gmbh--cokg.stm",
+    "https://my.mpif.org/MPIF/Directory-Detail?accountid={EC330D6E-1041-EA11-A812-000D3A3B7D4E}",
+    "https://www.aeroexpo.online/prod/lauffer-gmbh-co-kg-maschinenfabrik/product-183026-33104.html",
+    "https://all4-pcb.us/lauffer/",
+    "https://lauffer.de/en/",
+    "https://www.laufferusa.com/",
+    "https://lauffer.de/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Maschinenfabrik Lauffer manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962_BZRy-1sOGWTn-Sm1oRiXlwAMKxxI511jU2NrLe-RFFIw1VwT",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://markforged.com/resources/case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://www.oracle.com/apac/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "http://www.laufferusa.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Maschinenfabrik Lauffer white label OR reseller OR partner program",
+   "results": [
+    "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "https://lauffer.de/en/services/",
+    "https://www.terrapinn.com/exhibition/identity-week/exhibitor-maschinenfabrik-lauffer-gmbh--cokg.stm",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-lamination-system-activity-7270028982853488640-uk7A",
+    "https://iconnect007.com/article/133393/lauffer-pressen-celebrates-150th-anniversary-with-3-days-of-activities/133396/pcb",
+    "https://www.directindustry.com/prod/lauffer-pressen-gmbh-co-kg-maschinenfabrik/product-74126-1633481.html",
+    "https://www.idtech-alliance.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://all4-pcb.us/lauffer/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Maschinenfabrik Lauffer founded funding employees revenue",
+   "results": [
+    "https://uk.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "https://lauffer.de/en/company/",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-lamination-system-activity-7270028982853488640-uk7A",
+    "https://all4-pcb.us/lauffer/",
+    "https://www.owler.com/company/faulhaber",
+    "https://getlatka.com/companies/langfuse.com",
+    "https://pitchbook.com/profiles/company/168829-30",
+    "http://www.laufferusa.com/laminations.php",
+    "http://www.laufferpressen.de/en/homepage",
+    "https://prospeo.io/c/maschinenfabrik-lauffer-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Maschinenfabrik Lauffer",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/diparururun",
+    "https://note.com/seigo77",
+    "https://note.com/urumaicizhi",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/minam_oto/n/n8876bd50f256"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Maschinenfabrik Lauffer",
+   "results": [
+    "https://x.com/LaufferPressen",
+    "https://x.com/NiklasLauffer",
+    "https://x.com/Robert_Lauffer",
+    "https://x.com/AndreaLaufferMD",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/LauferGroup",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/Laufer"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Maschinenfabrik Lauffer",
+   "results": [
+    "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg?viewAsMember=true",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-lamination-activity-7465348197700304896-oNbQ",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-hkpca2026-activity-7533790843653087232-WN7q",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-lamination-system-activity-7270028982853488640-uk7A",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-dh-activity-7308433970231214081-2pO1",
+    "https://de.linkedin.com/in/christof-lauffer",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-tradefairs-activity-7534571007802556416-zElC",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-trustech-activity-7533559035963314176-eSsn",
+    "https://de.linkedin.com/in/martin-huff-320848112"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Maschinenfabrik Lauffer",
+   "results": [
+    "https://www.facebook.com/LaufferPressen/",
+    "https://www.facebook.com/LaufferPressen/photos/",
+    "https://www.facebook.com/LaufferPressen/posts/zeitsprung-150-jahre-lauffer-pressen-einer-der-ersten-maschinentypen-die-lauffer/7374042912613479/",
+    "https://www.facebook.com/LaufferPressen/posts/fakuma-2026-noch-kein-ticketdie-fakuma-steht-kurz-bevor-und-wir-freuen-uns-schon/1973822586870354/",
+    "https://www.facebook.com/LaufferPressen/posts/heute-sind-wir-wieder-mit-ausbildungsm%C3%B6glichkeiten-bei-lauffer-unterwegs-und-auf/1199941684258452/",
+    "https://www.facebook.com/LaufferPressen/posts/fakuma-2026-wir-sind-ganz-aufgeregt-der-countdown-l%C3%A4uft-und-wir-freuen-uns-schon/1956062388646374/",
+    "https://www.facebook.com/LaufferPressen/posts/interview-mit-marcel-plocher-zur-ausbildung-bei-lauffer-marcel-sie-absolvieren-b/1725781977439629/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Lauffer note 社長",
+   "results": [
+    "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "https://lauffer.de/en/company/",
+    "https://www.laufferusa.com/",
+    "https://all4-pcb.us/lauffer/",
+    "https://zicomelectronics.com/lauffer/",
+    "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg?viewAsMember=true",
+    "https://www.youtube.com/watch?v=XbcDM0RJphA",
+    "http://www.laufferpressen.de/en/homepage",
+    "https://lauffer.de/en/services/",
+    "https://lauffer.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Maschinenfabrik Lauffer X 投稿",
+   "results": [
+    "https://www.linkedin.com/company/maschinenfabrik-lauffer-gmbh-co-kg",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-formingyourideas-lamination-activity-7465348197700304896-oNbQ",
+    "https://lauffer.de/en/company/",
+    "https://www.youtube.com/watch?v=-8dP9ftPPXs",
+    "https://www.linkedin.com/posts/maschinenfabrik-lauffer-gmbh-co-kg_lauffer-lamination-system-activity-7270028982853488640-uk7A",
+    "https://www.instagram.com/lauffer_pressen/",
+    "https://www.laufferusa.com/",
+    "https://all4-pcb.us/lauffer/",
+    "https://lauffer.de/en/",
+    "https://lauffer.de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

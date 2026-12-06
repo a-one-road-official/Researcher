@@ -8,11 +8,16 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-12-03T04:19:04.850875+00:00",
+ "researched_at": "2026-12-06T02:56:54.619667+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/casting_galante/n/n0caf0dee5629",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
     "status": "ok",
@@ -29,59 +34,114 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kakizaway/n/n0922fa9c4878",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/ote_walk/n/n84135dbb9b34",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/miraikyoso/n/n71ef349a6d1c",
+    "url": "https://note.com/kakizaway/n/n0922fa9c4878",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://teikoku-no1.jp/industry-research",
+    "url": "https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/csrreports30report.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://timewell.jp/columns/market-sizing-tam-sam-som",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://dataimpulse.com/ja-jp/blog/market-research-data-sources/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://imini.com/ja/blogs/ai-market-sizing-workflow",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://walkand.co.jp/market-research-method/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.researchgate.net/publication/376835021_Tackling_Inaccurate_Sample_Size_Estimation_using_Risk_of_Bias",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.census.gov/content/dam/Census/programs-surveys/sipp/methodology/FSRDC+Disclosure+Avoidance+Methods+Handbook+v.4.pdf",
-    "status": "http_404",
     "method": "pdf"
    },
    {
-    "url": "https://www.nationalacademies.org/read/27056/chapter/3",
+    "url": "https://www.mysource.jp/knowledge/ai-market-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hybrid-analysis.com/sample/796cd308d3134d021356c0db1831c089db73d03aac07d28cbe77958163c79d57/5a4ff9777ca3e1202016fbf3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pomalo/n/neaceff232090",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/read0145764/misc/15703628",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/macromill/n/nf0dc862af940",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.bloombergconnects.org/ja-JP/guide/2121-design-sight/item/3c293641-8ded-40c0-9167-c3949a3e3288",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115721",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://htq.minpaku.ac.jp/databases/kaufman/pages/0236.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dataguidance.com/notes/ja-",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bizreach.jp/static/articles/jf-098/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://i-myrefer.jp/corp/download/409/input",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.intage.co.jp/service/glossary/3096/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketing-prod.qualtrics.com/ja/market-research/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.asmarq.co.jp/column/column-cat/researchercolumn/representativeness_sample/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jmro.co.jp/amr00045/",
     "status": "http_403",
     "method": "http"
+   },
+   {
+    "url": "https://www.gminsights.com/ja/customer-faq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sprocket.bz/blog/20220928-marketing_research.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catalogofbias.org/biases/industry-sponsorship-bias/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6187765/",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-07",
@@ -89,14 +149,19 @@
     "method": "http"
    },
    {
-    "url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+    "url": "https://embassy.science/wiki/Theme:B962d39b-ee34-4562-951c-5193700beff6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.census.gov/content/dam/Census/programs-surveys/sipp/methodology/FSRDC-Disclosure-Avoidance-Methods-Handbook.pdf",
+    "url": "https://www.m3global.com/blog-managing-conflicts-of-interest-in-Industry-sponsored-market-research.html",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18667655/",
+    "status": "http_203",
+    "method": "http"
    }
   ]
  },
@@ -104,174 +169,210 @@
   {
    "query": "食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか） site:note.com",
    "results": [
+    "https://note.com/casting_galante/n/n0caf0dee5629",
     "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
     "https://note.com/shijochosa_labo/n/n7648b1cfab60",
     "https://note.com/moritomokyan/n/n8549d50bb719",
-    "https://note.com/kakizaway/n/n0922fa9c4878",
     "https://note.com/ote_walk/n/n84135dbb9b34",
+    "https://note.com/kakizaway/n/n0922fa9c4878",
     "https://note.com/miraikyoso/n/n71ef349a6d1c",
-    "https://note.com/manabi_nobinobi/n/n0fc1a0e9d5df"
+    "https://note.com/makememo/n/n7ae565d6e7f0"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/csrreports30report.pdf",
+    "https://www.mysource.jp/knowledge/ai-market-research",
+    "https://hybrid-analysis.com/sample/796cd308d3134d021356c0db1831c089db73d03aac07d28cbe77958163c79d57/5a4ff9777ca3e1202016fbf3",
+    "https://note.com/pomalo/n/neaceff232090",
+    "https://researchmap.jp/read0145764/misc/15703628",
+    "https://note.com/macromill/n/nf0dc862af940",
+    "https://www.dcmarketinsights.com/ja/research-methodology",
+    "https://curumi.co.jp/case-studies/market-competitor-research-agent",
+    "https://kiraresearch.com/ja/methodology"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://guides.bloombergconnects.org/ja-JP/guide/2121-design-sight/item/3c293641-8ded-40c0-9167-c3949a3e3288",
+    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115721",
+    "https://htq.minpaku.ac.jp/databases/kaufman/pages/0236.html",
+    "https://www.dataguidance.com/notes/ja-",
+    "https://www.bizreach.jp/static/articles/jf-098/",
+    "https://i-myrefer.jp/corp/download/409/input",
+    "https://researchmap.jp/mizukitsuboi/presentations/52459560/attachment_file.pdf",
+    "https://www.77rc.co.jp/article_source/data/newsrelease/files/b1fcd62a1c0c706ac71dfcb54608b1c7ae0b21f0.pdf",
+    "https://karunaguide.com/ja/features/analytics-reporting",
+    "https://www.justsystems.com/jp/marketing-research/article/market-research/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか） 事例",
    "results": [
-    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "https://insight.rakuten.co.jp/knowledge/column/column034/",
-    "https://teikoku-no1.jp/industry-research",
-    "https://timewell.jp/columns/market-sizing-tam-sam-som",
-    "https://dataimpulse.com/ja-jp/blog/market-research-data-sources/",
-    "https://imini.com/ja/blogs/ai-market-sizing-workflow",
-    "https://walkand.co.jp/market-research-method/"
+    "https://www.intage.co.jp/service/glossary/3096/",
+    "https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/csrreports30report.pdf",
+    "https://marketing-prod.qualtrics.com/ja/market-research/",
+    "https://www.asmarq.co.jp/column/column-cat/researchercolumn/representativeness_sample/",
+    "https://jmro.co.jp/amr00045/",
+    "https://www.gminsights.com/ja/customer-faq",
+    "https://www.sprocket.bz/blog/20220928-marketing_research.html",
+    "https://hybrid-analysis.com/sample/e78e101cdd61fa900c7693366fa75bd9c223c3ff87fd029f2371aaef6b983913/684b089428e44b5ad902690e",
+    "https://curumi.co.jp/case-studies/market-competitor-research-agent",
+    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "reconciling conflicting market research estimates methodology disclosure sample size sponsor bias",
    "results": [
-    "https://www.researchgate.net/publication/376835021_Tackling_Inaccurate_Sample_Size_Estimation_using_Risk_of_Bias",
-    "https://www.census.gov/content/dam/Census/programs-surveys/sipp/methodology/FSRDC+Disclosure+Avoidance+Methods+Handbook+v.4.pdf",
-    "https://www.nationalacademies.org/read/27056/chapter/3",
+    "https://catalogofbias.org/biases/industry-sponsorship-bias/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6187765/",
     "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-07",
-    "https://aapor.org/standards-and-ethics/disclosure-standards/",
-    "https://www.census.gov/content/dam/Census/programs-surveys/sipp/methodology/FSRDC-Disclosure-Avoidance-Methods-Handbook.pdf",
-    "https://www.jameslindlibrary.org/articles/sponsorship-bias-in-clinical-trials-growing-menace-or-dawning-realisation/"
+    "https://embassy.science/wiki/Theme:B962d39b-ee34-4562-951c-5193700beff6",
+    "https://www.m3global.com/blog-managing-conflicts-of-interest-in-Industry-sponsored-market-research.html",
+    "https://pubmed.ncbi.nlm.nih.gov/18667655/",
+    "https://www.drugdiscoverynews.com/sponsorship-effect-how-drug-manufacturers-bias-clinical-trials-16178",
+    "https://www.govinfo.gov/content/pkg/FR-1998-09-16/html/98-24754.htm",
+    "https://www.fcc.gov/reports-research/working-papers/measurement-error-and-misspecification-demand-based-diversion-ratios",
+    "https://www.researchgate.net/publication/376835021_Tackling_Inaccurate_Sample_Size_Estimation_using_Risk_of_Bias"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか）",
    "results": [
-    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "https://note.com/kakizaway/n/n0922fa9c4878",
-    "https://note.com/shijochosa_labo/n/n7648b1cfab60",
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://note.com/oh1ta/n/nbe59fdb76e4f",
-    "https://note.com/manabi_nobinobi/n/n0fc1a0e9d5df",
-    "https://note.com/miraikyoso/n/n71ef349a6d1c"
+    "https://note.com/casting_galante/n/n0caf0dee5629"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 1
   },
   {
    "query": "site:x.com 食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか）",
-   "results": [
-    "https://jf.x.com/images/media-preview/2113881047280886053",
-    "https://jf.x.com/images/media-preview/2091067651040870832",
-    "https://x.com/tokuyobi/status/2060647415372259783",
-    "https://x.com/tarantula_ds_/status/2077528824972284197",
-    "https://x.com/grok/status/2125441753670885818",
-    "https://x.com/tomizawayutaka/article/2109846840900567482",
-    "https://x.com/yusaku_takeda/status/2070727315630305575"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか）",
    "results": [
+    "https://www.linkedin.com/help/linkedin/answer/a553615?lang=ja",
     "https://jp.linkedin.com/pulse/競合調査にlinkedinを活用海外市場での立ち位置を把握する方法-嘉一-中島-vjpyc",
     "https://jp.linkedin.com/pulse/how-conduct-comprehensive-market-analysis-srishti-tandon-qqujc?tl=ja",
-    "https://jp.linkedin.com/posts/woo-seop-shin-0b23251a0_新規事業におけるtamsamsom推定audit-modeが不可欠な理由-activity-7373892778302488576-N3ug",
     "https://jp.linkedin.com/posts/祐太-惠良-恵良祐太331b_市場規模の数字を作るたびに推計の但し書きが増えていませんか-調査会社のレポート-activity-7522492645907193856-B69A",
+    "https://jp.linkedin.com/posts/woo-seop-shin-0b23251a0_新規事業におけるtamsamsom推定audit-modeが不可欠な理由-activity-7373892778302488576-N3ug",
     "https://www.linkedin.com/pulse/ターゲット国を絞り込む海外営業のための市場調査入門-嘉一-中島-peemc/",
     "https://www.linkedin.com/pulse/今日の経済環境でtam潜在市場を拡大させる方法-idcjapan-e05jc",
     "https://jp.linkedin.com/pulse/why-market-research-matters-choosing-between-syndicated-iuvdc?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com 食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか）",
    "results": [
-    "https://www.facebook.com/recycletsushin/posts/速報リユース経済新聞が独自にリユース市場規模の推計を行ったところ2024年の市場規模は前年比45増の33兆円となった調査対象とした2009年以降15年連続で拡大/1393305849467791/",
+    "https://ja-jp.facebook.com/business/help/1098122253564910",
     "https://www.facebook.com/KankyoJpn.gov/posts/環境省は環境産業の市場規模雇用規模等の推計結果をまとめた環境産業の市場規模雇用規模等に関する報告書を毎年公表していますこの度令和７年度報告書2024年調査結果を/1348211457402361/",
-    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリーインターネット広告市場に関する調査を実施2025年2024年度の国内インターネット広告市場規模は3兆5834億円2029年度には5兆6768/1301249212017175/",
-    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリー介護dx市場に関する調査を実施2025年2024年度の介護dx市場5分野計は545億7600万円と推計介護人材不足の中介護スタッフの業務負担/1347329327409163/",
+    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリー惣菜中食米飯市場に関する調査を実施2026年2025年度の日配惣菜米飯市場は前年度比1026の10兆5218億円加工惣菜米飯市場は前年度比1/1592051452936948/",
     "https://www.facebook.com/tmlibrary/photos/319水1400市場調査マーケティングの強い味方-東京都立中央図書館-の活用方法オンライン開催要申込tokyo創業ステーション-主催これから起業をされる方起業し/1020418363450755/",
-    "https://www.facebook.com/NHKLearning/posts/中高校生向け数学番組アクティブ１０-マスと-今回のテーマは標本調査-放送eテレ-18金前055木曜深夜再放送15金前055-22金29金後330httpswww/832816353959043/",
-    "https://www.facebook.com/csrsurvey.taiwan/photos/-2026-資料科學漫步資料科學敘事挑戰賽正式開放報名由-中研院統計所-主辦本專題中心協辦以六個資料庫做為分析素材-內政大數據模擬資料家庭動態調查臺灣傳播調查資/1470640988416905/"
+    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリー介護dx市場に関する調査を実施2025年2024年度の介護dx市場5分野計は545億7600万円と推計介護人材不足の中介護スタッフの業務負担/1347329327409163/",
+    "https://www.facebook.com/horei.gis/posts/中小受託事業者との取引に関する調査令和8年度中小受託事業者との取引に関する調査を実施しています-中小企業庁-特設サイト-中小企業庁は取適法の規定に基づき受託取引/1653107256686060/",
+    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリーインターネット広告市場に関する調査を実施2025年2024年度の国内インターネット広告市場規模は3兆5834億円2029年度には5兆6768/1301249212017175/",
+    "https://www.facebook.com/keichoken/photos/tmkgktklpsを組み合わせて用いるハイブリッド投資ストラクチャー法的な観点から解説します1月25日-木-13301630tmkgktklpsからなるハイブ/1088669599139495/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "http://www.erimo-works.com/nicky/nickylog00019.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
   },
   {
    "query": "食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか） X 投稿",
    "results": [
-    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "https://insight.rakuten.co.jp/knowledge/column/column034/",
-    "https://timewell.jp/columns/market-sizing-tam-sam-som",
-    "https://dataimpulse.com/ja-jp/blog/market-research-data-sources/",
-    "https://imini.com/ja/blogs/ai-market-sizing-workflow",
-    "https://note.com/moritomokyan/n/n8549d50bb719",
-    "https://teikoku-no1.jp/industry-research"
+    "https://www.stat.go.jp/data/kkj/kekka/report/2019/pdf/2019furoku_2.pdf",
+    "https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/csrreports30report.pdf",
+    "https://www.acams.org/ja/training/webinars/afc-trends-typologies-detecting-complex-bribery-in-high-risk-scenarios",
+    "https://www.fsa.go.jp/common/law/amlcft/amlcftgl_faq.pdf",
+    "https://www.dataguidance.com/notes/ja-",
+    "https://www.foresight.jp/blog/fp/archives/8084",
+    "https://quizlet.com/jp/601244784/%E8%B2%BF%E6%98%93%E5%AE%9F%E5%8B%99%E6%A4%9C%E5%AE%9A2%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E5%A5%91%E7%B4%84-flash-cards/",
+    "https://www.bizreach.jp/static/articles/jf-098/",
+    "https://release.nikkei.co.jp/attach_file/0525476_02.pdf",
+    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "reconciling conflicting market research estimates methodology disclosure sample size sponsor bias site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/advice/1/your-market-research-shows-conflicting-data-lcmmf",
     "https://www.linkedin.com/advice/3/youre-faced-conflicting-results-market-research-euxnc",
-    "https://pe.linkedin.com/advice/3/your-market-analysis-reveals-conflicting-data-sources-kk9jf",
-    "https://pe.linkedin.com/advice/3/how-would-you-navigate-conflicting-data-when-pnkze",
-    "https://www.linkedin.com/advice/3/youre-facing-conflicting-market-research-results-5ejpe",
-    "https://www.linkedin.com/advice/3/youre-faced-conflicting-data-market-research-how-yvuee",
-    "https://www.linkedin.com/advice/0/your-team-divided-market-research-findings-how-ceadc"
+    "https://www.linkedin.com/posts/david-innocent-5427a3199_bias-is-one-of-the-biggest-threats-to-credible-activity-7487418043212496897-sOF7",
+    "https://www.linkedin.com/posts/nacke_research-phd-bias-activity-7366437766940745728-9rkI",
+    "https://www.linkedin.com/posts/stephenranjan_identifying-and-mitigating-bias-in-multiple-activity-7495461351499407362-U16b",
+    "https://www.linkedin.com/posts/maxwell-uduafemhe_surveydesign-researchmethodology-dataquality-activity-7508868739208232960-Opqq",
+    "https://www.linkedin.com/top-content/sales/market-research-for-sales/fixing-ignored-market-research-messages/",
+    "https://www.linkedin.com/posts/drsamirahosseini_understand-research-biases-and-avoid-them-activity-7370788043336605696-TYlx",
+    "https://www.linkedin.com/posts/baak_researchmethodology-evidencehierarchy-activity-7252917574508646400-5qs6",
+    "https://www.linkedin.com/posts/mitchelldr_i-co-authored-a-paper-last-year-almost-nobody-activity-7523436565889527808-3rEz",
+    "https://www.linkedin.com/top-content/productivity/improving-research-outcomes/reducing-misunderstandings-in-clinical-research/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ17頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ17頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ17頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ17頁・検索12回）",
-  "実例": "記載なし（読んだ17頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-07T01:06:28.410729+00:00"
 }

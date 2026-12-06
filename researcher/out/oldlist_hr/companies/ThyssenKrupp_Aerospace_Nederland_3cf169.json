@@ -1,0 +1,516 @@
+{
+ "name": "ThyssenKrupp Aerospace Nederland",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T03:40:24.972010+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "ThyssenKrupp Aerospace Nederland - Overview, News & Similar ... — View ThyssenKrupp Aerospace Nederland (www.thyssenkruppaerospace.com) location , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586",
+    "pass": 3
+   },
+   {
+    "quote": "ThyssenKrupp Aerospace Nederland - Overview, News & Similar ... — About ThyssenKrupp Aerospace Nederland ThyssenKrupp Aerospace Nederland BV is a company that operates in the Aerospace & Defense industry. It employs 50to99 people and has 10Mto25M of revenue. Explore more",
+    "url": "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586",
+    "pass": 3
+   },
+   {
+    "quote": "Thyssenkrupp Aerospace Nederland BV Information - RocketReachthyssenkrupp Aerospace Revenue, Funding & ValuationFacts & Figures - thyssenkruppthyssenkrupp Aerospace Information - RocketReachthyssenkrupp Aerospace NetherlandsReporting and Publications I thyssenkrupp — Thyssenkrupp Aerospace Nederland BV is an Airlines/Aviation, Metals & Minerals, and Metals & Mining company located in Essen, Nordrh",
+    "url": "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "BurgerAED (@AEDassist) / X Sander Greve heeft zijn BurgerAED ontvangen van sponsor thyssenkrupp Aerospace Nederland. thyssenkruppaerospace.com",
+    "url": "https://x.com/AEDassist",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "thyssenkrupp - Facebookthyssenkrupp Materials Nederland | Veghel - FacebookTMX Aerospace / ThyssenKrupp - FacebookThyssenKrupp Materials Nederland BV - Facebook 4 days ago · Who knew industrial production could sound this satisfying? 👀🔊 Turn up the volume and enjoy some ASMR straight from our thyssenkrupp Automotive Technology production. May 13, 2025 · Als groothandelaar voor de metaalverwerkende",
+    "url": "https://www.facebook.com/thyssenkrupp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%83%E3%82%BB%E3%83%B3%E3%82%AF%E3%83%AB%E3%83%83%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thyssenkrupp-aerospace.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkmsgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thyssenkrupp-aerospace.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ucpcdn.thyssenkrupp.com/_binary/tkMXAerospace/28030888-b9e2-4243-81bc-c62e7ce31d2f/tka_flyer_en_plate_products.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXBE/assets.files/downloads/thyssenkrupp_aerospace___raw_material_inventories.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/thyssenkrupp-aerospace",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://d2zo35mdb530wx.cloudfront.net/_binary/tkMXAerospace/573668c5-903b-42ff-94bc-e853b43cd028/tka_flyer_en_3pl.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/thyssenkrupp-aerospace-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thyssenkrupp.com/en/investor-relations/facts-and-figures",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AEDassist",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thyssenkrupp/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ThyssenKrupp Aerospace Nederland",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.cybo.com/NL-biz/thyssenkrupp-aerospace-nederland",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "https://www.fme.nl/onze-leden/thyssenkrupp-aerospace-nederland",
+    "https://www.thyssenkrupp-materials.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ThyssenKrupp Aerospace Nederland",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.cybo.com/NL-biz/thyssenkrupp-aerospace-nederland",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586",
+    "https://www.fme.nl/onze-leden/thyssenkrupp-aerospace-nederland",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland 株式会社",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "https://www.cybo.com/NL-biz/thyssenkrupp-aerospace-nederland",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＴｈｙｓｓｅｎＫｒｕｐｐ　Ａｅｒｏｓｐａｃｅ　Ｎｅｄｅｒｌａｎｄ",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586",
+    "https://www.thyssenkrupp.com/en",
+    "https://www.cybo.com/NL-biz/thyssenkrupp-aerospace-nederland",
+    "https://www.infobel.com/nl/netherlands/thyssenkrupp_aerospace_nederland/venlo/NL103283232-0773249999/businessdetails.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKruppAerospaceNederland",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.cybo.com/NL-biz/thyssenkrupp-aerospace-nederland",
+    "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "https://www.cylex.nl/bedrijf/thyssenkrupp-aerospace-nederland-bv-11206653.html",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/spezialwerkstoffe/link-Spezialwerkstoffe---Lieferung-von-hochwertigen-und-seltenen-Metallen.pdf",
+    "https://drimble.nl/bedrijf/venlo/28332237/thyssenkrupp-aerospace-nederland.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland Japan",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "https://www.thyssenkrupp.com/en",
+    "https://www.thyssenkrupp-materials-services.com/en/press-detail/thyssenkrupp-aerospace-debuts-under-its-new-name-tk-accelis-supply-chain-solutions-at-farnborough-international-airshow-314257",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland 日本",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "https://www.thyssenkrupp.com/en",
+    "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppRHQAPJapan/assets.files/about-us/publications/brochure_japan_en.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland K.K.",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.cybo.com/NL-biz/thyssenkrupp-aerospace-nederland",
+    "https://www.thyssenkrupp-materials.nl/",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "https://www.fme.nl/onze-leden/thyssenkrupp-aerospace-nederland"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ティッセンクルップ",
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppRHQAPJapan/assets.files/about-us/publications/brochure_japan_en.pdf",
+    "https://www.thyssenkrupp.com/en",
+    "https://www.thyssenkrupp-automotive-technology.com/ja/tk-automotive-japan",
+    "https://www.daily-cargo.com/news/aviation/2026/11/181338/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "https://www.tkmsgroup.com/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland Japan",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "https://www.thyssenkrupp.com/en",
+    "https://www.thyssenkrupp-materials-services.com/en/press-detail/thyssenkrupp-aerospace-debuts-under-its-new-name-tk-accelis-supply-chain-solutions-at-farnborough-international-airshow-314257",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland manufacturing customer case study",
+   "results": [
+    "https://ucpcdn.thyssenkrupp.com/_binary/tkMXAerospace/28030888-b9e2-4243-81bc-c62e7ce31d2f/tka_flyer_en_plate_products.pdf",
+    "https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXBE/assets.files/downloads/thyssenkrupp_aerospace___raw_material_inventories.pdf",
+    "https://www.casestudies.com/customer/thyssenkrupp-aerospace",
+    "https://d2zo35mdb530wx.cloudfront.net/_binary/tkMXAerospace/573668c5-903b-42ff-94bc-e853b43cd028/tka_flyer_en_3pl.pdf",
+    "https://www.casestudies.com/company/microsoft-dynamics-365/case-study/thyssenkrupp-aerospace-provides-efficient-supply-chain-services-to-aircraft-manufacturers-and-subcontractors-with-materials-as-a-service",
+    "https://d2zo35mdb530wx.cloudfront.net/_binary/tkMXAerospace/859ada9d-3dee-4051-ac3d-b996c29f2cd8/tka_flyer_en_125x210mm_cnc-machining.pdf",
+    "https://www.thyssenkrupp-aerospace.com/en/thought-leadership/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://partner.vw.com/partner",
+    "https://partner.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/thyssenkrupp-aerospace-nederland-bv/1119289586",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "https://prospeo.io/c/thyssenkrupp-aerospace-revenue",
+    "https://www.thyssenkrupp.com/en/investor-relations/facts-and-figures",
+    "https://rocketreach.co/thyssenkrupp-aerospace-profile_b4121c46ff82ed45",
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp.com/en/investor-relations/reporting-and-publications"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ThyssenKrupp Aerospace Nederland",
+   "results": [
+    "https://note.com/syunki0910",
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/keigosakatsume",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ThyssenKrupp Aerospace Nederland",
+   "results": [
+    "https://x.com/thyssenkrupp_en",
+    "https://x.com/",
+    "https://x.com/AEDassist",
+    "https://help.x.com/en/using-x",
+    "https://x.com/TKE_Global",
+    "https://x.com/tkM_UK",
+    "https://x.com/Herve_Morin/status/2111367730666303981"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ThyssenKrupp Aerospace Nederland",
+   "results": [
+    "https://www.linkedin.com/company/tk-accelis-aerospace/",
+    "https://www.linkedin.com/posts/thyssenkrupp-aerospace_aerospace-materials-in-the-benelux-activity-7414980473296297984-iSKn",
+    "https://nl.linkedin.com/company/thyssenkrupp",
+    "https://dm.linkedin.com/company/thyssenkrupp-aerospace?trk=public_profile_topcard-current-company",
+    "https://nl.linkedin.com/in/lisbethjacobs",
+    "https://in.linkedin.com/in/dharmapal-m-k-13570a43",
+    "https://by.linkedin.com/company/thyssenkrupp-materials-nederland"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ThyssenKrupp Aerospace Nederland",
+   "results": [
+    "https://www.facebook.com/Thyssenkrupp-Aerospace-144093658975619/",
+    "https://www.facebook.com/ThyssenKrupp-Aerospace-Ltd-610293199064509/",
+    "https://www.facebook.com/Thyssenkrupp-Nederland-Holding-187566304428789/",
+    "https://www.facebook.com/thyssenkrupp/",
+    "https://www.facebook.com/thyssenkrupp-Materials-Nederland-167833709937733/",
+    "https://www.facebook.com/TMX-Aerospace-ThyssenKrupp-455285714568831/",
+    "https://www.facebook.com/ThyssenKrupp-Materials-Nederland-BV-135836889809055/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland note 社長",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.thyssenkrupp.com/en/company/leadership/executive-board",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-management_b5d6cd3ef42e3384",
+    "https://www.thyssenkrupp.com/en/company/leadership/ceos-of-the-businesses",
+    "https://rocketreach.co/thyssenkrupp-aerospace-nederland-bv-profile_b5d6cd3ef42e3384",
+    "https://www.datocapital.nl/companies/Thyssenkrupp-Aerospace-Nederland-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ThyssenKrupp Aerospace Nederland X 投稿",
+   "results": [
+    "https://www.thyssenkrupp-aerospace.com/en/company/locations/netherlands",
+    "https://www.thyssenkrupp-aerospace.com/",
+    "https://www.thyssenkrupp.com/en/industries-and-products/industry-solutions/aerospace",
+    "https://ucpcdn.thyssenkrupp.com/_binary/UCPthyssenkruppBAMaterialsAerospace/en/special-materials/link-Special-Materials---Supply-of-high-grade-and-hard-to-find-metals.pdf",
+    "https://www.thyssenkrupp-materials.nl/",
+    "https://www.thyssenkrupp.com/en",
+    "https://www.thyssenkrupp-materials-na.com/company/where-to-buy/locations-by-division"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

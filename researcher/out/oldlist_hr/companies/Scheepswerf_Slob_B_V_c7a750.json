@@ -1,0 +1,548 @@
+{
+ "name": "Scheepswerf Slob B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T02:57:41.528413+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "INFORMATION FOR SHIPYARD Scheepswerf Slob B.V. Live ... — INFORMATION FOR SHIPYARD Scheepswerf Slob B.V. Live ... Marine Traffic Org https://www.marinetraffic.org > Schee...",
+    "url": "https://www.marinetraffic.org/shipyards/Netherlands/Papendrecht/Scheepswerf-Slob-B.V.",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Scheepswerf SLOB B.V. - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Scheepswerf-SLOB-BV-105326865288739/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Jeroen Kortenoeven - Algemeen Directeur | LinkedInJeroen Kortenoeven van Scheepswerf Slob verkozen tot CEO of ...Jeroen Kortenoeven verkozen tot CEO of the year - DealScheepswerf Slob B.V., Papendrecht, NetherlandsScheepswerf Slob Management Team | Org Chart - RocketReach Algemeen Directeur · Ervaring: Scheepswerf Slob · Opleiding: Delft University of Technology · Locatie: Nederland · 500+ connect",
+    "url": "https://nl.linkedin.com/in/jkortenoeven",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mlit.go.jp/maritime/content/001706454.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://scheepswerfslob.nl/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jstra.jp/PDF/report5_2023.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sms-bridges.com/ja/advancing-netherlands-japan-cooperation-in-floating-wind/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moldrybulk.co.jp/linerservice/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fudohsan.jp/company/11424",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hi.u-tokyo.ac.jp/publication/kiyo/26/kiyo0026-13.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F4839",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://scheepswerfslob.nl/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/scheepswerf-slob",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scheepswerfslob.nl/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cadmatic.com/en/reference/scheepswerf-slob/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.systemsnavigator.com/post/slob-shipyard-duurzaamheidsfabriek-and-systems-navigator-partner-to-develop-a-digital-twin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scheepswerfslob.nl/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cadmatic.com/en/reference/scheepswerf-slob/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scheepswerfslob.nl/en/terms-and-conditions/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://scheepswerfslob.nl/en/about-us/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/scheepswerf-slob",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Scheepswerf-SLOB-BV-105326865288739/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/jkortenoeven",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Scheepswerf Slob B.V.",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://www.bloomberg.com/profile/company/2376288D:NA",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://sentometrics.com/companies/nl/23034745/scheepswerf-slob-b-v",
+    "https://scheepswerfslob.nl/",
+    "https://www.fme.nl/onze-leden/scheepswerf-slob-bv",
+    "https://superyachtguide.com/companies/scheepswerf-slob/",
+    "https://www.northdata.com/Scheepswerf+Slob+B·V·,+Papendrecht/KVK+23034745",
+    "https://www.papendrecht.net/adressen/2188/scheepswerf-slob"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "株式会社Scheepswerf Slob B.V.",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://hassinkbv.nl/two-new-orders-scheepswerf-slob-bv/",
+    "https://www.marinetraffic.org/shipyards/Netherlands/Papendrecht/Scheepswerf-Slob-B.V.",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://cadmatic.com/en/reference/scheepswerf-slob/",
+    "https://www.facebook.com/338547762929553",
+    "https://scheepswerfslob.nl/en/terms-and-conditions/",
+    "https://scheepswerfslob.nl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Scheepswerf Slob B.V. 株式会社",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://www.marinetraffic.org/shipyards/Netherlands/Papendrecht/Scheepswerf-Slob-B.V.",
+    "https://hassinkbv.nl/two-new-orders-scheepswerf-slob-bv/",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://scheepswerfslob.nl/en/about-us/",
+    "https://www.facebook.com/338547762929553",
+    "https://www.fme.nl/onze-leden/scheepswerf-slob-bv",
+    "https://www.northdata.com/Scheepswerf+Slob+B·V·,+Papendrecht/KVK+23034745"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Ｓｃｈｅｅｐｓｗｅｒｆ　Ｓｌｏｂ　Ｂ．Ｖ．",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://www.bloomberg.com/profile/company/2376288D:NA",
+    "https://scheepswerfslob.nl/en/careers/",
+    "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://sentometrics.com/companies/nl/23034745/scheepswerf-slob-b-v",
+    "https://www.stichtingwetech.nl/bedrijven/scheepswerf-slob-b-v/",
+    "https://scheepswerfslob.nl/",
+    "https://www.northdata.com/Scheepswerf+Slob+B·V·,+Papendrecht/KVK+23034745"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "ScheepswerfSlobB.V.",
+   "results": [
+    "https://supreme.justia.com/cases/federal/us/379/104/",
+    "https://www.oyez.org/cases/2005/04-1244",
+    "https://www.scotusblog.com/cases/general-dynamics-corp-v-scharpf/",
+    "https://www.quimbee.com/cases/schlagenhauf-v-holder",
+    "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-293.html",
+    "https://www.casebriefs.com/blog/law/contracts/contracts-keyed-to-dawson/remedies-for-breach-of-contract/pinches-v-swedish-evangelical-lutheran-church/",
+    "https://ballotpedia.org/SMILEY_v._HOLM,_SECRETARY_OF_STATE_(1932)",
+    "https://www.cetient.com/case/scheiber-v-grigsby-4220759",
+    "https://caselaw.findlaw.com/court/tx-supreme-court/1286303.html",
+    "https://scheepswerfslob.nl/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Scheepswerf Slob B.V. Japan",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "https://hassinkbv.nl/two-new-orders-scheepswerf-slob-bv/",
+    "https://www.marinetraffic.org/shipyards/Netherlands/Papendrecht/Scheepswerf-Slob-B.V.",
+    "https://scheepswerfslob.nl/en/about-us/",
+    "https://www.facebook.com/338547762929553",
+    "https://scheepswerfslob.nl/",
+    "https://jp.linkedin.com/company/scheepswerf-slob"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Scheepswerf Slob B.V. 日本",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "https://www.marinetraffic.org/shipyards/Netherlands/Papendrecht/Scheepswerf-Slob-B.V.",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://hassinkbv.nl/two-new-orders-scheepswerf-slob-bv/",
+    "https://www.facebook.com/338547762929553",
+    "https://scheepswerfslob.nl/en/about-us/",
+    "https://www.systemsnavigator.com/post/slob-shipyard-duurzaamheidsfabriek-and-systems-navigator-partner-to-develop-a-digital-twin",
+    "https://jp.linkedin.com/company/scheepswerf-slob"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Scheepswerf Slob B.V. K.K.",
+   "results": [
+    "https://scheepswerfslob.nl/en/about-us/",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://scheepswerfslob.nl/en/",
+    "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://www.marinetraffic.org/shipyards/Netherlands/Papendrecht/Scheepswerf-Slob-B.V.",
+    "https://cadmatic.com/en/reference/scheepswerf-slob/",
+    "https://hassinkbv.nl/two-new-orders-scheepswerf-slob-bv/",
+    "https://www.facebook.com/338547762929553",
+    "https://www.bloomberg.com/profile/company/2376288D:NA"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Scheepswerf Slob B.V. 日本 導入",
+   "results": [
+    "https://www.mlit.go.jp/maritime/content/001706454.pdf",
+    "https://scheepswerfslob.nl/en/",
+    "https://www.jstra.jp/PDF/report5_2023.pdf",
+    "https://sms-bridges.com/ja/advancing-netherlands-japan-cooperation-in-floating-wind/",
+    "https://crane1000.com/sumitomo-corporation-and-jgc-holdings-corporation-reach-an-agreement-to-establish-a-supply-chain-for-floating-offshore-wind-power-generation/",
+    "https://scheepswerfslob.nl/en/about-us/",
+    "https://jp.linkedin.com/company/scheepswerf-slob",
+    "https://www.northdata.com/Scheepswerf+Slob+B·V·,+Papendrecht/KVK+23034745",
+    "https://hassinkbv.nl/two-new-orders-scheepswerf-slob-bv/",
+    "https://www.papendrecht.net/adressen/2188/scheepswerf-slob"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Scheepswerf Slob B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.moldrybulk.co.jp/linerservice/agency/",
+    "https://www.fudohsan.jp/company/11424",
+    "https://www.hi.u-tokyo.ac.jp/publication/kiyo/26/kiyo0026-13.pdf",
+    "https://www.yolo-japan.com/ja/work/company/4839",
+    "https://slwsep.com/ja/",
+    "https://e-venue.jetro.go.jp/bizportal/s/businesscase/a035h00000BYi36AAD/detail?language=ja",
+    "https://next.gaishishukatsu.com/companies/2878",
+    "https://www.jimtof.org/search/jp/ExhibitorDetails?b=E6012",
+    "https://www.ecareer.ne.jp/companies/00033446001",
+    "https://ja.wikipedia.org/wiki/クロール_(会社)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Scheepswerf Slob B.V. Japan",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "https://www.marinetraffic.org/shipyards/Netherlands/Papendrecht/Scheepswerf-Slob-B.V.",
+    "https://scheepswerfslob.nl/en/about-us/",
+    "https://scheepswerfslob.nl/",
+    "https://www.youtube.com/watch?v=q2d2ERCz0Xk",
+    "https://nl.linkedin.com/in/bart-swaanenburg-632862158",
+    "https://jp.linkedin.com/company/scheepswerf-slob"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Scheepswerf Slob B.V. manufacturing customer case study",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://cadmatic.com/en/reference/scheepswerf-slob/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.systemsnavigator.com/post/slob-shipyard-duurzaamheidsfabriek-and-systems-navigator-partner-to-develop-a-digital-twin",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://24flow.eu/customer-success/",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.capptions.com/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Scheepswerf Slob B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://cadmatic.com/en/reference/scheepswerf-slob/",
+    "https://scheepswerfslob.nl/en/terms-and-conditions/",
+    "https://www.systemsnavigator.com/post/slob-shipyard-duurzaamheidsfabriek-and-systems-navigator-partner-to-develop-a-digital-twin",
+    "https://www.suffdigital.com/partners",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://sellyourboat.io/marketing/about",
+    "https://www.thesuperyachtforum.com/partners",
+    "https://partners.livechat.com/blog/best-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Scheepswerf Slob B.V. founded funding employees revenue",
+   "results": [
+    "https://scheepswerfslob.nl/en/about-us/",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://www.superyachttimes.com/companies/scheepswerf-slob",
+    "https://dredgepoint.org/shipyards/scheepswerf-slob-bv",
+    "https://scheepswerfslob.nl/en/careers/",
+    "https://www.systemsnavigator.com/post/slob-shipyard-duurzaamheidsfabriek-and-systems-navigator-partner-to-develop-a-digital-twin",
+    "https://www.techstars.com/blog/startup-spotlight/five-techstars-portfolio-companies-make-the-2026-sifted-250",
+    "https://www.reveliolabs.com/companies/royal-van-lent-shipyard/employees",
+    "https://www.dutchstartup.ai/en/news/swoep-raises-3-million-for-ai-platform-connecting-erp-and-crm",
+    "https://rocketreach.co/scheepswerf-slob-profile_b5ce4fb5f42e097a"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Scheepswerf Slob B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/worldpeace2024",
+    "https://note.com/dashboard",
+    "https://note.com/kisako_note01/n/nbaf4880db7b1?hl=en",
+    "https://note.com/narumi/n/n5fa598e40140"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Scheepswerf Slob B.V.",
+   "results": [
+    "https://x.com/",
+    "https://x.com/SLOB_Official",
+    "https://x.com/slobhouse",
+    "https://x.com/CADMATICGroup/status/1526110322695847938",
+    "https://x.com/ShipyardGelria",
+    "https://x.com/ValkWelding",
+    "https://x.com/JoshDubowAP/status/2128207812199342457"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Scheepswerf Slob B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Scheepswerf Slob B.V.",
+   "results": [
+    "https://www.facebook.com/Scheepswerf-SLOB-BV-105326865288739/",
+    "https://www.facebook.com/Scheepswerf-Slob-338547762929553/",
+    "https://www.facebook.com/Scheepswerf-Slob-107975088678648/",
+    "https://www.facebook.com/Schepswerf-slobbv-187473141653742/",
+    "https://www.facebook.com/profile.php/?id=100067886043535",
+    "https://www.facebook.com/Slob-Scheepswerf-577847952229922/",
+    "https://www.facebook.com/pages/Scheepswerf-Slob-BV/578012245604101/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scheepswerf Slob B.V. note 社長",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://scheepswerfslob.nl/",
+    "https://nl.linkedin.com/in/jkortenoeven",
+    "https://www.schuttevaer.nl/nieuws/actueel/2025/11/19/jeroen-kortenoeven-van-scheepswerf-slob-verkozen-tot-ceo-of-the-year/",
+    "https://www.northdata.com/Scheepswerf+Slob+B·V·,+Papendrecht/KVK+23034745",
+    "https://rocketreach.co/scheepswerf-slob-management_b5ce4fb5f42e097a",
+    "https://dealdrechtcities.nl/jeroen-kortenoeven-verkozen-tot-ceo-of-the-year/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scheepswerf Slob B.V. X 投稿",
+   "results": [
+    "https://scheepswerfslob.nl/en/",
+    "https://scheepswerfslob.nl/",
+    "https://www.linkedin.com/company/scheepswerf-slob",
+    "https://www.facebook.com/Scheepswerf-Slob-107975088678648/",
+    "https://www.facebook.com/Scheepswerf-Slob-338547762929553/",
+    "https://www.instagram.com/explore/locations/673381987/scheepswerf-slob/",
+    "https://www.papendrecht.net/adressen/2188/scheepswerf-slob"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

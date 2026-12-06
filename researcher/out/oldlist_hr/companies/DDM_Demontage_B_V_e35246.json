@@ -1,0 +1,544 @@
+{
+ "name": "DDM Demontage B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T03:25:50.969384+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "DDM Demontage B.V. | D&B Business Directory — Explore the company profile for DDM Demontage B.V., including overview, industry, competitors, and key business details from the D&B Business Directory.",
+    "url": "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "pass": 3
+   },
+   {
+    "quote": "DDM Demontage B.V., De Meern, Netherlands, Kamer van ... — Average salaries per employee Base/share capital Cash on hand Cost of materials Earnings Earnings CAGR Employee number Equity Equity ratio Liabilities Number of public fundings per year Patents per year Pension provisions Real estate Receivables Return on equity Return on sales Revenue Revenue CAGR Revenue per employee Taxes Tax ratio Tota",
+    "url": "https://www.northdata.com/DDM+Demontage+B·V·,+De+Meern/KVK+30097692",
+    "pass": 3
+   },
+   {
+    "quote": "DDM Demontage B.V. – KVK number 30097692 | Overit Netherlands — DDM Demontage B.V.: KVK number 30097692, De Meern. Financial data from official Dutch registers: revenue, profit, assets, equity.",
+    "url": "https://overit.nl/en/company/ddm-demontage-b-v-30097692/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Premium plans starting from",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   },
+   {
+    "quote": "A dossier provides comprehensive company details as a PDF, together",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   },
+   {
+    "quote": "processing of scrap, demolition material and",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   },
+   {
+    "quote": "Content & SoMe Manager (M/F/D)",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   },
+   {
+    "quote": "Premium + Ownership & Flags add-on",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   },
+   {
+    "quote": "9 Apr 2008",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   },
+   {
+    "quote": "have errors, and is provided on an \"as is\" basis with no guarantees of",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   },
+   {
+    "quote": "Printing is only available to North Data premium service",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email notifications for new publications, people, addresses",
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DDM | De Meern - FacebookDDM Demontage B.V. - FacebookDDM demontage B.V. de meern - FacebookDDM demontage B.V. de meern - FacebookDM Dent Removal - FacebookKemp Groep - DDM Demontage BV uit De Meern heeft via de ... Nov 20, 2026 · Bij DDM investeren we continu in veiligheidsbewustzijn en voorbereiding. Niet alleen om aan normen te voldoen maar om ervoor te zorgen dat onze collega’s, partners en be",
+    "url": "https://www.facebook.com/DDM.EU/",
+    "pass": 3
+   },
+   {
+    "quote": "DDM Demontage B.V. - Facebook DDM Demontage B.V.",
+    "url": "https://www.facebook.com/DDM-Demontage-BV-105694072469794/",
+    "pass": 3
+   },
+   {
+    "quote": "DDM demontage B.V. de meern - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/DDM-demontage-BV-de-meern-218366221558277/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ddm.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ddm.eu/projects",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ddmatter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%A2%E3%83%B3%E3%83%BB%E3%83%89%E3%82%A5%E3%83%BB%E3%83%AD%E3%82%B9%E3%83%81%E3%83%A3%E3%82%A4%E3%83%AB%E3%83%89%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ddm.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ddm.eu/dismantling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ddm-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ddm.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.designdatamanager.com/customers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.europeandemolition.org/communication/news/discover-ddm-demontage-case-study-presentation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ddm-global/case-study/the-clearest-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.apple.com/aasp-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/DDM+Demontage+B%C2%B7V%C2%B7,+De+Meern/KVK+30097692",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ddm.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://overit.nl/en/company/ddm-demontage-b-v-30097692/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/ddm-profile_b5e15832f42e6a85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/DDM.EU/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DDM-Demontage-BV-105694072469794/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DDM-demontage-BV-de-meern-218366221558277/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DDM-Demontage-BV-105694072469794/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DDM Demontage B.V.",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www.ddm.eu/nl/demontage",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.linkedin.com/company/ddm-eu",
+    "https://www.fme.nl/onze-leden/ddm-demontage-bv",
+    "https://www.decontaminationinstitute.org/members/ddm-demontage/",
+    "https://www.europeandemolition.org/members/ddm-demontage"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社DDM Demontage B.V.",
+   "results": [
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.bloomberg.com/profile/company/1124822D:NA",
+    "https://www.decontaminationinstitute.org/members/ddm-demontage/",
+    "https://in.kompass.com/en/c/ddm-demontage-b-v/nl148739/",
+    "https://www.ddm.eu/",
+    "https://www.ddm.eu/about-us",
+    "https://www.linkedin.com/company/ddm-eu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. 株式会社",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www.ddm.eu/about-us",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.bloomberg.com/profile/company/1124822D:NA",
+    "https://www.decontaminationinstitute.org/members/ddm-demontage/",
+    "https://ddmatter.com/",
+    "https://rocketreach.co/ddm-demontage-b-v-profile_b5e15832f42e6a85"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＤＤＭ　Ｄｅｍｏｎｔａｇｅ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www.ddm.eu/about-us",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.bloomberg.com/profile/company/1124822D:NA",
+    "https://www.fme.nl/onze-leden/ddm-demontage-bv",
+    "https://www.decontaminationinstitute.org/members/ddm-demontage/",
+    "https://in.kompass.com/en/c/ddm-demontage-b-v/nl148739/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDMDemontageB.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DDM Demontage B.V. Japan",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.ddm.eu/dismantling",
+    "http://ddm-japan.com/",
+    "https://www.bloomberg.com/profile/company/1124822D:NA",
+    "https://rocketreach.co/ddm-demontage-b-v-profile_b5e15832f42e6a85",
+    "https://www.creditsafe.com/business-index/ja-jp/company/ddm-demontage-bv-nl01675059"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. 日本",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.ddm.eu/nl/demontage",
+    "https://www.creditsafe.com/business-index/ja-jp/company/ddm-demontage-bv-nl01675059",
+    "https://rocketreach.co/ddm-demontage-b-v-profile_b5e15832f42e6a85",
+    "https://www.linkedin.com/company/ddm-eu",
+    "https://ddm-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. K.K.",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www.ddm.eu/dismantling",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.decontaminationinstitute.org/members/ddm-demontage/",
+    "https://www.northdata.com/DDM+Demontage+B·V·,+De+Meern/KVK+30097692",
+    "https://www.bloomberg.com/profile/company/1124822D:NA",
+    "https://in.kompass.com/en/c/ddm-demontage-b-v/nl148739/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. 日本 導入",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www.ddm.eu/projects",
+    "https://ddmatter.com/",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.trademo.com/companies/ddm-demontage-bv/46951815",
+    "https://www.linkedin.com/company/ddm-eu",
+    "https://ddm-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シーメンス",
+    "https://ja.wikipedia.org/wiki/エドモン・ドゥ・ロスチャイルドグループ",
+    "https://www.msh-systems.com/partners/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. Japan",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.ddm.eu/dismantling",
+    "http://ddm-japan.com/",
+    "https://www.bloomberg.com/profile/company/1124822D:NA",
+    "https://rocketreach.co/ddm-demontage-b-v-profile_b5e15832f42e6a85",
+    "https://www.creditsafe.com/business-index/ja-jp/company/ddm-demontage-bv-nl01675059"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. manufacturing customer case study",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www.designdatamanager.com/customers/",
+    "https://www.europeandemolition.org/communication/news/discover-ddm-demontage-case-study-presentation",
+    "https://www.casestudies.com/company/ddm-global/case-study/the-clearest-customer-case-study",
+    "https://www.ddm.eu/projects",
+    "https://www.youtube.com/playlist?list=PLuDSZkYuTH6nN3L5sb5k67JTCZ-b6l9Rc",
+    "https://www.casestudies.com/company/ddm-global/case-study/firemon-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://support.apple.com/aasp-program",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.google.com/",
+    "https://open.spotify.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. founded funding employees revenue",
+   "results": [
+    "https://www.northdata.com/DDM+Demontage+B·V·,+De+Meern/KVK+30097692",
+    "https://www.ddm.eu/",
+    "https://overit.nl/en/company/ddm-demontage-b-v-30097692/",
+    "https://rocketreach.co/ddm-profile_b5e15832f42e6a85",
+    "https://prospeo.io/c/the-ddm-group-revenue",
+    "https://www.datocapital.nl/companies/Ddm-Demontage-Bv.html",
+    "https://www.cbinsights.com/company/ddm/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DDM Demontage B.V.",
+   "results": [
+    "https://note.com/dataneko/n/nfdecf696e069",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tag/ChatGPT+Slides",
+    "https://note.com/nosuke0607/n/n09d02c47e173",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DDM Demontage B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com DDM Demontage B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com DDM Demontage B.V.",
+   "results": [
+    "https://www.facebook.com/DDM-Demontage-BV-311966215620124/",
+    "https://www.facebook.com/DDM.EU/",
+    "https://www.facebook.com/DDM-Demontage-BV-105694072469794/",
+    "https://www.facebook.com/DDM-demontage-BV-de-meern-218366221558277/",
+    "https://www.facebook.com/pages/DDM-demontage-BV-de-meern/218366221558277/",
+    "https://www.facebook.com/kemp.groep/posts/ddm-demontage-bv-uit-de-meern-heeft-via-de-kemp-groep-een-kobelco-sk260lc-10e-st/4078627135578216/",
+    "https://www.facebook.com/dm.dentremoval/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. note 社長",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www.ddm.eu/contact",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://www.datocapital.nl/companies/Ddm-Demontage-Bv.html",
+    "https://www.bloomberg.com/profile/company/1124822D:NA",
+    "https://rocketreach.co/ddm-demontage-b-v-profile_b5e15832f42e6a85",
+    "https://www.linkedin.com/company/ddm-eu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DDM Demontage B.V. X 投稿",
+   "results": [
+    "https://www.ddm.eu/",
+    "https://www.ddm.eu/dismantling",
+    "https://www.facebook.com/DDM-Demontage-BV-105694072469794/",
+    "https://www.europeandemolition.org/members/ddm-demontage",
+    "https://www.fme.nl/onze-leden/ddm-demontage-bv",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/ddm-demontage-bv.0208c8dd9820cbedea447f0a9d4c6ee9",
+    "https://x.com/ascon1023/status/2127608812064682289"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

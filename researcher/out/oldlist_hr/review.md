@@ -3998,6 +3998,16 @@
 ## LZK CNC MACHINE TOOL(ANHUI) MANUFACTURING CO.,LTD.（https://www.lzkchina.com/）
 - 「North America, South America, Europe, Southeast Asia/ Mideast, Africa, East Asia(Japan/ South Korea), Australia, Domestic, South Asia」（https://shearing-machine.en.made-in-china.com/company-LZK-CNC-Machine-Tool-Anhui-Manufacturing-Co-Ltd-.html）
 
+## MAGBAT（https://www.magbat-europe.com/）
+- 「著者（日本語）=中西 正男, 朴 忠和, 玉木 賢策, 仲佐 ゆかり, 押田 淳」（https://gbank.gsj.jp/geolis/geolis_link/199104627/ja）
+- 「資料名（日本語）=情報地質研究会研究発表会講演要旨」（https://gbank.gsj.jp/geolis/geolis_link/199104627/ja）
+- 「資料名（英語）=Abstract, Annual Meeting of the Japanese Society for Geological Data Processing」（https://gbank.gsj.jp/geolis/geolis_link/199104627/ja）
+
+## MATRIX SRL（https://www.matrixsrl.net/）
+- 「MATRIX SRL - Japan Olive Oil Prize」（https://jooprize.com/company/matrix-srl/）
+- 「The Japan Olive Oil Prize Organizing Committee」（https://jooprize.com/company/matrix-srl/）
+- 「107-0062 Tokyo, Japan」（https://jooprize.com/company/matrix-srl/）
+
 ## MELTIO 3D PRINTING（）
 - 「Metal additive manufacturing developed by Meltio is helping young students in Japan and the United States to build their future careers. A brilliant example of this educational revolution is happening at the」（https://note.com/magic_sable5134/n/n3ea26f0b1317）
 - 「We are not just here to provide machines; we are here to be a trusted partner in the next chapter of Japanese Monozukuri. From the seasoned engineer looking to optimize production, to the young student holding their first printed metal part, the future is incredibly bright.」（https://note.com/magic_sable5134/n/n3ea26f0b1317）
@@ -4220,6 +4230,10 @@
 - 「Japan Cutting & Wear-resistant Tool Association」（https://www.kreuz.jp/en/）
 - 「We will be exhibiting at Mechatronics Technology Japan (MECT 2023).」（https://www.kreuz.jp/en/company/）
 
+## NSS CO,.LTD（）
+- 「NSS CO,.LTD | Japan Machine Tool Builders' Association」（https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/）
+- 「Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan」（https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/）
+
 ## PRIORITY COMPANY（）
 - 「【🇬🇧】How to qualify for O2 Priority while in Japan【UK / Ticketing】｜おたくの備忘録」（https://note.com/otaku_bibolog/n/n3b1ff8509be1?hl=en）
 - 「【🇬🇧】How to qualify for O2 Priority while in Japan【UK / Ticketing】」（https://note.com/otaku_bibolog/n/n3b1ff8509be1?hl=en）
@@ -4244,6 +4258,10 @@
 - 「日本企業が長年にわたって技術を蓄積し、中国企業が国産化を進めている領域でもある」（https://note.com/china_case/n/nae21f33e23bb）
 - 「is a global manufacturer of CNC lathes, machining centres and integrated production systems serving the automotive, aerospace and wider industrial sectors. With approximately 3,500 employees and operations in more than 30 countries, the company relies on resilient digital infrastructure to support t」（https://www.obrela.com/resources/case-studies/emag-case-study）
 
+## GÖCKEL（http://www.g-goeckel.de）
+- 「Nikka Spray Powder Japan」（https://gockelgraphics.com/products/）
+- 「Kinyo Rubber Blanket Japan」（https://gockelgraphics.com/products/）
+
 ## LICON MT（http://www.licon.com）
 - 「大量生産工場で日本の職人が輝く理由｜魂を込める製造プロセス」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
@@ -4254,6 +4272,13 @@
 
 ## RATTUNDE（http://www.rattunde-co.de）
 - 「Wir von der RATTUNDE AG in Deutschland, bilden zusammen mit unseren 3 Niederlassungen in Amerika, Mexiko und Japan ein starkes Team. Global sind wir für unsere Kunden vor Ort und jeder Zeit erreichbar. Mit unserem Produktionsstandort in Ludwigslust, sind wir fest verankert.」（https://rattunde.one/）
+
+## RAUSCH（http://www.gratomat-rausch.de）
+- 「How Rausch transformed operations and the customer experience with Shopify - Shopify 日本」（https://www.shopify.com/jp/case-studies/rausch）
+
+## ZIERSCH（http://www.ziersch.com）
+- 「日本最大の工作機械見本市に行ってみた…凄すぎてヤバい！」（https://www.youtube.com/watch?v=yBMBDPfe9NU）
+- 「日本最大の工作機械見本市に行ってみた…凄すぎてヤバい！」（https://www.youtube.com/watch?v=_egsAuXtibU）
 
 ## Brückner Maschinenbau（https://www.brueckner-maschinenbau.com/en）
 - 「Visit us at Filmtech Japan 2027」（https://www.brueckner-maschinenbau.com/en）
@@ -4315,6 +4340,9 @@
 ## Pfaudler Germany（https://www.gmmpfaudler.com/）
 - 「※グラスライニング本来の機能である耐食性以外の機能を有したグラス（機能性グラス）を製品化している日本、欧州のグラスライニングメーカーのホームページ情報に基づく神鋼環境ソリューション調べ」（https://www.kobelco-eco.co.jp/product/process/glasslining/）
 
+## Pneumotec（https://pneumotec.de/en/home.html）
+- 「Our facilities are located in Belgium, Brazil, Chile, China, Costa Rica, Ecuador, France, UK, Indonesia, Israel, Italy, Japan, Canada, Korea, Latvia, Lithuania, Malaysia, Mexico, Norway, Poland, Russia, Saudi Arabia, Sweden, Thailand, Tunisia Turkey, and Hungary.」（https://www.pneumotec.de/en/worldwide.html）
+
 ## Rudolf Schmid（https://www.ford-schmid-waldkirch.de//impressum/）
 - 「Kräuchi joined in March 2012 after decades of experience with the likes of UBS, AIG and Clariden Leu in Switzerland, Luxembourg, Japan and the U.S.」（https://www.finews.asia/people/35696-hsz-group-founder-retires）
 - 「Citi appoints financial sector analyst Japan」（https://www.finews.asia/people/35696-hsz-group-founder-retires）
@@ -4333,11 +4361,28 @@
 - 「・日本:約6%」（https://note.com/r_i1356/n/n673a818e8d0d）
 - 「The LISI AEROSPACE division achieved sales of €838.9 million in 2023, with over 5,800 employees and 19 sites in 8 countries.」（https://prospeo.io/c/lisi-aerospace-revenue）
 
+## Naval Group（https://www.naval-group.com/）
+- 「The Type 12 SSM: Japan’s Standoff Strike Revolution」（https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/）
+- 「Japan Defense Industry」（https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/）
+- 「With nearly 5,000 employees in France and abroad, the Services Department supports Naval Group’s customer navies throughout the life cycle of their ships as well as port and nuclear infrastructures.」（https://www.naval-group.com/en）
+
+## Mecaplast（https://www.novaresteam.com/）
+- 「HUDメーカーに液晶ディスプレイを売り込みたく、日本国内のコンタクト先の会社名、組織名、責任者名をリスト化して」（https://www.marklines.com/ja/news/346178）
+- 「Mecaplast to partner with Japanese auto molder - Mecaplast Japanese auto molder • Polyestertime」（https://www.polyestertime.com/mecaplast-japanese-auto-molder/）
+- 「Mecaplast to partner with Japanese auto molder – Mecaplast Japanese auto molder - Archive」（https://www.polyestertime.com/mecaplast-japanese-auto-molder/）
+- 「Novares、Global Technologiesの完全子会社に」（https://www.marklines.com/ja/news/346178）
+
 ## Thales Alenia Space France（）
 - 「Also outside Europe: Israel, Senegal, Canada, United States, Indonesia, Japan, Colombia, China.」（https://www.euacc.ai/organisations/thales-alenia-space-france-sas-999908205）
 
 ## Thimonnier（https://www.thimonnier.com/）
 - 「Thimonnier トレーシーラー販売用, 新しいまたは使用済みのThimonnier トレーシーラーを購入 | Machineryline 日本」（https://machineryline.jp/-/tray-sealers/Thimonnier--c3818tm14966）
+
+## Exail Technologies（https://www.exail.com/）
+- 「Bringing Japan’s Leading Quantum Startup to Industrial Scale」（https://www.exail.com/resources/customer-stories）
+- 「Powering quantum science in Japan: how industry-grade laser solutions support groundbreaking research」（https://www.exail.com/resources/customer-stories）
+- 「Powering quantum science in Japan: how industry-grade laser support research」（https://www.exail.com/resources/photonics-and-space/powering-quantum-science-in-japan-how-industry-grade-laser-solutions-support-groundbreaking-research）
+- 「Exail was formed by ECA Group and iXblue joining forces in 2022. It is a subsidiary of Exail Technologies, a family-owned company specialized in high-technology.」（https://www.exail.com/about-us）
 
 ## Ducati Energia（https://www.ducatienergia.com/）
 - 「Universal Japanese Motorcycle」（https://en.wikipedia.org/wiki/Ducati）
@@ -4384,6 +4429,11 @@
 ## Technisch Buro Kortlever B.V.（https://kortlever.nl/）
 - 「（中国、日本、韓国、インド、東南アジア）」（https://note.com/nimmy8664/n/nf010d29fe576）
 - 「- 会社の主要な場所と子会社のリストと連絡先の詳細」（https://note.com/nimmy8664/n/nf010d29fe576）
+
+## KME Netherlands B.V.（）
+- 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402）
+- 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402）
+- 「has been part of the KME Group since 1 August 2022 and is based in Zutphen. More than 200 employees work in Zutphen, where we focus on producing semi-finished brass and copper coils. The semi-finished brass and copper products we manufacture are used in applications including the automotive, electri」（https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

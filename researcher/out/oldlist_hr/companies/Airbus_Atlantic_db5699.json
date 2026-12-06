@@ -1,0 +1,884 @@
+{
+ "name": "Airbus Atlantic",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T03:44:14.461393+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Enterprise Risk Management",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Our worldwide presence",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Products and services",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-owned helicopters",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Ethics & Compliance Programme",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Safety of our products",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety for commercial aircraft",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety for helicopters",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety for defence",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety for space",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic is a global leader, delivering competitive & innovative solutions in Aerostructures, Pilot seats and Premium passenger seats, for a sustainable aerospace industry. With a business volume of 6,3 billion euros forecasted in 2026, Airbus Atlantic gathers around 17 500 employees in six countries and three continents.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Building on its highly qualified teams and entrepreneurship spirit, Airbus Atlantic innovates, shapes new standards of industrial excellence and prepares the future for a sustainable and competitive aerospace industry.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic | Our global presence",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic invests long term in its people and in the research resources needed to prepare for the future with high levels of expertise and cutting-edge technologies.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Located in all the Group’s main production and engineering facilities in France. The Research and Technology (R&T) department works to develop the future technologies that will keep Airbus Atlantic at the forefront of innovation in design and manufacturing.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "To succeed the new challenges facing the aviation industry today and develop increasingly innovative products, Airbus Atlantic hires people with the technical and managerial skills needed to make a real difference.​",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Certifications and approvals",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Download our accreditations, aeronautical approvals and quality system certifications",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Risk Management",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Our worldwide presence",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Products and services",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-owned helicopters",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Ethics & Compliance Programme",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Safety of our products",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety for commercial aircraft",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety for helicopters",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety for defence",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety for space",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Building on its highly qualified teams and entrepreneurship spirit, Airbus Atlantic innovates, shapes new standards of industrial excellence and prepares the future for a sustainable and competitive aerospace industry.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The company calls on the technical expertise of its Design Office engineers, spread over 9 sites and subsidiaries in France, and across a further 12 international subsidiaries. This global presence makes it highly responsive and competitive, ensuring the satisfaction of its customers.​",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "This major structuring decision has been taken to successfully meet great aeronautical challenges: increasing competitiveness, enhancing production flows, modernising industrial tools and preparing for low carbon aviation. This will involve new aerostructure architectures for the next generation of aircraft.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic innovates, defines new norms of industrial excellence and prepares the future for a competitive and sustainable…",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "STELIA Aerospace, premium passenger seats, A commercial brand of Airbus Atlantic",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Digital Design, Manufacturing & Services",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic is a global leader, delivering competitive & innovative solutions in Aerostructures, Pilot seats and Premium passenger seats, for a sustainable aerospace industry. With a business volume of 6,3 billion euros forecasted in 2026, Airbus Atlantic gathers around 17 500 employees in six countries and three continents.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Building on its highly qualified teams and entrepreneurship spirit, Airbus Atlantic innovates, shapes new standards of industrial excellence and prepares the future for a sustainable and competitive aerospace industry.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Located in all the Group’s main production and engineering facilities in France. The Research and Technology (R&T) department works to develop the future technologies that will keep Airbus Atlantic at the forefront of innovation in design and manufacturing.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Design, Manufacturing & Services",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic is a global industrial leader, a key pillar of Airbus and a partner of choice for its customers around the world.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Building on its highly qualified teams and entrepreneurship spirit, Airbus Atlantic innovates, shapes new standards of industrial excellence and prepares the future for a sustainable and competitive aerospace industry.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The creation of Airbus Atlantic on the 1st January 2022 marked the start of a new industrial, technological and above all human adventure, to remain the pioneers of sustainable aeronautics, serving a safe and united world. ​",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "This major structuring decision has been taken to successfully meet great aeronautical challenges: increasing competitiveness, enhancing production flows, modernising industrial tools and preparing for low carbon aviation. This will involve new aerostructure architectures for the next generation of aircraft.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic innovates, defines new norms of industrial excellence and prepares the future for a competitive and sustainable…",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic engineers, develops, industrialises and manufactures complex composite and metallic aerostructure components",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "STELIA Aerospace, premium passenger seats, A commercial brand of Airbus Atlantic",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Airbus Atlantic is a global leader, delivering competitive & innovative solutions in Aerostructures, Pilot seats and Premium passenger seats, for a sustainable aerospace industry. With a business volume of 6,3 billion euros forecasted in 2026, Airbus Atlantic gathers around 17 500 employees in six countries and three continents.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic Carrer home",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "With a business volume of 6,3 billion euros forecasted in 2026, Airbus Atlantic gathers around 17 500 employees in 6 countries and 3 continents, Airbus Atlantic is a champion on a global scale.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "About Airbus Atlantic | Airbus — To succeed the new challenges facing the aviation industry today and develop increasingly innovative products, Airbus Atlantic hires people with the technical and managerial skills needed to make a real difference.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "About Airbus Atlantic | Airbus — Airbus Atlantic innovates, defines new norms of industrial excellence and prepares the future for a competitive and sustainable aerospace industry.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic - Wikipedia — Airbus Atlantic focuses on the creation and manufacturing of aerostructures, and seats for Airbus pilots and passengers of first and business classes.",
+    "url": "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "About Airbus Atlantic | Airbus — Airbus Atlantic is a global leader, delivering competitive & innovative solutions in Aerostructures, Pilot seats and Premium passenger seats, for a sustainable aerospace industry.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic - LinkedIn — We are a cornerstone of Airbus and a preferred partner for our customers worldwide.",
+    "url": "https://www.linkedin.com/showcase/airbus-atlantic/",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic - Wikipedia — Airbus Atlantic is an aeronautics company, fully owned by the Airbus Group. [1] The company was created on January 1, 2022 [2] with the merging of Stelia Aerospace (ex Aerolia and ex Sogerma) and the Airbus-owned factories in Bouguenais and Montoir-de-Bretagne. [3]",
+    "url": "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic | About us — With a business volume of 6,3 billion euros forecasted in 2026, Airbus Atlantic gathers around 17 500 employees in 6 countries and 3 continents, Airbus Atlantic is a champion on a global scale.",
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic Company Profile - Office Locations ... - Craft — See insights on Airbus Atlantic including office locations, competitors, revenue, financials, subsidiaries and more at Craft.",
+    "url": "https://craft.co/stelia-aerospace",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "️ A first for Virgin Atlantic at LAX! Virgin Atlantic’s ...CFE-CGC Airbus Avions - Airbus Atlantic (@CFECGCAirbusSAS) / XDownload the X appAirbus (@Airbus) / XSTELIA Aerospace (@steliaaerospace) / Posts / XMid Atlantic RR and Airplanes on X: \"A @FlyFrontier Airbus ...Eurospot (@cliper31) / X Jul 11, 2026 · ️ A first for Virgin Atlantic at LAX! Virgin Atlantic’s Airbus A330-900neo has officially ma",
+    "url": "https://x.com/airlinevideos/status/2075984277989364161",
+    "pass": 3
+   },
+   {
+    "quote": "CFE-CGC Airbus Avions - Airbus Atlantic (@CFECGCAirbusSAS) / X L'information des sections syndicales CFE-CGC d'Airbus SAS, Airbus Atlantic SAS et Airbus Operations SAS.",
+    "url": "https://x.com/CFECGCAirbusSAS",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus (@Airbus) / X Great news: Atlantic Airways, the national airline of the Faroe Islands, has signed a firm order for two #A320neo aircraft, supporting its transition to an all-A320neo fleet!",
+    "url": "https://x.com/Airbus",
+    "pass": 3
+   },
+   {
+    "quote": "Mid Atlantic RR and Airplanes on X: \"A @FlyFrontier Airbus ... 3 days ago · A @FlyFrontier Airbus A321-211 (N712FR) Spot The Jaguar Livery on a runway 33 left final @BWI_Airport . #featured #planespottingbe #aviation #bwiairport #avgeek #planespotter #aviationphotography #avgeeks",
+    "url": "https://x.com/MARR_Airplanes/status/2128589987054797072",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Airbus Atlantic - LinkedIn Nous sommes un pilier d'Airbus et un partenaire de choix pour nos clients du monde entier. En nous appuyant sur nos équipes hautement qualifiées et notre esprit entrepreneurial, nous innovons,...",
+    "url": "https://fr.linkedin.com/showcase/airbus-atlantic/",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic - LinkedIn We are a cornerstone of Airbus and a preferred partner for our customers worldwide. By relying on our highly skilled teams and entrepreneurial spirit, we innovate, set new standards of industrial...",
+    "url": "https://ca.linkedin.com/showcase/airbus-atlantic/",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic | LinkedIn We are a cornerstone of Airbus and a preferred partner for our customers worldwide. By relying on our highly skilled teams and entrepreneurial spirit, we innovate, set new standards of industrial...",
+    "url": "https://pt.linkedin.com/showcase/airbus-atlantic",
+    "pass": 3
+   },
+   {
+    "quote": "Airbus Atlantic - LinkedIn We are a cornerstone of Airbus and a preferred partner for our customers worldwide. By relying on our highly skilled teams and entrepreneurial spirit, we innovate, set new standards of industrial...",
+    "url": "https://ma.linkedin.com/showcase/airbus-atlantic/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Airbus Avions & Atlantic Cfe-Cgc - FacebookCse Airbus Atlantic Saint-Nazaire - FacebookCFTC Airbus Atlantic | Bouguenais - FacebookCSE Airbus Atlantic Toulouse - FacebookCGT Airbus Atlantic Rochefort | Rochefort - FacebookAirbus Atlantic Tu - FacebookAirbus Atlantic A220 Mirabel - Facebook Mardi 29 septembre, l’A350F, le dernier-né de la flotte Airbus, a pris son premier envol ! ️ Avec déjà 115 co",
+    "url": "https://www.facebook.com/CFECGCAirbusAvionsAirbusAtlantic/",
+    "pass": 3
+   },
+   {
+    "quote": "Cse Airbus Atlantic Saint-Nazaire - Facebook Nov 6, 2026 · Cse Airbus Atlantic Saint-Nazaire Bienvenue sur la page officielle du Cse Airbus Atlantic Saint-Nazaire, boulevard des apprentis !",
+    "url": "https://www.facebook.com/cse.airbus.atlantic.nz/",
+    "pass": 3
+   },
+   {
+    "quote": "CFTC Airbus Atlantic | Bouguenais - FacebookCSE Airbus Atlantic Toulouse - FacebookCGT Airbus Atlantic Rochefort | Rochefort - FacebookAirbus Atlantic Tu - FacebookAirbus Atlantic A220 Mirabel - Facebook Oct 23, 2026 · 🚀 Propulsons notre jeunesse vers l’excellence ! ️💙 La CFTC soutient nos apprentis et valorise les métiers de demain à travers le partenariat Airbus × WorldSkills. À Nantes et Montoi",
+    "url": "https://www.facebook.com/CFTCAirbusnantes/",
+    "pass": 3
+   },
+   {
+    "quote": "CSE Airbus Atlantic Toulouse - Facebook 5 days ago · RDV sur le site internet du Cse Airbus Atlantic Toulouse [https://cse-airbus-atlantic-toulouse. portailce.com/Home/Identification] (https://cse- airbus-atlantic-toulouse.portailce. com/Home/Identification) pour répondre à une courte enquête concernant le restaurant Sky Park.",
+    "url": "https://www.facebook.com/groups/1305565937870000/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A2%E3%83%90%E3%82%B9A320neo",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airbus.com/ja/about-us/our-worldwide-presence/airbus-in-asia-pacific/airbus-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aviationwire.jp/archives/345569",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.airbnb.com/ja/countrymanager",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlascopco.com/ja-jp/itba/customercenterjapan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A2%E3%83%90%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-asia-pacific/airbus-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aircraft.airbus.com/en/newsroom/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/synera/case-study/airbus-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.accenture.com/en/case-studies/technology/airbus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/airbus-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbus",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlanticairways.com/media/mwfihpyc/aa_annual-report-2025_en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://x.com/airlinevideos/status/2075984277989364161",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CFECGCAirbusSAS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Airbus",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MARR_Airplanes/status/2128589987054797072",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/showcase/airbus-atlantic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/showcase/airbus-atlantic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pt.linkedin.com/showcase/airbus-atlantic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ma.linkedin.com/showcase/airbus-atlantic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CFECGCAirbusAvionsAirbusAtlantic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cse.airbus.atlantic.nz/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CFTCAirbusnantes/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1305565937870000/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Airbus",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Airbus Atlantic",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://grokipedia.com/page/airbus_atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/our-global-presence",
+    "https://www.brand.airbus.com/en/guidelines/sub-identities/airbus-atlantic",
+    "https://www.compositesworld.com/articles/plant-tour-airbus-atlantic-nantes-france",
+    "https://www.gifas.fr/membre/airbus-atlantic",
+    "https://fr.linkedin.com/showcase/airbus-atlantic/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社Airbus Atlantic",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Airbus Atlantic 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/our-global-presence",
+    "https://www.airbus.com/en/airbus-atlantic/career",
+    "https://www.airbus.com/fr/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/aerostructures",
+    "https://www.linkedin.com/showcase/airbus-atlantic/",
+    "https://www.brand.airbus.com/en/guidelines/sub-identities/airbus-atlantic",
+    "https://www.dnb.com/business-directory/company-profiles.airbus_atlantic.7753d3e34ee0b380c5c99e2843c972f1.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Ａｉｒｂｕｓ　Ａｔｌａｎｔｉｃ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://fr.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/our-global-presence",
+    "https://www.youtube.com/watch?v=fAjCk6J85Rk",
+    "https://www.brand.airbus.com/en/guidelines/sub-identities/airbus-atlantic",
+    "https://fr.linkedin.com/showcase/airbus-atlantic/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AirbusAtlantic",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://fr.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.airbus.com/fr/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.brand.airbus.com/en/guidelines/sub-identities/airbus-atlantic",
+    "https://fr.linkedin.com/showcase/airbus-atlantic/",
+    "https://www.theofficialboard.com/org-chart/airbus-atlantic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://ja.wikipedia.org/wiki/エアバス",
+    "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-asia-pacific/airbus-in-japan",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.linkedin.com/showcase/airbus-atlantic/",
+    "https://grokipedia.com/page/airbus_atlantic",
+    "https://japan.ahk.de/ja/membership/member-directory/airbus-japan-k.k."
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic 日本",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://ja.wikipedia.org/wiki/エアバス",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "https://www.linkedin.com/showcase/airbus-atlantic/",
+    "https://prtimes.jp/main/html/rd/p/000000012.000169944.html",
+    "https://www.aviationwire.jp/archives/345569"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.brand.airbus.com/en/guidelines/sub-identities/airbus-atlantic",
+    "https://www.compositesworld.com/articles/plant-tour-airbus-atlantic-nantes-france",
+    "https://www.aerovia.org/companies/airbus-atlantic",
+    "https://www.dnb.com/business-directory/company-profiles.airbus_atlantic.a5854380e3dd49f2862f63cf827f2703.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/エアバスA320neo",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.airbus.com/ja/about-us/our-worldwide-presence/airbus-in-asia-pacific/airbus-in-japan",
+    "https://www.aviationwire.jp/archives/345569",
+    "https://smart-mobility.jp/_ct/17846815",
+    "https://press.jal.co.jp/ja/release/202403/007992.html",
+    "https://www.flypeach.com/application/files/4817/4046/9309/20250225_Press-Release-J.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.airbnb.com/ja/countrymanager",
+    "https://www.atlascopco.com/ja-jp/itba/customercenterjapan",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.marriott.com/ja/marriott/aboutmarriott.mi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://ja.wikipedia.org/wiki/エアバス",
+    "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-asia-pacific/airbus-in-japan",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.linkedin.com/showcase/airbus-atlantic/",
+    "https://grokipedia.com/page/airbus_atlantic",
+    "https://japan.ahk.de/ja/membership/member-directory/airbus-japan-k.k."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic manufacturing customer case study",
+   "results": [
+    "https://www.aircraft.airbus.com/en/newsroom/case-studies",
+    "https://www.casestudies.com/company/synera/case-study/airbus-customer-case-study",
+    "https://www.accenture.com/en/case-studies/technology/airbus",
+    "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/airbus-customer-case-study",
+    "https://www.3ds.com/sites/default/files/2020-02/CaseStudy_Airbus_2013_EN_HD.pdf",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.3ds.com/insights/customer-stories/airbus"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus",
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "https://www.atlanticairways.com/media/mwfihpyc/aa_annual-report-2025_en.pdf",
+    "https://craft.co/stelia-aerospace",
+    "https://www.airbus.com/en/investors/annual-reports",
+    "https://craft.co/stelia-aerospace/financials"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Airbus Atlantic",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/yymm77653/n/n0af6b4ed2c9a?hl=en",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/caffelover/n/n0e6fee367342"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Airbus Atlantic",
+   "results": [
+    "https://x.com/airlinevideos/status/2075984277989364161",
+    "https://x.com/CFECGCAirbusSAS",
+    "https://x.com/Airbus",
+    "https://x.com/MARR_Airplanes/status/2128589987054797072",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/steliaaerospace",
+    "https://x.com/cliper31"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Airbus Atlantic",
+   "results": [
+    "https://fr.linkedin.com/showcase/airbus-atlantic/",
+    "https://ca.linkedin.com/showcase/airbus-atlantic/",
+    "https://pt.linkedin.com/showcase/airbus-atlantic",
+    "https://ma.linkedin.com/showcase/airbus-atlantic/",
+    "https://fr.linkedin.com/company/airbusatlantic",
+    "https://www.linkedin.com/posts/airbus-atlantic_airbus-atlantic-composites-activity-7165653864652775424-8VXY?lipi=urn:li:page:d_flagship3_detail_base;FFkrw8y7R4qDKiOjaYUQ8Q==",
+    "https://www.linkedin.com/company/airbusgroup/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Airbus Atlantic",
+   "results": [
+    "https://www.facebook.com/CFECGCAirbusAvionsAirbusAtlantic/",
+    "https://www.facebook.com/cse.airbus.atlantic.nz/",
+    "https://www.facebook.com/CFTCAirbusnantes/",
+    "https://www.facebook.com/groups/1305565937870000/",
+    "https://www.facebook.com/61574082817198/",
+    "https://www.facebook.com/people/Airbus-Atlantic-Tu/61585129583095/",
+    "https://www.facebook.com/groups/1097176567392157/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbus_Atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "https://www.theofficialboard.com/org-chart/airbus-atlantic",
+    "https://www.cbinsights.com/company/airbus-atlantic/people",
+    "https://www.theofficialboard.com/biography/cedric-gautier-d4052",
+    "https://craft.co/stelia-aerospace/executives"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airbus Atlantic X 投稿",
+   "results": [
+    "https://x.com/Airbus",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic",
+    "https://x.com/Airbus/status/2090146896039788756",
+    "https://www.airbus.com/en/products-services/commercial-aircraft/airframes/airbus-atlantic/about-us",
+    "https://www.youtube.com/playlist?list=PLjl-u2y72YNwb5T2DYhsk4s-tl2rg0Um3",
+    "https://www.instagram.com/atlantic.x/",
+    "https://www.brand.airbus.com/en/guidelines/sub-identities/airbus-atlantic"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部37頁・検索20回）"
+ }
+}

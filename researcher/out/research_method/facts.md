@@ -140,6 +140,7 @@
   - 「」で平均化・相殺し、機械学習の理論に基づいて統計的な信頼性を飛躍的に向上させるアプローチです」（https://note.com/tomohiko_naba/n/n45c8146428ce）
   - 「最新の一次情報を持つ「人間の専門家」にも相談」（https://note.com/tomohiko_naba/n/n45c8146428ce）
 - 失敗・落とし穴：
+  - 「the greatest goal of triangulation is to control the personal bias of researchers and cover the intrinsic deficiencies of a single researcher or a unique theory, or the same method of study and, thus, increase the validity of the results」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/）
   - 「多くの学生は、意見の不一致（対立）を「失敗」と捉えがちです」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
   - 「しかしそれは失敗ではなく、適切に対処するための認められた語彙が存在します」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
   - 「Moreover, each class of data generated -interviews, questionnaires, observation and physical evidence- is potentially biased and its specificity may be threatened. Ideally, data should converge,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/）
@@ -154,8 +155,10 @@
   - 「とを保証されている研究，あるいはバイアスの発生源や」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「複数のアプローチの長所と短所，特にバイアスの原」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「Ａ． 少なくとも 2 つ，理想的にはそれ以上，潜在的なバイアスの主な原因が異なり，関連性のない異なるア」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
-  - 「Ｄ．各アプローチにおいて，研究結果を比較する際に，主要なバイアスの原因が明確に示されている」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
 - 実例：
+  - 「デスクトップのプロトタイプではスムーズにタスクを完了できた人がスマートフォンでは苦戦したり、ある市場の顧客と別の市場の顧客とでラベルの解釈が異なったりするケースです」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
+  - 「一般化可能性とは、実際に調査した対象者、条件、期間を越えて、その結果がどこまで適用できるかという問題を指します」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
+  - 「似たようなユーザー層には当てはまっても、特定のデバイスやプロダクトのバージョン、あるいは組織のプロセスに依存する結果もあります」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
   - 「どちらの立場を主張するかによって結果が異なります」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
   - 「三角測量によって結果の妥当性が確立されたと書く場合、あなたは「確認」としての解釈を採用したことになり、構成主義の試験官から「検証されるべき単一の固定された説明が存在するという前提」を擁護するよう求められるかもしれません」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
   - 「優れた方法論の段落に含まれるべき内容：どのタイプを使用し、なぜそのタイプなのか、具体的に何を変化させたのか、分析のどの段階で情報源を比較したのか、意見が対立したときにどう対処したのか、そしてその結果として何を主張しているのか」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
@@ -168,9 +171,6 @@
   - 「バイアスの可能性を低くし、調査結果の信頼性を高めることで、三角測量は研究の妥当性に貢献する」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
   - 「例えば、EC責任者に「受注確認はどのような仕事か」と尋ねると、公式手順や管理指標を説明してもらえる」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「IIBAの『The Business Analysis Standard』は、関係者との情報収集、結果の確認、協働の維持を重要な活動として整理している」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「例えばEC担当者からは実作業と例外、物流担当者からは出荷連携、IT担当からはログや制約を把握する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「例えば「受注確認1件12分」は仮定値として置き、操作観察・作業時間記録・注文データなどで測定し、測定対象や平均の定義をそろえる」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「例えば「管理者は処理を3分と認識」「現場では決済エラー時に15分かかる」「ログには手動確認の時間が残らない」という違いがあった場合、それを矛盾のまま捨てない」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
 - 検索結果の抜粋：
   - 「【わかりやすく】トライアンギュレーションとは？～具体例も交えて～ ... — Jan 14, 2024 · この情報を文脈のなかで見るために、現場を越えて他の分析レベルで見る必要がある。 企業の水準でいえば、人員削減が他の職場ではなされており、もっと広い社会の文脈で見れば、失業の問題はたしかに重要な要素なのである。」（https://clitama.human-relation.net/triangulation/）
   - 「Triangulation in Research: Definition, Types, Examples, and StepsTriangulation in Research: The 4 Types — CASRAI(PDF) The Role of Triangulation in Qualitative Research ...Triangulation: Enhancing Research Validity Through ...(PDF) Triangulation in ResearchTriangulation in Research | Guide, Types, Examples - Scribbr — See full list on researchmethod.net 1. Data Triangulation This type involves usin」（https://researchmethod.net/triangulation/）
@@ -685,6 +685,7 @@
 ## OSINT（公開情報調査）の手法（OSINT open source intelligence business research）
 - 文脈：探し方
 - 手順・やり方：
+  - 「3月17日時点では3隻の大型タンカーが停泊していましたが、次の撮像日である22日には2隻に減っていました」（https://note.com/hwtnv/n/n0ad7dbf32718）
   - 「AI NOBODY ｜ ＡＩ関連ニュースやＡＩを活用した音楽・映像作品、ツール使用方法をご紹介」（https://note.com/tag/OSINT）
   - 「本記事では、OSINTの概要やインテリジェンス全体における位置付けから、歴史、情報ソースの例、サイバーセキュリティおよびその他の分野における活用例、ツール類、実施するためのフレームワーク、OSINTにまつわる問題まで、わかりやすく解説します」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
   - 「OSINTのやり方・調べ方：技法とベストプラクティス」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
@@ -699,8 +700,11 @@
   - 「脅威インテリジェンス・ライフサイクルの全ての手順が、Silobreaker内部で完結」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
   - 「AIペネトレーションテストフレームワークがサイバー犯罪者のツールに」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
   - 「. A thorough examination of the various OSINT tools and methodologies, as well as suggestions on how to select the right option for a particular task, are covered in Sect.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「Military groups use open data to carry out efficient investigations and as counter-espionage. National security agencies use OSINT methods to detect threat groups like terror cells, maintain efficient incident response for riots and natural disasters, perform sentiment analysis, disprove rumors, and conduct many other civic responsibilities.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
 - 突き合わせ・推定：
+  - 「インシデントが起きた際にも、関連するIPアドレスやドメインの公開情報を調べることで、被害範囲の把握や原因の推定に役立てられます」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「情報源と取得日時を記録しておくと、後の検証がしやすくなります」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「：情報同士を突き合わせ、信頼性を評価しながら、目的に対して意味のある知見を導き出します」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「ペネトレーションテストでは、OSINTによる偵察を含めて攻撃者の視点で検証を行うため、公開情報からどこまで侵入の糸口が得られるかを具体的に把握できます」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
   - 「公開情報だけで人も組織も丸裸に？「OSINT」の怖さと、守る側が持つべき攻撃者の視点をまとめた記録【検証アーカイブ】2026/11/1」（https://note.com/tag/OSINT）
   - 「調査などで用いられ、その有用性は情報量だけでなく、取得時の来歴、検証、分析過程と限界を追跡できるかにも左右される」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「実務では、公開映像に写った地形を衛星画像で照合したり、公開報道を証言や通信資料と組み合わせたりするため、規律の境界は入力の由来を示しても、分析成果が一種類の情報だけで作られるとは限らない」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
@@ -712,11 +716,9 @@
   - 「大きな問いを検証可能な小さな問いへ分け、既知の事実、仮定、優先順位、除外範囲、必要な情報源、法的・倫理的制約と終了条件を記録する」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「検証は、少なくとも出所、ファイル、内容の三層で行う」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「出所の検証では、アカウントや発行主体、初出、過去の活動を調べる」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「ファイルの検証では、形式、メタデータ、編集・再圧縮の痕跡を確認する」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「内容の検証では、写っている場所、時刻、出来事、人物・物体と説明文が一致するかを、独立した資料で照合する」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「分析者は、根拠から直接分かることと推論を分け、代替仮説、反証、欠けている情報、確信度を明示する」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「報告では、主要な結論を先に示し、調査目的、方法、用いた資料、検証手順、限界、未解決点を読者が追える形にする」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
 - 一次情報の探し方：
+  - 「キャプチャと2種類のフィルタの違い、ディスプレイフィルタの型、C2ビーコン・データ持ち出しの検知、統計機能、tsharkでの自動化まで、防御者の視点でやさしく解説します」（https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/）
+  - 「登記情報、特許・商標、ドメイン登録情報（Whois）、官公庁の公開資料」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
   - 「戦略の成否は会議室ではなく「一次情報の解像度」で決まる――古典兵法『百戦奇略』に学ぶ、経営インテリジェンスの本質」（https://note.com/tag/OSINT）
   - 「【滝沢玲のアーカイブ査定】求人票から会社の「見えない問題」を読み解く」（https://note.com/tag/OSINT）
   - 「Threat Actor Profiling:」（https://www.group-ib.com/resources/knowledge-hub/osint/）
@@ -730,9 +732,15 @@
   - 「PDF (1.7 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
   - 「Accessing public records is a reliable way to collect verified data for OSINT research. Buried in filing cabinets and digital archives are records that can tell a story: business licenses, property records, court papers, and more.」（https://salesfuel.com/open-source-intelligence-tools/）
   - 「Berkeley Protocolは、内部作業ならスクリーンショットやPDF化で足りる場合もある一方、証拠価値を持ち得る資料には、より確実な取得方法を用い、可能な限り元の形式、URL、ソースコード、埋め込み媒体・メタデータ、取得情報とハッシュを保存するよう区別している」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「政策調査では、公的機関や国際機関が公表する規制案、会議資料、意見募集や決定を時系列で追うことがある」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「』では、会社・不動産の登記、新聞・雑誌記事などの公開資料を多数の取材者が整理し、人物、企業、土地取引の関係を追った」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
 - 失敗・落とし穴：
+  - 「本記事では、OSINTの意味と基礎知識、収集される公開情報や代表的な情報源、サイバー攻撃で悪用される仕組みと防御への活用、実施手順、法律・倫理上の注意点、そして自社の露出を点検するチェックリストまでをわかりやすく解説します」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「収集した情報をもとに、自社が注意すべき脅威に優先順位を付けられます」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「公開情報には、古い内容や誤り、意図的な虚偽が含まれることがあります」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「公開されていない情報を無理に取得しようとすると、違法行為になり得る点に注意が必要です」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「収集した個人情報の取り扱いは、関連する法令やプライバシーに十分注意して行いましょう」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「この記事では、OSINTの意味と基礎知識、収集される公開情報や代表的な情報源、サイバー攻撃で悪用される仕組み、防御への活用、実施手順（インテリジェンスサイクル）、法律・倫理上の注意点、自社の露出を点検するチェックリストについて解説しました」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「OSINT is often mistaken for simple online research. In practice, it follows a structured methodology that includes:」（https://online.tulane.edu/professional-advancement/blog/what-open-source-intelligence-osint-and-why-it-growing-career）
+  - 「Avoid analytical bias or misinformation」（https://online.tulane.edu/professional-advancement/blog/what-open-source-intelligence-osint-and-why-it-growing-career）
   - 「【閲覧注意】その自撮り、実は「表札」より雄弁です」（https://note.com/tag/OSINT）
   - 「暗号資産（仮想通貨）の送金を追跡する方法｜Etherscanの使い方から専門ツール・詐欺被害時の注意点まで」（https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/）
   - 「仮想通貨の送金は本当に追跡できるのか？Etherscanなど無料の追跡サイトの使い方から、警察も使う専門ツール、追跡できても取り戻せない理由、詐欺被害に遭った際の正しい相談先や二次被害への注意点まで、初心者にもわかりやすく丁寧に解説します」（https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/）
@@ -740,15 +748,12 @@
   - 「また、多くの場合、情報の各オープンソースから活用できる膨大な二次データが存在することに注意することにも留意してください」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
   - 「攻撃対象領域分析のポイントは、アプリケーションのリスク領域を把握し、開発者やセキュリティ専門家にアプリケーションのどの部分が攻撃を受けやすいかを認識させ、これを最小限に抑える方法を見つけて、攻撃対象領域がいつ、どのように変化し、それがリスクの観点からどのような意味があるかに注意することです」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
   - 「Unreliable and prone to bias, non verifiable, time-consuming and resource-intensive, prone to cultural, language and social barriers, vulnerable to counterintelligence, the chance of human error, affected by legal and ethical considerations」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「). The main objective of this framework was to reduce the use of cognitive biases throughout the investigation process. This technique provides six main steps: identifying the issue, developing a hypothesis, gathering data, assessing the hypothesis, selecting a related hypothesis, and continuously monitoring incidents. Aslan et al. (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「OSINT is often mistaken for simple online research. In practice, it follows a structured methodology that includes:」（https://sopa.tulane.edu/blog/what-open-source-intelligence-osint-and-why-it-growing-career）
-  - 「Avoid analytical bias or misinformation」（https://sopa.tulane.edu/blog/what-open-source-intelligence-osint-and-why-it-growing-career）
-  - 「「ネット検索なんて誰でもみんなやっている」と思われた社長、それは大きな間違いです」（https://note.com/terueda/n/n5707498651c3）
-  - 「これにより、「自社が相手に関心を持っている」「特定の件を調べている」という事実が相手に露呈し、調査が失敗に終わります」（https://note.com/terueda/n/n5707498651c3）
-  - 「： 「ググってみました」レベルの不確実な報告を鵜呑みにしてはいけません」（https://note.com/terueda/n/n5707498651c3）
-  - 「OSINTの注意点」（https://note.com/subland_/n/nd946aa4f734d）
-  - 「多くの場合、非常に有益な情報を取得できますが、注意すべき点もあるということを頭に入れておく必要があります」（https://note.com/subland_/n/nd946aa4f734d）
 - 実例：
+  - 「実際には、イラン革命防衛隊が自ら宣言して「安全回廊」を作った結果に過ぎない、という分析について解説しました」（https://note.com/hwtnv/n/n0ad7dbf32718）
+  - 「でも分析事例を発信していきますので、ぜひフォローをよろしくお願いいたします」（https://note.com/hwtnv/n/n0ad7dbf32718）
+  - 「SNSの普及やクラウドサービスの利用拡大により、企業や個人の情報が意図せず公開された状態になっているケースが増えました」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「：分析結果を、必要とする相手に分かりやすい形で共有し、意思決定や対策に生かします」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
+  - 「診断結果をもとに、自社でどこから対策に着手すべきかを整理しやすくなります」（https://group.gmo/security/cybersecurity/penetration-testing/blog/osint/）
   - 「For example, security analysts may identify a newly registered domain that closely resembles a known brand’s website. Paired with discussions on underground forums about phishing campaigns, this insight can help security teams flag the domain, notify the brand, and block associated activity before users fall victim.」（https://www.group-ib.com/resources/knowledge-hub/osint/）
   - 「improves the effectiveness of training simulations. Employees learn to identify threats based on current tactics, not outdated examples.」（https://www.group-ib.com/resources/knowledge-hub/osint/）
   - 「Real-World OSINT Use Cases」（https://www.group-ib.com/resources/knowledge-hub/osint/）
@@ -759,11 +764,6 @@
   - 「Actual Intelligence Case Studies Leveraging Open Source Intelligence (OSINT)」（https://en.wikipedia.org/wiki/Open-source_intelligence）
   - 「). OSINT is becoming a more important discipline in current criminal investigations as a technique for resolving several types of cases. LEAs and investigation agencies rely primarily on open data for information verification, evidence gathering, and intel generation for various investigations, including money laundering, fraud detection, human and arms trafficking, etc.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
   - 「We have seen a reduction in HUMINT (Human Intelligence), for example, inspectors marching the streets and knocking on people’s doors. OSINT use massively increased due to individuals spending so much of their lives online. This is especially helpful for criminal investigations such as cases of human trafficking to money laundering.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「) proposed a model in which they analysed more than 18 million tweets. All tweets are associated with the novel coronavirus. Tweets have been analyzed to see a relationship between the number of coronavirus infections and public mood. Due to this the number of cases is increasing or decreasing. The author of the paper (Abdul-Mageed and Diab」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「In the case of surveillance (Miller et al.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「The technologies which are used for national security surveillance (like location monitoring, facial recognition, and social media intelligence) are deployed to combat the covid-19 pandemic. For example, The United States, developed technology using social media intelligence (like blogs, news, social networks, and government sources) to counter the spread of the Covid-19 pandemic (Berman et al.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「Aslan ÇB, Sağlam RB, Li S (2018) Automatic detection of cyber security related accounts on online social networks: Twitter as an example. In: Proceedings of the 9th international conference on social media and society. pp 236–240」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「Celestini A, Me G, Mignone M (2017) Tor marketplaces exploratory data analysis: the drugs case. In: International conference on global security, safety, and sustainability. Springer, pp 218–229」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
 - 検索結果の抜粋：
   - 「OSINT（公開情報調査）入門｜個人でも使える基本ツール5選 — Jul 28, 2026 · OSINT（公開情報調査）は、公開されている情報源を体系的に集めて分析する手法です。公的データベース・報道アーカイブ・Wayback Machine・地図と衛星画像・画像逆引き検索の基本ツール5つの使い方と、目的の正当性・手段の適法性・比例性という守るべき原則を解説します。」（https://shiraberu-note.com/osint-basic-tools-guide/）
   - 「【2026年最新版】OSINT Framework JP 公開情報調査ツール一覧 — ユーザー名調査 Username 19件 公開されているユーザー名情報を調べるためのOSINTツールをまとめています。 Webでユーザー名を横断検索。 ユーザー名を複数サイトで横断検索（要ローカル導入）。 ユーザー名を複数サイトで横断検索（要ローカル導入）。」（https://mikiya-webdesign.com/osint-tools/）
@@ -2233,6 +2233,9 @@
 ## 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）（reading Japanese public financial notices small companies net assets net income）
 - 文脈：決算公告
 - 手順・やり方：
+  - 「存続会社になれない整備法37条のルール、消滅会社になる場合の費用・手順を解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
+  - 「非上場企業の決算公告は義務？会社法の規定と3つの対応方法【2026年最新】」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
+  - 「会社分割と官報・決算公告の関係を徹底解説｜吸収分割・新設分割の実務手順」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「会社の公告とは？決算公告・合併公告など4種類と公告方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「公告と広告の違い、官報・新聞・電子公告の方法、違反時の法的責任までわかりやすく解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「大型トラックのタイヤ脱落事故に関する欠陥隠蔽が再発覚」（https://note.com/ib_pe_hf/n/n91f16945e33e）
@@ -2245,9 +2248,6 @@
   - 「標準品を海外拠点に移した後の国内向け数量では、岡崎の大型成形機の固定費を吸収できない」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「金型、樹脂調達、海外工場の管理を1つにまとめる余地がある」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「「どこで探すか」から「何を見るか」「どう判断するか」まで、一通りの手順をカバーしています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
-  - 「方法A：企業のホームページで探す（電子公告）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
-  - 「方法C：信用調査データベースで探す（有料）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
-  - 「一方、非上場企業には同等の開示義務はなく、外部から財務の全容を知る方法は限られています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
 - 突き合わせ・推定：
   - 「安東氏の“2.5倍”と整合する単価で、2005年11月の株価300円台と矛盾しない」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
@@ -2297,6 +2297,7 @@
   - 「見落としがちなポイントですが、単位を確認せずに数字を読むと100倍・1,000倍の誤解につながるため注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「官報のスペース制約上、詳細な数値はすべて記載されているわけではない点に注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
 - 実例：
+  - 「分割公告と決算公告の同時掲載が必要なケース、費用・スケジュール・電子公告への切替まで」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「ただし連続買収まで進めた事例はまだ少なく、最も多くの会社を買っているのはファンドではなく地場の事業会社」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「官報の過去分は有料データベース（官報情報検索サービスの有料会員）でしか閲覧できない場合もありますが、直近の公告は無料で見られるケースがあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「創業から数年の成長期のベンチャー企業は、VC（ベンチャーキャピタル）から調達した資金で事業拡大中のため、赤字であっても純資産がプラスのケースが多くあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
@@ -2311,7 +2312,6 @@
   - 「決算公告ニュース:9/7〜9/13は社債権者集会の規律解説、官報決算公告の実例2件、上場企業の決算期変更など会社法関連の話題が目立ちました」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「スターバックスの決算公告はなぜ官報にないのか｜2004年から続くWeb開示の実例」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「まず会社法の仕組みから確認し、次に「会社の規模×公告方法」別の早見表で売上高がわかるケースを整理します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「中小企業の取引先を調べる場面では、相手が大会社に該当しないケースが大半であり、決算公告に売上高が載っていないのはむしろ標準的な状態といえます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
 
 ## 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）（how to find private company revenue Japan consulting knowledge base）
 - 文脈：探し先
@@ -6302,6 +6302,7 @@
   - 「treatment of cognitive bias found in the Sherman」（https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf）
   - 「Cognitive and perceptual biases in」（https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf）
 - 実例：
+  - 「Each technique is described with when to use it and the value it adds; for example, Team A/Team B helps policymakers see real differences of expert opinion rather than an assessment that hides them.」（https://chrisricard.com/blog/a-tradecraft-primer-structured-analytic-techniques-for-intelligence-analysis）
   - 「example, the extent to which other people」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
   - 「For example, military analysis may focus」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
   - 「these forces actually fight?). In this case,」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
@@ -6316,7 +6317,6 @@
   - 「hypotheses. In the latter case, the evidence can」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
   - 「best possible case for an alternative」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
   - 「In some cases, the analyst or a team」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
-  - 「merits of each case, pose questions back」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
 
 ## 会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務（company entity resolution registry identifiers name changes branches dissolved）
 - 文脈：同一性
@@ -10206,11 +10206,11 @@
 
 ## 食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか）（reconciling conflicting market research estimates methodology disclosure sample size sponsor bias）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ17頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ17頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ17頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ17頁・検索12回）
-- 実例：記載なし（読んだ17頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 業種・会社の比較で平均並みの幅（標準誤差・95%の幅）を引いて高い・低いを決める報道の実務（Journalist's Resource・データ報道の手引き）（data journalism making the call close comparisons standard error confidence interval ranking）
 - 文脈：突き合わせ
@@ -11951,57 +11951,61 @@
 ## 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）（investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records）
 - 文脈：同一性
 - 手順・やり方：
-  - 「Search for company officials and directors. Check out methods included in」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「There is enormous material online about how to research corporations and understand company finances.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「How to Follow the Money: Tips for Cross-border Investigations」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「GIJN Webinar – How to Investigate Company Finances」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「GIJN Webinar – How to Investigate a Billion-Dollar Corporate Fraud」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「<li>Search for company officials and directors. Check out methods included in <a href="https://drive.google.com/file/d/19Pjd_LmktDg4XbiQhoKZEORUD8yNT0jj/view">Finding Former Employees</a>, a presentation at the 2017 GIJN conference.</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「<li><a href="https://gijn.org/2018/07/09/how-to-follow-the-money-tips-for-cross-border-investigations/">How to Follow the Money: Tips for Cross-border Investigations</a> is a GIJN Q&amp;A with OCCRP editor Miranda Patrucic. It begins:</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「<li><a href="https://www.youtube.com/watch?v=9_RmouX_Jvg">GIJN Webinar &ndash; How to Investigate Company Finances</a></li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「<li><a href="https://www.youtube.com/watch?v=bUmVP3wUyj0">GIJN Webinar &ndash; How to Investigate a Billion-Dollar Corporate Fraud</a></li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「International Research Guide: How to Find Experts and Hidden Documents on Any Topic」（https://gijn.org/resource/guide/）
-  - 「A step-by-step guide to investigating online across the world, including how to find material from dead government links, and tracking down material in languages that you do not speak.」（https://gijn.org/resource/guide/）
-  - 「This reporting guide helps investigative journalists understand some of the nitty-gritty of the technology underlying AI and to give them a framework through which they can examine it.」（https://gijn.org/resource/guide/）
-  - 「This guide introduces journalists to valuable information sources for China-focused investigations and demonstrates practical methods for accessing and utilizing key reporting tools.」（https://gijn.org/resource/guide/）
-  - 「This guide offers reporting best practices, key resources as well as what questions to ask when investigating methane emissions from landfills and how to reduce them.」（https://gijn.org/resource/guide/）
-  - 「Online research expert Henk van Ess has created a seven-chapter guide that offers reporters step-by-step instructions on how to use social media search to perform investigations of people and subjects and he’s also created a detailed tutorial on using facial recognition technology and best practices for putting these tools together in verifying claims online.」（https://gijn.org/resource/guide/）
+  - 「Exploitation Frameworks」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「OSINT Frameworks & Browser Tools」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Fuzzing framework for finding vulnerabilities in LLMs.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Framework for adversarial attacks in NLP.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Full-featured web reconnaissance framework written in Python.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Next-generation crawling and spidering framework.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Network recon framework to build alternatives to Shodan/ZoomEye/Censys.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Self-hosted AI penetration testing framework whose recon pipeline runs 40+ tools in parallel (subdomains, ports, services, URLs; passive sources only in stealth mode) and maps the target's attack surface into a Neo4j graph.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「Tools.digitalmethods.net」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Decoding Social Security Numbers in One Step.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Encoding and Decoding Driver's License Numbers in One Step.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Collections of tools and methods created to aid in OSINT collection.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- OSINT framework focused on gathering information from free tools or resources. The intention is to help people find free OSINT resources. Some of the sites included might require registration or offer more data for $$$, but you should be able to get at least a portion of the available information for no cost.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Querytool is an OSINT framework based on Google Spreadsheets. With this tool you can perform complex search of terms, people, email addresses, files and many more.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「How to find anyone with an advanced LinkedIn People Search」（https://github.com/Astrosp/Awesome-OSINT-List）
 - 突き合わせ・推定：
+  - 「- Free, no-login cyber threat intelligence with daily threat briefings and weekly vulnerability reports; every CVE cross-checked against NVD and the CISA KEV catalog, structured by threat type, industry, and severity.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Estimates photo locations from visible clues without GPS metadata. Freemium; results require independent verification.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- SimilarWeb is a tool that estimates the total amount of traffic different websites get. It allows you to see competitors' top traffic sources, broken down into six major categories, including referring sites, social traffic, and top search keywords.」（https://github.com/Astrosp/Awesome-OSINT-List）
   - 「Cross-check ownership percentages. Contradictions often expose hidden layers.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「Methodological Discipline: Triangulation」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
 - 一次情報の探し方：
-  - 「Investment company filings are also in EDGAR. SEC Form 497 is used by investment companies. A Statement of Additional Information (SAI) is a supplementary document to a mutual fund’s prospectus. For more detail, see the EDGAR」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「is Canada’s site for public company filings, which began in January 1997.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「Financial regulation – Filings or enforcement」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「<li>Financial regulation &ndash; Filings or enforcement</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「<li><a href="http://test.irrp.org.ua/wp-content/uploads/2017/11/Follow-The-Money.pdf">Follow the Money: A Digital Guide to Tracking Corruption</a> is a free 2017 handbook published by the International Center for Journalists.</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「<li><a href="http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「Political sensitivity around corporate-state ties」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「These are not marketing claims. They are legal filings.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Name-matching errors occur. Duplicate individuals appear. Always verify with original filings.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Chinese domestic records may be restricted. Overseas filings are not.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「: US filings disclose subsidiaries and VIE structures」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「: Ownership and financial filings」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Step 5: Search Bond and Financial Filings」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Massive public filing infrastructure」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「If a Shanghai Stock Exchange filing conflicts with Qichacha data, check:」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
+  - 「- Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- AI research workspace for working across uploaded sources (PDFs, web pages, YouTube, podcasts). Chat with any AI model (Claude, GPT, Gemini), every citation linked back to the exact page in the source. iOS + desktop.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Upload a PDF and ask it questions. It's simple, straightforward, and great to learn information from.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Learn from an AI tutor that understands your pdfs, videos, and slides.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Capture a full-page screenshot or PDF of any URL as it looks now, rendered in a real Chromium browser; free web tool with no account, plus an API (100 free captures/month, paid plans).」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- OCR text extractor from png, jpeg, webp and pdf.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Read out loud webpages, texts, pdf's and ebooks with natural sounding voices.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Cloud-based service that attempts to recover passwords (hashes, WPA dumps, Office, PDF, iTunes Backup, Archives) obtained in a legal way (pentest, audit,..).」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- 93 MCP intelligence servers and 300+ data tools for automated OSINT. AML screening, sanctions checks (OFAC, OpenSanctions, Interpol), beneficial ownership, corporate due diligence, SEC filings, cybersecurity attack surface analysis. Each server queries 7-18 sources in parallel.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- View and remove metadata, GPS and hidden text in photos, PDFs and Office files in the browser, with no upload.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Open-source desktop tool for inspecting and removing metadata locally from images, PDFs, Office documents, and text files.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Analyze and parse PDF files for metadata and structure.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Technographic intelligence platform that crawls and catalogs web technologies, providing detailed snapshots of websites including technology stacks, server infrastructure (IP/ASN), HTTP details, and metadata for technology profiling and infrastructure reconnaissance.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「XBRL Voluntary Filing Program」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Fresh, standardized, auditable information direct from official primary sources across 140+ jurisdictions — all underpinned by our Legal-Entity Data Principles and world-leading expertise in legal-entity data.」（https://github.com/Astrosp/Awesome-OSINT-List）
+- 失敗・落とし穴：
+  - 「- Extraction tool for GETTR, a "non-bias [sic] social network.".」（https://github.com/Astrosp/Awesome-OSINT-List）
 - 実例：
-  - 「for updates and examples of how the media uses OpenCorporates. Journalists, NGOs, academics and other public benefit users can apply for a free public-benefit API key.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「is a search engine on corporate misconduct. It covers banking, consumer protection, false claims, environmental, wage & hour, unfair labor practice, health and safety, employment discrimination, price-fixing, bribery and other cases initiated by more than 40 federal regulatory agencies and all divisions of the Justice Department since 2000.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「for research. Try the advanced search, where, for example, the menu allows users to choose between former and current employees (see Henk van Ess’ tips for」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「For example,」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「, for example, holds the electronic archives of the US federal court system, including the Supreme Court, appellate and district courts, and US bankruptcy courts.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「is a guide to reporting on corporate governance, by the World Bank’s Global Corporate Governance Forum and the International Center for Journalists. It’s a wide-ranging 2012 report with many tips, examples and resources.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「<li><a href="http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
-  - 「The Global Investigative Journalism Casebook」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「Anatomy of Injustice: A Murder Case Gone Wrong」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「(1988) offers a classic example of telling the big story of a war by focussing on the tale of one man’s contribution, Col John Vann.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「, by Graham Greene (1955). Fiction perhaps, but one of those cases where fiction speaks truer than reportage.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「I have used the excellent documentary “La Doble Desaparecida” (CNN in Spanish, 2003) to talk about investigative reporting – excellent example of the use of documents and confrontational interviews and just an amazing tale. Available at」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「(2012), which makes the case for the importance of undercover reporting. See also the astonishing companion database of hundreds of undercover stories that she created and made available at New York University:」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「by anthropologist Oscar Lewis (1961). A classic example of scientific field work and close observation.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「is an example of his craftsmanship. I think he’s the single best environmental investigative reporter around. He set the standard for a generation after him (in which I count myself), showing that environmental reporting is not for treehuggers or the fainthearted.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+  - 「- Library for benchmarking ML systems' vulnerability to adversarial examples.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Python toolbox to create adversarial examples.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Private investigation search, legal and case research, IP & Digital piracy..」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Covid-19 cases world map.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Investigative journalism platform specializing in open source intelligence for conflict zones, war crimes documentation, and military investigations with tools, guides, and case studies.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「Boston Police Internal Affairs Cases, 2010-2020」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Full Disclosure: Boston Police Internal Affairs Cases, 2010-2020.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「Oregon DPSST Professional Standards Cases Database」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Search certified law enforcement discipline and standards cases in Oregon.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- 740 million US court cases.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Search millions of legal decisions by case name, topic, or citation.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Free case law, codes, regulations and legal information.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Harvard Law School's caselaw access project with millions of US court decisions.」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「Supreme Court of Canada - Cases」（https://github.com/Astrosp/Awesome-OSINT-List）
+  - 「- Official docket, hearing records, and case judgments from Canada's Supreme Court.」（https://github.com/Astrosp/Awesome-OSINT-List）
 
 ## 統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説）（how to read statistical survey methodology notes before using numbers sampling estimation suppression tax inclusive）
 - 文脈：裏取り
@@ -13085,6 +13089,7 @@
   - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「「資産合計」は三区分の合計で、「負債及び純資産合計」と一致しなければなりません（一致しない場合は記載誤りです）」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
 - 実例：
+  - 「定款変更が必要なケースと不要なケース、登記手続き、費用比較まで網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
   - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
   - 「スターバックスの決算公告はなぜ官報にないのか｜2004年から続くWeb開示の実例」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
   - 「15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
@@ -13099,7 +13104,6 @@
   - 「近年はコンプライアンス意識の高まりから、取引先や金融機関が決算公告の実施を確認するケースも増えています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
   - 「決算公告ニュース:9/7〜9/13は社債権者集会の規律解説、官報決算公告の実例2件、上場企業の決算期変更など会社法関連の話題が目立ちました」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
   - 「分割公告と決算公告の同時掲載が必要なケース、費用・スケジュール・電子公告への切替まで」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「P/L全体は見えなくても、最終的な収益性の結果は確認できる仕組みになっています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
 
 ## 企業向け・事業所向け調査の非回答バイアスの点検と補正（回収率の目安・回答した会社の偏りの向き・重み付けの実務・統計局や研究者の書き手）（nonresponse bias business establishment survey response rate weighting）
 - 文脈：手法・偏り
@@ -17320,7 +17324,7 @@
   - 「６．対応後の事例の変化 等」（https://www.soumu.go.jp/main_content/000324734.pdf）
   - 「Ｉターンへの意識を把握し、 調査結果を今後の施策につなげる資料の一つとして」（https://www.soumu.go.jp/main_content/000324734.pdf）
   - 「帳等で確認の上、無作為に抽出した結果をもとに実施する」（https://www.soumu.go.jp/main_content/000324734.pdf）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ26頁・検索12回）
 
 ## 仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗）（forecast calibration Brier score analyst likelihood ratio base rate intelligence analysis）
 - 文脈：推定

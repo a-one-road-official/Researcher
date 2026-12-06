@@ -8,72 +8,204 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-03T06:02:47.399480+00:00",
+ "researched_at": "2026-12-06T03:02:01.047631+00:00",
  "evidence": {
-  "実例": [
+  "一次情報の探し方": [
    {
-    "quote": "” as examples (CIA Directorate of Intelligence 1995). A sentence like “reporting may suggest that the adversary is probably considering an escalatory response” contains three layers of hedging: “",
-    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "There’s also a subtler problem with sourcing language that masquerades as analytical judgment. CIA guidance flags formulations where an analyst’s estimative judgment is confused with a source’s opinion. The example: “",
-    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Three Examples of an OSINT Investigation",
+    "quote": "Business filings, court dockets and property records are public sources, and an OSINT investigation starts with what they show.",
     "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "The method is easier to see applied. The three examples below are illustrations of the kind of question open sources can and cannot answer. They are not client matters.",
+    "quote": "An OSINT investigation is a structured inquiry built from lawfully and publicly available material — registries, court and regulatory records, filings, archives, imagery and published content. It runs in a fixed order: scope the question, collect from primary sources, reconcile identity, corroborate independently, preserve provenance, and state plainly what could not be established.",
     "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "Which companies, investors and people matter to your work? Check the scope, fields and depth for your use case.",
+    "quote": "The second is primacy and currency. An aggregator's summary of a filing is not the filing. Read the original where it was filed, note its date, and establish whether it has since been superseded — a dissolved entity, a vacated judgment, a lapsed registration and a settled matter all look identical in a cached summary and mean entirely different things.",
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A company is about to sign with a supplier it has not dealt with before, and the question is whether the supplier is what it claims to be. Business registry filings, court dockets and property records can show who formed it, when, at what address, and whether it has been sued. They can also show that a confident website sits on a very recently formed entity.",
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A board is considering a senior appointment and wants the public record checked. Published interviews, filings and litigation can show whether the career described matches the record. Here the purpose sets the rules.",
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Most of the answer comes from record systems — registries, dockets, regulators, filings, permits — not from the open web, and rarely from English-language results by default.",
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A result becomes a finding by surviving three tests in order: identity reconciled on identifiers, the primary source read at its own date, and a second source that could not have been copied from the first.",
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Securities filings and federal dockets — the two primary-source systems that carry more primary-source detail on companies and principals than any aggregated summary of them, including exhibits placing contracts and relationships on the public record.",
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "We gather allocator and institutional data from verified public sources — filings, events, firm disclosures, and professional registries.",
     "url": "https://altss.com/how-we-collect",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "Which companies, investors and people matter to your work? Check the scope, fields and depth for your use case.",
+    "quote": "Refresh cycle is triggered automatically by OSINT updates, filing changes, or manual corrections",
+    "url": "https://altss.com/how-we-collect",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Refresh cycle is triggered automatically by OSINT updates, filing changes, or manual corrections.",
+    "url": "https://altss.com/how-we-collect",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A primary source is a record produced by a person or body with direct knowledge of the fact it records, at or near the time, as opposed to a later account that reports, interprets or repeats it.",
+    "url": "https://altss.com/taxonomy/data-and-evidence",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "The Altss methodology for deciding whether two records describe the same entity: identity, relation and role kept separate; organisations merged only on registry identifiers or a filing naming both as one; similarity creates relation candidates, never merges; no metrics summed across entity families.",
+    "url": "https://altss.com/taxonomy/data-and-evidence",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "checked against the cited primary sources on",
     "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "10. Edge cases",
+    "quote": "In the Protocol's terms, gaining possession of online information through a screenshot, a conversion to PDF, a download or another form of capture.",
     "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "11. Worked examples",
+    "quote": "Filings to, and records kept by, a regulator, statutory registry or court, retrieved from that body's own system",
     "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Example 1: a fund commitment, recorded in full.",
+    "quote": "Anything beyond the third party's own access; the content of a filing it describes, until the filing itself is retrieved",
     "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Claim: \"Example County Pension committed USD 50 million to Example Buyout Fund IV.\"",
+    "quote": "4.2 What common US filings do and do not show.",
     "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "E1: Example Capital's press release on the fund's first close, naming the pension and the amount",
+    "quote": "Establish that the item is what it appears to be. A filing retrieved from the registry's own system is a different item from a copy of it hosted elsewhere. Check metadata, and compare dates inside the document with the page's dates.",
     "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A news report of a filing is evidence of what the reporter wrote. Its origin is OSINT_SOURCED. When the filing itself is retrieved from the regulator's own system, it becomes a second evidence item with origin REGULATORY_PUBLIC_RECORD. An evidence item names only what the researcher actually read.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A filing to, or a record kept by, a regulator, statutory registry or court, retrieved from that body's own system",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "An official publication of a public body or public-sector institution, issued in its official capacity and not as a filing to a regulator",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A filing is still the filer's own account. REGULATORY_PUBLIC_RECORD says where it was filed, not that it is true.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A subject's filing and the same subject's press release are one originating source for facts only the subject can supply. Together they do not make a claim CORROBORATED (see",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Filings are the filers' own accounts. A body's acceptance of a filing does not by itself establish that its content is true; for Form ADV the SEC states that accepting the form is not a finding that it was completed correctly.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Every evidence item records its capture date and time, the artefact's own publication or filing date, and the as-of date of the value, using the date vocabulary of the Evidence & Provenance Standard. These dates are never substituted for one another.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A copy of a filing hosted by an aggregator.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "It is OSINT_SOURCED until the filing is retrieved from the regulator's or registry's own system.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "OECD 公的監査における人工知能の現状 2026.05.07)",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(公認会計士試験ガイド★講座 対策 受験 求人 事務所 問題集 合格 資格 学校)",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "さらに、COVID-19パンデミックの際、NGIC、MCIA、ONI、USCYBERCOMで新たに採用されたアナリストや軍事アナリストは、さまざまな理由から、ICD203分析トレードクラフト標準の訓練を受けていなかった",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "・2015.01.02 [PDF]",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "・2007.06.21 [PDF]",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
@@ -82,87 +214,107 @@
     "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Cognitive Biases in Uncertainty Estimation",
+    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Example 3: circular reporting.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "quote": "objectivity, bias, politicization, or other issues in Standards application in analytic producti;.",
+    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "practical mechanisms that reveal and mitigate bias. Analysts should be alert to influence by",
+    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "well as source access, validation, motivation, possible bias, or expertise. Source summary",
+    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "politicization, biased reporting, or lack of objectivity in intelligence analysis.",
+    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "of collection as well as source access, validation, motivation, possible bias, or expertise. When a",
+    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "objectivity, bias, politicization, or other issues in Standards application in analytic products.",
+    "url": "https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Example 4: an attribute no usable source states.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "quote": "practical mechanisms that reveal and mitigate bias. Analysts should be alert to influence by",
+    "url": "https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Example 5: separating information from judgment.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "quote": "well as source access, validation, motivation, possible bias, or expertise. Source summary",
+    "url": "https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Information: \"The June 2026 minutes of Example University Endowment's investment committee record approval of a revised policy portfolio with a 5% private credit target.\" (OFFICIAL_INSTITUTIONAL, OBSERVED.)",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Example 6: one press release, two origins.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Changes to the origin values, the validation statuses, the source-rights rule in 6.6 or the personal-data rules in 6.7 are major changes. New examples and clarifications are minor changes.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "— a sanitized, public worked example of a tiered open-source collection framework.",
+    "quote": "Tradecraft exists because the human mind is predictably biased. It anchors on first impressions, sees patterns in noise, favors evidence that confirms what it already believes, and grows overconfident as it accumulates detail. Structured methods and explicit standards are countermeasures: they force the analyst to slow down, externalize reasoning, and test judgments before publishing them.",
     "url": "https://fortunefavorstheprepared.com/analytical-tradecraft/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "米国連邦政府の場合、国防に関連する組織、インテリジェンス組織という国家安全保障に関連するために秘密が多いような部門であっても、国民のための政府であるから、当然に法律に基づき内部監査が実施され、その結果は秘密に該当しなければ公開されます",
+    "quote": "Unbiased, evidence-driven, and free of distortion by advocacy, preference, or pressure. Judgments are not shaded to please a customer or fit a policy.",
+    "url": "https://fortunefavorstheprepared.com/analytical-tradecraft/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "— the U.S. Army’s comprehensive treatment of the intelligence analysis process, analytic standards, cognitive bias, and structured analytic techniques.",
+    "url": "https://fortunefavorstheprepared.com/analytical-tradecraft/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "— the operational, anti-bias, and tradecraft rules that govern every Fortune Favors the Prepared analytical product.",
+    "url": "https://fortunefavorstheprepared.com/analytical-tradecraft/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このことは、国防総省全体における分析成果物の客観性、バイアス、政治化、その他の課題に対するアプローチに一貫性がないリスクを増大させる",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "さて、国防総省監察官室が、国家情報分析の作成と評価を統制する情報コミュニティー (Intelligence Community; IC) の分析標準である「情報コミュニティ指令203号：分析標準 (INTELLIGENCE COMMUNITY DIRECTIVE NUMBER 203: ANALYTIC STANDARDS) に基づく監査を実施し、その結果を公表していますね",
+    "quote": "分析者は、バイアスを明らかにし、軽減する推論技術や実践的なメカニズムを用いなければならない",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "その結果、USCYBERCOMには、教育訓練のための教材やプログラムの改善を目指す、分析情報製品のレビューと評価の内部プログラムがなかった",
+    "quote": "4. The Standards also promote a common ethic for achieving analytic rigor and excellence, and for personal integrity in analytic practice. Adherence to IC Analytic Standards is safeguarded by the ODNI Analytic Ombuds, who addresses concerns regarding lack of objectivity, bias, politicization, or other issues in Standards application in analytic products.",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "新人分析官に対するICD203の初期トレーニングが行われなかった結果、全情報源の情報分析官の中には、分析技術標準に不慣れな者もいるかもしれない",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(U) 調査結果 サービスインテリジェンスセンターとUSCYBERCOMは分析標準を運用化するプログラムを実施していたが、トラデクラフトの評価と訓練に課題を抱えていた",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "可能な限り明確かつ正確に判断を表現し、結果や展開の可能性、時期、性質に言及することで曖昧さを減らす",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "分析成果物評価の結果は、分析知識、技能、能力、および技術に関する教育および訓練 のための教材およびプログラムの改善に使用される",
+    "quote": "IC 分析標準の遵守は、ODNI 分析オンブズによって保護されており、このオンブズは、客観性 の欠如、バイアス、政治化、または分析成果物における標準の適用におけるその他の問題に 関する懸念に対処する",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -174,44 +326,80 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "案の分析とは、出来事や現象を説明し、近い将来の結果を探り、驚きやリスクを軽減するために起こりうる未来を想像するために、異なる仮説を体系的に評価することである",
+    "quote": "分析者は、バイアスを明らかにし、軽減する推論技法と実際的なメカニズムを用いなければならない",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "これは、重大な判断が重大な不確実性や複雑性（将来のトレンド予測など）と闘わなければならない場合や、確率の低い事象が大きな影響を与える結果をもたらす可能性がある場合に、特に重要である",
+    "quote": "分析者は、既存の分析的立場や判断による影響に注意深くなければならず、代替的な視点や反対情報を考慮しなければならない",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "したがって、分析成果物は、可能な限り明確かつ正確に判断を表現し、結果や展開の可能性、時期、性質に言及することで曖昧さを減らすべきである",
+    "quote": "このような要因には、正確性および完全性、否定および欺瞞の可能性、情報の古さお よび継続的最新性、情報収集の技術的要素、ならびに情報源へのアクセス、検証、動機、 バイアスの可能性、または専門知識が含まれる",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "(2) 分析情報成果物レビューの結果を作成し、議会及び関連する IC 要素に報告する；",
+    "quote": "2つのICの分析要素間のような、分析判断における重大な相違は、十分に検討し、顧客の注意を喚起すべきである",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "The case went no further. A second warrant issued on 4 July 2018. On 15 June 2022 the Pre-Trial Chamber terminated the proceedings, after the Prosecution reported the suspect's death and asked for the warrants to be withdrawn. No trial tested any of the material. The best-known example of open-source evidence reaching an international court is one where the challenge never came.",
-    "url": "https://privacyinsightsolutions.com/blog/osint-evidence-standards",
+    "quote": "その際、分析成果物は、顧客にとって有用なすべての判断を提示すべきであり、間違いのリスクを最小化するために困難な判断を回避すべきではない",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Take an invented example. A post on a public forum names a client's home street, alongside a photograph of the house.",
-    "url": "https://privacyinsightsolutions.com/blog/osint-evidence-standards",
+    "quote": "The Daily Brief: the day's most important stories, multi-source analysis with bias reports and transparent methodology, every weekday. No filler, no outrage bait, no ads.",
+    "url": "https://verdice.news/article/confidence-grading-the-icd-203-methodology-explained",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "One consequence of how we work belongs here. We purge case findings within 48 hours of final delivery. The copy handed over is the one that persists, and the client holds it from that point. Whatever provenance record a finding carries has to travel in that copy, because we will not be holding it.",
-    "url": "https://privacyinsightsolutions.com/blog/osint-evidence-standards",
+    "quote": "briefing every morning: stories checked for source strength, with their bias surfaced, so you can decide for yourself.",
+    "url": "https://verdice.news/article/confidence-grading-the-icd-203-methodology-explained",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Objectivity. Analysts have to be aware of their own assumptions and actively work to identify and reduce bias, rather than letting familiar positions go unquestioned.",
+    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Products have to keep a clear line between the underlying intelligence and the analyst’s own assumptions and interpretations. That is the difference between “intercepted communications show X” and “we assess this means Y.” When the line blurs, policymakers can mistake an inference for a confirmed fact.",
+    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The ODNI Analytic Ombuds is the primary safeguard against politicized intelligence. The role addresses concerns about lack of objectivity, bias, politicization, or other failures in how the analytic standards are applied, and provides a confidential channel for analysts who believe they are being pressured to alter conclusions for reasons that have nothing to do with the evidence.",
+    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Congress created the position in the 2004 reform act, which required the DNI to designate someone available to counsel analysts, conduct arbitration, offer recommendations, and investigate complaints about biased or politicized analysis.",
+    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Cognitive Biases in Intelligence Analysis",
+    "url": "https://intelligencenotes.com/02-Concepts--and--Tactics/22-Intelligence--and--OSINT/ICD-203",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Cognitive biases in OSINT; key assumptions check, ACH, indicators, devil's advocacy, premortem; deception",
+    "url": "https://github.com/SOsintOps/intelligence-field-notes",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
@@ -776,212 +964,6 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "Business filings, court dockets and property records are public sources, and an OSINT investigation starts with what they show.",
-    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "An OSINT investigation is a structured inquiry built from lawfully and publicly available material — registries, court and regulatory records, filings, archives, imagery and published content. It runs in a fixed order: scope the question, collect from primary sources, reconcile identity, corroborate independently, preserve provenance, and state plainly what could not be established.",
-    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The second is primacy and currency. An aggregator's summary of a filing is not the filing. Read the original where it was filed, note its date, and establish whether it has since been superseded — a dissolved entity, a vacated judgment, a lapsed registration and a settled matter all look identical in a cached summary and mean entirely different things.",
-    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A company is about to sign with a supplier it has not dealt with before, and the question is whether the supplier is what it claims to be. Business registry filings, court dockets and property records can show who formed it, when, at what address, and whether it has been sued. They can also show that a confident website sits on a very recently formed entity.",
-    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A board is considering a senior appointment and wants the public record checked. Published interviews, filings and litigation can show whether the career described matches the record. Here the purpose sets the rules.",
-    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Most of the answer comes from record systems — registries, dockets, regulators, filings, permits — not from the open web, and rarely from English-language results by default.",
-    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A result becomes a finding by surviving three tests in order: identity reconciled on identifiers, the primary source read at its own date, and a second source that could not have been copied from the first.",
-    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Securities filings and federal dockets — the two primary-source systems that carry more primary-source detail on companies and principals than any aggregated summary of them, including exhibits placing contracts and relationships on the public record.",
-    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "We gather allocator and institutional data from verified public sources — filings, events, firm disclosures, and professional registries.",
-    "url": "https://altss.com/how-we-collect",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Refresh cycle is triggered automatically by OSINT updates, filing changes, or manual corrections",
-    "url": "https://altss.com/how-we-collect",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Refresh cycle is triggered automatically by OSINT updates, filing changes, or manual corrections.",
-    "url": "https://altss.com/how-we-collect",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A primary source is a record produced by a person or body with direct knowledge of the fact it records, at or near the time, as opposed to a later account that reports, interprets or repeats it.",
-    "url": "https://altss.com/taxonomy/data-and-evidence",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "The Altss methodology for deciding whether two records describe the same entity: identity, relation and role kept separate; organisations merged only on registry identifiers or a filing naming both as one; similarity creates relation candidates, never merges; no metrics summed across entity families.",
-    "url": "https://altss.com/taxonomy/data-and-evidence",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "checked against the cited primary sources on",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In the Protocol's terms, gaining possession of online information through a screenshot, a conversion to PDF, a download or another form of capture.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Filings to, and records kept by, a regulator, statutory registry or court, retrieved from that body's own system",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Anything beyond the third party's own access; the content of a filing it describes, until the filing itself is retrieved",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "4.2 What common US filings do and do not show.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Establish that the item is what it appears to be. A filing retrieved from the registry's own system is a different item from a copy of it hosted elsewhere. Check metadata, and compare dates inside the document with the page's dates.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A news report of a filing is evidence of what the reporter wrote. Its origin is OSINT_SOURCED. When the filing itself is retrieved from the regulator's own system, it becomes a second evidence item with origin REGULATORY_PUBLIC_RECORD. An evidence item names only what the researcher actually read.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A filing to, or a record kept by, a regulator, statutory registry or court, retrieved from that body's own system",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "An official publication of a public body or public-sector institution, issued in its official capacity and not as a filing to a regulator",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A filing is still the filer's own account. REGULATORY_PUBLIC_RECORD says where it was filed, not that it is true.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A subject's filing and the same subject's press release are one originating source for facts only the subject can supply. Together they do not make a claim CORROBORATED (see",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Filings are the filers' own accounts. A body's acceptance of a filing does not by itself establish that its content is true; for Form ADV the SEC states that accepting the form is not a finding that it was completed correctly.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Every evidence item records its capture date and time, the artefact's own publication or filing date, and the as-of date of the value, using the date vocabulary of the Evidence & Provenance Standard. These dates are never substituted for one another.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A copy of a filing hosted by an aggregator.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "It is OSINT_SOURCED until the filing is retrieved from the regulator's or registry's own system.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "OECD 公的監査における人工知能の現状 2026.05.07)",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(公認会計士試験ガイド★講座 対策 受験 求人 事務所 問題集 合格 資格 学校)",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "さらに、COVID-19パンデミックの際、NGIC、MCIA、ONI、USCYBERCOMで新たに採用されたアナリストや軍事アナリストは、さまざまな理由から、ICD203分析トレードクラフト標準の訓練を受けていなかった",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "・2015.01.02 [PDF]",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "・2007.06.21 [PDF]",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Example 2: a report of a filing.",
-    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "Triangulation (Source Triangulation)",
@@ -1086,105 +1068,159 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "失敗・落とし穴": [
+  "実例": [
    {
-    "quote": "Cognitive Biases in Uncertainty Estimation",
+    "quote": "” as examples (CIA Directorate of Intelligence 1995). A sentence like “reporting may suggest that the adversary is probably considering an escalatory response” contains three layers of hedging: “",
     "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
     "pass": 3,
     "first_seen": "2026-12-03"
    },
    {
-    "quote": "objectivity, bias, politicization, or other issues in Standards application in analytic producti;.",
-    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "quote": "There’s also a subtler problem with sourcing language that masquerades as analytical judgment. CIA guidance flags formulations where an analyst’s estimative judgment is confused with a source’s opinion. The example: “",
+    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "practical mechanisms that reveal and mitigate bias. Analysts should be alert to influence by",
-    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "quote": "Three Examples of an OSINT Investigation",
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "well as source access, validation, motivation, possible bias, or expertise. Source summary",
-    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "quote": "The method is easier to see applied. The three examples below are illustrations of the kind of question open sources can and cannot answer. They are not client matters.",
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "politicization, biased reporting, or lack of objectivity in intelligence analysis.",
-    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "quote": "Which companies, investors and people matter to your work? Check the scope, fields and depth for your use case.",
+    "url": "https://altss.com/how-we-collect",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "of collection as well as source access, validation, motivation, possible bias, or expertise. When a",
-    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "objectivity, bias, politicization, or other issues in Standards application in analytic products.",
-    "url": "https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf",
+    "quote": "Which companies, investors and people matter to your work? Check the scope, fields and depth for your use case.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "practical mechanisms that reveal and mitigate bias. Analysts should be alert to influence by",
-    "url": "https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf",
+    "quote": "10. Edge cases",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "well as source access, validation, motivation, possible bias, or expertise. Source summary",
-    "url": "https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf",
+    "quote": "11. Worked examples",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Tradecraft exists because the human mind is predictably biased. It anchors on first impressions, sees patterns in noise, favors evidence that confirms what it already believes, and grows overconfident as it accumulates detail. Structured methods and explicit standards are countermeasures: they force the analyst to slow down, externalize reasoning, and test judgments before publishing them.",
+    "quote": "Example 1: a fund commitment, recorded in full.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Claim: \"Example County Pension committed USD 50 million to Example Buyout Fund IV.\"",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "E1: Example Capital's press release on the fund's first close, naming the pension and the amount",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example 2: a report of a filing.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example 3: circular reporting.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example 4: an attribute no usable source states.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example 5: separating information from judgment.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Information: \"The June 2026 minutes of Example University Endowment's investment committee record approval of a revised policy portfolio with a 5% private credit target.\" (OFFICIAL_INSTITUTIONAL, OBSERVED.)",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example 6: one press release, two origins.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Changes to the origin values, the validation statuses, the source-rights rule in 6.6 or the personal-data rules in 6.7 are major changes. New examples and clarifications are minor changes.",
+    "url": "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "— a sanitized, public worked example of a tiered open-source collection framework.",
     "url": "https://fortunefavorstheprepared.com/analytical-tradecraft/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Unbiased, evidence-driven, and free of distortion by advocacy, preference, or pressure. Judgments are not shaded to please a customer or fit a policy.",
-    "url": "https://fortunefavorstheprepared.com/analytical-tradecraft/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "— the U.S. Army’s comprehensive treatment of the intelligence analysis process, analytic standards, cognitive bias, and structured analytic techniques.",
-    "url": "https://fortunefavorstheprepared.com/analytical-tradecraft/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "— the operational, anti-bias, and tradecraft rules that govern every Fortune Favors the Prepared analytical product.",
-    "url": "https://fortunefavorstheprepared.com/analytical-tradecraft/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このことは、国防総省全体における分析成果物の客観性、バイアス、政治化、その他の課題に対するアプローチに一貫性がないリスクを増大させる",
+    "quote": "米国連邦政府の場合、国防に関連する組織、インテリジェンス組織という国家安全保障に関連するために秘密が多いような部門であっても、国民のための政府であるから、当然に法律に基づき内部監査が実施され、その結果は秘密に該当しなければ公開されます",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "分析者は、バイアスを明らかにし、軽減する推論技術や実践的なメカニズムを用いなければならない",
+    "quote": "さて、国防総省監察官室が、国家情報分析の作成と評価を統制する情報コミュニティー (Intelligence Community; IC) の分析標準である「情報コミュニティ指令203号：分析標準 (INTELLIGENCE COMMUNITY DIRECTIVE NUMBER 203: ANALYTIC STANDARDS) に基づく監査を実施し、その結果を公表していますね",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "4. The Standards also promote a common ethic for achieving analytic rigor and excellence, and for personal integrity in analytic practice. Adherence to IC Analytic Standards is safeguarded by the ODNI Analytic Ombuds, who addresses concerns regarding lack of objectivity, bias, politicization, or other issues in Standards application in analytic products.",
+    "quote": "その結果、USCYBERCOMには、教育訓練のための教材やプログラムの改善を目指す、分析情報製品のレビューと評価の内部プログラムがなかった",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "IC 分析標準の遵守は、ODNI 分析オンブズによって保護されており、このオンブズは、客観性 の欠如、バイアス、政治化、または分析成果物における標準の適用におけるその他の問題に 関する懸念に対処する",
+    "quote": "新人分析官に対するICD203の初期トレーニングが行われなかった結果、全情報源の情報分析官の中には、分析技術標準に不慣れな者もいるかもしれない",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(U) 調査結果 サービスインテリジェンスセンターとUSCYBERCOMは分析標準を運用化するプログラムを実施していたが、トラデクラフトの評価と訓練に課題を抱えていた",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "可能な限り明確かつ正確に判断を表現し、結果や展開の可能性、時期、性質に言及することで曖昧さを減らす",
+    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "分析成果物評価の結果は、分析知識、技能、能力、および技術に関する教育および訓練 のための教材およびプログラムの改善に使用される",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -1196,80 +1232,44 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "分析者は、バイアスを明らかにし、軽減する推論技法と実際的なメカニズムを用いなければならない",
+    "quote": "案の分析とは、出来事や現象を説明し、近い将来の結果を探り、驚きやリスクを軽減するために起こりうる未来を想像するために、異なる仮説を体系的に評価することである",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "分析者は、既存の分析的立場や判断による影響に注意深くなければならず、代替的な視点や反対情報を考慮しなければならない",
+    "quote": "これは、重大な判断が重大な不確実性や複雑性（将来のトレンド予測など）と闘わなければならない場合や、確率の低い事象が大きな影響を与える結果をもたらす可能性がある場合に、特に重要である",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "このような要因には、正確性および完全性、否定および欺瞞の可能性、情報の古さお よび継続的最新性、情報収集の技術的要素、ならびに情報源へのアクセス、検証、動機、 バイアスの可能性、または専門知識が含まれる",
+    "quote": "したがって、分析成果物は、可能な限り明確かつ正確に判断を表現し、結果や展開の可能性、時期、性質に言及することで曖昧さを減らすべきである",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "2つのICの分析要素間のような、分析判断における重大な相違は、十分に検討し、顧客の注意を喚起すべきである",
+    "quote": "(2) 分析情報成果物レビューの結果を作成し、議会及び関連する IC 要素に報告する；",
     "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "その際、分析成果物は、顧客にとって有用なすべての判断を提示すべきであり、間違いのリスクを最小化するために困難な判断を回避すべきではない",
-    "url": "https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html",
+    "quote": "The case went no further. A second warrant issued on 4 July 2018. On 15 June 2022 the Pre-Trial Chamber terminated the proceedings, after the Prosecution reported the suspect's death and asked for the warrants to be withdrawn. No trial tested any of the material. The best-known example of open-source evidence reaching an international court is one where the challenge never came.",
+    "url": "https://privacyinsightsolutions.com/blog/osint-evidence-standards",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "The Daily Brief: the day's most important stories, multi-source analysis with bias reports and transparent methodology, every weekday. No filler, no outrage bait, no ads.",
-    "url": "https://verdice.news/article/confidence-grading-the-icd-203-methodology-explained",
+    "quote": "Take an invented example. A post on a public forum names a client's home street, alongside a photograph of the house.",
+    "url": "https://privacyinsightsolutions.com/blog/osint-evidence-standards",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "briefing every morning: stories checked for source strength, with their bias surfaced, so you can decide for yourself.",
-    "url": "https://verdice.news/article/confidence-grading-the-icd-203-methodology-explained",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Objectivity. Analysts have to be aware of their own assumptions and actively work to identify and reduce bias, rather than letting familiar positions go unquestioned.",
-    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Products have to keep a clear line between the underlying intelligence and the analyst’s own assumptions and interpretations. That is the difference between “intercepted communications show X” and “we assess this means Y.” When the line blurs, policymakers can mistake an inference for a confirmed fact.",
-    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The ODNI Analytic Ombuds is the primary safeguard against politicized intelligence. The role addresses concerns about lack of objectivity, bias, politicization, or other failures in how the analytic standards are applied, and provides a confidential channel for analysts who believe they are being pressured to alter conclusions for reasons that have nothing to do with the evidence.",
-    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Congress created the position in the 2004 reform act, which required the DNI to designate someone available to counsel analysts, conduct arbitration, offer recommendations, and investigate complaints about biased or politicized analysis.",
-    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Cognitive Biases in Intelligence Analysis",
-    "url": "https://intelligencenotes.com/02-Concepts--and--Tactics/22-Intelligence--and--OSINT/ICD-203",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Cognitive biases in OSINT; key assumptions check, ACH, indicators, devil's advocacy, premortem; deception",
-    "url": "https://github.com/SOsintOps/intelligence-field-notes",
+    "quote": "One consequence of how we work belongs here. We purge case findings within 48 hours of final delivery. The copy handed over is the one that persists, and the client holds it from that point. Whatever provenance record a finding carries has to travel in that copy, because we will not be holding it.",
+    "url": "https://privacyinsightsolutions.com/blog/osint-evidence-standards",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
@@ -1279,54 +1279,44 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.computerhope.com/issues/ch000859.htm",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.hp.com/us-en/tech-takes/software/how-to/how-to-delete-bookmarks.html",
+    "url": "https://note.com/techsenichiya/n/n10df244cc41e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.wikihow.com/Delete-Bookmarks",
+    "url": "https://note.com/everprogress/n/nde8351a93d60",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.thetechedvocate.org/8-ways-to-delete-bookmarks/",
+    "url": "https://note.com/solo_style/n/n985b3c636ab6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://support.mozilla.org/en-US/kb/how-do-i-delete-bookmark",
+    "url": "https://note.com/red_structure/n/na2c79b00d217",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://learn.microsoft.com/en-us/answers/questions/5783548/deleting-favorites-in-favorites-bar",
+    "url": "https://note.com/zen_ai_lab/n/n1514d7e7c104",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://hybrid-analysis.com/sample/d089db3a168456b030cc8198c85dc98c8b4ab39356370305e7db3ad188314324/5a61fb717ca3e161c879f563",
+    "url": "https://note.com/itta_usa/n/nd300923856e1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/nikinusu318/n/nf6a8daf345d3",
+    "url": "https://hybrid-analysis.com/sample/82b0a2917b1a61503da8fc1263f17291198144890a6bb2bee1c6f550f04ad797/60a51ddfba648d106650f2df",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
+    "url": "https://researchmap.jp/blogs/blog_entries/view/99398/9e65add92647f5b7b8748792c229e47b?page_id=151302&lang=en",
     "status": "ok",
     "method": "browser"
-   },
-   {
-    "url": "https://www.ph-s.com/uploads/technical_documents/2022/07/%E5%AF%BE%E8%A8%B3%E7%89%88_FDA_OOS%E3%82%AC%E3%82%A4%E3%83%80%E3%83%B3%E3%82%B9_2022%E5%B9%B4.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://zendy.io/pdf-viewer/10.1038/ja.2014.57",
@@ -1334,19 +1324,44 @@
     "method": "browser"
    },
    {
-    "url": "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
+    "url": "https://help.extlink.co.jp/books/1/page/4/revisions/89",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.wipo.int/ja/web/pct-system/newslett/practical_advice/pa_122019",
+    "url": "https://www.deloitte.com/jp/ja/services/risk-advisory/perspectives/substantive-test.html",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.themoonlight.io/ja/review/relevant-information-in-tdd-experiment-reporting",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.se.com/articles/ja/Knowledge/FA53387?r=7298&other.LCC_KnowledgeEditAsDraft.knowledgeEditAsDraft=1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tisi.jp/special/security-diagnosis-column-019/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://altss.com/how-we-collect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115775",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
@@ -1354,47 +1369,37 @@
     "method": "http"
    },
    {
-    "url": "https://public.mdsystem.com/documents/d/imds-public-pages/imds_tou_7-0_ja-pdf;IMDSSESSIONID=pijmKcIXzzl7ZxkICIgIouSFVYyhN1IpD8r7MvDTmvG1eLgNUeMw!-1248946309",
+    "url": "https://researchmap.jp/blogs/blog_entries/view/76514/32b49befac676a3bdf469036fbd7a896?page_id=1621&lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94036/revisions/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://synapsesocial.com/ja/papers/69ccb68116edfba7beb88231",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/460aaad8-f353-442a-ba7b-1a2c76a464d3/",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://trexlabel.com/ja/glossary/516/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e2r.jp/export/ja/msad2028/images/is_ss_03.pdf",
+    "url": "https://koshakyo-database.icabs.ac.jp/materials/show/2004",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.acams.org/ja/training/webinars/afc-trends-typologies-detecting-complex-bribery-in-high-risk-scenarios",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "http://imaokapat.biz/__HPB_Recycled/yougo1300-1399/yougo_detail1398.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/policy/economy/keiei_innovation/keizaihousei/pdf/H30itaku_MAresearch.pdf",
+    "url": "https://www.lifescience.co.jp/yk/jpt_online/consort/honyaku.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.fukamipat.gr.jp/region_ip/9685/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7420547/7420547.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://researchmap.jp/akira_ishida/presentations/46033632/attachment_file.pdf",
+    "url": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
     "status": "http_403",
     "method": "pdf"
    },
@@ -1405,7 +1410,7 @@
    },
    {
     "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
-    "status": "ok",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -1419,14 +1424,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "status": "ok",
+    "url": "https://www.jcs.mil/Portals/36/Documents/Doctrine/Education/jpme_papers/rojas_t.pdf?ver=2017-12-29-142154-987",
+    "status": "http_403",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-analyticstandards-activity-7424124125759299584-GtvN",
-    "status": "robots_disallowed",
-    "method": ""
    }
   ]
  },
@@ -1434,82 +1434,72 @@
   {
    "query": "出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203） site:note.com",
    "results": [
-    "https://www.computerhope.com/issues/ch000859.htm",
-    "https://www.hp.com/us-en/tech-takes/software/how-to/how-to-delete-bookmarks.html",
-    "https://www.wikihow.com/Delete-Bookmarks",
-    "https://www.thetechedvocate.org/8-ways-to-delete-bookmarks/",
-    "https://support.mozilla.org/en-US/kb/how-do-i-delete-bookmark",
-    "https://learn.microsoft.com/en-us/answers/questions/5783548/deleting-favorites-in-favorites-bar",
-    "https://www.lifewire.com/how-to-delete-bookmarks-4692476",
-    "https://www.howtogeek.com/761806/how-to-delete-bookmarks-on-google-chrome/",
-    "https://www.youtube.com/watch?v=dyE_0K0NVPk",
-    "https://www.lifewire.com/delete-bookmarks-on-chrome-4780206"
+    "https://note.com/techsenichiya/n/n10df244cc41e",
+    "https://note.com/everprogress/n/nde8351a93d60",
+    "https://note.com/solo_style/n/n985b3c636ab6",
+    "https://note.com/red_structure/n/na2c79b00d217",
+    "https://note.com/zen_ai_lab/n/n1514d7e7c104",
+    "https://note.com/itta_usa/n/nd300923856e1",
+    "https://note.com/daily_learning/n/nf722fc17eb48"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203） note",
    "results": [
-    "https://hybrid-analysis.com/sample/d089db3a168456b030cc8198c85dc98c8b4ab39356370305e7db3ad188314324/5a61fb717ca3e161c879f563",
-    "https://note.com/nikinusu318/n/nf6a8daf345d3",
-    "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
-    "https://www.ph-s.com/uploads/technical_documents/2022/07/%E5%AF%BE%E8%A8%B3%E7%89%88_FDA_OOS%E3%82%AC%E3%82%A4%E3%83%80%E3%83%B3%E3%82%B9_2022%E5%B9%B4.pdf",
+    "https://hybrid-analysis.com/sample/82b0a2917b1a61503da8fc1263f17291198144890a6bb2bee1c6f550f04ad797/60a51ddfba648d106650f2df",
+    "https://researchmap.jp/blogs/blog_entries/view/99398/9e65add92647f5b7b8748792c229e47b?page_id=151302&lang=en",
     "https://zendy.io/pdf-viewer/10.1038/ja.2014.57",
-    "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
+    "https://help.extlink.co.jp/books/1/page/4/revisions/89",
     "https://www.deloitte.com/jp/ja/services/risk-advisory/perspectives/substantive-test.html",
-    "https://product.sct.co.jp/blog/security/what-is-osint",
+    "https://www.themoonlight.io/ja/review/relevant-information-in-tdd-experiment-reporting",
+    "https://note.com/domonjo01/n/n4f09f1074ad1",
     "https://www.pmaj.or.jp/library/open/regular/kns20161111.pdf",
-    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440"
+    "https://synapsesocial.com/ja/papers/69ccb68116edfba7beb88231"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 9
   },
   {
    "query": "出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203） やり方",
    "results": [
-    "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
-    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
+    "https://www.se.com/articles/ja/Knowledge/FA53387?r=7298&other.LCC_KnowledgeEditAsDraft.knowledgeEditAsDraft=1",
+    "https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds",
+    "https://www.tisi.jp/special/security-diagnosis-column-019/",
+    "https://altss.com/how-we-collect",
+    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115775",
     "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://public.mdsystem.com/documents/d/imds-public-pages/imds_tou_7-0_ja-pdf;IMDSSESSIONID=pijmKcIXzzl7ZxkICIgIouSFVYyhN1IpD8r7MvDTmvG1eLgNUeMw!-1248946309",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://www.e2r.jp/export/ja/msad2028/images/is_ss_03.pdf",
-    "https://www.tis.jp/inq/aml-difficulty-solution-wp/?source=white-paper",
-    "https://www.deloitte.com/jp/ja/services/risk-advisory/perspectives/substantive-test.html",
-    "https://researchmap.jp/blogs/blog_entries/view/75533/84d71f6bc26f41484497ed1ce664cea2?page_id=1175&lang=en",
-    "https://www.thoughtco.com/italian-grammar-4133063"
+    "https://opac.libcloud.jp/neyagawa-library/confirmation-of-hold",
+    "https://www.youtube.com/watch?v=TFD7aMz3E6Y",
+    "https://members.change-vision.com/ja/files/astah_viewer/10_1_0"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 9
   },
   {
    "query": "出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203） 事例",
    "results": [
-    "https://www.acams.org/ja/training/webinars/afc-trends-typologies-detecting-complex-bribery-in-high-risk-scenarios",
     "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "http://imaokapat.biz/__HPB_Recycled/yougo1300-1399/yougo_detail1398.html",
-    "https://www.meti.go.jp/policy/economy/keiei_innovation/keizaihousei/pdf/H30itaku_MAresearch.pdf",
-    "https://www.fukamipat.gr.jp/region_ip/9685/",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7420547/7420547.pdf",
-    "https://researchmap.jp/akira_ishida/presentations/46033632/attachment_file.pdf",
-    "https://www.quinnjapan.com/news/pickout/210326_02.html",
-    "https://oist.repo.nii.ac.jp/records/852",
-    "https://www.microsoft.com/en-us/"
+    "https://researchmap.jp/blogs/blog_entries/view/76514/32b49befac676a3bdf469036fbd7a896?page_id=1621&lang=en",
+    "https://www.deloitte.com/jp/ja/services/risk-advisory/perspectives/substantive-test.html",
+    "https://zendy.io/pdf-viewer/10.1038/ja.2014.57",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94036/revisions",
+    "https://synapsesocial.com/ja/papers/69ccb68116edfba7beb88231",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/460aaad8-f353-442a-ba7b-1a2c76a464d3/",
+    "https://koshakyo-database.icabs.ac.jp/materials/show/2004",
+    "https://www.lifescience.co.jp/yk/jpt_online/consort/honyaku.pdf"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 9
   },
   {
    "query": "OSINT evidence provenance origin vs collection method ICD 203 likelihood language",
@@ -1519,14 +1509,14 @@
     "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
     "https://www.intelligence.gov/mission/our-values/objectivity",
     "https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf",
-    "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-analyticstandards-activity-7424124125759299584-GtvN",
-    "https://quizlet.com/study-guides/icd-203-analytic-standards-overview-9f91d1c5-d52a-4436-a8da-5a1c25dea1b0",
-    "https://www.trmlabs.com/glossary/open-source-intelligence-osint",
+    "https://www.jcs.mil/Portals/36/Documents/Doctrine/Education/jpme_papers/rojas_t.pdf?ver=2017-12-29-142154-987",
+    "https://quizlet.com/study-guides/intelligence-analysis-standards-methods-icd-203-and-tradecra-3fe3b607-1006-4564-9a29-b44eccff0d50",
+    "https://www.trmlabs.com/resources/glossary/open-source-intelligence-osint",
+    "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.02634/pdf",
     "https://policycommons.net/artifacts/18285675/analytic-standards/19186147/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -1534,162 +1524,117 @@
   {
    "query": "site:note.com 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）",
    "results": [
-    "https://en.wikipedia.org/wiki/Los_Angeles_Rams",
-    "https://www.therams.com/",
-    "https://www.therams.com/news/",
-    "https://www.nfl.com/teams/los-angeles-rams/",
-    "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
-    "https://www.turfshowtimes.com/",
-    "https://theramswire.usatoday.com/",
-    "https://www.microsoft.com/",
-    "https://account.microsoft.com/account-checkup",
-    "https://myaccount.microsoft.com/login"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo"
-   ],
-   "n_hits": 26
-  },
-  {
-   "query": "site:x.com 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）",
-   "results": [
-    "https://xhamster3.com/best/weekly",
-    "https://xhamster.desi/best/daily",
-    "https://xhamster.com/",
-    "https://xhamster.com/search/xhmaster",
-    "https://xhamster19.com/tags/sex",
-    "https://xhamster19.com/categories/indian",
-    "https://www.asme.org/topics-resources/content/why-manufacturing-matters",
-    "https://www.asme.org/topics-resources/content/video-the-journey-of-additive-manufacturing-and-artificial-intelligence",
-    "https://www.asme.org/topics-resources/content/10-best-iot-examples-in-2020",
-    "https://www.asme.org/topics-resources/content/9-cool-iot-devices-for-our-daily-lives"
-   ],
-   "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:linkedin.com 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）",
-   "results": [
-    "https://saluda.com/the-saluda-inn/",
-    "https://firstpeaknc.com/businesses/saluda-inn-2/",
-    "https://thesaludainn.com/",
-    "https://thesaludainn.com/saluda-nc-inn",
-    "https://towncarolina.com/escape-destination-saluda-inn/",
-    "https://saluda.com/the-saluda-inn/saluda-inn/",
-    "https://www.tripadvisor.com/Hotel_Review-g49509-d34534106-Reviews-The_Saluda_Inn-Saluda_North_Carolina.html",
-    "https://www.loc8nearme.com/north-carolina/saluda/the-saluda-inn/8938948/",
-    "https://www.chamberofcommerce.com/business-directory/north-carolina/saluda/event-venue/2028396185-the-saluda-inn",
-    "https://www.yelp.com/biz/saluda-inn-saluda"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google"
-   ],
-   "n_hits": 20
-  },
-  {
-   "query": "出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203） note 社長",
-   "results": [
-    "https://waseda-jp.libguides.com/47316866",
-    "https://note.com/agile_duck9283",
-    "https://www.acams.org/ja/training/webinars/afc-trends-typologies-detecting-complex-bribery-in-high-risk-scenarios",
-    "https://www.jsri.or.jp/publish/record/pdf/098.pdf",
-    "https://www.meti.go.jp/policy/economy/keiei_innovation/keizaihousei/pdf/H30itaku_MAresearch.pdf",
-    "https://www2.ebase-jp.com/ebase_conference_partner/DispDetail_Case_eB_BOOK.do?volumeName=00018&itemID=t000100000356",
-    "https://note.com/agile_duck9283/n/n0388c5f74d67",
-    "https://www8.cao.go.jp/kisei-kaikaku/minutes/wg/2008/0703/summary0703.pdf",
-    "https://www.nishimura.com/sites/default/files/images/newsletter_200930_corporate-crisis-management.pdf",
-    "https://en.wikipedia.org/wiki/Kansas_City_Royals"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 33
-  },
-  {
-   "query": "出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203） X 投稿",
-   "results": [
-    "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
-    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC/%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%8B%A0/SNS%E4%B8%8A%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92%E8%A8%BC%E6%8B%A0%E3%81%A8%E3%81%97%E3%81%A6%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86%E3%81%A8%E3%83%84%E3%83%BC%E3%83%AB/",
-    "https://globe.asahi.com/article/14757751",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://hybrid-analysis.com/sample/796cd308d3134d021356c0db1831c089db73d03aac07d28cbe77958163c79d57/5a4ff9777ca3e1202016fbf3",
-    "https://hypervoice.jp/osint",
-    "https://www.xsensus.com/wp-content/uploads/2018/04/Yokoyama_JIII-article_05012017.pdf",
-    "https://calculator.com/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
-  },
-  {
-   "query": "OSINT evidence provenance origin vs collection method ICD 203 likelihood language site:linkedin.com",
-   "results": [
-    "https://imlive.s3.amazonaws.com/Federal+Government/ID58621438410091675195061962826520741666/Section_L_Attachment_2.2_-_CD_203_Analytic_Tradecraft_Standards_.pdf",
-    "https://policycommons.net/artifacts/18285675/analytic-standards/19186147/",
-    "https://donohueintellaw.ll.georgetown.edu/record/34184",
-    "https://nhimg.org/writing-threat-intelligence-reports-guide",
-    "https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence",
-    "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_203.pdf",
-    "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf"
+    "https://note.com/everprogress/n/nde8351a93d60",
+    "https://note.com/techsenichiya/n/n10df244cc41e",
+    "https://note.com/sekamoto_home615/n/n6ea7a136b97d",
+    "https://note.com/zen_ai_lab/n/n1514d7e7c104",
+    "https://note.com/itta_usa/n/nd300923856e1",
+    "https://note.com/bright_slug2632/n/n44571e8c8f5d",
+    "https://note.com/daily_learning/n/nf722fc17eb48"
    ],
    "engines": [
     "ddgs:google"
    ],
    "n_hits": 7
+  },
+  {
+   "query": "site:x.com 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）",
+   "results": [
+    "https://x.com/chisaidehissori/status/2094050470071607429",
+    "https://x.com/chisaidehissori/status/2118563488650187062",
+    "https://x.com/chisaidehissori/status/2100453854668374166",
+    "https://x.com/chisaidehissori/status/2118563016547746185",
+    "https://x.com/NagisamaFuushiP/status/2088566248632442945",
+    "https://x.com/AandS_KSB1983/status/2033918089558200496",
+    "https://x.com/saveourtre/status/2103038081893011548"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）",
+   "results": [
+    "https://www.linkedin.com/top-content/finance/forensic-accounting-methods/best-practices-for-asset-tracing-in-disputes/",
+    "https://www.linkedin.com/top-content/finance/forensic-accounting-methods/asset-tracing-procedures/",
+    "https://jp.linkedin.com/pulse/value-icd-203-analytical-tradecraft-standards-private-eric-ford?tl=ja",
+    "https://jp.linkedin.com/pulse/learning-osint-through-real-world-case-study-bridget-ngugi-salwf?tl=ja",
+    "https://pe.linkedin.com/pulse/value-icd-203-analytical-tradecraft-standards-private-eric-ford",
+    "https://id.linkedin.com/pulse/ai-enabled-intelligence-osint-tradecraft-gap-im-seeing-joshua-gobin-fjvee?tl=id",
+    "https://jp.linkedin.com/pulse/best-practices-conducting-osint-research-vijay-gupta--mmiac?tl=ja",
+    "https://jp.linkedin.com/pulse/recon-phase-nobody-skips-what-real-osint-work-actually-simriti-koul-8hpqc?tl=ja",
+    "https://cn.linkedin.com/pulse/osint-isnt-problem-undisciplined-analysis-joshua-gobin-zopbe?tl=zh"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）",
+   "results": [
+    "https://www.facebook.com/omosiroi7/posts/道で拾った現金16万203円を交番へ届けた数日後落とし主から信じられないことを言われた財布には20万円入ってたんですあなた4万円抜きましたよね私は耳を疑った拾っ/1061644223139115/",
+    "https://www.facebook.com/Securitydays13/photos/-注目講演security-days-東京日本ハッカー協会-杉浦代表理事がosint-でランサムグループの実態を可視化リークサイト交渉痕跡暗号資産の動きから-組/122176936220783877/",
+    "https://www.facebook.com/InteropTokyo/photos/-注目講演security-days-東京日本ハッカー協会-杉浦代表理事がosint-でランサムグループの実態を可視化リークサイト交渉痕跡暗号資産の動きから-組/1532652158197756/",
+    "https://www.facebook.com/balimoto.transcriber/videos/電話だけの交渉は裁判になると言った言わないの争いになりがちです重要な話をした後はメールやlineで内容を確認しておくだけでも証拠になります記憶は曖昧になりますが/4602504559979736/",
+    "https://www.facebook.com/balimoto.transcriber/videos/裁判で勝つ人と負ける人の最大の違いは証拠があるかどうかです借用書lineメール録音写真振込履歴など一つひとつの記録が裁判では重要な意味を持ちます本当のことだから/1605437727956386/",
+    "https://www.facebook.com/balimoto.transcriber/videos/録音データは言った言わないが争われる裁判で重要な証拠になることがあります未払い残業代金銭トラブル不動産問題などでは相手の発言を客観的に示す資料として評価される場/1437498261613567/",
+    "https://www.facebook.com/balimoto.transcriber/videos/金銭トラブルでは本当にお金を支払ったのかが争点になることが少なくありませんその際銀行振込履歴や通帳の記録はお金の流れを客観的に示す重要な証拠になります現金手渡し/1402590284637722/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203） note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203） X 投稿",
+   "results": [
+    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
+    "https://www.tisi.jp/special/security-diagnosis-column-019/",
+    "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC/%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%8B%A0/SNS%E4%B8%8A%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92%E8%A8%BC%E6%8B%A0%E3%81%A8%E3%81%97%E3%81%A6%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86%E3%81%A8%E3%83%84%E3%83%BC%E3%83%AB/",
+    "https://globe.asahi.com/article/14757751",
+    "https://hybrid-analysis.com/sample/796cd308d3134d021356c0db1831c089db73d03aac07d28cbe77958163c79d57/5a4ff9777ca3e1202016fbf3",
+    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
+    "https://researchmap.jp/blogs/blog_entries/view/99398/9e65add92647f5b7b8748792c229e47b?page_id=151302&lang=en",
+    "https://hypervoice.jp/osint"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "OSINT evidence provenance origin vs collection method ICD 203 likelihood language site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/pulse/osint-isnt-problem-undisciplined-analysis-joshua-gobin-zopbe",
+    "https://www.linkedin.com/top-content/networking/cybersecurity-best-practices/osint-evidence-collection-best-practices/",
+    "https://www.linkedin.com/top-content/networking/cybersecurity-best-practices/best-practices-for-osint-source-validation/",
+    "https://www.linkedin.com/pulse/harnessing-open-source-intelligence-osint-dynamic-desktop-landry-fg4ac",
+    "https://www.linkedin.com/posts/cynthiaugwu_osint-opensourceintelligence-intelligenceanalysis-activity-7389965375398002688-Mrkv",
+    "https://www.linkedin.com/pulse/how-correlate-osint-digital-forensics-stronger-evidence-defronix-7jmcf",
+    "https://www.linkedin.com/pulse/open-source-intelligence-osint-how-public-data-supports-wtqyc",
+    "https://www.linkedin.com/posts/osint-industries_verifying-sources-in-osint-investigations-activity-7438263094511894529-vqdw",
+    "https://www.linkedin.com/pulse/how-i-build-neutral-evidence-based-profiles-osint-billy-hollenbach-npixe",
+    "https://www.linkedin.com/pulse/what-osint-investigation-why-does-matter-ethos-risk-services-h8bfe"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   }
  ],
  "missing": {},
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "” as examples (CIA Directorate of Intelligence 1995). A sentence like “reporting may suggest that the adversary is probably considering an escalatory response” contains three layers of hedging: “",
-    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "There’s also a subtler problem with sourcing language that masquerades as analytical judgment. CIA guidance flags formulations where an analyst’s estimative judgment is confused with a source’s opinion. The example: “",
-    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "Where likelihood addresses what’s expected to happen, confidence addresses how solid the analytical basis is for expecting it. Defense intelligence defines three levels, each evaluated across four dimensions: the quality and corroboration of sources, the number and weight of assumptions, the strength of analytical inferences and methods, and the extent of intelligence gaps (JP 2-0 2022).",
-    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Cognitive Biases in Uncertainty Estimation",
-    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ]
- },
- "runs": 26,
+ "new_this_run": {},
+ "runs": 27,
  "first_researched_at": "2026-11-05T06:06:05.724082+00:00"
 }

@@ -8,8 +8,708 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-03T06:09:26.277046+00:00",
+ "researched_at": "2026-12-06T03:16:33.580910+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "partition. While this technique is unbiased, it may also only",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "1. This technique has the advantage of unbiasedly representing",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "estimators that account for sampling biases. Our approach is simple, practical and principled – key",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "leads to misleading and highly biased performance metrics as shown in section 1.1. This is concerning given",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Example 1 (Bias of precision computed on benchmark datasets). To exemplify the problem with the trivial",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "bias = 0.467",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "bias = -0.001",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "proposed precision estimates which accounts for the sampling mechanism. Sample bias and root mean squared",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "proposed precision estimator which is nearly unbiased. Both precision estimators rely on exactly the same",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "discussed in section 1.1, are nearly unbiased, and are easy to use in practice.",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Furthermore, our approach is novel. To our knowledge, we are the ﬁrst to propose unbiased performance",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "estimators based on cluster and block samples. Past work either ignored biases when computing precision",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Note that our data collection methodology is biased toward PantentsView’s current disambiguation.",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "readability, we present here a generic formula for an approximately unbiased estimator of the ratio of means",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "and then specify the needed quantities for each representation below. The estimator applies a ﬁrst order bias",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "assuming the corrected estimator has a small bias (S¨ arndal et al., 2003; Fuller, 2011). The generic formula",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "100 times in order to provide the distribution of the estimators and metrics such as bias and root mean",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "pairwise recall. Note that bias is below",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The empirical bias is always smaller than",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この照合で、筆者の側の間違いが2つ出ました",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "失敗した6問を見ると、4問が同じ原因です",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "14 渡したのに答えず（読み取りの失敗）",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "7 渡していない（検索の失敗）",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "不支持になった辺を消してしまうと、抽出に間違いがあったことが画面から分からなくなります",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "adapting the performance bias module of the Deepchecks Python package (Chorev et al., 2023) to include",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "reduce bias in the ratio estimator and its variance estimator using the approach described in Binette et al.",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ground truth for the RLData10000 data set, we can compute the bias and root mean square error (RMSE)",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Figure 9 summarizes the results of 1,000 runs. The empirical bias is always smaller than 0 .4% and always",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "less than 0 .2% when going up to samples of size at least 400. This validates the near unbiasedness of the",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In terms of bias, uniform sampling weights are unreliable for estimating pairwise precision in this simu-",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "cluster sizes with many errors may not be observed frequently in the sample. On the other hand, the bias",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Ventura, S. L., R. Nugent, and E. R. Fuchs (2015). Seeing the non-stars: (Some) sources of bias in past",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "precision and 97% pairwise recall. Note that bias is below 0.4% in all cases.",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "of the algorithm, specifically, 91% pairwise precision and 94% pairwise recall. Note that bias is essentially",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "so that they can estimate the performance of different matching",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "the performance estimated in this way is only meaningful if both",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "dataset is unknown, these numbers have to be estimated. Heise",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "metrics and evaluation strategies that try to estimate matching",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Chaudhuri et al. [7] can estimate the quality of the whole match-",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "viations from the majority votes can be used to estimate the",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "the ability to aggregate metrics. For example, to estimate costs, the",
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "is to obtain estimates that are representative of performance on the full data, for which no ground truth",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "tative performance estimates (Fuller, 2011).",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Figure 1: Distribution of precision estimates versus the true precision of 52% (shown as a dotted vertical",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "line). Panel A shows the trivial precision estimates computed for sampled records. Panel B shows our",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "proposed precision estimates which accounts for the sampling mechanism. Sample bias and root mean squared",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "In panel A of ﬁgure 1, we see the distribution of precision estimates versus the true precision of 52%",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "shown as a dotted vertical line. Precision estimates are usually very close to 100% and always higher than",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "benchmark datasets. In our simulation studies (see Figure 3 for instance), naive precision estimates are",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "estimate precision and recall from sampled record pairs. Other approaches to the estimation of performance",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "metrics are model based, where estimated precision and recall can be obtained from predicted match prob-",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "2. It can easily be generalized to estimate other clustering metrics, such as cluster precision, cluster recall,",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "provide estimates for precision or recall (McVeigh et al., 2019), or provided solutions tailored to very speciﬁc",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "provide cost-eﬀective estimates for any disambiguation algorithm.",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "to validate the performance of our estimators. Section 3 then presents our performance estimates and results",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "estimates based on this data might therefore be slightly optimistic, which should be acknowledged when",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "2. Global Performance Metric Estimates:",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "To obtain estimates of global performance metrics such as pairwise and b-cubed precision and recall",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", we express them as weighted aggregates of cluster-wise error metrics. This helps obtain estimates that are representative of the system’s performance on the entire data set, not just the benchmark (section",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", we show the estimated numbers of citations to PatentsView in the academic literature over time and by Dewey Decimal subject classification.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Estimated number of citations to PatentsView in academic literature by year.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "At Statistics Canada, accuracy measures are estimated primarily through clerical reviews",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ". These groups are essentially connected components in the graph where the vertices are the records and the edges are the links. To cut costs, Statistics Canada is also considering model-based estimates",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "), or estimated for the unknown ground truth clustering",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "), which then can be estimated in the same way.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "can result in increased accuracy relative to simple random sampling of clusters. In particular, when a cluster-level outcome of interest is correlated with the size of the cluster, the probability proportional to size design offers smaller standard errors in estimates of population quantities",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", and will artificially inflate performance metrics estimates. The correct approach is to first identify entities",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", and performance estimates can be obtained by restricting the sample to this subset. For example, with pairwise precision, this corresponds to estimating the ratio of the number of pairwise links within clusters in",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "今回、オントロジーによって、『封神演義』の登場人物同士や勢力の関係性を表現し、読む助けになるかを検証しました",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この検証で答えたい問いが「事前にスキーマを決めずに、どこまで機械が見つけられるか」だからです",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "何種類の型が出てくるか自体が、この検証の結果になります",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "合計9,375項目のうち、9,186項目（98.0%）が原文の一部として照合できました",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ただし、この書き換えは原文と照合すれば検出できます",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "図2で挙げた型の候補と突き合わせると、3つのことが言えます",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "抽出結果と原文を突き合わせるには、新字体と簡体字を原文の字体に戻す必要があります",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その引用が原文の部分文字列かどうかを、機械で照合しました",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この照合で、筆者の側の間違いが2つ出ました",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "もう1つは、照合を完全一致だけでやっていたために、",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "末尾の句読点を落としてから照合するようにしました",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "答えが入っている243件を全部モデルに採り直させたところ、58件（24%）で食い違いました",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "主語を前へ詰めた引用になっているため、原文の部分文字列かどうかの照合が通らず、死亡回が4つに減りました",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "原文との文字列照合で、この1件は除かれています",
+    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2. Global Performance Metric Estimates: To obtain estimates of global performance metrics such",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "tain estimates that are representative of the system’s performance on the entire data set, not just the",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Estimates (§3.4)",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "computed for predictions, while their true value for a ground truth clustering can be estimated using labeled",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "or from our data labeling methodology. Error analysis and performance estimates rely on cluster-wise error",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Figure 2: Left: Estimated number of citations to PatentsView in academic literature by year. Right:",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Number of citations by estimated Dewey Decimal Broad Classification. The estimated citation numbers were",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "results, with the 2023 year estimate containing extrapolated counts for November and December. The Dewey",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "querying openAI’s GPT-3.5 model for a classification estimate. Note that GPT-3.5 could not ascertain the",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "files and an average of one million API requests per month. In Figure 2, we show the estimated numbers of",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "At Statistics Canada, accuracy measures are estimated primarily through clerical reviews (Dasylva et al.,",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "considering model-based estimates (Dasylva and Goussanou, 2022). For example, this approach was used to",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "実例": [
    {
     "quote": "figure shows the ground truth matches that Examplerun-1 found",
@@ -430,68 +1130,6 @@
     "url": "https://arxiv.org/pdf/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-08"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "with traditional profiling metrics and three new metrics for mea-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "solely on profiling benchmark datasets and grouped 21 benchmarks",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "according to five profiling metrics, namely schema complexity, tex-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "profiling metrics allow for better comparability of quality metrics",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "sidered. Moreover, profiling metrics that measure the difficulty or",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Frost supports a wide range of profiling metrics for measuring",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "dataset’s difficulty together with additional profiling dimensions.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "real-world matching task. A suitability score based on profiling",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "[49] Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Benchmark",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "http://ceur-ws.org/Vol-1486/paper_43.pdf",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
    }
   ],
   "手順・やり方": [
@@ -946,1176 +1584,6 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "so that they can estimate the performance of different matching",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "the performance estimated in this way is only meaningful if both",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "dataset is unknown, these numbers have to be estimated. Heise",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "metrics and evaluation strategies that try to estimate matching",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Chaudhuri et al. [7] can estimate the quality of the whole match-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "viations from the majority votes can be used to estimate the",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "the ability to aggregate metrics. For example, to estimate costs, the",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "is to obtain estimates that are representative of performance on the full data, for which no ground truth",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "tative performance estimates (Fuller, 2011).",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Figure 1: Distribution of precision estimates versus the true precision of 52% (shown as a dotted vertical",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "line). Panel A shows the trivial precision estimates computed for sampled records. Panel B shows our",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "proposed precision estimates which accounts for the sampling mechanism. Sample bias and root mean squared",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "In panel A of ﬁgure 1, we see the distribution of precision estimates versus the true precision of 52%",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "shown as a dotted vertical line. Precision estimates are usually very close to 100% and always higher than",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "benchmark datasets. In our simulation studies (see Figure 3 for instance), naive precision estimates are",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "estimate precision and recall from sampled record pairs. Other approaches to the estimation of performance",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "metrics are model based, where estimated precision and recall can be obtained from predicted match prob-",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "2. It can easily be generalized to estimate other clustering metrics, such as cluster precision, cluster recall,",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "provide estimates for precision or recall (McVeigh et al., 2019), or provided solutions tailored to very speciﬁc",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "provide cost-eﬀective estimates for any disambiguation algorithm.",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "to validate the performance of our estimators. Section 3 then presents our performance estimates and results",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "estimates based on this data might therefore be slightly optimistic, which should be acknowledged when",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "2. Global Performance Metric Estimates:",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "To obtain estimates of global performance metrics such as pairwise and b-cubed precision and recall",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", we express them as weighted aggregates of cluster-wise error metrics. This helps obtain estimates that are representative of the system’s performance on the entire data set, not just the benchmark (section",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", we show the estimated numbers of citations to PatentsView in the academic literature over time and by Dewey Decimal subject classification.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Estimated number of citations to PatentsView in academic literature by year.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "At Statistics Canada, accuracy measures are estimated primarily through clerical reviews",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ". These groups are essentially connected components in the graph where the vertices are the records and the edges are the links. To cut costs, Statistics Canada is also considering model-based estimates",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "), or estimated for the unknown ground truth clustering",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "), which then can be estimated in the same way.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "can result in increased accuracy relative to simple random sampling of clusters. In particular, when a cluster-level outcome of interest is correlated with the size of the cluster, the probability proportional to size design offers smaller standard errors in estimates of population quantities",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", and will artificially inflate performance metrics estimates. The correct approach is to first identify entities",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", and performance estimates can be obtained by restricting the sample to this subset. For example, with pairwise precision, this corresponds to estimating the ratio of the number of pairwise links within clusters in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "今回、オントロジーによって、『封神演義』の登場人物同士や勢力の関係性を表現し、読む助けになるかを検証しました",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この検証で答えたい問いが「事前にスキーマを決めずに、どこまで機械が見つけられるか」だからです",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "何種類の型が出てくるか自体が、この検証の結果になります",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "合計9,375項目のうち、9,186項目（98.0%）が原文の一部として照合できました",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし、この書き換えは原文と照合すれば検出できます",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "図2で挙げた型の候補と突き合わせると、3つのことが言えます",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "抽出結果と原文を突き合わせるには、新字体と簡体字を原文の字体に戻す必要があります",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その引用が原文の部分文字列かどうかを、機械で照合しました",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この照合で、筆者の側の間違いが2つ出ました",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "もう1つは、照合を完全一致だけでやっていたために、",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "末尾の句読点を落としてから照合するようにしました",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "答えが入っている243件を全部モデルに採り直させたところ、58件（24%）で食い違いました",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "主語を前へ詰めた引用になっているため、原文の部分文字列かどうかの照合が通らず、死亡回が4つに減りました",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "原文との文字列照合で、この1件は除かれています",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "2. Global Performance Metric Estimates: To obtain estimates of global performance metrics such",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "tain estimates that are representative of the system’s performance on the entire data set, not just the",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Estimates (§3.4)",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "computed for predictions, while their true value for a ground truth clustering can be estimated using labeled",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "or from our data labeling methodology. Error analysis and performance estimates rely on cluster-wise error",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Figure 2: Left: Estimated number of citations to PatentsView in academic literature by year. Right:",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Number of citations by estimated Dewey Decimal Broad Classification. The estimated citation numbers were",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "results, with the 2023 year estimate containing extrapolated counts for November and December. The Dewey",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "querying openAI’s GPT-3.5 model for a classification estimate. Note that GPT-3.5 could not ascertain the",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "files and an average of one million API requests per month. In Figure 2, we show the estimated numbers of",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "variance of estimated linkage propensities.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "At Statistics Canada, accuracy measures are estimated primarily through clerical reviews (Dasylva et al.,",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "considering model-based estimates (Dasylva and Goussanou, 2022). For example, this approach was used to",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "partition. While this technique is unbiased, it may also only",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "1. This technique has the advantage of unbiasedly representing",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "estimators that account for sampling biases. Our approach is simple, practical and principled – key",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "leads to misleading and highly biased performance metrics as shown in section 1.1. This is concerning given",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Example 1 (Bias of precision computed on benchmark datasets). To exemplify the problem with the trivial",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "bias = 0.467",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "bias = -0.001",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "proposed precision estimates which accounts for the sampling mechanism. Sample bias and root mean squared",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "proposed precision estimator which is nearly unbiased. Both precision estimators rely on exactly the same",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "discussed in section 1.1, are nearly unbiased, and are easy to use in practice.",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Furthermore, our approach is novel. To our knowledge, we are the ﬁrst to propose unbiased performance",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "estimators based on cluster and block samples. Past work either ignored biases when computing precision",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Note that our data collection methodology is biased toward PantentsView’s current disambiguation.",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "readability, we present here a generic formula for an approximately unbiased estimator of the ratio of means",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "and then specify the needed quantities for each representation below. The estimator applies a ﬁrst order bias",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "assuming the corrected estimator has a small bias (S¨ arndal et al., 2003; Fuller, 2011). The generic formula",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "100 times in order to provide the distribution of the estimators and metrics such as bias and root mean",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "pairwise recall. Note that bias is below",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The empirical bias is always smaller than",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この照合で、筆者の側の間違いが2つ出ました",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "失敗した6問を見ると、4問が同じ原因です",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "14 渡したのに答えず（読み取りの失敗）",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "7 渡していない（検索の失敗）",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "不支持になった辺を消してしまうと、抽出に間違いがあったことが画面から分からなくなります",
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "adapting the performance bias module of the Deepchecks Python package (Chorev et al., 2023) to include",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "reduce bias in the ratio estimator and its variance estimator using the approach described in Binette et al.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ground truth for the RLData10000 data set, we can compute the bias and root mean square error (RMSE)",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Figure 9 summarizes the results of 1,000 runs. The empirical bias is always smaller than 0 .4% and always",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "less than 0 .2% when going up to samples of size at least 400. This validates the near unbiasedness of the",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In terms of bias, uniform sampling weights are unreliable for estimating pairwise precision in this simu-",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "cluster sizes with many errors may not be observed frequently in the sample. On the other hand, the bias",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Ventura, S. L., R. Nugent, and E. R. Fuchs (2015). Seeing the non-stars: (Some) sources of bias in past",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "precision and 97% pairwise recall. Note that bias is below 0.4% in all cases.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "of the algorithm, specifically, 91% pairwise precision and 94% pairwise recall. Note that bias is essentially",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/serene_tern3355/n/nd8b934794b6d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsunobuchi/n/n7346415104f8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nonoonenono/n/n4de1731386e6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsunobuchi/n/nb8ca80cd6249",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/right_raven3866/n/n287fed7d6010",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/248",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/info/n/n8e21d15ecd70",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jasakai-confluence.atlassian.net/wiki/pages/viewpage.action?pageId=1573966&preview=/1573966/5472258/JaSakaiConf9_proceedings_tanoue.pdf",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nan.ac/solutions/23743",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/jorudan_web/n/na796b0365203",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://column.tis.jp/post-1473/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://blog.bizboost.co.jp/data-cleaning-tools",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jisedaisystem.atlassian.net/wiki/pages/resumedraft.action?draftId=2240283043",
-    "status": "http_202",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/atstream/n/n15ddcade7e85",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://dekiru.net/article/20166/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/inquiry-data",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.city.toda.saitama.jp/uploaded/attachment/82281.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://cr-cres.jp/cresight/marketing/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%A8%E3%81%AF%EF%BC%9F%E7%9B%AE%E7%9A%84%E3%83%BB%E6%89%8B%E9%A0%86%E3%83%BB%E3%83%84%E3%83%BC%E3%83%AB/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://yorozuipsc.com/uploads/1/3/2/5/132566344/845b452299482a77f1d8.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://usonar.co.jp/blog/b_1982.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://dl.acm.org/doi/10.1145/3721985",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://tilores.io/content/ground-truth-dataset-entity-resolution-2026/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://arxiv.org/html/2607.26298v1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://dbs.uni-leipzig.de/research/projects/benchmark-datasets-for-entity-resolution",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） site:note.com",
-   "results": [
-    "https://note.com/serene_tern3355/n/nd8b934794b6d",
-    "https://note.com/tsunobuchi/n/n7346415104f8",
-    "https://note.com/nonoonenono/n/n4de1731386e6",
-    "https://note.com/tsunobuchi/n/nb8ca80cd6249",
-    "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "https://note.com/right_raven3866/n/n287fed7d6010",
-    "https://note.com/chiyoda_pfs/n/nac03963df960",
-    "https://note.com/lagless/n/n4630b937afc4",
-    "https://note.com/modern_echium586/n/n8507354a42b0",
-    "https://note.com/torum/n/n3a2c923165c9"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） note",
-   "results": [
-    "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "https://note.com/info/n/n8e21d15ecd70",
-    "https://jasakai-confluence.atlassian.net/wiki/pages/viewpage.action?pageId=1573966&preview=/1573966/5472258/JaSakaiConf9_proceedings_tanoue.pdf",
-    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "https://nan.ac/solutions/23743",
-    "https://note.com/jorudan_web/n/na796b0365203",
-    "https://note.nealle.com/n/nd0b56641d09c",
-    "https://researchmap.jp/arai_noriko/works/24502415",
-    "https://note.com/atstream/n/n4b6dd8a1e381"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） やり方",
-   "results": [
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "https://column.tis.jp/post-1473/",
-    "https://blog.bizboost.co.jp/data-cleaning-tools",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "https://jisedaisystem.atlassian.net/wiki/pages/resumedraft.action?draftId=2240283043",
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://dekiru.net/article/20166/",
-    "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
-    "https://www.agrex.co.jp/column/detail/name-identification_01.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） 事例",
-   "results": [
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://column.tis.jp/post-1473/",
-    "https://data-viz-lab.com/inquiry-data",
-    "https://www.city.toda.saitama.jp/uploaded/attachment/82281.pdf",
-    "https://cr-cres.jp/cresight/marketing/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%A8%E3%81%AF%EF%BC%9F%E7%9B%AE%E7%9A%84%E3%83%BB%E6%89%8B%E9%A0%86%E3%83%BB%E3%83%84%E3%83%BC%E3%83%AB/",
-    "https://yorozuipsc.com/uploads/1/3/2/5/132566344/845b452299482a77f1d8.pdf",
-    "https://usonar.co.jp/blog/b_1982.html",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "https://note.com/atstream/n/n15ddcade7e85"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "entity resolution ground truth independent source benchmark bias evaluation",
-   "results": [
-    "https://dl.acm.org/doi/10.1145/3721985",
-    "https://tilores.io/content/ground-truth-dataset-entity-resolution-2026/",
-    "https://aws.amazon.com/blogs/industries/measuring-the-accuracy-of-rule-or-ml-based-matching-in-aws-entity-resolution/",
-    "https://arxiv.org/html/2607.26298v1",
-    "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
-    "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "https://dbs.uni-leipzig.de/research/projects/benchmark-datasets-for-entity-resolution",
-    "https://ceur-ws.org/Vol-4186/short2.pdf",
-    "https://www.amazon.science/blog/ground-truth-is-a-process-not-a-dataset",
-    "https://github.com/damminhtien/entity-resolution-benchmark"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "site:note.com 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）",
-   "results": [
-    "https://note.com/serene_tern3355/n/nd8b934794b6d",
-    "https://note.com/tsunobuchi/n/n7346415104f8",
-    "https://note.com/nonoonenono/n/n4de1731386e6",
-    "https://note.com/tsunobuchi/n/nb8ca80cd6249",
-    "https://note.com/right_raven3866/n/n287fed7d6010",
-    "https://note.com/chiyoda_pfs/n/nac03963df960",
-    "https://note.com/modern_echium586/n/n8507354a42b0",
-    "https://note.com/rosso_blog/n/n9a90aed86fce",
-    "https://note.com/torum/n/n3a2c923165c9",
-    "https://note.com/lagless/n/n4630b937afc4"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）",
-   "results": [
-    "https://x.com/shisyu_gaku/status/1811250497615269923",
-    "https://x.com/ai_x_ow_jp_01/status/2107039843444560161",
-    "https://x.com/Inochan_AI/status/2110143555037696096",
-    "https://x.com/ecojojo24/status/2107615145086341602",
-    "https://x.com/pc_ai_soudan/status/2127033515552460880",
-    "https://x.com/ecojojo24/status/2107630025491255662",
-    "https://x.com/norimasu_lab/status/2110613523940388940"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）",
-   "results": [
-    "https://sk.linkedin.com/company/financna-sprava-sr",
-    "https://ua.linkedin.com/",
-    "https://jp.linkedin.com/posts/yuukimiyake_生成aiによるoffice資料作成で本当に難しいのは生成ではなく検収かもしれません-activity-7509301211054129152-jmkz",
-    "https://jp.linkedin.com/posts/ryuhei-yamanaka_gpt-6-astraのプロンプト納品物の不足を見つける照合表-activity-7502946750090006529-aMxv",
-    "https://www.linkedin.com/posts/issei-takahashi-233022172_生成aiが自社の決算の数字を間違えていないかを継続して確かめるための照合テストの-activity-7520742180177498112-L8fK",
-    "https://www.linkedin.com/posts/tomoyukimoricpa_独立する公認会計士のための税理士実務100の心得-activity-7199730705407332353-sH1M",
-    "https://my.linkedin.com/posts/asyraf-bin-su-azmi-b728bb22a_ペーパーレス-バリデーション紙文書の電子化だけではないそのメリット-activity-6934656892098990080-udx-"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）",
-   "results": [
-    "https://www.facebook.com/hirofumi.matsuoka1/posts/名寄せとはある市区町村内で一人が持つ不動産をまとめた一覧表名寄帳を作ることです固定資産税がかからない私道や山林未登記の建物まで載るため相続の際に隠れた財産の見落/32927447200236710/",
-    "https://www.facebook.com/100069742365985/posts/昨日首帳の名寄せ個人別台帳が作成されていたとおぼしき記述が清良記内閣本14上05に記述されている旨報吿した今朝さらにネットで首帳を検索すると下記関原首帳福嶋家-/1350208483980551/",
-    "https://www.facebook.com/sratohokuinc/posts/研究者の名前がデータベースに異なる形式で登録されることは学術研究や資金調達の際に混乱を招く可能性があります名寄せの課題を解決することで研究者の業績の正確な評価や/857495186385362/",
-    "https://www.facebook.com/tae.220/videos/契約書の照合整理まだ手でやっていますか️claude-for-legal-にすぐ使えるテンプレートが6種類-追加されました条項の一覧表引用の照合案件管理ボード書/1144222328099111/",
-    "https://www.facebook.com/hiroshi.nakata.1447/videos/福岡で電気工事の担当者が自分都合で作ってみてますきっと役に立つはず️今回は火が付いた現場に入った何が正解か分からない施工図ないプロット配置️原設計を元に図面を書/1049181820860584/",
-    "https://www.facebook.com/yu.yokoyama.92/videos/在留カードが本物ならどんな仕事でもできるわけではありません外国人採用時は原本の表裏読取アプリ在留資格と仕事内容の照合までを会社の標準手順にしましょう採用担当者向/905155692352114/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/課題解決ガイドブック照合機能でラクラク解決変更したプログラムやパラメータの箇所が分からないそんなお悩みはございませんかシーケンサ用のエンジニアリングツール-gx/711581991127674/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） note 社長",
-   "results": [
-    "https://note.com/info/n/n8e21d15ecd70",
-    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "https://note.com/jorudan_web/n/na796b0365203",
-    "https://note.nealle.com/n/nd0b56641d09c",
-    "https://note.com/yy1933/n/nd98da02f6f76",
-    "https://oipub.com/papers?author=Noriyuki%20Kogure&pageNum=1&pageSize=10",
-    "https://note.mntsq.co.jp/n/n5ca9f883e25d",
-    "https://substack.com/note/c-322881495",
-    "https://note.com/info/n/nd30b80ad717a"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） X 投稿",
-   "results": [
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/9/31/14894",
-    "https://totono.sc-consulting.co.jp/blog/nayose-toha.html",
-    "https://www.creativehope.co.jp/crh_media/media/name-collection.html",
-    "https://column.tis.jp/post-1473/",
-    "https://data-viz-lab.com/inquiry-data",
-    "https://dekiru.net/article/20166/",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "https://yorozuipsc.com/uploads/1/3/2/5/132566344/845b452299482a77f1d8.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "entity resolution ground truth independent source benchmark bias evaluation site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/pulse/when-graphrag-beats-ordinary-rag-farshid-sabet-cwagc",
-    "https://www.linkedin.com/posts/tengrium_tengrium-whitepaper-activity-7515728414453075969-jI8i",
-    "https://www.linkedin.com/pulse/how-build-production-ready-ai-agents-moving-beyond-naive-llm-mfsic",
-    "https://www.linkedin.com/pulse/understanding-ai-hallucinations-causes-implications-manoj-joshi-2a2ne",
-    "https://www.linkedin.com/posts/freedompreetham_swarmintelligence-ai-activity-7507944492679905280-vTE2",
-    "https://www.linkedin.com/posts/ana-conesa-557b1a12_longreads-rnaseq-transcriptomics-activity-7516706795663511552-Jd-i",
-    "https://cn.linkedin.com/in/tianheng-zhou",
-    "https://il.linkedin.com/in/gurevichvladimir",
-    "https://www.linkedin.com/in/davebechberger",
-    "https://www.linkedin.com/in/lun-wang-a52951237"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  }
- ],
- "missing": {},
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "figure shows the ground truth matches that Examplerun-1 found",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "and Examplerun-2 did not find.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "detect when a pair of records is a duplicate. An example rule in the",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "other hand, are trained by domain experts who label example pairs",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "To find the best matching solution for a specific use case and to help",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "having a high relevance for common use cases, such as fine-tuning",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "industry use cases with datasets lacking a ground truth.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "algorithm specific to the use case can be applied [20, 31].",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "about matching solutions in Section 4. Finally, we showcase Snow-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "tuality, sparsity, development set size , and corner cases [49]. Such",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "ration dashboard to analyze matching results, for example the influ-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "its use-cases are rather limited, as it also does not allow general",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "called corner cases [49] to push matching solutions to their limits",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "be compatible with the objectives of the evaluation. For example,",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "the real-world scenario as defined by the use case (e.g., matching",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "with traditional profiling metrics and three new metrics for mea-",
@@ -2177,176 +1645,373 @@
     "pass": 3,
     "first_seen": "2026-12-03"
    }
-  ],
-  "手順・やり方": [
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
    {
-    "quote": "formation on how to evaluate the performance. To answer the ques-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.mollymaid.com/cleaning-tips/schedules-charts-and-checklists/house-cleaning-checklist/",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "the closure of such a result set could easily be created, this step",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.homeaglow.com/",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "consist of multiple steps [44]. Measuring the performance between",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.thespruce.com/deep-cleaning-house-7152794",
+    "status": "http_403",
+    "method": "http"
    },
    {
-    "quote": "these steps, as supported by Frost, can provide useful insights for",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://sweepsouth.com/",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "typically consists of the following steps:",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.bbb.org/near-me/house-cleaning",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "duplicates [9, 18]. Typically, this step produces a final similarity",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://merrymaids.com/cleaning-services",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "heterogeneity of datasets are a crucial step towards finding repre-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "framework [13] and provides 46 datasets, 20 matching solutions",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "Some data matching execution frameworks also work as (par-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://techcommunity.microsoft.com/category/microsoft365",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "frameworks or do not use a framework at all. A newer approach to",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "et al. developed a method for this estimation [33].",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "provides a framework for aggregating soft KPIs and quality metrics",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "To achieve this, Snowman optimizes every step of the evaluation",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.foxsports.com/college-football/west-virginia-mountaineers-team-standings",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "and Snowman a significant step in the direction of a standardized",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.cbssports.com/college-football/teams/wvu/west-virginia-mountaineers/",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "ing Record Linkage Methods . Technical Report wp-grlc-2012-01. German Record",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "so that they can estimate the performance of different matching",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/2026",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "the performance estimated in this way is only meaningful if both",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.cfbrank.com/rankings",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "dataset is unknown, these numbers have to be estimated. Heise",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.espn.com/college-football/team/_/id/277/west-virginia-mountaineers",
+    "status": "http_202",
+    "method": "http"
    },
    {
-    "quote": "metrics and evaluation strategies that try to estimate matching",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.365scores.com/en-us/a.-football/team/west-virginia-6682/standings",
+    "status": "ok",
+    "method": "browser"
    },
    {
-    "quote": "Chaudhuri et al. [7] can estimate the quality of the whole match-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Bellevue,+WA",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "quote": "viations from the majority votes can be used to estimate the",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.yelp.com/search?find_desc=friday+happy+hour&find_loc=Bellevue,+WA",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "quote": "the ability to aggregate metrics. For example, to estimate costs, the",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "partition. While this technique is unbiased, it may also only",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://seattlesecrets.org/best-happy-hour-in-bellevue-wa",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "1. This technique has the advantage of unbiasedly representing",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://downtownbellevue.com/happy-hour/",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.happy-hour-map.com/cities/bellevue",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "quote": "[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://www.opentable.com/features/best-happy-hour-restaurants-bellevue-wa",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
    },
    {
-    "quote": "[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "url": "https://en.wikipedia.org/wiki/Entity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/entity",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dos.ny.gov/corporation-and-business-entity-search-database",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/entity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dictionary.com/browse/entity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vocabulary.com/dictionary/entity",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
- "runs": 7,
+ "search_log": [
+  {
+   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） site:note.com",
+   "results": [
+    "https://www.mollymaid.com/cleaning-tips/schedules-charts-and-checklists/house-cleaning-checklist/",
+    "https://www.homeaglow.com/",
+    "https://www.thespruce.com/deep-cleaning-house-7152794",
+    "https://sweepsouth.com/",
+    "https://www.bbb.org/near-me/house-cleaning",
+    "https://merrymaids.com/cleaning-services",
+    "https://www.maidtoclean.com.au/",
+    "https://www.thespruce.com/house-cleaning-schedule-for-every-day-3129149",
+    "https://www.homeadvisor.com/near-me/house-cleaning-services/",
+    "https://www.thecleaningauthority.com/our-cleaning-services/house-cleaning/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 25
+  },
+  {
+   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） note",
+   "results": [
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-gb/contactus"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） やり方",
+   "results": [
+    "https://www.foxsports.com/college-football/west-virginia-mountaineers-team-standings",
+    "https://www.cbssports.com/college-football/teams/wvu/west-virginia-mountaineers/",
+    "https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/2026",
+    "https://www.cfbrank.com/team/West+Virginia",
+    "https://www.espn.com/college-football/team/_/id/277/west-virginia-mountaineers",
+    "https://www.365scores.com/en-us/a.-football/team/west-virginia-6682/standings",
+    "https://www.footballdb.com/college-football/teams/fbs/west-virginia"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） 事例",
+   "results": [
+    "https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Bellevue,+WA",
+    "https://www.yelp.com/search?find_desc=friday+happy+hour&find_loc=Bellevue,+WA",
+    "https://seattlesecrets.org/best-happy-hour-in-bellevue-wa",
+    "https://downtownbellevue.com/happy-hour/",
+    "https://www.happy-hour-map.com/cities/bellevue",
+    "https://www.opentable.com/features/best-happy-hour-restaurants-bellevue-wa",
+    "https://www.visitbellevue.com/blog/post/where-to-go-for-happy-hour-in-bellevue/",
+    "https://www.visitbellevue.com/food-drink/restaurants/happy-hour/",
+    "https://www.japonessa.com/happy-hour/bellevue",
+    "https://www.bellevuedowntown.com/post/10-of-the-best-happy-hour-joints-in-downtown-bellevue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "entity resolution ground truth independent source benchmark bias evaluation",
+   "results": [
+    "https://en.wikipedia.org/wiki/Entity",
+    "https://www.merriam-webster.com/dictionary/entity",
+    "https://dos.ny.gov/corporation-and-business-entity-search-database",
+    "https://dictionary.cambridge.org/dictionary/english/entity",
+    "https://www.dictionary.com/browse/entity",
+    "https://www.vocabulary.com/dictionary/entity",
+    "https://dictionary.cambridge.org/us/dictionary/english/entity",
+    "https://www.definitions.net/definition/Entity",
+    "https://www.thefreedictionary.com/entity",
+    "https://entitysearch.us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）",
+   "results": [
+    "https://www.fivebelow.com/store-locator",
+    "https://www.yellowpages.com/anderson-sc/five-below",
+    "https://www.loc8nearme.com/south-carolina/anderson/five-below/6348502/",
+    "https://locations.fivebelow.com/sc/anderson/120-station-drive",
+    "https://www.fivebelow.com/categories/toys-and-games/squishy-and-fidget-toys",
+    "https://locations.fivebelow.com/sc/anderson",
+    "https://www.storelocators.com/store-lists/five_below/south-carolina",
+    "https://www.mapquest.com/us/south-carolina/five-below-430291595",
+    "https://www.instacart.com/store/five-below/s?k=stores+with+squishies+near+me",
+    "https://www.chamberofcommerce.com/business-directory/south-carolina/anderson/variety-store/2012580259-five-below"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）",
+   "results": [
+    "https://www.macys.com/",
+    "https://ficoforums.myfico.com/t5/Credit-Cards/Macy-s-UGH/td-p/4197020/page/3",
+    "https://ficoforums.myfico.com/t5/Credit-Cards/Macy-s-credit-Looking-for-help-2-00-interest-charge-after-paid/td-p/4688617",
+    "https://ficoforums.myfico.com/t5/Credit-Card-Approvals/Approved-Macy-quot-s-credit-limit-increase/td-p/6546446",
+    "https://www.answers.com/athletic-coaches-and-managers/Who_do_I_contact_for_the_macy's_pension_plan",
+    "https://www.answers.com/air-travel/How_much_fuel_does_a_Boeing_727_fuel_burn",
+    "http://www.jlaforums.com/viewtopic.php?t=264387516",
+    "http://www.jlaforums.com/viewtopic.php?t=237308907",
+    "https://ficoforums.myfico.com/t5/Credit-Cards/Macy-s-Store-Account-Getting-Closed/td-p/6765221",
+    "https://ficoforums.myfico.com/t5/Credit-Cards/Getting-upgraded-to-Macy-s-Amex/td-p/6667238"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 24
+  },
+  {
+   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り） X 投稿",
+   "results": [
+    "https://web.whatsapp.com/",
+    "https://www.reddit.com/r/whatsapp/comments/1c2xo7z/why_am_i_being_forced_into_using_meta_ai/",
+    "https://www.reddit.com/r/whatsapp/comments/hr9lua/cant_scan_qr_code_from_whatsapp_web_please_help/",
+    "https://discussions.apple.com/thread/255348936",
+    "https://discussions.apple.com/docs/DOC-13282",
+    "https://www.reddit.com/r/whatsapp/comments/1ak9vpn/my_phone_data_is_gone_but_i_have_whatsapp_desktop/",
+    "https://www.reddit.com/r/USdefaultism/comments/vvx7g3/whatsapp_web_dates_are_in_usa_format_and_cant/",
+    "https://www.reddit.com/r/tasker/comments/x0xud7/can_we_automate_whatsapp_messages/",
+    "https://www.reddit.com/r/whatsapp/",
+    "https://www.reddit.com/r/whatsapp/comments/5qwo2i/whatsapp_web_online_status/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "entity resolution ground truth independent source benchmark bias evaluation site:linkedin.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {},
+ "new_this_run": {},
+ "runs": 8,
  "first_researched_at": "2026-11-08T06:00:31.109627+00:00"
 }

@@ -1,0 +1,2375 @@
+{
+ "name": "CMS",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T03:35:28.904073+00:00",
+ "official_url": "https://www.cms.gov/",
+ "identified_by": "search:ddgs:google:CMS",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Providers & suppliers",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage Determination Process",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Approved facilities, trials, & registries",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Prescription Drug Coverage Contracting Resources",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Prescription drug coverage",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "National Provider Identifier Standard (NPI)",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Promoting Interoperability Programs",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Provider Reimbursement Review Board (PRRB)",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Quarterly provider updates",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Common Procedure Coding System (HCPCS)",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Provider Customer Service Program",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Medicare Part B Drug Average Sales Price",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Prospective Payment Systems",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Opioid Treatment Programs (OTP)",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Shared Savings Program",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Physician bonuses in Health Professional Shortage Areas (HPSAs)",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Qualified Medicare beneficiary program",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Program of All-Inclusive Care for the Elderly (PACE)",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Medicare Prescription drug appeals & grievances",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality Improvement Programs",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Nursing home quality improvement",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Inpatient Rehabilitation Facility (IRF) Quality Reporting Program (QRP)",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Home Health Quality Reporting Program",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "ESRD Quality Incentive Program",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Hospice Quality Reporting Program",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Providers & suppliers",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage Determination Process",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Approved facilities, trials, & registries",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Prescription Drug Coverage Contracting Resources",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Prescription drug coverage",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "National Provider Identifier Standard (NPI)",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Promoting Interoperability Programs",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Provider Reimbursement Review Board (PRRB)",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Quarterly provider updates",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Common Procedure Coding System (HCPCS)",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Provider Customer Service Program",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Medicare Part B Drug Average Sales Price",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Prospective Payment Systems",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Opioid Treatment Programs (OTP)",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Shared Savings Program",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Physician bonuses in Health Professional Shortage Areas (HPSAs)",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Qualified Medicare beneficiary program",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Program of All-Inclusive Care for the Elderly (PACE)",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Medicare Prescription drug appeals & grievances",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Quality Improvement Programs",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Nursing home quality improvement",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Inpatient Rehabilitation Facility (IRF) Quality Reporting Program (QRP)",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Home Health Quality Reporting Program",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "ESRD Quality Incentive Program",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hospice Quality Reporting Program",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare Fraud Prevention Partnership | CMS",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Providers & suppliers",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage Determination Process",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Approved facilities, trials, & registries",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Prescription Drug Coverage Contracting Resources",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Prescription drug coverage",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "National Provider Identifier Standard (NPI)",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Promoting Interoperability Programs",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Provider Reimbursement Review Board (PRRB)",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Quarterly provider updates",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Medicare is negotiating prices directly with participating drug companies to improve access to some of the costliest and most dispensed brand-name drugs used by people with Medicare.",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Important note: Individual health care providers, health care practices, consultants, law firms, vendors, manufacturers, academic institutions, and entities representing beneficiaries do not qualify for this type of partnership, but are encouraged to",
+    "url": "https://www.cms.gov/training-education/medicare-learning-network/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "CMS of Madison — Manufacturing Janitorial Case Study — Middleton, WI",
+    "url": "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Reliable Nightly Cleaning for a Middleton Manufacturing Facility",
+    "url": "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Dedicated staff, trained backups, and responsive service help a manufacturing customer achieve more consistent cleaning across multiple locations.",
+    "url": "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "100,000-square-foot manufacturing building",
+    "url": "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "A manufacturing customer in Middleton needed a more dependable cleaning partner.",
+    "url": "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Every Agility case study explains what changed for the customer, not a list of features they turned on.",
+    "url": "https://agilitycms.com/customers/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "woodworking, with organizational and industrial decisions based on technological innovation and process",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "an industrial source sets out an extremely interesting and meaningful",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing story in the Brembana Valley, emphasising a business",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "production through automation; demonstrating that manufacturing",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "used by Minelli are the result of CMS engineering and capabilities.",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The fast growth of Minelli’s activity in the wooden carved parts manufacturing industry, brought about",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "our factory – states Adriano Minelli, Financial Director of",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "interest in industrial sectors where wood can be an",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of several industrial fields: aerospace, automotive, marine industry, wind",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Improving Operational Agility for Manufacturing Firm with CMS Development",
+    "url": "https://radixweb.com/case-studies/feature-rich-cms",
+    "pass": 3
+   },
+   {
+    "quote": "Solving Product Handling Challenges with CMS Web Development for a Manufacturing Firm",
+    "url": "https://radixweb.com/case-studies/feature-rich-cms",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing – Sporting Goods",
+    "url": "https://radixweb.com/case-studies/feature-rich-cms",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS is a method used by agencies and freelancers to customize the WordPress backend. By removing WordPress branding and implementing agency-specific branding, White Label WordPress development transforms a standard WordPress site into a fully branded platform.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": ". Define a module ID of “twitter-wjs” to uniquely identify the X JavaScript with the common ID used by",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/marketplace/in-person-assisters/information-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/marketplace/in-person-assisters/information-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/marketplace/in-person-assisters/information-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/marketplace/in-person-assisters/information-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Please note, some of these options may require developing a technical platform to interface with the Exchange, implementing and documenting privacy and security controls, and submitting documentation to CMS—including third-party audits—prior to being approved. For additional information on EDE program participation options and arrangements, see the EDE Auditor Guidelines linked below.",
+    "url": "https://www.cms.gov/marketplace-private-insurance/agents-brokers/direct-enrollment-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/training-education/partner-outreach-resources/rural-health",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/training-education/partner-outreach-resources/rural-health",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/training-education/partner-outreach-resources/rural-health",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/training-education/partner-outreach-resources/rural-health",
+    "pass": 1
+   },
+   {
+    "quote": "American Association for Marriage and Family Therapy",
+    "url": "https://www.cms.gov/training-education/medicare-learning-network/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "All career opportunities will be listed on",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Current & former federal employees",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Current federal employees serving under a career or career conditional appointment.",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Former federal employees with reinstatement eligibility; and persons eligible for non-competitive appointment under special hiring authorities (e.g., Veterans Recruitment Appointment, VEOA, etc).",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "If you have questions about a specific CMS vacancy, email the servicing Human Resources Specialist listed on the job’s announcement. Each vacancy announcement has contact information.",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "CMS' policy statements for equal employment opportunity and sexual harassment. It also includes information regarding CMS' reasonable accommodation procedures for employees with disabilities.",
+    "url": "https://www.cms.gov/about-cms",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/medicare/health-safety-standards/guidance-for-laws-regulations/home-health-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/medicare/health-safety-standards/guidance-for-laws-regulations/home-health-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/medicare/health-safety-standards/guidance-for-laws-regulations/home-health-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/medicare/health-safety-standards/guidance-for-laws-regulations/home-health-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/medicare/health-drug-plans/provider-complaints-form",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/medicare/health-drug-plans/provider-complaints-form",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/medicare/health-drug-plans/provider-complaints-form",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/medicare/health-drug-plans/provider-complaints-form",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/about-cms/information-systems/clinical-templates",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/about-cms/information-systems/clinical-templates",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/about-cms/information-systems/clinical-templates",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/about-cms/information-systems/clinical-templates",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/marketplace/about/oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/marketplace/about/oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/marketplace/about/oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/marketplace/about/oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Hospital-Acquired Conditions (HAC)",
+    "url": "https://www.cms.gov/marketplace/about/affordable-care-act",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive acquisition",
+    "url": "https://www.cms.gov/marketplace/about/affordable-care-act",
+    "pass": 1
+   },
+   {
+    "quote": "Workers' comp Medicare set aside arrangements",
+    "url": "https://www.cms.gov/marketplace/about/affordable-care-act",
+    "pass": 1
+   },
+   {
+    "quote": "Health Reimbursement Arrangements",
+    "url": "https://www.cms.gov/marketplace/about/affordable-care-act",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "To get new information posted on the COBA Trading Partners web pages, please enter your e-mail address in the “Get email updates” section at the bottom of this page. Subscribe by checking the “COBA Trading Partners” box (and any other topics you would like to receive notifications on). You will be notified by e-mail when new COBA Trading Partners information is available.",
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "We look forward to partnering with you on health and wellness issues! Stay in touch with us by signing up to receive our e-newsletter by emailing",
+    "url": "https://www.cms.gov/training-education/partner-outreach-resources/faith-based",
+    "pass": 1
+   },
+   {
+    "quote": "email newsletter and share relevant content with their members.",
+    "url": "https://www.cms.gov/training-education/medicare-learning-network/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "If you have questions about a specific CMS vacancy, email the servicing Human Resources Specialist listed on the job’s announcement. Each vacancy announcement has contact information.",
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You may also sign up for regular email updates by visiting this",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about",
+    "pass": 1
+   },
+   {
+    "quote": "We’re always looking for ways to improve the experience and usability of our webpages. If you’ve Feedback or issues to report, please contact us via",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about",
+    "pass": 1
+   },
+   {
+    "quote": "Want regular email updates? Sign up by visiting this",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "pass": 1
+   },
+   {
+    "quote": "We’re always looking for ways to improve the experience and usability of our webpages. If you’ve Feedback or issues to report, please contact us at",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "pass": 1
+   },
+   {
+    "quote": "Warning: Fraudulent emails and messages",
+    "url": "https://cms.law/en/int/global-reach/asia-pacific/japan",
+    "pass": 3
+   },
+   {
+    "quote": "After the customer emailed about a faulty soap dispenser, Anthony arrived within an hour. The customer’s response:",
+    "url": "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "info@cmsindustries.it",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "The Healthcare Fraud Prevention Partnership (HFPP) is where the fight against fraud gets real. Overseen by CMS, this powerhouse alliance unites Federal agencies, state and local agencies, law enforcement, private insurers, and anti-fraud organizations in one mission: turning data into action to detect, prevent, and crush fraud.",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Federal government agencies provide lots of information for faith and other community-based organizations. Below are links for more information:",
+    "url": "https://www.cms.gov/training-education/partner-outreach-resources/faith-based",
+    "pass": 1
+   },
+   {
+    "quote": "if your organization would like to become a partner.",
+    "url": "https://www.cms.gov/training-education/medicare-learning-network/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "National Association of Area Agencies on Aging",
+    "url": "https://www.cms.gov/training-education/medicare-learning-network/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "The National Association of Rehabilitation Providers and Agencies",
+    "url": "https://www.cms.gov/training-education/medicare-learning-network/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "The Medicare-Medicaid Coordination Office works with the Medicaid and Medicare programs, across federal agencies, states, and stakeholders to align and coordinate benefits between the two programs effectively and efficiently. We partner with states to develop new care models and improve the way dually eligible individuals receive health care.",
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about",
+    "pass": 1
+   },
+   {
+    "quote": "Home Health Agencies | CMS",
+    "url": "https://www.cms.gov/medicare/health-safety-standards/guidance-for-laws-regulations/home-health-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "The Interpretive Guidelines serve to interpret and clarify the Conditions of Participation for home health agencies (HHAs). The Interpretive Guidelines merely define or explain the relevant statute and regulations and do not impose any requirements that are not otherwise set forth in statute or regulation.",
+    "url": "https://www.cms.gov/medicare/health-safety-standards/guidance-for-laws-regulations/home-health-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "White Label CMS – WordPress plugin | WordPress.org",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "The White Label CMS plugin is for developers who want to give their clients a more personalised and less confusing content management system.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Add your branding to the header and footer",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Setting up a customized dashboard can be done in seconds using the White Label CMS Wizard",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Add Your Branding to the Header and Footer",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Stay top of mind with your client by adding your branding to the admin bar, menu or footer.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "With White Label CMS you can clear everything from the dashboard and add in your own dashboard panel. You can even add your own RSS feed so your clients can be kept up to date with what you are doing in your business. Which is much more relevant to your client than where and when the next WordPress Meetup is.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "We have created a new feature called the White Label CMS admin which allows you to hide menus for other users. Setup is simple and gives clients admin access with some restrictions making it harder for them to stumble across settings and mess up the site.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Setting up a customized dashboard is easy and quick using the White Label CMS Wizard. With just a few clicks, you can add your branding and your client’s details and be up and running in seconds.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "There is so much that you can do with White Label CMS, but we want the experience to be simple. The Wizard allows you to set up a clutter-free, customized dashboard without having to scroll through all of the options that are available to you.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS Setting: Branding",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS Setting: Login",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS Setting: Dashboard",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS Setting: Menus",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS Setting: Settings",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Download the White Label CMS plugin",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Settings->White Label CMS and use the menu system to change the default values.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "other white label plugins i tried were too complicated, took too long to setup, or broke the css in my admin.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "I've spent the past few hours installing/uninstalling & testing probably all white label and custom admin plugins currently available in the repository.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "“White Label CMS” is open source software. The following people have contributed to this plugin.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "“White Label CMS” has been translated into 11 locales. Thank you to",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Translate “White Label CMS” into your language.",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS - Personalized WordPress Plugin",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Built for growing agencies.",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Hosting from 10% off, a dedicated account manager and priority support for growing agencies.",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "About White Label CMS",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "The White Label CMS plugin is designed for developers who want to create a personalized and simplified content management system for their clients. It offers features such as customizing the login page, adding branding to the header and footer, and controlling which menus appear for clients. The plugin also includes a setup wizard to quickly and easily create a customized dashboard.",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the White Label CMS plugin?",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "The White Label CMS plugin is for developers who want to give their clients a more personalised and less confusing content management system.",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "What are the features of the White Label CMS plugin?",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "The features of the White Label CMS plugin include: customizing the login page, adding branding to the header and footer, customizing the dashboard, controlling which menus appear for clients, and setting up a customized dashboard using the White Label CMS Wizard.",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "How can I customize the login page with the White Label CMS plugin?",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "You can customize the login page with the White Label CMS plugin by adding your or your client's logo, adding a background image, and even controlling the CSS if desired. Personalizing the back end of WordPress will give your client the feeling that this is their website, not a generic website.",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "How can I add my branding to the header and footer with the White Label CMS plugin?",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "You can add your branding to the header and footer with the White Label CMS plugin. This helps you stay top of mind with your clients by adding your branding to the admin bar, menu, or footer.",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "How can I customize the dashboard with the White Label CMS plugin?",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "With the White Label CMS plugin, you can customize the dashboard by clearing everything from the dashboard and adding your own dashboard panel. You can also add your own RSS feed to keep your clients up to date with your business. Additionally, you can use an Elementor or Beaver Builder template to make your custom dashboard look beautiful.",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "What is a White Label CMS and Why It’s Essential for Agencies",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Built for growing agencies.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Hosting from 10% off, a dedicated account manager and priority support for growing agencies.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label WordPress empowers agencies to streamline workflows, boost client satisfaction, and scale their businesses effortlessly. It’s a must-have tool for any agency looking to stand out from the crowd and deliver exceptional results.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "What is White Label CMS?",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS is a method used by agencies and freelancers to customize the WordPress backend. By removing WordPress branding and implementing agency-specific branding, White Label WordPress development transforms a standard WordPress site into a fully branded platform.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "This involves modifying login screens, dashboards, and admin menus, giving agencies complete control over the visual experience. White Label WordPress solutions are especially useful for agencies looking to offer a professional and cohesive experience to their clients, making every project feel truly custom-built.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Key Features of White Label CMS",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS allows agencies to customize and streamline WordPress for their clients, enhancing the backend experience and optimizing workflows in White Label WordPress development.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "In White Label CMS, customization is critical. Agencies can use White Label WordPress development to modify personalized login screens, branded dashboards, and custom admin menus to create a cohesive experience for clients.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Want to make the most of White Label WordPress development customization? You might need InstaWP’s custom domain feature. Through this tool, agencies can take this customization even further by",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "in White Label WordPress is key for client satisfaction. White Label CMS enables agencies to simplify interfaces for clients, removing unnecessary WordPress elements and providing custom dashboard panels with relevant information.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "Agencies handling crucial WordPress projects need",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label WordPress development, integrated with",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS can significantly boost efficiency for agencies through automation. Tools like quick setup wizards for branding and automated meta tag generation streamline White Label WordPress development.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "国産CMSのおすすめ6選！ 日本製CMSのメリットや比較のポイントを紹介",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "「WordPressなどの海外のCMSではなく、日本製のCMSを使うメリットを知りたい」",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "メリット1.日本語の管理画面・マニュアルがあるので操作しやすい",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "メリット3.日本企業に適したページテンプレートを利用できる",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "メリット4.日本企業が使いやすい機能がそろっている",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "メリット5.その他の日本製ITツールとの連携機能が備わっている",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "なかでも日本で開発・提供されているCMSが、国産CMS（日本製CMS）です",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "CMSとは？ 意味と種類・ホームページへの導入事例をわかりやすく解説",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "国産CMSは、管理画面が日本語で構成されているため操作しやすいです",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "また、マニュアルや操作ガイドなども日本語なので、英語が苦手な方でも簡単に操作できます",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "海外のCMSにもWordPressのように日本語版が用意されているケースもありますが、アップデート時などに管理画面が突然英語になってしまうことがあり、混乱の種になります",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "また、CMS本体は日本語対応していても、プラグイン（拡張機能）は日本語に対応していないケースも多いため、海外CMSを使うなら基礎的な英語力はあったほうが無難です",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "サポート体制の手厚さも、国産CMS（日本製CMS）の大きな魅力です",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "また、日本語での問い合わせを受け付けていない例も散見されます",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、国産CMSでは日本語で問題なく問い合わせできるので、気軽に操作やトラブルについて相談できます",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の声・導入事例とは？ ホームページ掲載の必要性・メリット",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "海外のCMSは日本企業に最適化されたページテンプレートではないため、日本の顧客に適した見せ方にするには工夫や編集作業が必要です",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "また、採用ページなどにおいても、求人情報・募集要項などのフォーマットは日本と海外では大きく異なるため、大幅な編集を余儀なくされます",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "それに対して、国産CMSは日本企業のホームページに最適化されているため、ページテンプレートの使いやすさが段違いです",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "先程のページテンプレートを筆頭に、日本企業に最適な機能が取りそろえられている点も国産CMSの大きなメリットです",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "とりわけ日本語Webフォントの充実度は、海外CMSを国産CMSが圧倒しているので、デザイン性の向上やブランドイメージの醸成を効果的に実現できます",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語Webフォントとは、何がすごいのか？ メリットを徹底解説！",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "また、弊社の国産CMS・おりこうブログのように、会社案内や商品カタログに使えるパンフレットを制作できる機能や、デジタルサイネージとの連携機能など、日本企業のビジネスに役立つ機能が搭載されている点もポイントです",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "日本製のITツールとの連携機能が備わっていることが多いのも、国産CMSを利用するメリットです",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "STUDIO（スタジオ）は、日本の株式会社STUDIOが提供する、ノーコードでWebサイトを構築できるクラウドベースの国産CMSです",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "CMSとはContents Management Systemの略称であり、日本語ではコンテンツ管理システムと呼ばれます",
+    "url": "https://quants.co.jp/articles/420/",
+    "pass": 3
+   },
+   {
+    "quote": "Movable Typeは、シックス・アパート社が提供するCMSで、日本国内の大手企業や官公庁、教育機関などで根強い人気があります",
+    "url": "https://quants.co.jp/articles/420/",
+    "pass": 3
+   },
+   {
+    "quote": "直感的に操作できるか、マニュアルは日本語で整備されているか、画像のアップロードは簡単かといった点は、運用効率に直結します",
+    "url": "https://quants.co.jp/articles/420/",
+    "pass": 3
+   },
+   {
+    "quote": "P2Mとは？日本向けのマネジメント体系の概要や重要性と資格試験について解説！",
+    "url": "https://quants.co.jp/articles/420/",
+    "pass": 3
+   },
+   {
+    "quote": "P2Mは、日本発祥の体系的なプロジェクトマネジメント手法であり、標準ガイドブックです",
+    "url": "https://quants.co.jp/articles/420/",
+    "pass": 3
+   },
+   {
+    "quote": "2002年以来、日本プロジェクトマネジメント協会によって普及しています",
+    "url": "https://quants.co.jp/articles/420/",
+    "pass": 3
+   },
+   {
+    "quote": "P2Mとは？日本向けのマネジメント体系の概要や重要性と...",
+    "url": "https://quants.co.jp/articles/420/",
+    "pass": 3
+   },
+   {
+    "quote": "日本・海外のCMS市場や、最新のシェアランキングについては下記の記事もご覧ください",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "国産CMSは日本企業によって開発されており、日本語でのマニュアルや操作ガイドが充実しています",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "とくにWordPressをはじめとするオープンソース型のCMSは海外製が多く、日本語の対応が十分ではないものも",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "不具合が起きたときや使い方を調べたいときに日本語の情報がヒットせず、解決に時間がかかるケースも見られます",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "国産CMSは日本語でのサポートを受けられる点も魅力的です",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "国産CMSなら確実に日本語でのサポートを受けられるうえに、対応も迅速で的確",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "国産CMSなら用途に特化した企業向けCMSが多いうえに、日本の市場にも精通しているため効率的",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "LeadGridの機能や導入事例は、下記のサービス資料（無料）で詳しく紹介しています",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "LeadGridは、株式会社GIGが開発・提供する、リード獲得に強い国産CMSです",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "商用パッケージ型CMS国内導入シェアは2015年度から11年連続1位を獲得しています（富士キメラ総研調べ）",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社DataSign「教えてURL 上場企業CMS調査レポート2025年8月度」",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "パートナーズダイレクトマーケティング株式会社 様",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "CMSとは？仕組み、導入のメリットや主要機能 - Shopify 日本",
+    "url": "https://www.shopify.com/jp/blog/content-management-system",
+    "pass": 3
+   },
+   {
+    "quote": "日本語では「コンテンツ管理システム」とも呼ばれます",
+    "url": "https://www.shopify.com/jp/blog/content-management-system",
+    "pass": 3
+   },
+   {
+    "quote": "日本語のマニュアルやサポート体制が整っているかも確認しておくと安心です",
+    "url": "https://www.shopify.com/jp/blog/content-management-system",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CMSエージェンシー | CMS Agency",
+    "url": "https://www.cms-agency.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CMS Japan - CMS Corporation",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "CAREERS WITH CMS K.K.",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for open positions in Japan.",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "View our latest construction projects in Japan.",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "is registered and Specified Construction business licensed (Tokutei Kensetsu Gyo Kyoka / Special Construction Business License No.: Okinawa Governor (Special – 5) 15100) to perform construction work in Japan. We specialize in construction management for US Department of Defense clients in country and throughout the Pacific Region.",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "KK CMS and CMS Corporation has been awarded and is successfully executing projects valued at more than $400 million USD of work in Japan, Korea, Guam, the Philippines, Hawaii and remote locations, such as Wake Island.",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Repair Hydrant Tanks, Kadena AB, Japan",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Various Piping Repairs, Misawa AB, Japan",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Repair Tanks K1003 and C1004, Defense Fuel Supply Point, Okinawa, Japan",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Director of Operations – Japan",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Director of Business Development – Japan",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "904-0115, Japan",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "国産CMSのおすすめ6選！ 日本製CMSのメリットや比較のポイントを紹介 — Sep 19, 2025 · おすすめの国産CMSや国産CMSを利用するメリットを初心者向けに紹介します。 各国産CMSを比較するときのポイントも解説しますので、現在CMSの導入を検討している方はぜひご覧ください。",
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "CMSとは？初心者でもわかる意味や導入メリット、種類別のおすすめツー... — Feb 4, 2026 · CMS（コンテンツ管理システム）の基本的な意味から仕組み、導入メリット、WordPressやヘッドレスCMSなどの種類別おすすめツールまでを徹底解説します。 自社に最適なCMSの選び方やセキュリティ対策も網羅した、Webサイト制作と運用のための完全ガイドです。",
+    "url": "https://quants.co.jp/articles/420/",
+    "pass": 3
+   },
+   {
+    "quote": "本当におすすめできる国産CMS10選｜国産のメリットと比較のポイント｜... — Oct 4, 2026 · そこで本記事ではWeb制作会社が本当におすすめする国産CMS10選を紹介します。 国産CMSのメリットやCMSの比較のポイントも解説しているので、ぜひ最後までご覧ください。",
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "pass": 3
+   },
+   {
+    "quote": "CMSとは？仕組み、導入のメリットや主要機能 - Shopify 日本 — Feb 16, 2026 · こうした機能を一から構築・管理するのは容易ではありません。 そこで普及してきたのが、効率的に コンテンツ を管理するためのCMSです。 本記事では、CMSの意味や仕組み、メリット、主な機能を紹介します。",
+    "url": "https://www.shopify.com/jp/blog/content-management-system",
+    "pass": 3
+   },
+   {
+    "quote": "国産CMSおすすめ10選！比較ポイントや日本製が人気の理由を解説 — Dec 26, 2025 · 日本語対応しているので、導入ハードルが低いでしょう。 本記事では、数ある国産CMSのなかからおすすめを10選紹介します。 各CMSの特徴や料金プランをまとめているので、ぜひ参考にしてください。",
+    "url": "https://www.sungrove.co.jp/domestic-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CMSエージェンシー | CMS Agency — 総合広告代理店 株式会社CMSエージェンシー。長年の芸能活動を通して培ってきたテレビ局番組制作スタッフとのコネクションを生かし、ローコストで効果的なパブリシティ広告を実現することができます。",
+    "url": "https://www.cms-agency.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "制作会社・広告代理店の方へ | CMS構築ならRCMS - あらゆる要望に応え... — 制作会社・広告代理店の方へ RCMSパートナー制度のご案内 せっかくなら 『 コンペ商談で勝てるCMS 』 を選びませんか？",
+    "url": "https://www.r-cms.jp/partner/",
+    "pass": 3
+   },
+   {
+    "quote": "CMS Japan - CMS Corporation — KK CMS and CMS Corporation has been awarded and is successfully executing projects valued at more than $400 million USD of work in Japan, Korea, Guam, the Philippines, Hawaii and remote locations, such as Wake Island.",
+    "url": "https://cmscorp.com/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Law and tax experts in Japan - CMS — At CMS, we have a strong track record of advising our Japanese clients who are top multinational companies on their global business and investment. With more than 70 offices in over 40 countries and 4,800+ lawyers worldwide, CMS offers deep local market understanding with a global perspective.",
+    "url": "https://cms.law/en/int/global-reach/asia-pacific/japan",
+    "pass": 3
+   },
+   {
+    "quote": "CMS — Oct 31, 2023 · CMSは皆様の中華経済圏への事業展開をサポート致します。 中華経済圏は、中国本土、香港、台湾の他、シンガポール、マレーシア、北米主要都市等華僑・華人が多く暮らす地域の全体を意味します。 これらの地域に暮らす人口規模は言うまでもなく、人種・文化のルーツが同じであることから、消費嗜好に一定の共通項があります。 日系企業にとっては魅力的な巨大・成長市場と言えます。 その一方、近年の世界情勢から、コロナ後にこの市場にどうアプローチすべきか苦悩するビジネスパーソンも多いのではないでしょうか。 従来の価値観や判断基準では行き詰まりになる可能性は高く、海外事業の成長性・収益性だけではなく、その実態や中身が問われるような傾向が益々強まると見られています。",
+    "url": "https://cms-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - CMS Corporation — Oct 6, 2026 · Maumee, OH – CMS Corporation (CMS), in a joint venture with Obayashi Corporation, called Obayashi CMS Kadena JV, has been awarded a $387M project to repair the Theater Aircraft Corrosion Control Prep Hangar at Kadena Air Base, in Okinawa, Japan.",
+    "url": "https://cmscorp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CMS Japan 2025 - Cultured Meat Symposium Japan — Join us at CMS Japan 2025 - The premier cultured meat industry event in Asia Pacific",
+    "url": "https://www.japancms.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CMS of Madison — Manufacturing Janitorial Case Study ... — See how CMS improved cleanliness at a 100,000-square-foot manufacturing facility in Middleton, WI, with dedicated janitorial staff and trained backups.",
+    "url": "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Studies | Agility CMS — We share case studies from teams that chose the platform and stayed with it for years. Read the one closest to your situation, not the one with the most recognizable name attached.",
+    "url": "https://agilitycms.com/customers/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A new CMS machining centre in line with its top quality Made ... — Capability of applied research, production aimed at the specific needs of its customer and constant innovation make CMS Wood Technology the global reference point in terms of production quality and service competence in the woodworking industry.",
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Improving Operational Agility for Manufacturing Firm with CMS ... — Discover how a manufacturing firm achieved superior customer engagement and boosted partnerships through the implementation of a CMS web development solution.",
+    "url": "https://radixweb.com/case-studies/feature-rich-cms",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - CMS Cooling, Custom Mechanical Systems, LLC — This case study describes how Brocade® is utilizing IRC units from Custom Mechanical Systems to boost data center efficiency, reliability, and scalability.",
+    "url": "https://cmscooling.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS – WordPress plugin | WordPress.orgWhite Label CMS - Personalized WordPress Plugin - InstaWPWhite Label – WordPress Custom Admin, Custom Login Page, and ...What is a White Label CMS and Why It’s Essential for AgenciesWhite Label CMS Plugin — WordPress.comPartner Program: Types, Benefits, and How to Launch - G2AWS Partner Programs — Description The White Label CMS plugin is for devel",
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS - Personalized WordPress Plugin - InstaWPWhite Label – WordPress Custom Admin, Custom Login Page, and ...What is a White Label CMS and Why It’s Essential for AgenciesWhite Label CMS Plugin — WordPress.comPartner Program: Types, Benefits, and How to Launch - G2AWS Partner Programs — Feb 7, 2014 · The White Label CMS plugin allows developers to personalize and simplify the content ma",
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "What is a White Label CMS and Why It’s Essential for Agencies — Oct 8, 2024 · What is White Label CMS? White Label CMS is a method used by agencies and freelancers to customize the WordPress backend. By removing WordPress branding and implementing agency-specific branding, White Label WordPress development transforms a standard WordPress site into a fully branded platform.",
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label CMS Plugin — WordPress.com — Feb 7, 2014 · The White Label CMS plugin is for developers who want to give their clients a more personalised and less confusing content management system. For a overview of the changes in 2.0 version of the plugin please visit the Video User Manuals website. Features Customize the login page Add your branding to the header and footer Customize the dashboar",
+    "url": "https://wordpress.com/plugins/white-label-cms",
+    "pass": 3
+   },
+   {
+    "quote": "FY 2025 CMS Financial Report — CMS has outlays of approximately $1,691 billion (net of offsetting receipts and Payments to the Healthcare Trust Funds) in fiscal year (FY) 2025, 24 percent of total Federal outlays. CMS employs approximately 5,900 Federal employees, but does most of its work through third parties.",
+    "url": "https://www.cms.gov/files/document/cms-financial-report-fiscal-year-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CMS Financial Report FY 2026 — This is proving the superiority of our proactive new anti-fraud strategy over the old “pay and chase” model. We also achieved a new record for return on investment: for every dollar CMS spent on Medicare program integrity measures, taxpayers saved more than $22. In FY 2026, we built on that success.",
+    "url": "https://www.cms.gov/files/document/cms-financial-report-fiscal-year-2026.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CMS - 2026 Company Profile, Team, Funding, Competitors ...CMS Fast Facts - Centers for Medicare & Medicaid Services DataCMS – Overview – Funding, Revenue & Growth – 2026 – Nixon — Nov 9, 2026 · Explore CMS's in-depth company profile, including funding details, key investors, leadership, competitors, shareholding structure, and acquisitions. A quick reference statistical summary on annual CMS progr",
+    "url": "https://tracxn.com/d/companies/cms/__lUnZhCkXxU79WYshnjzAgdN-7186Y25_wfMRAB8fjzI",
+    "pass": 3
+   },
+   {
+    "quote": "CMS Fast Facts - Centers for Medicare & Medicaid Services Data — A quick reference statistical summary on annual CMS program and financial data.",
+    "url": "https://data.cms.gov/fact-sheet/cms-fast-facts",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【STUDIO】CMSで記事を書いてみよう （vol.1） Sep 3, 2025 · はじめに 前回の記事では「CMSってそもそも何？ 」という基本をお話しました。 今回はその続きとして、実際にSTUDIOでCMSを作る方法を紹介していきます。 「管理画面はどんなふうに見えるのか？ 」「どうやって構築していくのか？",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "サイト制作でよく聞くCMSやWordPressって何？静的サイトとの違いやメ... Sep 25, 2025 · Webサイトを作りたいと考えたとき、必ず出てくる言葉が「CMS（コンテンツ・マネジメント・システム）」です。 中でも代表的なのが「WordPress」。 一方で、あえてCMSを使わず「静的サイト」として制作するケースもあります。",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "Design Comp Planning to Prevent Layout Breakage the Week ... The week after delivering a site built with a CMS, you might sometimes receive a message saying, \"The layout broke.\" This article introduces design methods to prevent layout breakage at the comp stage, intended for designers, implementers, and directors working on WordPress and headless CMS projects ...",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "自作CMSの作り方#1 オリエンテーション編 Aug 5, 2019 · 『オリジナルCMSサンプル』というタイトルのサイトです。 こちらは自作CMSのサンプルとしてだけの理由で存在しています。 ですから、用意されたコンテンツを読むことはもちろん、実際に記事を作成・編集・削除等の操作をあなたにしていただけます。",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "CMSセレクト記事の月別一覧｜コンサル社長のnote｜note CMSセレクト記事（月別一覧） 3 本 運営しているクリエイター",
+    "url": "https://note.com/shoutou/m/me8f69a2ba029/archive",
+    "pass": 3
+   },
+   {
+    "quote": "CMSセレクト記事｜コンサル社長のnote｜note Oct 21, 2026 · 3分でわかるEmDashとは？ Cloudflareの新CMSをやさしく解説｜料金・使い方・WordPressとのちがい 【公式】BlogStar | ブログ収益化AI 17時間前",
+    "url": "https://note.com/shoutou/m/me8f69a2ba029",
+    "pass": 3
+   },
+   {
+    "quote": "【STUDIO】CMS（ブログ機能）の操作方法を徹底解説 Nov 9, 2024 · CMSとは CMS（コンテンツ・マネジメント・システム）とは、ウェブサイトのコンテンツを簡単に管理・更新するためのシステムです。 専門的なプログラミング知識がなくても、テキストや画像の追加、ページの作成が可能で、主に以下のような特徴があります。",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【STUDIO】CMSで記事を書いてみよう💡（vol.1）｜佐藤沙也佳 / フリーランスWEBデザイナー / SHElikesデザインTA",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "【STUDIO】CMSで記事を書いてみよう💡（vol.1）",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤沙也佳 / フリーランスWEBデザイナー / SHElikesデザインTA",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "前回の記事では「CMSってそもそも何？」という基本をお話しました。",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "「管理画面はどんなふうに見えるのか？」「どうやって構築していくのか？」を、解説していくので、ポートフォリオやサイト制作に取り入れてみたい初心者デザイナーさんはぜひ参考にしてくださいね✨",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "ここからCMSの使い方を説明していきます👇",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "まずは「STUDIOのどこからCMSに行けるの？」というところからご紹介します。",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "デザインエディタの左上のメニューを開くと「CMS」という項目があるので、まずはここをクリックします。",
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "pass": 3
+   },
+   {
+    "quote": "サイト制作でよく聞くCMSやWordPressって何？静的サイトとの違いやメリット・デメリットについて｜shojioishi",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "サイト制作でよく聞くCMSやWordPressって何？静的サイトとの違いやメリット・デメリットについて",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "Webサイトを作りたいと考えたとき、必ず出てくる言葉が「CMS（コンテンツ・マネジメント・システム）」です。中でも代表的なのが「WordPress」。一方で、あえてCMSを使わず「静的サイト」として制作するケースもあります。",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、CMSの基本から、WordPress・静的サイトとの違い、メリット・デメリット、そして「どちらを選ぶべきか」の判断ポイントを整理して解説します。",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "CMS（コンテンツ・マネジメント・システム）とは？",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "CMSとは、Webサイトを専門知識がない人でも簡単に更新・管理できる仕組みのことを指します。",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "例えばブログ記事の投稿や画像の差し替え、ページの追加などを、HTMLやCSSを直接触らなくても簡単な操作でページ追加が出来るのが特徴です。",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "CMSでサイト制作をするとコンテンツやページ追加の際に、その都度製作者に費用を払って依頼する必要がなくなります。",
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "pass": 3
+   },
+   {
+    "quote": "Design Comp Planning to Prevent Layout Breakage the Week After Delivery in CMS Updates — A Blueprint for Character Limits, Element Fluctuations, Empty States, and WordPress Input Constraints｜吾輩は豆柴",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Design Comp Planning to Prevent Layout Breakage the Week After Delivery in CMS Updates — A Blueprint for Character Limits, Element Fluctuations, Empty States, and WordPress Input Constraints",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The week after delivering a site built with a CMS, you might sometimes receive a message saying, \"The layout broke.\"",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This article introduces design methods to prevent layout breakage at the comp stage, intended for designers, implementers, and directors working on WordPress and headless CMS projects.",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "By deciding on character limits, element fluctuations, empty states, and input constraints in advance, you can reduce rework once operations begin.",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Top 5 Breakage Patterns After Delivery",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There are established patterns to where layouts break after operations start. Here, we introduce five frequently occurring patterns.",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In design comps, headings fit neatly on a single line. Once operations begin, the person in charge often tries to cram everything they want to convey into the heading. When it wraps to two or three lines, card heights become inconsistent, and the positions of buttons and dates below them shift as well.",
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "自作CMSの作り方#1 オリエンテーション編｜Haguruma",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "自作CMSの作り方#1 オリエンテーション編",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。Suipediaです(∩´∀｀)∩。",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "」では今回を含めた全24回にわたり0からの自分オリジナル",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "（サーバにアップする編として25～27回を追加しました（マガジン外）。2020/09）",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "・プログラミングの勉強を始めたものの行き詰っている方、",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "・なにか作ってみたいけど何をしたらいいか分からない方、",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "・まだまだ初心者でプログラミングって何をするのかもわからない方",
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "pass": 3
+   },
+   {
+    "quote": "【STUDIO】CMS（ブログ機能）の操作方法を徹底解説｜江頭伸太郎｜株式会社shintech",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   },
+   {
+    "quote": "【STUDIO】CMS（ブログ機能）の操作方法を徹底解説",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   },
+   {
+    "quote": "STUDIOでこれから記事を投稿する操作を知りたい人",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   },
+   {
+    "quote": "STUDIOのCMS機能でできることを確認したい人",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   },
+   {
+    "quote": "CMS（コンテンツ・マネジメント・システム）とは、ウェブサイトのコンテンツを簡単に管理・更新するためのシステムです。専門的なプログラミング知識がなくても、テキストや画像の追加、ページの作成が可能で、主に以下のような特徴があります。",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   },
+   {
+    "quote": "簡単にブログ記事やお知らせを更新する機能のこと",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   },
+   {
+    "quote": "STUDIOにログインして対象のプロジェクトを選択してください",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   },
+   {
+    "quote": "」は同じタイプのアイテムのまとまりを表したものになります。",
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CMSGov (@CMSGov) / X CMS is seeking bold ideas to crush fraud in Medicare and Medicaid. Our RFI invites input on a future contractor model with greater CMS-led investigation oversight.",
+    "url": "https://x.com/CMSGov",
+    "pass": 3
+   },
+   {
+    "quote": "CMSgovPress (@CMSgovPress) / X The official account of the Media Relations Group at the Centers for Medicare and Medicaid Services, where you will find all news and updates relating to CMS.",
+    "url": "https://x.com/CMSgovPress",
+    "pass": 3
+   },
+   {
+    "quote": "Embedded Post CMS best practices - X Jun 17, 2015 · Sites powered by a CMS or custom software can provide deeper integration with X content through site-level display preferences, content macros for cross-platform publishing, oEmbed fallback content, and JavaScript loaders described in this guide.",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・本文）": [
+   {
+    "quote": "Embedded Post CMS best practices - X",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   },
+   {
+    "quote": "Fetch the complete documentation index at:",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   },
+   {
+    "quote": "Use this file to discover all available pages before exploring further.",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   },
+   {
+    "quote": "Embedded Post CMS best practices",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   },
+   {
+    "quote": "Make Your First Request",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   },
+   {
+    "quote": "An embedded Post adds pieces of the global conversation happening on X to your site, content, and commentary. Sites powered by a CMS or custom software can.",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   },
+   {
+    "quote": "adds pieces of the global conversation happening on X to your site, content, and commentary. Sites powered by a CMS or custom software can provide deeper integration with X content through site-level display preferences, content macros for cross-platform publishing, oEmbed fallback content, and JavaScript loaders described in this guide. Your extra effort will remove barriers between authors and c",
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Community Medical Services - LinkedIn Connecting Recovery ~ Healing Communities | Community Medical Services (CMS) is a certified B Corporation helping people reclaim their lives from substance use disorder.",
+    "url": "https://www.linkedin.com/company/community-medical-services/",
+    "pass": 3
+   },
+   {
+    "quote": "Centers for Medicare & Medicaid Services | LinkedIn The Centers for Medicare & Medicaid Services (CMS), a federal agency within the U.S. Department of Health and Human Services, is one of the largest purchasers of health care in the world.",
+    "url": "https://www.linkedin.com/company/centers-for-medicare-&-medicaid-services",
+    "pass": 3
+   },
+   {
+    "quote": "CMS Info Systems | LinkedIn CMS empowers businesses with a scalable, unified platform that delivers innovative, technology-driven solutions & services, enabling them to accelerate growth, expand their reach, and serve...",
+    "url": "https://in.linkedin.com/company/cms-infosystems-pvt--ltd",
+    "pass": 3
+   },
+   {
+    "quote": "CMS IT Services | LinkedIn With over 300+ trusted customers in telecom, banking, healthcare, manufacturing, retail, and insurance, and partnerships with top technology providers, CMS IT ensures cost-efficiency, agility,...",
+    "url": "https://in.linkedin.com/company/cms-it-services",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Community Medical Services - FacebookIllinois Department of Central Management Services - FacebookFacebook - log in or sign upCMS | Benoni - FacebookCMS Info Systems | Mumbai - FacebookCMS Administrator Dr. Oz - FacebookArizona Community Management Services, LLC | Scottsdale AZ Oct 28, 2026 · Hope, support, and connection are coming to select locations for the 2026 CMS #CareFair. Join us on Septem",
+    "url": "https://www.facebook.com/CMSOpioidTreatment/",
+    "pass": 3
+   },
+   {
+    "quote": "Illinois Department of Central Management Services - FacebookFacebook - log in or sign upCMS | Benoni - FacebookCMS Info Systems | Mumbai - FacebookCMS Administrator Dr. Oz - FacebookArizona Community Management Services, LLC | Scottsdale AZ Nov 27, 2026 · CMS is hiring an Employee Operations Manager to help strengthen HR operations across the agency. Put your leadership, strategic thinking, and p",
+    "url": "https://www.facebook.com/IllinoisCMS/",
+    "pass": 3
+   },
+   {
+    "quote": "CMS | Benoni - FacebookCMS Info Systems | Mumbai - FacebookCMS Administrator Dr. Oz - FacebookArizona Community Management Services, LLC | Scottsdale AZ 5 days ago · CMS reaction personnel were dispatched to investigate. Upon arrival, the responding officers made contact with the business representative and obtained details of the suspected fraud. Oct 12, 2026 · At CMS, HAWKAI is built on a unifie",
+    "url": "https://www.facebook.com/proudlycms/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cms.gov/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/medicare/coordination-benefits-recovery/coba-trading-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/healthcare-fraud-prevention-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/marketplace/in-person-assisters/information-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/marketplace-private-insurance/agents-brokers/direct-enrollment-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/training-education/partner-outreach-resources/faith-based",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/training-education/partner-outreach-resources/rural-health",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/training-education/medicare-learning-network/partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/about-cms/work-with-us/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/about-cms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/medicare/health-safety-standards/guidance-for-laws-regulations/home-health-agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/medicare/health-drug-plans/provider-complaints-form",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/about-cms/information-systems/clinical-templates",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/marketplace/about/oversight",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/marketplace/about/affordable-care-act",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/marketplace/about/overview-exchanges",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/marketplace-private-insurance/health-plans-issuers/drug-data-pricing-rebate-review",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.gov/priorities/key-initiatives/medicare-open-enrollment-partner-resources",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.cms.gov/about-cms/agency-information/omh/downloads/rural-strategy-2018.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://quants.co.jp/articles/420/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://goleadgrid.com/blog/cms-domesticproduction",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shopify.com/jp/blog/content-management-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms-agency.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cmscorp.com/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cms.law/en/int/global-reach/asia-pacific/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cms-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cmscorp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://agilitycms.com/customers/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://radixweb.com/case-studies/feature-rich-cms",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://wordpress.org/plugins/white-label-cms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://instawp.com/plugin/white-label-cms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://instawp.com/what-is-white-label-cms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wordpress.com/plugins/white-label-cms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/centers-for-medicare-and-medicaid-services",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cms/__lUnZhCkXxU79WYshnjzAgdN-7186Y25_wfMRAB8fjzI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shojioishi/n/n1392db5eaa84",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/suipedia/n/n88c7b47bda1a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CMSGov",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CMSgovPress",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/community-medical-services/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/centers-for-medicare-&-medicaid-services",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/cms-infosystems-pvt--ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/cms-it-services",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CMSOpioidTreatment/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IllinoisCMS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/proudlycms/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/shoutou/m/me8f69a2ba029/archive",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/shoutou/m/me8f69a2ba029",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/fine_knot950/n/n87460168b2b0",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CMS",
+   "results": [
+    "https://ja.wikipedia.org/wiki/CMS",
+    "https://www.cms.gov/",
+    "https://portal.cms.gov/portal/",
+    "https://www.cms.gov/about-cms",
+    "https://cmscorp.com/",
+    "https://access.cms.gov/",
+    "https://grokipedia.com/page/conservation_management_system_united_kingdom",
+    "https://communitymedicalservices.org/",
+    "https://www.cmsk12.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "CMS 日本 導入",
+   "results": [
+    "https://ds-b.jp/dsmagazine/japanese-cms/",
+    "https://quants.co.jp/articles/420/",
+    "https://goleadgrid.com/blog/cms-domesticproduction",
+    "https://www.shopify.com/jp/blog/content-management-system",
+    "https://www.sungrove.co.jp/domestic-cms/",
+    "https://bluemonkey.jp/media/column/CMS_introduction/",
+    "https://goleadgrid.com/blog/open-source-cms"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cms-agency.co.jp/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.r-cms.jp/partner/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMS Japan",
+   "results": [
+    "https://cmscorp.com/japan/",
+    "https://cms.law/en/int/global-reach/asia-pacific/japan",
+    "https://cms-japan.com/",
+    "https://cmscorp.com/",
+    "https://www.japancms.com/",
+    "https://www.cmsjapan.com/about.html",
+    "https://www.cmsnl.com/ja-jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMS manufacturing customer case study",
+   "results": [
+    "https://www.cmsofmadison.com/middleton-manufacturing-cleaning-case-study",
+    "https://agilitycms.com/customers/case-studies",
+    "https://www.scmgroup.com/case-studies/cms/minelli-group/MINELLI_EN.pdf",
+    "https://radixweb.com/case-studies/feature-rich-cms",
+    "https://cmscooling.com/case-studies/",
+    "https://completemech.com/case-studies/",
+    "https://www.customermfg.com/wpfiles/csbpi.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMS white label OR reseller OR partner program",
+   "results": [
+    "https://wordpress.org/plugins/white-label-cms/",
+    "https://instawp.com/plugin/white-label-cms/",
+    "https://instawp.com/what-is-white-label-cms/",
+    "https://wordpress.com/plugins/white-label-cms",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://wordpress.org/plugins/white-label/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMS founded funding employees revenue",
+   "results": [
+    "https://www.cms.gov/files/document/cms-financial-report-fiscal-year-2025.pdf",
+    "https://www.cms.gov/files/document/cms-financial-report-fiscal-year-2026.pdf",
+    "https://compworth.com/company/centers-for-medicare-and-medicaid-services",
+    "https://tracxn.com/d/companies/cms/__lUnZhCkXxU79WYshnjzAgdN-7186Y25_wfMRAB8fjzI",
+    "https://data.cms.gov/fact-sheet/cms-fast-facts",
+    "https://compworth.com/company/cms",
+    "https://www.medicare.gov/about-us/how-is-medicare-funded"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CMS",
+   "results": [
+    "https://note.com/sayakasto/n/nb0159b9a0da5",
+    "https://note.com/shojioishi/n/n1392db5eaa84",
+    "https://note.com/wagahaihashiba/n/nb8bf8d6ac994?hl=en",
+    "https://note.com/suipedia/n/n88c7b47bda1a",
+    "https://note.com/miraikyoso/n/n2fc6f6421538",
+    "https://note.com/atsu25/n/n902cae67685e?hl=en",
+    "https://note.com/takawine/n/nca9a5f215eed?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CMS",
+   "results": [
+    "https://x.com/CMSGov",
+    "https://x.com/CMSgovPress",
+    "https://docs.x.com/x-for-websites/embedded-posts/guides/cms-best-practices",
+    "https://about.x.com/en",
+    "https://x.com/systems_cms",
+    "https://x.com/CharMeckSchools",
+    "https://docs.x.com/overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CMS",
+   "results": [
+    "https://www.linkedin.com/company/community-medical-services/",
+    "https://www.linkedin.com/company/centers-for-medicare-&-medicaid-services",
+    "https://in.linkedin.com/company/cms-infosystems-pvt--ltd",
+    "https://in.linkedin.com/company/cms-it-services",
+    "https://ca.linkedin.com/company/commercial-mechanical-services-ltd-",
+    "https://np.linkedin.com/company/cmsgrp",
+    "https://ma.linkedin.com/company/cmscompany"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CMS",
+   "results": [
+    "https://www.facebook.com/CMSOpioidTreatment/",
+    "https://www.facebook.com/IllinoisCMS/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/proudlycms/",
+    "https://www.facebook.com/ConnectingCommerce/",
+    "https://www.facebook.com/DrOzCMS/",
+    "https://www.facebook.com/AZCMS/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/shoutou/m/me8f69a2ba029/archive",
+    "https://note.com/shoutou/m/me8f69a2ba029",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://cms-note.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMS X 投稿",
+   "results": [
+    "https://studio.design/ja/cms",
+    "https://nefs.jp/blog/cms-submission/",
+    "https://www.tokyofreelance.jp/studio-cms/",
+    "https://note.com/fine_knot950/n/n87460168b2b0",
+    "https://elife-design.com/elifestyle/【studioマニュアル】投稿機能の使い方について/",
+    "https://www.cms.gov/priorities/innovation/innovation-models/cjr-x",
+    "https://aiuomisns.moo.jp/2026/08/08/codex-x-post-workflow/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部39頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部39頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部39頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部39頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部39頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部39頁・検索13回）"
+ }
+}

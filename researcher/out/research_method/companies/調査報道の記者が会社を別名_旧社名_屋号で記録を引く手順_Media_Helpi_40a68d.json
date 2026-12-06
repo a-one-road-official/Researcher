@@ -8,9 +8,99 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-12-03T04:19:26.513976+00:00",
+ "researched_at": "2026-12-06T03:10:53.144074+00:00",
  "evidence": {
   "一次情報の探し方": [
+   {
+    "quote": "- Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- AI research workspace for working across uploaded sources (PDFs, web pages, YouTube, podcasts). Chat with any AI model (Claude, GPT, Gemini), every citation linked back to the exact page in the source. iOS + desktop.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Upload a PDF and ask it questions. It's simple, straightforward, and great to learn information from.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Learn from an AI tutor that understands your pdfs, videos, and slides.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Capture a full-page screenshot or PDF of any URL as it looks now, rendered in a real Chromium browser; free web tool with no account, plus an API (100 free captures/month, paid plans).",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- OCR text extractor from png, jpeg, webp and pdf.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Read out loud webpages, texts, pdf's and ebooks with natural sounding voices.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Cloud-based service that attempts to recover passwords (hashes, WPA dumps, Office, PDF, iTunes Backup, Archives) obtained in a legal way (pentest, audit,..).",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- 93 MCP intelligence servers and 300+ data tools for automated OSINT. AML screening, sanctions checks (OFAC, OpenSanctions, Interpol), beneficial ownership, corporate due diligence, SEC filings, cybersecurity attack surface analysis. Each server queries 7-18 sources in parallel.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- View and remove metadata, GPS and hidden text in photos, PDFs and Office files in the browser, with no upload.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Open-source desktop tool for inspecting and removing metadata locally from images, PDFs, Office documents, and text files.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Analyze and parse PDF files for metadata and structure.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Technographic intelligence platform that crawls and catalogs web technologies, providing detailed snapshots of websites including technology stacks, server infrastructure (IP/ASN), HTTP details, and metadata for technology profiling and infrastructure reconnaissance.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "XBRL Voluntary Filing Program",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Fresh, standardized, auditable information direct from official primary sources across 140+ jurisdictions — all underpinned by our Legal-Entity Data Principles and world-leading expertise in legal-entity data.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "Investment company filings are also in EDGAR. SEC Form 497 is used by investment companies. A Statement of Additional Information (SAI) is a supplementary document to a mutual fund’s prospectus. For more detail, see the EDGAR",
     "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
@@ -104,6 +194,24 @@
   ],
   "突き合わせ・推定": [
    {
+    "quote": "- Free, no-login cyber threat intelligence with daily threat briefings and weekly vulnerability reports; every CVE cross-checked against NVD and the CISA KEV catalog, structured by threat type, industry, and severity.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Estimates photo locations from visible clues without GPS metadata. Freemium; results require independent verification.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- SimilarWeb is a tool that estimates the total amount of traffic different websites get. It allows you to see competitors' top traffic sources, broken down into six major categories, including referring sites, social traffic, and top search keywords.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
     "quote": "Cross-check ownership percentages. Contradictions often expose hidden layers.",
     "url": "https://projectosint.com/osint-chinese-companies-investigation-guide/",
     "pass": 3,
@@ -117,6 +225,96 @@
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "Exploitation Frameworks",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "OSINT Frameworks & Browser Tools",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Fuzzing framework for finding vulnerabilities in LLMs.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Framework for adversarial attacks in NLP.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Full-featured web reconnaissance framework written in Python.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Next-generation crawling and spidering framework.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Network recon framework to build alternatives to Shodan/ZoomEye/Censys.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Self-hosted AI penetration testing framework whose recon pipeline runs 40+ tools in parallel (subdomains, ports, services, URLs; passive sources only in stealth mode) and maps the target's attack surface into a Neo4j graph.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Tools.digitalmethods.net",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Decoding Social Security Numbers in One Step.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Encoding and Decoding Driver's License Numbers in One Step.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Collections of tools and methods created to aid in OSINT collection.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- OSINT framework focused on gathering information from free tools or resources. The intention is to help people find free OSINT resources. Some of the sites included might require registration or offer more data for $$$, but you should be able to get at least a portion of the available information for no cost.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Querytool is an OSINT framework based on Google Spreadsheets. With this tool you can perform complex search of terms, people, email addresses, files and many more.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "How to find anyone with an advanced LinkedIn People Search",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "Search for company officials and directors. Check out methods included in",
     "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
@@ -318,6 +516,96 @@
   ],
   "実例": [
    {
+    "quote": "- Library for benchmarking ML systems' vulnerability to adversarial examples.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Python toolbox to create adversarial examples.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Private investigation search, legal and case research, IP & Digital piracy..",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Covid-19 cases world map.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Investigative journalism platform specializing in open source intelligence for conflict zones, war crimes documentation, and military investigations with tools, guides, and case studies.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Boston Police Internal Affairs Cases, 2010-2020",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Full Disclosure: Boston Police Internal Affairs Cases, 2010-2020.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Oregon DPSST Professional Standards Cases Database",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Search certified law enforcement discipline and standards cases in Oregon.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- 740 million US court cases.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Search millions of legal decisions by case name, topic, or citation.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Free case law, codes, regulations and legal information.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Harvard Law School's caselaw access project with millions of US court decisions.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Supreme Court of Canada - Cases",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Official docket, hearing records, and case judgments from Canada's Supreme Court.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
     "quote": "for updates and examples of how the media uses OpenCorporates. Journalists, NGOs, academics and other public benefit users can apply for a free public-benefit API key.",
     "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
@@ -443,11 +731,24 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "- Extraction tool for GETTR, a \"non-bias [sic] social network.\".",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/hasshinkaigi/n/n4cbcf959707e",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/houjinbase/n/n3453fdaa031d",
     "status": "ok",
@@ -464,11 +765,6 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/hogakuyoridokoro/n/nb2c42a74be69",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/davide_tech/n/n05a7bc439eae",
     "status": "ok",
     "method": "http"
@@ -479,9 +775,14 @@
     "method": "http"
    },
    {
-    "url": "https://rirekishiokun.com/media/resume-company-name-change/",
-    "status": "ok",
-    "method": "browser"
+    "url": "https://gijn.org/ja/%E5%A0%B1%E5%91%8A/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "status": "http_403",
+    "method": "pdf"
    },
    {
     "url": "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
@@ -489,38 +790,48 @@
     "method": "pdf"
    },
    {
-    "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asahi.com/investigative-reporting/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fujitv.co.jp/spotlight/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gemini.google.com/?hl=ja",
+    "url": "https://www.kansashistory.gov/archives/195364",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E5%A0%B1%E9%81%93%E6%A9%9F%E9%96%A2",
-    "status": "http_429",
-    "method": "http"
+    "url": "https://digicoll.lib.berkeley.edu/record/312321/files/jan_19330911.pdf",
+    "status": "http_202",
+    "method": "pdf"
    },
    {
-    "url": "https://www.nhk.or.jp/bunken/d/research/domestic/BUNA0000010590020001/",
+    "url": "https://lms.catchon.jp/student/jpn_incorrect_answer_list.php",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mediahelpingmedia.org/tools/the-mhm-reporters-notebook/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Global_Investigative_Journalism_Network",
-    "status": "http_429",
+    "url": "http://jcej.info/lib/?doc=handbook",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.scout.or.jp/wp-content/uploads/2019/11/skill-78.houdou_points.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.v-pr.net/prlab/know-how/media-relations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dentsuprc.co.jp/magazine/c9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkeimm.co.jp/education/service/",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -529,22 +840,27 @@
     "method": "http"
    },
    {
-    "url": "https://gijn.org/tag/corporate-records/",
-    "status": "http_403",
+    "url": "https://nsarchive.gwu.edu/media/19120/ocr",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000217636.locale=en",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://offshoreleaks.icij.org/pages/about",
+    "url": "https://mediahelpingmedia.org/lessons/lesson-investigative-dossier/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://panamapapers.investigativecenters.org/panama-db/",
+    "url": "https://quizlet.com/1026903745/unauthorized-disclosure-of-classified-information-and-controlled-unclassified-information-flash-cards/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "status": "ok",
     "method": "http"
    }
@@ -554,111 +870,115 @@
   {
    "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） site:note.com",
    "results": [
+    "https://note.com/hasshinkaigi/n/n4cbcf959707e",
     "https://note.com/houjinbase/n/n3453fdaa031d",
     "https://note.com/clean_duck544/n/n5b0d73f0048e",
     "https://note.com/pinpinkiri/n/n23e6ef2cb473",
-    "https://note.com/hogakuyoridokoro/n/nb2c42a74be69",
     "https://note.com/davide_tech/n/n05a7bc439eae",
     "https://note.com/legit_minnow1784/n/na06085e612de",
+    "https://note.com/hogakuyoridokoro/n/nb2c42a74be69",
     "https://note.com/ai_answer/n/ne33dfb7c20bb"
    ],
    "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） note",
-   "results": [
-    "https://rirekishiokun.com/media/resume-company-name-change/",
-    "https://note.com/houjinbase/n/n3453fdaa031d",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
-    "https://note.com/pinpinkiri/n/n23e6ef2cb473",
-    "https://www.asahi.com/investigative-reporting/",
-    "https://www.fujitv.co.jp/spotlight/",
-    "https://gemini.google.com/?hl=ja"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
    "n_hits": 8
   },
   {
-   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） やり方",
+   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） note",
    "results": [
-    "https://rirekishiokun.com/media/resume-company-name-change/",
-    "https://note.com/houjinbase/n/n3453fdaa031d",
-    "https://www.youtube.com/",
-    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
+    "https://gijn.org/ja/%E5%A0%B1%E5%91%8A/",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://www.youtube.com/watch?v=srRZUXgLXR4",
     "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://gemini.google.com/?hl=ja",
-    "https://www.asahi.com/investigative-reporting/"
+    "https://www.kansashistory.gov/archives/195364",
+    "https://digicoll.lib.berkeley.edu/record/312321/files/jan_19330911.pdf",
+    "https://note.com/hasshinkaigi/n/n4cbcf959707e",
+    "https://lms.catchon.jp/student/jpn_incorrect_answer_list.php",
+    "https://www.nogaki-cl.com/pdf/071213.pdf",
+    "https://rirekishiokun.com/media/resume-company-name-change/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
+  },
+  {
+   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） やり方",
+   "results": [
+    "https://www.youtube.com/watch?v=V4Q1sg0LjOI",
+    "https://mediahelpingmedia.org/tools/the-mhm-reporters-notebook/",
+    "http://jcej.info/lib/?doc=handbook",
+    "https://www.scout.or.jp/wp-content/uploads/2019/11/skill-78.houdou_points.pdf",
+    "https://www.youtube.com/watch?v=srRZUXgLXR4",
+    "https://www.v-pr.net/prlab/know-how/media-relations/",
+    "https://www.dentsuprc.co.jp/magazine/c9/",
+    "https://www.nikkeimm.co.jp/education/service/",
+    "https://cir.nii.ac.jp/crid/1521980705592326912",
+    "https://rirekishiokun.com/media/resume-company-name-change/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） 事例",
-   "results": [
-    "https://ja.wikipedia.org/wiki/報道機関",
-    "https://rirekishiokun.com/media/resume-company-name-change/",
-    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://www.nhk.or.jp/bunken/d/research/domestic/BUNA0000010590020001/",
-    "https://www.asahi.com/investigative-reporting/",
-    "https://www.fujitv.co.jp/spotlight/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records",
    "results": [
-    "https://en.wikipedia.org/wiki/Global_Investigative_Journalism_Network",
     "https://mediahelpingmedia.org/investigative/compiling-an-investigative-journalism-dossier/",
-    "https://gijn.org/tag/corporate-records/",
-    "https://gijn.org/resource/researching-corporations-and-their-owners/",
-    "https://offshoreleaks.icij.org/pages/about",
-    "https://panamapapers.investigativecenters.org/panama-db/",
-    "https://vault.fbi.gov/search"
+    "https://nsarchive.gwu.edu/media/19120/ocr",
+    "https://unesdoc.unesco.org/ark:/48223/pf0000217636.locale=en",
+    "https://mediahelpingmedia.org/lessons/lesson-investigative-dossier/",
+    "https://quizlet.com/1026903745/unauthorized-disclosure-of-classified-information-and-controlled-unclassified-information-flash-cards/",
+    "https://github.com/Astrosp/Awesome-OSINT-List",
+    "https://vdoc.pub/documents/investigative-journalism-a-survival-guide-2vttk002p8fg",
+    "https://gijn.org/resource",
+    "https://www.occrp.org/en/feature/reporters-notebook-how-to-build-a-dossier-on-someone-from-a-single-clue",
+    "https://gijn.org/resource/researching-corporations-and-their-owners/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 12
   },
   {
    "query": "site:note.com 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）",
    "results": [
-    "https://note.com/eytn_1a5zb7x/n/n39d452828ac0",
     "https://note.com/houjinbase/n/n3453fdaa031d",
     "https://note.com/pinpinkiri/n/n23e6ef2cb473",
-    "https://note.com/clean_duck544/n/n5b0d73f0048e",
     "https://note.com/davide_tech/n/n05a7bc439eae",
+    "https://note.com/clean_duck544/n/n5b0d73f0048e",
     "https://note.com/sore_shirabeta/n/n4a0e0f2eaf93",
-    "https://note.com/yomitaina/n/n3c8e9e58bc28"
+    "https://note.com/yomitaina/n/n3c8e9e58bc28",
+    "https://note.com/masa13_/n/nf58f20e3d5ca"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）",
    "results": [
+    "https://x.com/tarareba722/status/2082992243846394075",
     "https://x.com/Cima_1993/status/2103381834038133195",
     "https://x.com/HayakawaYukio/status/2057248750121480479",
-    "https://x.com/tarareba722/status/2082992243846394075",
-    "https://x.com/Tokyo_of_Tokyo/status/1897121977904849417",
     "https://x.com/tarareba722/status/2083112551869563286",
+    "https://x.com/Tokyo_of_Tokyo/status/1897121977904849417",
     "https://x.com/masayukitakada",
-    "https://x.com/shingo_fukumoto/status/2094443278125138104"
+    "https://x.com/nkinvestigation"
    ],
    "engines": [
     "ddgs:google"
@@ -668,29 +988,33 @@
   {
    "query": "site:linkedin.com 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）",
    "results": [
-    "https://jp.linkedin.com/in/大城-岡嶋-571535245",
-    "https://jp.linkedin.com/in/敬之-古瀬-7a9081151",
+    "https://www.linkedin.com/posts/prstrategist_prtips-publicrelations-activity-7384992114176323584-m8Dj",
+    "https://www.linkedin.com/learning/public-relations-mistakes-to-avoid/getting-the-reporter-s-name-wrong",
+    "https://www.linkedin.com/top-content/fundraising/media-exposure-for-fundraisers/building-a-media-contact-list/",
+    "https://www.linkedin.com/posts/event-registry_how-to-find-and-research-journalists-using-activity-7502666165387948032--1Em",
+    "https://www.linkedin.com/pulse/quick-easy-guide-creating-media-list-hailley-griffis",
+    "https://www.linkedin.com/pulse/how-write-proper-press-release-dana-dobson-apr",
     "https://jp.linkedin.com/in/陽二朗-鏑木-b461a6228",
-    "https://jp.linkedin.com/posts/mitsubishi-materials-hardmetal-corporation_社名変更のお知らせ-平素より格別のご愛顧を賜り厚く御礼申し上げます-このたび-activity-7323212100716105728-9qsi",
-    "https://www.linkedin.com/posts/kenjiasada_17日土曜日日本記者クラブ土曜記者ゼミ調査報道でジャーナリスト記者向けに-activity-7012433755495694336-Pzqj",
-    "https://www.linkedin.com/posts/啓-仲手川-108968234_当社の社名と某宗教団体関連団体が同じ名称ということでちょっと手間がかかる対応を行-activity-6986232608770703360-NkoS",
-    "https://jp.linkedin.com/pulse/osint-tools-investigative-journalists-vijay-gupta--jbhvc?tl=ja"
+    "https://jp.linkedin.com/in/史晃-大西-9837242a1",
+    "https://fr.linkedin.com/company/pappers",
+    "https://dk.linkedin.com/in/heinrich-johansen-9a561b3"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "site:facebook.com 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）",
    "results": [
     "https://www.facebook.com/hunterinvestigate/",
-    "https://www.facebook.com/nikkeiinvestigation/",
     "https://www.facebook.com/rkbnews/videos/ｒ調査班がスタートrkbの記者がテーマに沿って深掘り取材するr調査班がスタートしました取材のきっかけとなる情報を幅広く募ります調査報道/390018685849271/",
-    "https://www.facebook.com/hiroki.okajima.16/",
+    "https://www.facebook.com/groups/945178319379030/",
     "https://www.facebook.com/fukuda212noriko/posts/昨日は記者会見でした株式会社scoグループへの社名変更コーポレートロゴの変更などを弊社社長の玉井から記者のみなさんにご説明させていただきました受付業務から司会取/447118991006705/",
-    "https://www.facebook.com/100037504568899/posts/tbs報道特集でデマ流したコネクトエネルギー合同会社もうあちこちで指摘されているけどコンサル業なんだってねそれよりも会社hpのブログおよそ企業のものとは思えない/1604283277498476/",
-    "https://www.facebook.com/koushitsunomado/videos/同じホテルで両陛下の倍の宿代167万円の秋篠宮ご夫妻一方雨の中の提灯に窓から応えた両陛下-宮内庁が公表した契約の記録と当日の報道から-倍のお金でも買えない物があ/1499104495657897/"
+    "https://www.facebook.com/JmeTV.official/posts/nhkスペシャル-調査報道新世紀-file-３デジタル時代に向け調査報道の手法をアップデート強化現代社会の様々な闇謎に迫る大型シリーズ調査報道新世紀今回はｓｎｓ/122145641918054205/",
+    "https://www.facebook.com/cyfirma.jp/photos/社名変更のお知らせ本日2019年7月1日を持ちましてantuit株式会社はサイファーマ株式会社-に社名を変更致しました今後もcyfirma-サイバー脅威インテリ/383207368986375/",
+    "https://www.facebook.com/100002627702917/posts/報道実務家フォーラムの調査報道大賞スペシャル2025に来ています今年の調査報道の優れた8つに作品について取材を担当した記者から話を聞きました-オールドメディアが/24968825409455038/"
    ],
    "engines": [
     "ddgs:google"
@@ -700,198 +1024,367 @@
   {
    "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） note 社長",
    "results": [
-    "https://rirekishiokun.com/media/resume-company-name-change/",
-    "https://note.com/houjinbase/n/n3453fdaa031d",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
-    "https://note.com/clean_duck544/n/n5b0d73f0048e",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000010590060005/files/090605.pdf",
-    "https://keep.google.com/"
+    "https://www.youtube.com/watch?v=srRZUXgLXR4",
+    "http://jcej.info/lib/?doc=handbook",
+    "https://note.com/hasshinkaigi/n/n4cbcf959707e",
+    "https://slownews.com/n/n405793fde8e8",
+    "https://cir.nii.ac.jp/crid/1521980705592326912",
+    "https://www.v-pr.net/prlab/know-how/media-relations/",
+    "https://www.nhk.or.jp/info-blog/670357.html",
+    "https://jia-jp.net/assets/img/press/20200623_nhk.pdf",
+    "https://www.tojitsu-kenpo.or.jp/UploadedFiles/sanzensango2_1.pdf",
+    "https://rirekishiokun.com/media/resume-company-name-change/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） X 投稿",
    "results": [
-    "https://ja.wikipedia.org/wiki/報道機関",
+    "https://www.youtube.com/watch?v=V4Q1sg0LjOI",
+    "https://x.com/Naming_japan/media",
+    "http://jcej.info/lib/?doc=handbook",
+    "https://www.youtube.com/watch?v=srRZUXgLXR4",
+    "https://www.v-pr.net/prlab/know-how/media-relations/",
+    "https://www.nikkei.com/article/DGXNASDZ2601W_W4A620C1H56A00/",
+    "https://note.com/hasshinkaigi/n/n4cbcf959707e",
+    "https://www.dentsuprc.co.jp/magazine/c9/",
     "https://rirekishiokun.com/media/resume-company-name-change/",
-    "https://note.com/houjinbase/n/n3453fdaa031d",
-    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://www.asahi.com/investigative-reporting/",
-    "https://www.fujitv.co.jp/spotlight/",
-    "https://gemini.google.com/?hl=ja",
-    "https://x.com/"
+    "https://note.com/houjinbase/n/n3453fdaa031d"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 15
   },
   {
    "query": "investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records site:linkedin.com",
    "results": [
     "https://www.linkedin.com/in/donraymedia",
     "https://www.linkedin.com/company/global-investigative-journalism-network",
-    "https://ca.linkedin.com/company/investigative-journalism-foundation",
     "https://in.linkedin.com/company/the-bureau-of-investigative-journalism",
+    "https://uk.linkedin.com/company/centre-for-investigative-journalism",
     "https://uk.linkedin.com/in/laurajaynedixon",
-    "https://be.linkedin.com/showcase/gijn-en-français/",
-    "https://ch.linkedin.com/showcase/gijn-en-français/"
+    "https://ca.linkedin.com/company/investigative-journalism-bureau",
+    "https://ca.linkedin.com/company/investigative-journalism-foundation"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   }
  ],
- "missing": {
-  "失敗・落とし穴": "記載なし（読んだ20頁・検索12回）"
- },
+ "missing": {},
  "new_this_run": {
   "一次情報の探し方": [
    {
-    "quote": "Investment company filings are also in EDGAR. SEC Form 497 is used by investment companies. A Statement of Additional Information (SAI) is a supplementary document to a mutual fund’s prospectus. For more detail, see the EDGAR",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "is Canada’s site for public company filings, which began in January 1997.",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- AI research workspace for working across uploaded sources (PDFs, web pages, YouTube, podcasts). Chat with any AI model (Claude, GPT, Gemini), every citation linked back to the exact page in the source. iOS + desktop.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "Financial regulation – Filings or enforcement",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Upload a PDF and ask it questions. It's simple, straightforward, and great to learn information from.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "<li>Financial regulation &ndash; Filings or enforcement</li>",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Learn from an AI tutor that understands your pdfs, videos, and slides.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "<li><a href=\"http://test.irrp.org.ua/wp-content/uploads/2017/11/Follow-The-Money.pdf\">Follow the Money: A Digital Guide to Tracking Corruption</a> is a free 2017 handbook published by the International Center for Journalists.</li>",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Capture a full-page screenshot or PDF of any URL as it looks now, rendered in a real Chromium browser; free web tool with no account, plus an API (100 free captures/month, paid plans).",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "<li><a href=\"http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf\">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- OCR text extractor from png, jpeg, webp and pdf.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Read out loud webpages, texts, pdf's and ebooks with natural sounding voices.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Cloud-based service that attempts to recover passwords (hashes, WPA dumps, Office, PDF, iTunes Backup, Archives) obtained in a legal way (pentest, audit,..).",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- 93 MCP intelligence servers and 300+ data tools for automated OSINT. AML screening, sanctions checks (OFAC, OpenSanctions, Interpol), beneficial ownership, corporate due diligence, SEC filings, cybersecurity attack surface analysis. Each server queries 7-18 sources in parallel.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- View and remove metadata, GPS and hidden text in photos, PDFs and Office files in the browser, with no upload.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Open-source desktop tool for inspecting and removing metadata locally from images, PDFs, Office documents, and text files.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Analyze and parse PDF files for metadata and structure.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Technographic intelligence platform that crawls and catalogs web technologies, providing detailed snapshots of websites including technology stacks, server infrastructure (IP/ASN), HTTP details, and metadata for technology profiling and infrastructure reconnaissance.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "XBRL Voluntary Filing Program",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Fresh, standardized, auditable information direct from official primary sources across 140+ jurisdictions — all underpinned by our Legal-Entity Data Principles and world-leading expertise in legal-entity data.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "- Free, no-login cyber threat intelligence with daily threat briefings and weekly vulnerability reports; every CVE cross-checked against NVD and the CISA KEV catalog, structured by threat type, industry, and severity.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Estimates photo locations from visible clues without GPS metadata. Freemium; results require independent verification.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- SimilarWeb is a tool that estimates the total amount of traffic different websites get. It allows you to see competitors' top traffic sources, broken down into six major categories, including referring sites, social traffic, and top search keywords.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "Search for company officials and directors. Check out methods included in",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "Exploitation Frameworks",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "There is enormous material online about how to research corporations and understand company finances.",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "OSINT Frameworks & Browser Tools",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "How to Follow the Money: Tips for Cross-border Investigations",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Fuzzing framework for finding vulnerabilities in LLMs.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "GIJN Webinar – How to Investigate Company Finances",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Framework for adversarial attacks in NLP.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "GIJN Webinar – How to Investigate a Billion-Dollar Corporate Fraud",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Full-featured web reconnaissance framework written in Python.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "<li>Search for company officials and directors. Check out methods included in <a href=\"https://drive.google.com/file/d/19Pjd_LmktDg4XbiQhoKZEORUD8yNT0jj/view\">Finding Former Employees</a>, a presentation at the 2017 GIJN conference.</li>",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Next-generation crawling and spidering framework.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "<li><a href=\"https://gijn.org/2018/07/09/how-to-follow-the-money-tips-for-cross-border-investigations/\">How to Follow the Money: Tips for Cross-border Investigations</a> is a GIJN Q&amp;A with OCCRP editor Miranda Patrucic. It begins:</li>",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Network recon framework to build alternatives to Shodan/ZoomEye/Censys.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "<li><a href=\"https://www.youtube.com/watch?v=9_RmouX_Jvg\">GIJN Webinar &ndash; How to Investigate Company Finances</a></li>",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Self-hosted AI penetration testing framework whose recon pipeline runs 40+ tools in parallel (subdomains, ports, services, URLs; passive sources only in stealth mode) and maps the target's attack surface into a Neo4j graph.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "<li><a href=\"https://www.youtube.com/watch?v=bUmVP3wUyj0\">GIJN Webinar &ndash; How to Investigate a Billion-Dollar Corporate Fraud</a></li>",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "Tools.digitalmethods.net",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Decoding Social Security Numbers in One Step.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Encoding and Decoding Driver's License Numbers in One Step.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Collections of tools and methods created to aid in OSINT collection.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- OSINT framework focused on gathering information from free tools or resources. The intention is to help people find free OSINT resources. Some of the sites included might require registration or offer more data for $$$, but you should be able to get at least a portion of the available information for no cost.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Querytool is an OSINT framework based on Google Spreadsheets. With this tool you can perform complex search of terms, people, email addresses, files and many more.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "How to find anyone with an advanced LinkedIn People Search",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
    }
   ],
   "実例": [
    {
-    "quote": "for updates and examples of how the media uses OpenCorporates. Journalists, NGOs, academics and other public benefit users can apply for a free public-benefit API key.",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Library for benchmarking ML systems' vulnerability to adversarial examples.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "is a search engine on corporate misconduct. It covers banking, consumer protection, false claims, environmental, wage & hour, unfair labor practice, health and safety, employment discrimination, price-fixing, bribery and other cases initiated by more than 40 federal regulatory agencies and all divisions of the Justice Department since 2000.",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Python toolbox to create adversarial examples.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "for research. Try the advanced search, where, for example, the menu allows users to choose between former and current employees (see Henk van Ess’ tips for",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Private investigation search, legal and case research, IP & Digital piracy..",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "For example,",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Covid-19 cases world map.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": ", for example, holds the electronic archives of the US federal court system, including the Supreme Court, appellate and district courts, and US bankruptcy courts.",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Investigative journalism platform specializing in open source intelligence for conflict zones, war crimes documentation, and military investigations with tools, guides, and case studies.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "is a guide to reporting on corporate governance, by the World Bank’s Global Corporate Governance Forum and the International Center for Journalists. It’s a wide-ranging 2012 report with many tips, examples and resources.",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "Boston Police Internal Affairs Cases, 2010-2020",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "<li><a href=\"http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf\">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>",
-    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "quote": "- Full Disclosure: Boston Police Internal Affairs Cases, 2010-2020.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Oregon DPSST Professional Standards Cases Database",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Search certified law enforcement discipline and standards cases in Oregon.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- 740 million US court cases.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Search millions of legal decisions by case name, topic, or citation.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Free case law, codes, regulations and legal information.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Harvard Law School's caselaw access project with millions of US court decisions.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Supreme Court of Canada - Cases",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- Official docket, hearing records, and case judgments from Canada's Supreme Court.",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "- Extraction tool for GETTR, a \"non-bias [sic] social network.\".",
+    "url": "https://github.com/Astrosp/Awesome-OSINT-List",
+    "pass": 3,
+    "first_seen": "2026-12-06"
    }
   ]
  },
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-07T12:28:52.620342+00:00"
 }

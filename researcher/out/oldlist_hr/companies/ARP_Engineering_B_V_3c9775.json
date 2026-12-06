@@ -1,0 +1,421 @@
+{
+ "name": "ARP Engineering B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T03:20:38.479349+00:00",
+ "official_url": "https://www.arpengineering.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Duurzame oplossingen voor asfaltproductie, recycling-, en mineralen industrie",
+    "url": "https://www.arpequipment.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "ARP Project Voortgang",
+    "url": "https://www.arpequipment.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "ARP ontwerpt, produceert en levert een breed scala aan klant specifieke installaties en machines. Gebruikmakend van de meest innovatieve technologieën. Gespecialiseerd in de volgende werkvelden:",
+    "url": "https://www.arpequipment.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "-Proefinstallaties voor lab doeleindes",
+    "url": "https://www.arpequipment.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Heeft u vragen over onze huidige projecten of bent u op zoek naar een installatie die volledig aan u wensen voldoet? Laat het weten en we helpen u graag.",
+    "url": "https://www.arpequipment.nl/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ARP Engineering B.V. - LinkedIn Specialist voor klantspecifieke oplossingen en installaties | Sinds de oprichting in 1984 geniet ARP Engineering B.V. grote bekendheid als totaalleverancier van installaties welke worden...",
+    "url": "https://nl.linkedin.com/company/arp-engineering-bv",
+    "pass": 3
+   },
+   {
+    "quote": "ARP Engineering B.V. - LinkedIn De activiteiten van ARP Engineering B.V. zijn in te delen in, het ontwerpen, bouwen en monteren van klantspecifieke installaties, ontwikkeling en bouw van installaties voor labdoeleindes.",
+    "url": "https://nl.linkedin.com/company/arp-engineering-bv",
+    "pass": 3
+   },
+   {
+    "quote": "ARP Engineering B.V. posted on LinkedIn ARP heeft dit jaar weer een heleboel mooie projecten mogen ontwerpen en bouwen. Daar zijn wij heel erg trots op. Bedankt aan al onze partners en hopelijk kunnen we er volgend jaar weer zo’n jaar...",
+    "url": "https://www.linkedin.com/posts/arp-engineering-bv_arpequipment-arpengineering-machinebouw-activity-6880061773303685120-JaYW",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ARP Engineering B.V. - Facebook ARP Engineering B.V.",
+    "url": "https://www.facebook.com/ARP-Engineering-BV-101617335680598/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.arpequipment.nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://arpengineering.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://arpengineering.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arp-engineering.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tomei-p.co.jp/dealing_brands/arp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parker.com/jp/ja/home.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arup.com/globalassets/downloads/countries/arup-in-japan-japanese-2024-v2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arpengineering.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://arpengineering.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arp-id.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/arp-engineering-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/customer/arp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://arp-ltd.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/arp-nederland",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://arpengineering.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evincedev.com/blog/a-detailed-guide-to-white-label-reseller-program-to-grow-your-existing-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/arp-engineering-bv/557885134",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/arp-engineering-inc/440693276",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/arp-nederland-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/arp/__wCbl3FPea4ZTrDgizGgup-eAaTLbwHkCpmYv0HgX2x4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/arp-engineering-bv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ARP-Engineering-BV-101617335680598/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/arp-engineering-bv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/arp-engineering-bv_arpequipment-arpengineering-machinebouw-activity-6880061773303685120-JaYW",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ARP Engineering B.V. 日本 導入",
+   "results": [
+    "https://arpengineering.com/",
+    "https://arpengineering.net/",
+    "https://www.arp-engineering.com/",
+    "https://www.tomei-p.co.jp/dealing_brands/arp/",
+    "https://www.arp-id.co.jp/business",
+    "https://www.arup.com/contact-us/japan/",
+    "https://www.arp-id.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP Engineering B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.parker.com/jp/ja/home.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.arup.com/globalassets/downloads/countries/arup-in-japan-japanese-2024-v2.pdf",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.aon.com/japan/company-overview",
+    "https://vialtopartners.com/ja/home-page",
+    "https://www.imec-int.com/en/connect-with-us/imec-japan"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP Engineering B.V. Japan",
+   "results": [
+    "https://arpengineering.com/",
+    "https://arpengineering.net/",
+    "https://www.arp-id.co.jp/company",
+    "https://jp.linkedin.com/company/arp-engineering-inc.",
+    "https://arptech.net/contacts/",
+    "https://www.arp-engineering.com/",
+    "https://www.arp-id.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP Engineering B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/arp",
+    "https://arp-ltd.com/case-studies/",
+    "https://www.casestudies.com/customer/arp-nederland",
+    "https://arpengineering.com/",
+    "https://www.remanufacturing.eu/studies/2ae67d0e001d27a01ca3.pdf",
+    "https://www.europeanreman.eu/studies/3c8b0fd3a73498c15ca9.pdf",
+    "https://www.arp-engineering.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP Engineering B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.sap.com/partners/partner-program.html",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://evincedev.com/blog/a-detailed-guide-to-white-label-reseller-program-to-grow-your-existing-business/",
+    "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.otterbox.com/pages/arp-application"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP Engineering B.V. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/arp-engineering-bv/557885134",
+    "https://www.zoominfo.com/c/arp-engineering-inc/440693276",
+    "https://prospeo.io/c/arp-nederland-revenue",
+    "https://tracxn.com/d/companies/arp/__wCbl3FPea4ZTrDgizGgup-eAaTLbwHkCpmYv0HgX2x4",
+    "https://prospeo.io/c/arp-industries-revenue",
+    "https://www.datocapital.nl/companies/A.R.P.-Engineering-Bv.html",
+    "https://pitchbook.com/profiles/company/791740-45"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ARP Engineering B.V.",
+   "results": [
+    "https://note.com/kin_anima/n/n1c5d21b892d6",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/royal_vole835",
+    "https://note.com/diparururun",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/brave_raven4464",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ARP Engineering B.V.",
+   "results": [
+    "https://x.com/phoenixarp",
+    "https://jf.x.com/images/media-preview/2122680496702566461",
+    "https://x.com/Metropoles/status/2122318540304781814",
+    "https://help.x.com/en/using-x",
+    "https://x.com/arp_vtuber/status/2119396798708224107",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/factsaccountt/status/2120143699623436349"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ARP Engineering B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/arp-engineering-bv",
+    "https://www.linkedin.com/company/arpengineering",
+    "https://www.linkedin.com/company/arp-engineering-inc.",
+    "https://nl.linkedin.com/company/arp-nederland",
+    "https://www.linkedin.com/company/arp-engineering-inc",
+    "https://www.linkedin.com/company/arp-consulting-engineers",
+    "https://www.linkedin.com/company/arp-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ARP Engineering B.V.",
+   "results": [
+    "https://www.facebook.com/ARP-Engineering-BV-101617335680598/",
+    "https://www.facebook.com/arpengg/",
+    "https://www.facebook.com/Arp-Engineering-Inc-1409334672617247/",
+    "https://www.facebook.com/ARP-Engineering-and-Construction-146797635530586/",
+    "https://www.facebook.com/ARPEngineers/",
+    "https://www.facebook.com/ARP-Engineering-Ltd-1402524066460822/",
+    "https://www.facebook.com/pages/ARP-Engineering-and-Construction/146797635530586/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP Engineering B.V. note 社長",
+   "results": [
+    "https://arpengineering.com/",
+    "https://rocketreach.co/arp-engineering-bv-management_b7fe2ea3c25c2e72",
+    "https://arpengineering.net/",
+    "https://nl.linkedin.com/company/arp-engineering-bv",
+    "https://www.dnb.com/business-directory/company-profiles.arp_nederland_bv.70e250d17c81d08454a86ee81659aefd.html",
+    "https://www.arp-engineering.com/",
+    "https://www.arp-id.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP Engineering B.V. X 投稿",
+   "results": [
+    "https://arpengineering.com/",
+    "https://arpengineering.net/",
+    "https://www.linkedin.com/posts/arp-engineering-bv_arpequipment-arpengineering-machinebouw-activity-6880061773303685120-JaYW",
+    "https://www.arpengineeringsolution.com/",
+    "https://www.linkedin.com/posts/arp-engineering-bv_arpengineering-arpequipment-engineering-activity-6907667425593335808-VRnh",
+    "https://www.arp-engineering.com/",
+    "https://www.arp-id.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

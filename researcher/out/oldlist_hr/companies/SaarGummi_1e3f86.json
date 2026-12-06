@@ -1,0 +1,989 @@
+{
+ "name": "SaarGummi",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T03:20:25.445610+00:00",
+ "official_url": "https://www.saargummi.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$424,000",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "9, Op der Kopp, Remich, L-5544, LU",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1947",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "SG Group offers a dynamic and stable work environment with exciting management opportunities worldwide. With your inventive, reliable and entrepreneurial commitment we together with you create a safe and exciting future for the company and the people who are in contact with us. Let's join this path together!",
+    "url": "https://www.saargummi.com/",
+    "pass": 1
+   },
+   {
+    "quote": ": Content on this website is currently being updated to comply with new EU requirements for environmental and sustainability claims.",
+    "url": "https://group.saargummi.com/en/company/corporate-profile/facts-figures",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Industries develops sealing systems with special material characteristics. Their durability and ability to adapt, predestines them for unique application scenarios.",
+    "url": "https://group.saargummi.com/en/saargummi-group-corporate-divisions",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Neo brings innovations into the world. It inspires the inventive and entrepreneurial spirit across the entire Group.",
+    "url": "https://group.saargummi.com/en/saargummi-group-corporate-divisions",
+    "pass": 3
+   },
+   {
+    "quote": "In the automotive supplier industry, continuous improvements to products, materials, and processes are key to business success. SaarGummi Neo GmbH, a subsidiary and the innovation platform of the SaarGummi Group, uses TeamViewer Assist AR for its global offices, fueling the group’s digitalization efforts toward Industry 4.0.",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "Shortening production times",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "Implementing improved processes and new materials",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "In a major step in digital communications, SaarGummi Neo developed a proprietary software solution for remote support in 2017. It facilitates the exchange of information between the plants, company headquarters, and the innovation team, making it faster, more efficient, and less expensive.",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "“In the past, implementing a new innovation meant that our experts and the responsible technicians always had to travel to our plants to provide local support,” says Sven Müller, Managing Director at SaarGummi Neo. “This wasn’t very efficient, because it tied down a significant amount of our innovation experts’ time and also incurred high costs.”",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "“Augmented reality is an important component of our digitalization strategy. We use TeamViewer Assist AR to keep our processes at the state of the art and ensure our capacity to innovate in the face of growing market demands.”",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "Are you interested in remote access solutions? We are happy to explain our approach.",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "\"As we received good references from ERA for our operations in Europe and the United States, we felt even more confident in moving forward with the projects. We received full technical and commercial support for our decisions at all times.\" [Johann Holtermann - General Manager, SAARGUMMI]",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "Linet France & ERA Group: Optimising a Vehicle Fleet Without Compromising Performance",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "Burger King Operator Reduces Card Payment Processing Costs by Over 50%",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "Stronger together: Process optimization and cost reduction through cross-functional collaboration",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "Leading innovations are our promise",
+    "url": "https://group.saargummi.com/en/company/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding the needs of the customers and providing them with individual product solutions is what drives the SaarGummi Group forward",
+    "url": "https://group.saargummi.com/en/company/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Our high profile customers continuously expect innovative and reliable solutions. SaarGummi Group matches its customer centered approach by staying close to its clients globally. In response to a dynamic global economic and innovation environment, the group has created an innovation platform, namely the SaarGummi Neo.",
+    "url": "https://group.saargummi.com/en/company/customers",
+    "pass": 3
+   },
+   {
+    "quote": ": Content on this website is currently being updated to comply with new EU requirements for environmental and sustainability claims.",
+    "url": "https://group.saargummi.com/en/company/customers",
+    "pass": 3
+   },
+   {
+    "quote": "which offer a total storage capacity for 853 pallets, share in the speed they provide to the inflowing and outflowing goods.",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "sells rubber products that are used in the",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "primarily. One of the most beneficial fea-",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The company has had a presence in Spain",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“The rollout of this system has resulted in a huge improvement",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of the warehouse workforce.”",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the available surface area, providing great-",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "post-production processes. “This system",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "According to Manuel Mas, “we improved",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the productivity of our warehouse thanks",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to proceed with, count",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "turing process, as well as straps and card-",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "- Proper stock management: products are housed according to the FIFO principle, they flow into the",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Design And Development, Competence Center, Automotive Mouldings, Automotive Sealing, Durable Construction Sealings, Ethylene Propylene Diene Monomer (Epdm) Rubber, Mixing Facility, Thermoplastic Elastomer (Tpe)",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The global full service supplier for body seals and mouldings. From materials development through product design to realisation of complex sealing systems. As an innovation leader we combine safety and individuality with the highest degree of driving comfort.",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Group has approximately",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "automotive.saargummi.com",
+    "url": "https://www.saargummi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The SaarGummi Group is the global control center for the divisions: SaarGummi Automotive, SaarGummi Construction and SaarGummi Neo",
+    "url": "https://group.saargummi.com/en/saargummi-group-corporate-divisions",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Automotive specializes in sealing solutions for the global automotive industry.",
+    "url": "https://group.saargummi.com/en/saargummi-group-corporate-divisions",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier of sealing systems for the automotive industry speeds up and optimizes the introduction of innovations",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "Industry: Manufacturing",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "In the automotive supplier industry, continuous improvements to products, materials, and processes are key to business success. SaarGummi Neo GmbH, a subsidiary and the innovation platform of the SaarGummi Group, uses TeamViewer Assist AR for its global offices, fueling the group’s digitalization efforts toward Industry 4.0.",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "In a major step in digital communications, SaarGummi Neo developed a proprietary software solution for remote support in 2017. It facilitates the exchange of information between the plants, company headquarters, and the innovation team, making it faster, more efficient, and less expensive.",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "After initial positive results from the technology, the deployment and rollout of TeamViewer Assist AR followed in 2020, starting a new chapter at SaarGummi Neo. Since then, the augmented reality-based remote support solution by TeamViewer has set new standards when it comes to rolling out innovations in the plants.",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "“In the past, implementing a new innovation meant that our experts and the responsible technicians always had to travel to our plants to provide local support,” says Sven Müller, Managing Director at SaarGummi Neo. “This wasn’t very efficient, because it tied down a significant amount of our innovation experts’ time and also incurred high costs.”",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "Saargummi overcame the crisis in the automotive sector > ERA",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "SAARGUMMI overcame the crisis in the automotive sector",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "SAARGUMMI is a group with global operations in various segments. In Brazil, it operates in the automotive sector, supplying sealing items to all car manufacturers.",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "Download the PDF Case study here",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: SaarGummi",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "construction and automotive industries",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "since 1992 and; its manufacturing centre",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of the warehouse workforce.”",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "agile. Operators do not enter into the",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the productivity of our warehouse thanks",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "our operators have already adjusted to working with the Pallet",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Operators have a Wi-Fi",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to supply the manufacturing centre as fast",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Motor Vehicle Manufacturing",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Design And Development, Competence Center, Automotive Mouldings, Automotive Sealing, Durable Construction Sealings, Ethylene Propylene Diene Monomer (Epdm) Rubber, Mixing Facility, Thermoplastic Elastomer (Tpe)",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ドイツSaarGummi社と技術協力を合意 – 東海興業株式会社",
+    "url": "https://tokaikogyo.co.jp/news/sustainability-reporting/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ドイツSaarGummi社と技術協力を合意 – 東海興業株式会社 — Feb 4, 2023 · ドイツSaarGummi社と技術協力を合意 2023.2.4 INFO ドイツSaarGummi社と自動車用ウェザーストリップの事業において、技術協力を進めることで合意しました。 SaarGummi 社についての情報はこちらからご確認ください： https://www.saargummi.com/",
+    "url": "https://tokaikogyo.co.jp/news/sustainability-reporting/",
+    "pass": 3
+   },
+   {
+    "quote": "Home | www.saargummi.com — Leading Innovations. Our innovations shape the future of people globally. The success of the SaarGummi Group is based on internationality.",
+    "url": "https://www.saargummi.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Saargummiザールグミの独子会社、会社更生手続きの適用を申請 — Nov 12, 2010 · 防水性や気密性を確保するためのシーリングシステムを製造するザールグミ（ルクセンブルク）のドイツ子会社SaarGummi Deutschland GmbH（バーデルン・ビュシュフェルト）は5日、ザールラントの区裁判所に会社更生手続きの適用を申請した。",
+    "url": "https://fbc.de/auto/ai8089/",
+    "pass": 3
+   },
+   {
+    "quote": "Facts & figures - group.saargummi.com — SaarGummi Group key numbers SaarGummi Group develops sealing sytems for cars, buildings and airplanes globally.",
+    "url": "https://group.saargummi.com/en/company/corporate-profile/facts-figures",
+    "pass": 3
+   },
+   {
+    "quote": "Home | www.saargummi.com — Our innovations shape the future of people globally. The success of the SaarGummi Group is based on internationality. SG Group offers a dynamic and stable work environment with exciting management opportunities worldwide.",
+    "url": "https://www.saargummi.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Facts & figures - group.saargummi.com — SaarGummi Group develops sealing sytems for cars, buildings and airplanes globally.",
+    "url": "https://group.saargummi.com/en/company/corporate-profile/facts-figures",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate divisions - group.saargummi.com — SaarGummi Industries develops sealing systems with special material characteristics. Their durability and ability to adapt, predestines them for unique application scenarios.",
+    "url": "https://group.saargummi.com/en/saargummi-group-corporate-divisions",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツSaarGummi社と技術協力を合意 – 東海興業株式会社 — Feb 4, 2023 · ドイツSaarGummi社と自動車用ウェザーストリップの事業において、技術協力を進めることで合意しました。 Copyright © TOKAI KOGYO Inc. all rights reserved.",
+    "url": "https://tokaikogyo.co.jp/news/sustainability-reporting/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokai Kogyo - newsroom.saargummi.com — SaarGummi Group is expanding its co-operations with Tokai Kogyo Co Ltd, a Japanese weatherstrip supplier with global manufacturing capabilities, with their main emphasis in the Asia Pacific automotive industry.",
+    "url": "https://newsroom.saargummi.com/en/sg-news/tokai-kogyo",
+    "pass": 3
+   },
+   {
+    "quote": "TeamViewer Customer Success story: SaarGummi — In a major step in digital communications, SaarGummi Neo developed a proprietary software solution for remote support in 2017. It facilitates the exchange of information between the plants, company headquarters, and the innovation team, making it faster, more efficient, and less expensive.",
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "Saargummi overcame the crisis in the automotive sector > ERA — SAARGUMMI is a group with global operations in various segments. In Brazil, it operates in the automotive sector, supplying sealing items to all car manufacturers.",
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "pass": 3
+   },
+   {
+    "quote": "Customers - group.saargummi.com — SaarGummi Group matches its customer centered approach by staying close to its clients globally. In response to a dynamic global economic and innovation environment, the group has created an innovation platform, namely the SaarGummi Neo.",
+    "url": "https://group.saargummi.com/en/company/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: SaarGummi — SaarGummi, a company which makes rubber sealing systems, has renovated its logistics installations in Madrid with a new block of racks run by the semi-automatic Pallet Shuttle system, as well as some pallet racks.",
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: SaarGummi achieves faster innovation rollout with ... — SaarGummi Neo, the innovation lab of the SaarGummi Group (a global automotive sealing-systems supplier), faced intense pressure to accelerate development cycles, shorten production times, adopt new materials and processes, and deliver tailored solutions as product and plant complexity grew.",
+    "url": "https://www.casestudies.com/company/teamviewer/case-study/supplier-of-sealing-systems-for-the-automotive-industry-speeds-up-and-optimizes-the-introduction-of-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Group Revenue, Funding & Valuation - prospeo.ioSaarGummi – Strategic Position & Company Metrics – 2026SaarGummi Group Information - RocketReachSaarGummi: Revenue, Competitors, AlternativesSaarGummi International GmbH Information - RocketReachInvestors - group.saargummi.com — SaarGummi Group has revenue of $420,000,000, estimated valuation of $1,344,000,000. Find contacts and company info",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi – Strategic Position & Company Metrics – 2026 — SaarGummi positions itself through estimated revenue of $570.6M, team of around 1200+ employees from Remich, aligned with its business vision.",
+    "url": "https://compworth.com/company/saargummi",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Group Information - RocketReachSaarGummi: Revenue, Competitors, AlternativesSaarGummi International GmbH Information - RocketReachInvestors - group.saargummi.com — SaarGummi Group is a Manufacturing, Motor Vehicle Manufacturing, and Industrial Machinery & Equipment company located in LU with $34.8 million in revenue and 1,059 employees. Find top employees, contact details and business st",
+    "url": "https://rocketreach.co/saargummi-group-profile_b5c7e29ef42e0dbd",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi: Revenue, Competitors, Alternatives — SaarGummi top competitors are Nikola Motor Company, EchoPark Automotive and Manheim Denver and they have annual revenue of $570.6M and 1235 employees.",
+    "url": "https://growjo.com/company/SaarGummi",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "SaarGummi Group Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Group Revenue",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SaarGummi Group",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SaarGummi Group?",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Group generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SaarGummi Group have?",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SaarGummi Group (@SaarGummiGroup) / Posts / X SaarGummi Group (@SaarGummiGroup) - Posts - Impressum: saargummi.com/de/impressum | X (formerly Twitter)",
+    "url": "https://x.com/SaarGummiGroup",
+    "pass": 3
+   },
+   {
+    "quote": "\"#SaarGummi\" - Results on X | Live Posts & Updates Results for \"#SaarGummi\" on X (Twitter). Find the latest posts, discussions, and updates about #SaarGummi. 18 results found.",
+    "url": "https://x.com/hashtag/SaarGummi",
+    "pass": 3
+   },
+   {
+    "quote": "European Rubber Journal on X: \"SaarGummi starts automotive ... SaarGummi starts automotive seals production at new India facility https://t.co/zGvd6pZhjt @SaarGummiGroup #India #SaarGummi #automotive #RubberIndustry #RubberSeals #Sealing #Technology #production #manufacturing #expansion",
+    "url": "https://x.com/RubberJournal/status/2110615215280996500",
+    "pass": 3
+   },
+   {
+    "quote": "Rubber News on X: \"SaarGummi has expanded its manufacturing ... Rubber News on X: \"SaarGummi has expanded its manufacturing base in India with the opening of a new production facility operated by local subsidiary GoldSeal ...",
+    "url": "https://x.com/RubberNews/status/2112924821587685417",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SaarGummi Group - LinkedIn SaarGummi Group | 30,465 followers on LinkedIn. Efficient and dynamic. Our company. The global full service supplier for body seals and mouldings.",
+    "url": "https://www.linkedin.com/company/saargummi/",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Group: Culture | LinkedIn SaarGummi Group | 30,489 followers on LinkedIn. Efficient and dynamic. Our company. The global full service supplier for body seals and mouldings.",
+    "url": "https://www.linkedin.com/company/saargummi/life",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Group | LinkedIn SaarGummi Group | 30.543 seguidores en LinkedIn. Efficient and dynamic. Our company. The global full service supplier for body seals and mouldings.",
+    "url": "https://mx.linkedin.com/company/saargummi",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi Group - 领英 SaarGummi Group | 在领英上有 30,543 位关注者。 Efficient and dynamic. Our company. The global full service supplier for body seals and mouldings.",
+    "url": "https://cn.linkedin.com/company/saargummi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SaarGummi Tennessee | Pulaski TN - FacebookSaargummi - FacebookFacebook - log in or sign upSaarGummi - FacebookSaar Gummi Tennessee - FacebookEmpresa SAARGUMMI | FacebookSaarGummi Tennessee, Inc. - Facebook Oct 4, 2021 · SaarGummi Tennessee, Pulaski. 42 followers · 6 were here. SaarGummi produces Automotive Seals for various companies such as BMW, Mercedes, Volkswagen,... Private Only members can ",
+    "url": "https://www.facebook.com/SaarGummiTennessee/",
+    "pass": 3
+   },
+   {
+    "quote": "SaarGummi - Facebook Die SaarGummi-Gruppe ist ein Lieferant von Dichtsystemen für die Automobilindustrie. Sitz der Holdinggesellschaft ist das luxemburgische Remich, größt …",
+    "url": "https://www.facebook.com/SaarGummi-168912693145215/",
+    "pass": 3
+   },
+   {
+    "quote": "Saar Gummi Tennessee - Facebook 207 people like this 206 people follow this 1,122 people checked in here http://www.saargummi.com/ (931) 424-4809 Price range · $ Always open",
+    "url": "https://www.facebook.com/pages/Saar-Gummi-Tennessee/123062927746014/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.saargummi.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E6%A8%A1%E3%82%B4%E3%83%A0%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaikogyo.co.jp/news/sustainability-reporting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fbc.de/auto/ai8089/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.saargummi.com/en/company/corporate-profile/facts-figures",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.saargummi.com/en/saargummi-group-corporate-divisions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaikogyo.co.jp/news/sustainability-reporting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.saargummi.com/en/company/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.minecraft.net/en-us/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.saargummi.com/en/company/corporate-profile/facts-figures",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/saargummi-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/saargummi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/saargummi-group-profile_b5c7e29ef42e0dbd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SaarGummiGroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/SaarGummi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RubberJournal/status/2110615215280996500",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RubberNews/status/2112924821587685417",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/saargummi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/saargummi/life",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/saargummi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/saargummi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SaarGummiTennessee/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SaarGummi-168912693145215/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Saar-Gummi-Tennessee/123062927746014/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SaarGummiGroup",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SaarGummi 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/相模ゴム工業",
+    "https://tokaikogyo.co.jp/news/sustainability-reporting/",
+    "https://www.saargummi.com/en",
+    "https://fbc.de/auto/ai8089/",
+    "https://group.saargummi.com/en/company/corporate-profile/facts-figures",
+    "https://group.saargummi.com/en/products",
+    "https://www.marklines.com/ja/automotive-industry-keywords/supplier/saargummi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SaarGummi 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://ja.wikipedia.org/wiki/LSグループ",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://group.saargummi.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SaarGummi Japan",
+   "results": [
+    "https://www.saargummi.com/en",
+    "https://group.saargummi.com/en/company/corporate-profile/facts-figures",
+    "https://group.saargummi.com/en/saargummi-group-corporate-divisions",
+    "https://tokaikogyo.co.jp/news/sustainability-reporting/",
+    "https://newsroom.saargummi.com/en/sg-news/tokai-kogyo",
+    "https://neo.saargummi.com/en/company",
+    "http://www.asahigum.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SaarGummi manufacturing customer case study",
+   "results": [
+    "https://www.teamviewer.com/en-us/success-stories/saargummi/",
+    "https://www.eragroup.com/case-studies/saargummi-overcame-crisis-in-automotive-sector",
+    "https://group.saargummi.com/en/company/customers",
+    "https://mecaluxng.cdnwm.com/case-studies/saargummi-iberica-spain-pdf.1.0.pdf",
+    "https://www.casestudies.com/company/teamviewer/case-study/supplier-of-sealing-systems-for-the-automotive-industry-speeds-up-and-optimizes-the-introduction-of-innovations",
+    "https://www.saargummi.com/",
+    "https://www.mtg-transform.com/case-study/saargummi-auto-parts-supplier"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SaarGummi white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.minecraft.net/en-us/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.druva.com/partners/value-added-resellers/partner-program",
+    "https://partners.spectrum.com/",
+    "https://www.ninjaone.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SaarGummi founded funding employees revenue",
+   "results": [
+    "https://group.saargummi.com/en/company/corporate-profile/facts-figures",
+    "https://prospeo.io/c/saargummi-group-revenue",
+    "https://compworth.com/company/saargummi",
+    "https://rocketreach.co/saargummi-group-profile_b5c7e29ef42e0dbd",
+    "https://growjo.com/company/SaarGummi",
+    "https://rocketreach.co/saargummi-international-gmbh-profile_b44caf76fd729c2c",
+    "https://group.saargummi.com/en/company/investors"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SaarGummi",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/drneurosur",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/kenhori2",
+    "https://note.com/tag/iPad+mini+8",
+    "https://note.com/aaa_pita/n/n400fc4f4e38e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SaarGummi",
+   "results": [
+    "https://x.com/SaarGummiGroup",
+    "https://x.com/hashtag/SaarGummi",
+    "https://x.com/RubberJournal/status/2110615215280996500",
+    "https://x.com/RubberNews/status/2112924821587685417",
+    "https://x.com/autocarpro/status/2108086687570198597",
+    "https://x.com/",
+    "https://x.com/teddyriner/status/2128221860366291403"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SaarGummi",
+   "results": [
+    "https://www.linkedin.com/company/saargummi/",
+    "https://www.linkedin.com/company/saargummi/life",
+    "https://mx.linkedin.com/company/saargummi",
+    "https://cn.linkedin.com/company/saargummi",
+    "https://mx.linkedin.com/in/mark-vanderboor-47845323",
+    "https://de.linkedin.com/in/feisal-ilham-512440198",
+    "https://in.linkedin.com/posts/saargummi_simply-enjoy-comfort-and-safety-activity-7005514146255376384--Mma"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SaarGummi",
+   "results": [
+    "https://www.facebook.com/SaarGummiTennessee/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/SaarGummi-168912693145215/",
+    "https://www.facebook.com/pages/Saar-Gummi-Tennessee/123062927746014/",
+    "https://www.facebook.com/groups/607507733496559/posts/1970805893833396/",
+    "https://www.facebook.com/SaarGummi-Tennessee-Inc-104192139209786/",
+    "https://www.facebook.com/groups/saargummi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SaarGummi note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://group.saargummi.com/en/company/management",
+    "https://www.saargummi.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SaarGummi X 投稿",
+   "results": [
+    "https://x.com/SaarGummiGroup",
+    "https://www.saargummi.com/",
+    "https://group.saargummi.com/?locale=en",
+    "https://group.saargummi.com/en/saargummi-group-corporate-divisions/saargummi-group",
+    "https://group.saargummi.com/en/products",
+    "https://construction.saargummi.com/en/press",
+    "https://group.saargummi.com/login",
+    "https://www.pixiv.net/artworks/152325755"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

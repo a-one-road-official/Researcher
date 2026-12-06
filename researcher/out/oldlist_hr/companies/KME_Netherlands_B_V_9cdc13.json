@@ -1,0 +1,633 @@
+{
+ "name": "KME Netherlands B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T03:04:51.829129+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "has been part of the KME Group since 1 August 2022 and is based in Zutphen. More than 200 employees work in Zutphen, where we focus on producing semi-finished brass and copper coils. The semi-finished brass and copper products we manufacture are used in applications including the automotive, electrical engineering and electronics industries.",
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "pass": 3
+   },
+   {
+    "quote": "KME in Zutphen has a unique production process. Before a brass or copper coil is ready for shipment, it must pass through a range of different departments.",
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "has been part of the KME Group since 1 August 2022 and is based in Zutphen. More than 200 employees work in Zutphen, where we focus on producing semi-finished brass and copper coils. The semi-finished brass and copper products we manufacture are used in applications including the automotive, electrical engineering and electronics industries.",
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Panasonic Industrial Devices Materials Europe GmbH",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "has been part of the KME Group since 1 August 2022 and is based in Zutphen. More than 200 employees work in Zutphen, where we focus on producing semi-finished brass and copper coils. The semi-finished brass and copper products we manufacture are used in applications including the automotive, electrical engineering and electronics industries.",
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Are you visiting us from outside Japan?",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "pass": 3
+   },
+   {
+    "quote": "Continue visiting Japan site",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KME Netherlands B.V. - copper #brass #production #mill — KME Netherlands B.V. - copper #brass #production #mill LinkedIn https://www.linkedin.com > posts > k...",
+    "url": "https://www.linkedin.com/posts/kmenetherlands_copper-brass-production-activity-6884516509935292416-H2hx",
+    "pass": 3
+   },
+   {
+    "quote": "KME Netherlands B.V. - EN — KME Netherlands B.V. - EN KME https://www.kme.com > rolled-products",
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Kme Netherlands B.V. | Creditsafe — Kme Netherlands B.V. | Creditsafe Creditsafe https://www.creditsafe.com > ホーム > オランダ > 製造業",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KME Netherlands B.V. - LinkedIn KME is één van ’s werelds grootste producenten van koper en koperlegeringen en beschikt over een wereldwijd distributienetwerk. Het centrale hoofdkantoor van KME is gevestigd in Osnabrück.",
+    "url": "https://www.linkedin.com/company/kmenetherlands",
+    "pass": 3
+   },
+   {
+    "quote": "Niek de Beus - KME Netherlands B.V. | LinkedInKME - LinkedInKME Netherlands B.V. op LinkedIn: Heb jij oog voor de ...KME | LinkedInKME - LinkedIn · Ervaring: KME Netherlands B.V. · Opleiding: Graafschap College · Locatie: Zutphen · 407 connecties op LinkedIn. Bekijk het profiel van Niek de Beus op LinkedIn, een professionele... We offer innovative product solutions tailored to the respective indiv",
+    "url": "https://nl.linkedin.com/in/niek-de-beus-2b687092",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "KME Netherlands B.V. - Facebook KME Netherlands B.V.",
+    "url": "https://www.facebook.com/pages/KME+Netherlands+B.V./109775568632118/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/kmenetherlands_copper-brass-production-activity-6884516509935292416-H2hx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://k-and-r.co.jp/about-us/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/api/company/7030001034789/export",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fudohsan.jp/company/10561",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F5431",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kme.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/bastiaan-van-raaij-19800854",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kme.com/en/about-us/communication/pr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E963y88ric7Mg2xcH6cEqKZs7xucCJ0m56h0W3r81kZdch0zTeayf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://infodreamgroup.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmenetwork.com/white-label-music-distribution-india",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/partner-program/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kme.com/en/financial/press-releases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/public-comps/kme-group-valuation-multiples",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itkgroup.it/assets/files/tb/file/bilanci/2023/fascicolo_completo_bilancio_kme_2023_en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nz.finance.yahoo.com/quote/KME.MI/financials/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kmenetherlands",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/niek-de-beus-2b687092",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/KME+Netherlands+B.V./109775568632118/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kmenetherlands",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kmenetherlands",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KME Netherlands B.V.",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.kme.com/en/",
+    "https://www.importinfo.com/kme-netherlands-bv",
+    "https://www.hithorizons.com/eu/companies/H-NL0017162149/kme-netherlands-bv",
+    "https://nl.linkedin.com/company/kmenetherlands",
+    "https://www.creditsafe.com/business-index/en-gb/company/kme-netherlands-bv-nl02885402",
+    "https://reshark.io/companies/kme-netherlands-b-v-fcff245f092c",
+    "https://www.fme.nl/onze-leden/kme-netherlands-bv",
+    "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "https://www.linkedin.com/company/kmenetherlands"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社KME Netherlands B.V.",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "https://tw.kompass.com/en/c/kme-netherlands-b-v/nl518272/",
+    "https://laboratorium.nl/bedrijf/aurubis-netherlands-b-v/",
+    "https://nl.linkedin.com/company/kmenetherlands",
+    "https://www.fme.nl/onze-leden/kme-netherlands-bv",
+    "https://en.wikipedia.org/wiki/KME_Group",
+    "https://www.metaalnederland.com/members/kme-netherlands-b-v/",
+    "https://companyinfo.nl/organisatieprofiel/productie-van-koper/kme-netherlands-b-v-zutphen-52930610-000022824391"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KME Netherlands B.V. 株式会社",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "https://en.wikipedia.org/wiki/KME_Group",
+    "https://www.fusionenergybase.com/organizations/kme",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "https://www.kme.com/en/",
+    "https://www.werkenbijkme.nl/over-ons",
+    "https://nl.linkedin.com/company/kmenetherlands",
+    "https://www.zoominfo.com/c/kme-ag/21611402",
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv/about-us"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ＫＭＥ　Ｎｅｔｈｅｒｌａｎｄｓ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "https://www.kme.com/en/contacts",
+    "https://www.linkedin.com/posts/kmenetherlands_copper-brass-production-activity-6884516509935292416-H2hx",
+    "https://en.wikipedia.org/wiki/KME_Group",
+    "https://www.kme.com/en/copperdivision/rolled-copper/flat-rolled-products",
+    "https://www.werkenbijkme.nl/over-ons",
+    "https://baukobox.de/en/producers/38-kme-germany-gmbh-co-kg",
+    "https://materialdistrict.com/brand/kme-germany-gmbh/",
+    "https://www.kme.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KMENetherlandsB.V.",
+   "results": [
+    "https://hudoc.echr.coe.int/fre?i=001-57603",
+    "https://supreme.justia.com/cases/federal/us/569/108/",
+    "https://www.oyez.org/cases/1995/95-6510",
+    "https://www.youtube.com/watch?v=i4gTq4iPU6g",
+    "https://www.scotusblog.com/cases/kiobel-v-royal-dutch-petroleum/",
+    "https://ccrjustice.org/home/what-we-do/our-cases/kiobel-v-royal-dutch-petroleum-co-amicus",
+    "https://hrlibrary.umn.edu/country/decisions/CERD-DLR.htm",
+    "https://www.ebsco.com/research-starters/law/holland-v-united-states/",
+    "https://cgfoetestsite.mystagingwebsite.com/cases/glimmerveen-and-hagenbeek-v-the-netherlands/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KME Netherlands B.V. Japan",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "https://www.kme.com/en/",
+    "https://tw.kompass.com/en/c/kme-netherlands-b-v/nl518272/",
+    "https://nl.linkedin.com/company/kmenetherlands",
+    "https://laboratorium.nl/bedrijf/aurubis-netherlands-b-v/",
+    "https://www.metaalnederland.com/members/kme-netherlands-b-v/",
+    "https://www.stylepark.com/en/manufacturer/kme",
+    "https://en.wikipedia.org/wiki/KME_Group",
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv/about-us"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "KME Netherlands B.V. 日本",
+   "results": [
+    "https://www.kme.com/en/",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "https://nl.linkedin.com/in/bastiaan-van-raaij-19800854",
+    "https://kmesharp.com/pages/kme-dealers?srsltid=AY6E963AbYPfc7hkaRjoRfWSTzdNThPZKbV5gWUd2LQKD-LFIN2QQ4AO",
+    "https://cunova.com/en/",
+    "https://www.copper-brass.gr.jp/%E4%B8%96%E7%95%8C%E3%81%AE%E4%B8%BB%E8%A6%81%E4%BC%B8%E9%8A%85%E5%93%81%E7%94%9F%E7%94%A3%E3%82%B0%E3%83%AB%EF%BC%8D%E3%83%97",
+    "https://www.kme.com/fileadmin/DOWNLOADCENTER/ABOUT%20US/4%20Commitments/Sustainability_Report_2023/KME_Sustainability_Report_2023_EN.pdf",
+    "https://www.kennametal.com/jp/ja/products/p.1277031.html",
+    "https://luvata.com/",
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KME Netherlands B.V. K.K.",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.kme.com/en/",
+    "https://www.linkedin.com/posts/kmenetherlands_copper-brass-production-activity-6884516509935292416-H2hx",
+    "https://laboratorium.nl/bedrijf/aurubis-netherlands-b-v/",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "https://www.fme.nl/onze-leden/kme-netherlands-bv",
+    "https://companyinfo.nl/organisatieprofiel/productie-van-koper/kme-netherlands-b-v-zutphen-52930610-000022824391",
+    "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "https://www.werkenbijkme.nl/over-ons",
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "KME Netherlands B.V. 日本 導入",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.linkedin.com/posts/kmenetherlands_copper-brass-production-activity-6884516509935292416-H2hx",
+    "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "https://www.kme.com/en/",
+    "https://www.hcltech.com/ja-jp/node/808707",
+    "https://www.mermecgroup.com/japan/pageview.php?i=61",
+    "https://partnernet.hktb.com/japan/jp/e_marketplace/company_directory/index.html?accordionDefault=company&companyID=453&viewMode=Details",
+    "https://www.kedglobal.com/newsView/ked202112140015&lang=jp",
+    "https://www.importgenius.com/suppliers/kme-netherlands-bv"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KME Netherlands B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://k-and-r.co.jp/about-us/partner",
+    "https://compalyze.co.jp/api/company/7030001034789/export",
+    "https://www.fudohsan.jp/company/10561",
+    "https://www.yolo-japan.com/ja/work/company/5431",
+    "https://www.kobold.com/",
+    "https://www.komatsu.jp/ja/aboutus/locations",
+    "https://kmcjapan.co.jp/?lang=ja",
+    "https://www.saitama-youzai.co.jp/company/link/",
+    "https://www.ecareer.ne.jp/companies/00033446001",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KME Netherlands B.V. Japan",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402",
+    "https://www.kme.com/en/",
+    "https://nl.linkedin.com/in/bastiaan-van-raaij-19800854",
+    "https://en.wikipedia.org/wiki/KME_Group",
+    "https://flow.db.com/case-studies/how-kmes-copper-is-fuelling-the-digital-age",
+    "https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv",
+    "https://www.werkenbijkme.nl/over-ons",
+    "https://en.jp-kme.com/",
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "KME Netherlands B.V. manufacturing customer case study",
+   "results": [
+    "https://www.kme.com/en/about-us/news-events/news/3d-printing",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E963y88ric7Mg2xcH6cEqKZs7xucCJ0m56h0W3r81kZdch0zTeayf",
+    "https://infodreamgroup.com/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.kmc-mfg.com/case-studies/",
+    "https://www.kdimfg.com/projects/case-studies/",
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KME Netherlands B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://kmenetwork.com/white-label-music-distribution-india",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://viirtue.com/partner-program/white-label/",
+    "https://keldairhr.com/partners/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://skyswitch.com/blog/white-label-communications-why-its-ideal-for-reselling-ucaas/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.greatpartners.net/reseller-channel/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KME Netherlands B.V. founded funding employees revenue",
+   "results": [
+    "https://www.kme.com/en/financial/press-releases",
+    "https://multiples.vc/public-comps/kme-group-valuation-multiples",
+    "https://www.itkgroup.it/assets/files/tb/file/bilanci/2023/fascicolo_completo_bilancio_kme_2023_en.pdf",
+    "https://nz.finance.yahoo.com/quote/KME.MI/financials/",
+    "https://stockanalysis.com/quote/bit/KME/revenue/",
+    "https://quartr.com/companies/kme-group-s-p-a_15640",
+    "https://simplywall.st/stocks/it/materials/bit-kme/kme-group-shares/past",
+    "https://pitchbook.com/profiles/company/129049-03",
+    "https://nl.linkedin.com/in/steven-de-groot-7a13435",
+    "https://rocketreach.co/kme-netherlands-bv-profile_b6a4446cc8789b3e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com KME Netherlands B.V.",
+   "results": [
+    "https://note.com/tag/天使の足跡",
+    "https://note.com/tag/キングオブコント2026",
+    "https://note.com/tag/わたしの知らない子どもたち",
+    "https://note.com/lively_pika8336/n/n5adf36c23e7b",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/ats2931/n/n101cbc25a069"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KME Netherlands B.V.",
+   "results": [
+    "https://x.com/KMEGermanyGmbH"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "site:linkedin.com KME Netherlands B.V.",
+   "results": [
+    "https://www.linkedin.com/company/kmenetherlands",
+    "https://nl.linkedin.com/company/kme",
+    "https://nl.linkedin.com/in/niek-de-beus-2b687092",
+    "https://es.linkedin.com/company/kme",
+    "https://it.linkedin.com/company/kme",
+    "https://fr.linkedin.com/company/kme",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7257677217835401216/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KME Netherlands B.V.",
+   "results": [
+    "https://www.facebook.com/KME-Netherlands-BV-107594758715437/",
+    "https://www.facebook.com/KME-netherlands-101083412792929/",
+    "https://www.facebook.com/pages/KME+Netherlands+B.V./109775568632118/",
+    "https://www.facebook.com/www.kmebouwenkozijnen.nl/",
+    "https://www.facebook.com/Kmetteuh/",
+    "https://www.facebook.com/KME-bouw-en-kozijnen-bv-105807559141842/",
+    "https://www.facebook.com/kmecup/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KME Netherlands B.V. note 社長",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.linkedin.com/company/kmenetherlands",
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv/about-us",
+    "https://companyinfo.nl/organisatieprofiel/productie-van-koper/kme-netherlands-b-v-zutphen-52930610-000022824391",
+    "https://rocketreach.co/kme-netherlands-bv-profile_b6a4446cc8789b3e",
+    "https://us.kompass.com/c/kme-netherlands-b-v/nl518272/",
+    "https://nl.linkedin.com/in/anniekenagtegaal"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KME Netherlands B.V. X 投稿",
+   "results": [
+    "https://www.kme.com/en/copperdivision/flat-rolled-products/kme-netherlands-bv",
+    "https://www.kme.com/en/",
+    "https://www.linkedin.com/company/kmenetherlands",
+    "https://www.importgenius.com/suppliers/kme-netherlands-bv",
+    "https://importkey.com/i/kme-netherlands-bv",
+    "https://www.importinfo.com/kme-netherlands-bv",
+    "https://companyinfo.nl/organisatieprofiel/productie-van-koper/kme-netherlands-b-v-zutphen-52930610-000022824391"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）"
+ }
+}

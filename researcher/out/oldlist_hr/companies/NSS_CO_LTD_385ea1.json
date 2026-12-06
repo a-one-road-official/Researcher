@@ -1,0 +1,567 @@
+{
+ "name": "NSS CO,.LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-06T03:11:48.283699+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "NSS CO,.LTD | Japan Machine Tool Builders' Association",
+    "url": "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan",
+    "url": "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NSS CO ,. LTD | Japan Machine Tool Builders' Association — NSS CO ,. LTD | Japan Machine Tool Builders' Association 一般社団法人 日本工作機械工業会 https://www.jmtba.or.jp > nss-co-ltd",
+    "url": "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nss-iida.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-nss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nss-limited.com/english/comp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.co-nss.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nssjpn.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nss-iida.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-nss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hiranotsushin.jp/maker/174.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nss-limited.com/english/comp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/nss-limited",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-nss.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nss-corp.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkamanagement.com/otrs-operation-analysis-software-nichirin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsshawaii.com/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9634-h-CZDu8M58drIJZ0vzTQKV_Mx4kavMdGgB0VHcW64mPf8TV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/blog/white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nss-it/__3mV2JCuMLzGGspxdLcNwdXqEPGg8nEUzXMaMubZSbss",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/nss/1327393222",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nss-limited.com/english/comp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/521919-46",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NSS CO,.LTD",
+   "results": [
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.bloomberg.com/profile/company/NSSCOZ:JP",
+    "https://www.e-nss.com/",
+    "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "https://www.nss-iida.com/",
+    "https://regbase.jp/en/company/0e766650-50ed-4793-904f-71386d17986d",
+    "https://mono.ipros.com/en/company/detail/2089513/",
+    "https://nss-co.co.jp/",
+    "https://nss.eu/",
+    "https://www.e-nss.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社NSS CO,.LTD",
+   "results": [
+    "https://www.e-nss.com/",
+    "https://www.nss-iida.com/",
+    "https://nssjpn.com/business/",
+    "https://www.n-ss.co.jp/",
+    "https://suwa.monozukuri.or.jp/detail/02193/",
+    "https://nss-press.co.jp/access",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=2193",
+    "https://cpcam.jp/company/introduction.html",
+    "https://www.nss-lab.co.jp/company/",
+    "https://www.e-nss.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NSS CO,.LTD 株式会社",
+   "results": [
+    "https://www.nss-iida.com/",
+    "https://www.e-nss.com/",
+    "https://www.bloomberg.com/profile/company/NSSCOZ:JP",
+    "https://nssjpn.com/business/",
+    "https://suwa.monozukuri.or.jp/detail/02193/",
+    "https://www.nsw-ss.co.jp/company/about/",
+    "https://cpcam.jp/company/introduction_pro.html",
+    "https://www.co-nss.co.jp/",
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.nsw-ss.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＮＳＳ　ＣＯ，．ＬＴＤ",
+   "results": [
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.bloomberg.com/profile/company/NSSCOZ:JP",
+    "https://www.e-nss.com/",
+    "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "https://www.nss-iida.com/",
+    "https://mono.ipros.com/en/company/detail/2089513/",
+    "https://nss-co.co.jp/",
+    "https://www.crunchbase.com/organization/nss-corporation",
+    "https://nss.eu/",
+    "https://www.e-nss.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NSSCO,.LTD",
+   "results": [
+    "https://www.nssco.com/",
+    "https://www.linkedin.com/company/northshoresteel",
+    "https://www.nssco.com/careers/",
+    "https://find-and-update.company-information.service.gov.uk/company/04141856",
+    "https://www.facebook.com/NorthShoreSteel/",
+    "https://www.zoominfo.com/c/north-shore-steel/27983920",
+    "https://www.facebook.com/nationalstainlesssteelcentre/videos/nssc-head-office/2158188727774472/",
+    "https://swift.nssco.com/",
+    "http://www.nied.edu.na/assets/documents/07Reports/NSSCOExaminersReport2025.pdf",
+    "https://www.e-nss.com/en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NSS CO,.LTD Japan",
+   "results": [
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.nss-limited.com/english/",
+    "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "https://www.e-nss.com/en/company",
+    "https://www.semi.org/en/resources/member-directory/nss-limited",
+    "https://www.bloomberg.com/profile/company/NSSCOZ:JP",
+    "https://mono.ipros.com/en/company/detail/2089513/",
+    "https://panjiva.com/N-S-S-Co-Ltd/98071254",
+    "https://www.nippon-salvage.co.jp/en/",
+    "https://www.e-nss.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NSS CO,.LTD 日本",
+   "results": [
+    "https://www.e-nss.com/",
+    "https://www.nsw-ss.co.jp/",
+    "https://www.nss-iida.com/",
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.n-ss.co.jp/corporate.html",
+    "https://nssjpn.com/business/",
+    "https://www.nssys.co.jp/corporate/profile.html",
+    "https://cpcam.jp/",
+    "https://nsservice.co.jp/company/",
+    "https://www.e-nss.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "NSS CO,.LTD K.K.",
+   "results": [
+    "https://www.nss-limited.com/english/comp.html",
+    "https://regbase.jp/en/company/0e766650-50ed-4793-904f-71386d17986d",
+    "https://www.co-nss.co.jp/",
+    "https://www.semi.org/en/resources/member-directory/nss-limited",
+    "https://www.nss-iida.com/",
+    "https://www.e-nss.com/en/company",
+    "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "https://mono.ipros.com/en/company/detail/2089513/",
+    "https://www.nsw-ss.co.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NSS CO,.LTD 日本 導入",
+   "results": [
+    "https://www.nss-iida.com/",
+    "https://www.e-nss.com/",
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.co-nss.co.jp/",
+    "https://nssjpn.com/business/",
+    "https://www.mofa.go.jp/fp/nsp/page1we_000081.html",
+    "https://cpcam.jp/",
+    "https://www.nsw-ss.co.jp/",
+    "https://suwa.monozukuri.or.jp/hitowaza/02461/",
+    "https://www.e-nss.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "NSS CO,.LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://nssjpn.com/business/",
+    "https://www.nss-iida.com/",
+    "https://www.e-nss.com/",
+    "https://www.hiranotsushin.jp/maker/174.html",
+    "https://metoree.com/companies/41734/distributors/",
+    "https://www.co-nss.co.jp/",
+    "https://nss-co.co.jp/company/",
+    "https://www.nss-limited.com/english/comp.html",
+    "https://cpcam.jp/syn_btob/btob.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NSS CO,.LTD Japan",
+   "results": [
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.jmtba.or.jp/english/memberlists/nss-co-ltd/",
+    "https://www.semi.org/en/resources/member-directory/nss-limited",
+    "https://www.e-nss.com/en/company",
+    "https://www.nss-limited.com/english/",
+    "https://regbase.jp/en/company/0e766650-50ed-4793-904f-71386d17986d",
+    "https://mono.ipros.com/en/company/detail/2089513/",
+    "https://panjiva.com/N-S-S-Co-Ltd/98071254",
+    "https://www.nippon-salvage.co.jp/en/",
+    "https://www.e-nss.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NSS CO,.LTD manufacturing customer case study",
+   "results": [
+    "https://nss-corp.com/case-studies/",
+    "https://shinkamanagement.com/otrs-operation-analysis-software-nichirin/",
+    "https://www.nsshawaii.com/manufacturing",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9634-h-CZDu8M58drIJZ0vzTQKV_Mx4kavMdGgB0VHcW64mPf8TV",
+    "https://nextlevelpartners.com/case-studies/",
+    "https://nulogy.com/resources/case-studies/",
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.nordson.com/en/divisions/industrial-coating-solutions/support/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.smri.asia/en/nss/news/category/case_studies"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NSS CO,.LTD white label OR reseller OR partner program",
+   "results": [
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.mycompanyworks.com/reseller",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://toslawyer.com/saas-white-label-reseller-agreement/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NSS CO,.LTD founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/nss-it/__3mV2JCuMLzGGspxdLcNwdXqEPGg8nEUzXMaMubZSbss",
+    "https://www.zoominfo.com/c/nss/1327393222",
+    "https://www.nss-limited.com/english/comp.html",
+    "https://pitchbook.com/profiles/company/521919-46",
+    "https://cyberratings.org/nss-labs-is-back-and-thats-a-great-thing/",
+    "https://www.nomuraholdings.com/en/company/group/asia.html",
+    "https://www.readyratios.com/profile/1074025003832_ooo-nss",
+    "https://cdn.nufarm.com/wp-content/uploads/2018/10/08164945/Nufarm_Prospectus2006.pdf",
+    "https://www.crunchbase.com/",
+    "https://compworth.com/company/nss"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com NSS CO,.LTD",
+   "results": [
+    "https://note.com/nankai_dx/n/n0e4def0d2451",
+    "https://note.com/asgent/n/nb226ad4c5108",
+    "https://note.com/atsutoko/n/nd2d63bf523fb?hl=en",
+    "https://biz.note.com/n/n4d3f43f52e18",
+    "https://note.com/life_shift0619/n/n6feda29c99ae?hl=en",
+    "https://note.com/activework/n/n496ef9972665",
+    "https://note.com/naraclub/n/n5745bfd452d3?hl=en",
+    "https://note.com/cybernext/n/nb92bfc6c5a3e",
+    "https://note.com/kotauemura/n/n9b885c007aeb",
+    "https://note.com/nexaspark_ai/n/n402cbf184267?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com NSS CO,.LTD",
+   "results": [
+    "https://x.com/nsscorp",
+    "https://x.com/nss_ltd",
+    "https://x.com/nss",
+    "https://x.com/NSSGroupLtd",
+    "https://x.com/nssndt",
+    "https://x.com/ghana_career/status/2068269063155978500",
+    "https://x.com/EtuwaConcepts/status/1235855359828344832",
+    "https://x.com/ghana_career/status/2105967990013378837",
+    "https://x.com/PTSG_LTD",
+    "https://x.com/ChronicleZim/status/1891974838069141902"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com NSS CO,.LTD",
+   "results": [
+    "https://www.linkedin.com/company/nss-corporation",
+    "https://www.linkedin.com/company/nss-fed",
+    "https://www.linkedin.com/showcase/network-switching-subsystems/",
+    "https://uy.linkedin.com/company/neo-sypher-systems-pvt-ltd-",
+    "https://uk.linkedin.com/company/nss-global-limited",
+    "https://www.linkedin.com/company/nss-itc",
+    "https://www.linkedin.com/company/national-shipping-services-co-ltd",
+    "https://th.linkedin.com/company/new-system-service-nss",
+    "https://za.linkedin.com/in/deon-viviers-7a85a4169",
+    "https://www.linkedin.com/company/nsslabs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com NSS CO,.LTD",
+   "results": [
+    "https://www.facebook.com/fasten.it/posts/welcoming-nss-fasteners-to-fastenit-nss-fasteners-pty-ltd-is-the-largest-stockis/1427061049206372/",
+    "https://www.facebook.com/mynetsecofficial/",
+    "https://www.facebook.com/NSSBUSINESSGROUP/",
+    "https://www.facebook.com/nssenterprises/photos/",
+    "https://www.facebook.com/NSSBUSINESSGROUP/posts/happy-holi-from-nss-secure-solutions-pvt-ltd-this-holi-lets-celebrate-the-vibran/886309857582808/",
+    "https://www.facebook.com/SeaspanShipyards/posts/it-has-been-just-over-a-week-since-our-sold-out-nss-industry-day-but-weve-still/942548587924440/",
+    "https://www.facebook.com/agrocrownwestafrica/videos/our-nss-personnel-share-their-expectations-as-they-begin-their-journey-with-agro/1427650675688875/",
+    "https://www.facebook.com/nsssolarph/videos/nss-x-eve-energy-signing-roadshow/1126582773506254/",
+    "https://www.facebook.com/nss.philippines/",
+    "https://www.facebook.com/nssworx/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "NSS CO,.LTD note 社長",
+   "results": [
+    "https://regbase.jp/en/company/0e766650-50ed-4793-904f-71386d17986d",
+    "https://nssjpn.com/business/",
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.e-nss.com/cookie",
+    "https://www.nankai-syssol.co.jp/about/index.html",
+    "https://www.ohizumi-mfg.jp/english/product/nss.html",
+    "https://www.nsw-ss.co.jp/company/about/",
+    "https://cpcam.jp/recruit/message.html",
+    "https://plus-note.jp/en/message.html",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NSS CO,.LTD X 投稿",
+   "results": [
+    "https://www.nss-iida.com/",
+    "https://x.com/nss_sports_",
+    "https://www.e-nss.com/privacy",
+    "https://www.trustpilot.com/review/www.nss-x.com",
+    "https://www.nss-limited.com/english/comp.html",
+    "https://www.tiktok.com/@n.s.s.xo",
+    "https://www.nsw-ss.co.jp/",
+    "https://www.nss-x.io/",
+    "https://bbs.naccscenter.com/nss/",
+    "https://x.com/Nss_____"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

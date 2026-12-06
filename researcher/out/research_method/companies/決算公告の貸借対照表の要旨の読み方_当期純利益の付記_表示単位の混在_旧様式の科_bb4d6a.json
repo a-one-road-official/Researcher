@@ -8,9 +8,23 @@
  ],
  "context": "決算・一次",
  "kind": "market",
- "researched_at": "2026-12-03T06:00:23.522877+00:00",
+ "researched_at": "2026-12-06T03:11:21.580005+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   }
+  ],
   "実例": [
+   {
+    "quote": "定款変更が必要なケースと不要なケース、登記手続き、費用比較まで網羅",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "主要企業の官報公告事例と実務への影響を解説",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
@@ -152,6 +166,122 @@
    {
     "quote": "15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "定款変更・株主総会決議は不要な手続きの流れと注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ミス4: 科目名の誤り",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "特に注意すべきは「当期純利益（又は当期純損失）」の付記です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "見落としがちなポイントですが、単位を確認せずに数字を読むと100倍・1,000倍の誤解につながるため注意が必要です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "官報のスペース制約上、詳細な数値はすべて記載されているわけではない点に注意が必要です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「資産合計」は三区分の合計で、「負債及び純資産合計」と一致しなければなりません（一致しない場合は記載誤りです）",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この「付記」は省略できない必須事項であり、見落としがちな点ですので注意が必要です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
@@ -801,130 +931,6 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "定款変更・株主総会決議は不要な手続きの流れと注意点を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ミス4: 科目名の誤り",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "特に注意すべきは「当期純利益（又は当期純損失）」の付記です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "見落としがちなポイントですが、単位を確認せずに数字を読むと100倍・1,000倍の誤解につながるため注意が必要です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "官報のスペース制約上、詳細な数値はすべて記載されているわけではない点に注意が必要です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「資産合計」は三区分の合計で、「負債及び純資産合計」と一致しなければなりません（一致しない場合は記載誤りです）",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この「付記」は省略できない必須事項であり、見落としがちな点ですので注意が必要です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
   ]
  },
  "figures": {},
@@ -946,13 +952,18 @@
     "method": "http"
    },
    {
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://shiodome.co.jp/js/blog/13590",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
-    "status": "network_error:ReadTimeout",
+    "url": "https://meitoku-law.jp/rensai/1250/",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -966,47 +977,67 @@
     "method": "http"
    },
    {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-mikata/",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://www.zeiri4.com/c_1032/q_109094/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tochigi09.com/explain/904exp.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
     "url": "https://www.tokyo-kansho.co.jp/koukoku/article/1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://houjin.hakusyoportal.com/guide/kessan-koukoku/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://kessan-zukan.jp/guide/balance-sheet",
+    "url": "https://calculator.com/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
+    "url": "https://www.desmos.com/scientific",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.calculator.net/math-calculator.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.calculator.io/basic-calculator/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.calculator.net/basic-calculator.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mathsisfun.com/numbers/calculator.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
     "status": "ok",
     "method": "http"
    },
@@ -1016,14 +1047,9 @@
     "method": "browser"
    },
    {
-    "url": "https://www.rsm.global/japan/shiodome/en/insights/category/incorporation/method-public-notice-company-japan",
+    "url": "https://online.hbs.edu/blog/post/how-to-read-a-balance-sheet",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.jsr.co.jp/jsr_e/news_pdf/wn040602e_3.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.imf.org/en/publications/wp/issues/2019/10/04/japan-s-public-sector-balance-sheet-48687",
@@ -1031,14 +1057,19 @@
     "method": "http"
    },
    {
-    "url": "https://www.stlouisfed.org/on-the-economy/2024/oct/japans-consolidated-balance-sheet-challenges-monetary-policy",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
     "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
     "status": "http_403",
     "method": "http"
+   },
+   {
+    "url": "https://www.japanpost.jp/en/ir/library/disclosure/2024/pdf/07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.subaru.co.jp/en/ir/stock/pdf/meeting/mtg_87_convocation_notes_2_e.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -1049,39 +1080,37 @@
     "https://kanpo-ad.com/kaisya-kamoku1.html",
     "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
     "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://shiodome.co.jp/js/blog/13590",
     "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://meitoku-law.jp/rensai/1250/",
     "https://www.kanpo.go.jp/pdf/s_guide.pdf",
     "https://kaijiwire.jp/guide/kessan-kokoku",
     "https://www.tokyo-kansho.co.jp/koukoku/article/1",
-    "https://note.com/saborikeiri/n/n5939555d6d60",
-    "https://note.com/catel_strategy/n/nfc89cc9dfcd0"
+    "https://www.boatloadpuzzles.com/dailycrossword"
    ],
    "engines": [
     "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も） note",
    "results": [
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
-    "https://kaijiwire.jp/guide/kessan-kokoku",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-mikata/",
     "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://www.zeiri4.com/c_1032/q_109094/",
-    "https://www.tochigi09.com/explain/904exp.html",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "https://houjin.hakusyoportal.com/guide/kessan-koukoku/"
+    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
+    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://meitoku-law.jp/rensai/1250/",
+    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
+    "https://kaijiwire.jp/guide/kessan-kokoku",
+    "https://www.tokyo-kansho.co.jp/koukoku/article/1"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 9
   },
   {
    "query": "決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も） やり方",
@@ -1089,19 +1118,20 @@
     "https://kanpo-ad.com/kaisya-kamoku1.html",
     "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
     "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://shiodome.co.jp/js/blog/13590",
     "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://meitoku-law.jp/rensai/1250/",
     "https://www.kanpo.go.jp/pdf/s_guide.pdf",
     "https://kaijiwire.jp/guide/kessan-kokoku",
     "https://www.tokyo-kansho.co.jp/koukoku/article/1",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "https://houjin.hakusyoportal.com/guide/kessan-koukoku/"
+    "https://calculator.com/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 11
+   "n_hits": 29
   },
   {
    "query": "決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も） 事例",
@@ -1109,110 +1139,143 @@
     "https://kanpo-ad.com/kaisya-kamoku1.html",
     "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
     "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://shiodome.co.jp/js/blog/13590",
     "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://meitoku-law.jp/rensai/1250/",
     "https://www.kanpo.go.jp/pdf/s_guide.pdf",
     "https://kaijiwire.jp/guide/kessan-kokoku",
     "https://www.tokyo-kansho.co.jp/koukoku/article/1",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/",
-    "https://houjin.hakusyoportal.com/guide/kessan-koukoku/"
+    "https://www.microsoft.com/en-us/"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 36
   },
   {
    "query": "reading Japanese statutory balance sheet summary public notice net income units",
    "results": [
     "https://www.japaneselawtranslation.go.jp/en/laws/view/4638/en",
-    "https://www.rsm.global/japan/shiodome/en/insights/category/incorporation/method-public-notice-company-japan",
-    "https://www.jsr.co.jp/jsr_e/news_pdf/wn040602e_3.pdf",
+    "https://online.hbs.edu/blog/post/how-to-read-a-balance-sheet",
     "https://www.imf.org/en/publications/wp/issues/2019/10/04/japan-s-public-sector-balance-sheet-48687",
-    "https://www.stlouisfed.org/on-the-economy/2024/oct/japans-consolidated-balance-sheet-challenges-monetary-policy",
+    "https://www.youtube.com/watch?v=fb7YCVR5fIU",
     "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
-    "https://www.mof.go.jp/english/policy/budget/others/bs/fy2021.gaiyou.pdf",
     "https://www.japanpost.jp/en/ir/library/disclosure/2024/pdf/07.pdf",
-    "https://docs.publicnow.com/viewDoc?filename=48207%5CEXT%5C052F274C66FEFAC5FC2EF89337DF771969C1564F_0DCE4C3757A0C93346699646DA864A644B7613A7.PDF",
-    "https://www.infoproff.com/en/open-data/japan/93/financial-reporting-obligations-for-companies-in-japan"
+    "https://www.subaru.co.jp/en/ir/stock/pdf/meeting/mtg_87_convocation_notes_2_e.pdf",
+    "https://www.yuden.co.jp/en/ir/2016ar/download/pdf/financial/notes_e.pdf",
+    "https://www.mof.go.jp/english/policy/budget/others/bs/fy2021.gaiyou.pdf",
+    "https://en.wikipedia.org/wiki/Reading"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 19
   },
   {
    "query": "site:note.com 決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も）",
    "results": [
-    "https://note.com/saborikeiri/n/n5939555d6d60",
-    "https://note.com/domonjo01/n/n227f9c97d3e9",
-    "https://note.com/capicapital/n/n1b3811a8c1ba",
-    "https://note.com/catel_strategy/n/nfc89cc9dfcd0",
-    "https://note.com/toru1960/n/ne7b3705cbfaa",
-    "https://note.com/limber_nerine843/n/n0c0f6ecfe3ba",
-    "https://note.com/capicapital/n/n6d91ee021fdd"
+    "https://note.com/uchi_account/n/n588568d6acb3",
+    "https://note.com/nautical_note/n/n98b653afa664",
+    "https://note.com/rin_equktytrader/n/n73b84bb5554e",
+    "https://en.wikipedia.org/wiki/Facebook",
+    "https://upload.facebook.com/login/identify/",
+    "https://l.facebook.com/facebook/",
+    "https://www.meta.com/en-gb/facebook-app/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/login.php/",
+    "https://l.facebook.com/r.php/?display=page"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 12
   },
   {
    "query": "site:x.com 決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も）",
    "results": [
-    "https://x.com/ASU_7002/status/2110485138467643581",
-    "https://x.com/kessansho_soto/status/2125431786469556568",
-    "https://x.com/kessan_db/status/2060850894267388225",
-    "https://x.com/hiroaki_kosaki/status/1978710426960658655",
-    "https://x.com/yuki_ktym/status/2088757627371028692",
-    "https://x.com/megumi211928/status/2117889478589370378",
-    "https://x.com/ooya_no_suzuki/status/1485249089508102146"
+    "https://www.imdb.com/title/tt0115349/",
+    "https://www.imdb.com/title/tt0110523/",
+    "https://www.imdb.com/title/tt0120602/",
+    "https://www.imdb.com/title/tt1135985/",
+    "https://www.imdb.com/title/tt1694021",
+    "https://www.imdb.com/title/tt1321509/",
+    "https://www.imdb.com/title/tt1137470/",
+    "https://www.imdb.com/title/tt0461770/characters/nm0005188",
+    "https://www.imdb.com/title/tt0988595/",
+    "https://www.imdb.com/title/tt0988595/fullcredits/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "site:linkedin.com 決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.basketball-reference.com/teams/DEN/2027_games.html",
+    "https://www.nba.com/nuggets/schedule",
+    "https://www.landofbasketball.com/box_scores/2025/1103SACDEN.htm",
+    "https://www.espn.com/nba/team/schedule/_/name/den/seasontype/2",
+    "https://www.nba.com/game/den-vs-sac-0022401165",
+    "https://www.landofbasketball.com/head_to_head_gl/kings_vs_nuggets_game_log_season.htm",
+    "https://www.nba.com/watch/video/denver-nuggets-vs-sacramento-kings-1st-quarter-highlights",
+    "https://mysports.ai/en/posts/predictions/nba-den-vs-sac/",
+    "https://www.landofbasketball.com/head_to_head_gl/nuggets_vs_kings_game_log_season.htm",
+    "https://denversportswire.com/nuggets-schedule/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
   },
   {
    "query": "site:facebook.com 決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も）",
    "results": [
-    "https://www.facebook.com/kodatokaikei/posts/今回は決算書の読み方特に貸借対照表bsについてポイントをまとめてみましたbsは会社の財務状況を正確に把握し健全な経営判断を下すために欠かせない重要な書類です是非/1243938696793459/",
-    "https://www.facebook.com/bs.consultant/posts/今さら聞けない決算書の読み方①-貸借対照表ザックリ理解編経営を楽しもうチャンネルをいつもご覧くださるみなさま本当にありがとうございます見てくださるだけでとても感/4011469728876602/",
-    "https://www.facebook.com/smrjchubu/posts/基本から学ぶ決算書の読み方講座7月のご案内決算書は日々の企業活動の成果が年度の実績となって表わされるものです決算書の見方が分かると企業の経営状態を把握することが/1405900698238484/",
-    "https://www.facebook.com/kodatokaikei/posts/中小企業経営者必見決算書の読み方パーフェクトガイドpl損益計算書編決算書を読むスキルは会社の財務状況を理解し将来の戦略を立てる上で非常に重要です特にpl損益計算/1239281907259138/",
-    "https://www.facebook.com/EYJapanOfficial/posts/決算書の読み方を生かした財務諸表分析決算書-の読み方を生かしどのような-財務諸表分析-ができるかまた不正発見につながる財務分析とは基本的な分析指標を用いながら財/6240422836037020/",
-    "https://www.facebook.com/tafm2020/videos/銀行員は決算書を最初のページから順番に読むわけではありません多くの場合損益計算書ではなく貸借対照表から見ています連載中小企業のための銀行取引の教科書第7回は融資/1102669898924863/",
-    "https://www.facebook.com/funda.jp/posts/2119640981465214/"
+    "https://driftboss.vip/about-us.html",
+    "https://driftboss.vip/",
+    "https://www.coolmathgames.com/0-drift-boss",
+    "https://www.crazygames.com/game/drift-boss",
+    "https://driftboss.game/",
+    "https://www.wgplayground.com/game/new-kids-games/drift-boss-3d",
+    "https://poki.com/en/g/drift-boss",
+    "https://www.gametop.com/online/drift-boss/",
+    "https://onlinefreegames.com/racing/drift-boss/",
+    "https://now.gg/apps/marketjs/50005/drift-boss.html"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も） note 社長",
    "results": [
-    "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://shiodome.co.jp/js/blog/13590",
     "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
-    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
     "https://kaijiwire.jp/guide/kessan-kokoku",
-    "https://www.tokyo-kansho.co.jp/koukoku/article/1"
+    "https://kaisha-techo.com/articles/kessan-koukoku-yomikata/",
+    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "https://meitoku-law.jp/rensai/1250",
+    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
+    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-mikata/",
+    "https://kanpo-ad.com/kaisya-kamoku1.html",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440"
    ],
    "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 29
   },
   {
    "query": "決算公告の貸借対照表の要旨の読み方（当期純利益の付記・表示単位の混在・旧様式の科目・端数・決算日の記載）を書いた専門の媒体（電子決算公告ドットコムMagazine・開示ワイヤー以外の書き手も） X 投稿",
@@ -1220,8 +1283,9 @@
     "https://kanpo-ad.com/kaisya-kamoku1.html",
     "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
     "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://shiodome.co.jp/js/blog/13590",
     "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://meitoku-law.jp/rensai/1250/",
     "https://www.kanpo.go.jp/pdf/s_guide.pdf",
     "https://kaijiwire.jp/guide/kessan-kokoku",
     "https://www.tokyo-kansho.co.jp/koukoku/article/1"
@@ -1229,31 +1293,40 @@
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 9
   },
   {
    "query": "reading Japanese statutory balance sheet summary public notice net income units site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/hanno-lustig-b203a3_ethan-is-right-to-point-out-that-the-japanese-activity-7427036170414465024-9tUt",
+    "https://www.linkedin.com/posts/toby-nangle-9103402_in-todays-financial-times-alphaville-activity-7426528867470721024-XE2k",
+    "https://www.linkedin.com/posts/brianferoldi_how-to-analyze-a-balance-sheet-free-accounting-activity-7408220968520675328-9CSH",
+    "https://www.linkedin.com/pulse/reading-company-financials-japanese-adam-pode",
+    "https://www.linkedin.com/learning/how-to-read-a-financial-report-wringing-vital-signs-out-of-the-numbers/overview-55934736",
     "https://www.linkedin.com/pulse/2024-annual-report-letter-shareholders-michel-a-khalaf-zi4be",
     "https://www.linkedin.com/posts/nikhil-sharma-39a321214_banks-calculate-working-capital-loan-limit-activity-7433390905509785600-XeIu",
-    "https://www.linkedin.com/top-content/finance/financial-planning-for-startups/how-to-assess-startup-financial-health/",
-    "https://www.linkedin.com/top-content/finance/understanding-financial-statements/accounting-standards-interpretation/",
     "https://www.linkedin.com/in/rachel-xiaomeng-zhang-b1514b2",
-    "https://uk.linkedin.com/in/sandhya-haryani-7744a345",
-    "https://www.linkedin.com/in/michael-magarian-955801146",
-    "https://www.linkedin.com/posts/shoreafrica_kenyas-commercial-lenders-have-secured-a-activity-7515728941454835712-lIGA",
-    "https://www.linkedin.com/in/jason-grant-767a3554",
-    "https://ng.linkedin.com/in/abraham-adeleke-474882178"
+    "https://www.linkedin.com/top-content/finance/understanding-financial-statements/accounting-standards-interpretation/",
+    "https://uk.linkedin.com/in/sandhya-haryani-7744a345"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 9,
+ "new_this_run": {
+  "実例": [
+   {
+    "quote": "定款変更が必要なケースと不要なケース、登記手続き、費用比較まで網羅",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ]
+ },
+ "runs": 10,
  "first_researched_at": "2026-11-07T17:47:02.303307+00:00"
 }

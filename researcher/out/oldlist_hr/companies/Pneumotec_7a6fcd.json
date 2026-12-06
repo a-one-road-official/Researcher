@@ -1,0 +1,488 @@
+{
+ "name": "Pneumotec",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T03:17:46.537326+00:00",
+ "official_url": "https://pneumotec.de/en/home.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We provide clean air!",
+    "url": "https://pneumotec.de/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "Protects against cross-site request forgery attacks.",
+    "url": "https://pneumotec.de/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "Protects against cross-site request forgery attacks.",
+    "url": "https://www.pneumotec.de/en/worldwide.html",
+    "pass": 3
+   },
+   {
+    "quote": "European Marketing Centre (EMC)",
+    "url": "https://www.smcworld.com/corporate/network/ukraine.html",
+    "pass": 3
+   },
+   {
+    "quote": "Guide to Products Conforming to International Standards",
+    "url": "https://www.smcworld.com/corporate/network/ukraine.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "However, the former managing director has established a new, legally independent company that continues to offer consulting services and spare parts supply for systems from Pneumotec Entstaubungstechnik GmbH and other manufacturers.",
+    "url": "https://pneumotec.de/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "European Central Warehouse (ECW)",
+    "url": "https://www.smcworld.com/corporate/network/ukraine.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ireland",
+    "url": "https://pneumotec.de/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "We can draw on more than 40 years of experience gained by our employees through their activities in this sector.",
+    "url": "https://www.pneumotec.de/en/worldwide.html",
+    "pass": 3
+   },
+   {
+    "quote": "Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ireland",
+    "url": "https://www.pneumotec.de/en/worldwide.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you have any questions regarding spare parts or consulting services, please feel free to contact us:",
+    "url": "https://pneumotec.de/en/home.html",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Our facilities are located in Belgium, Brazil, Chile, China, Costa Rica, Ecuador, France, UK, Indonesia, Israel, Italy, Japan, Canada, Korea, Latvia, Lithuania, Malaysia, Mexico, Norway, Poland, Russia, Saudi Arabia, Sweden, Thailand, Tunisia Turkey, and Hungary.",
+    "url": "https://www.pneumotec.de/en/worldwide.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Worldwide - Pneumotec Entstaubungstechnik GmbH — Worldwide - Pneumotec Entstaubungstechnik GmbH Pneumotec Entstaubungstechnik GmbH https://www.pneumotec.de > worldwide",
+    "url": "https://www.pneumotec.de/en/worldwide.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Pneumotech Company - LinkedIn Pneumotech Company - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/pneumotech-company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pneumotec Entstaubungstechnik GmbH | Moers - Facebook Pneumotec Entstaubungstechnik GmbH | Moers - Facebook Facebook https://www.facebook.com > ... > Engineering Service",
+    "url": "https://www.facebook.com/pneumotec/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://pneumotec.de/en/home.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://usci.co.jp/information/200904.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://globalregulatorypartners.co.jp/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atpress.ne.jp/news/224851",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pulmonx.com/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.gempharmatech.com/other/single_187_100707.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://phjapan.jp/distributor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitazato.co.jp/ja/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/business/target/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.npk-en.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pisco.co.jp/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pneumotec.de/en/worldwide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smcworld.com/corporate/network/ukraine.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962VjlGKRUEWCdy2Q9mF-jUCQSrf3w2QPr-6SISRQQ_iazzdx79t",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E961XjNW0PuUrjVkn9-Ko4aPOATgMdwL-5sO_9eIJAnt2yPQMpxnP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://research2guidance.com/the-1m-revenue-club-what-sets-these-healthtech-startups-apart/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-sleep-eight-scores-100m-twin-health-secures-53",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/WKRCTV/posts/the-startup-had-raised-400-million-over-the-course-of-10-years-in-an-effort-to-s/1520872003420343/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/pneumotech-company",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pneumotec/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Pneumotec 日本 導入",
+   "results": [
+    "https://usci.co.jp/information/200904.shtml",
+    "https://globalregulatorypartners.co.jp/news/",
+    "https://www.atpress.ne.jp/news/224851",
+    "https://pulmonx.com/japan/",
+    "https://vapotherm.com/ja/",
+    "https://www.medtronic.com/content/dam/medtronic-wide/public/asia-pacific/japan/products/respiratory/new-development-vibrating-mesh-nebulizer-brochure-ja.pdf",
+    "https://www.nippon-shinyaku.co.jp/news/news.php?id=3501",
+    "https://www.npk.co.jp/",
+    "https://www.percussionaire.jp/",
+    "https://pneumotech.net/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Pneumotec 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://jp.gempharmatech.com/other/single_187_100707.html",
+    "https://phjapan.jp/distributor/",
+    "https://www.kitazato.co.jp/ja/distributors/",
+    "https://b-seeds.com/business/target/healthcare",
+    "https://metoree.com/companies/21539/distributors/",
+    "https://www.airtech-japan.co.jp/partner/",
+    "https://www.fluoro.co.jp/contact/distributor-j.html",
+    "https://www.nexstetho.com/reseller-introduction?srsltid=AY6E963rXfk4P34KAcX9KrpliAFGn_XeXkud_5hGf7AV1lHWRnqXbSNL",
+    "https://www.biomag2008.org/agency/index.html",
+    "https://en.wikipedia.org/wiki/SMC_Corporation"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pneumotec Japan",
+   "results": [
+    "https://www.npk-en.com/",
+    "https://www.pisco.co.jp/en/",
+    "https://www.pneumotec.de/en/worldwide.html",
+    "https://www.smcworld.com/corporate/network/ukraine.html",
+    "https://pubmed.ncbi.nlm.nih.gov/33865627/",
+    "https://childcareinjapan.com/article/?slug=pneumococcal-vaccine-japan",
+    "https://www.tokyomidtown-mc.jp/en/outpatient/department/list-pneumococcal-vaccine/",
+    "https://www.pei.de/EN/newsroom/hp-news/2020/200401-pneumococcal-vaccines-from-japan.html",
+    "https://pulmonx.com/japan/",
+    "https://www.listcompany.org/Pneumatic__In_Japan_Product.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Pneumotec manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962VjlGKRUEWCdy2Q9mF-jUCQSrf3w2QPr-6SISRQQ_iazzdx79t",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E961XjNW0PuUrjVkn9-Ko4aPOATgMdwL-5sO_9eIJAnt2yPQMpxnP",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://productivityteam.com/case-studies/",
+    "https://www.youtube.com/watch?v=ZpvEYGU7T3Y",
+    "https://www.demystifyingplm.com/case-studies-index",
+    "https://pneumotec.in/case-study/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pneumotec white label OR reseller OR partner program",
+   "results": [
+    "https://www.agentz.ai/partners",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://vzcontrols.com/partner-program",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pneumotec founded funding employees revenue",
+   "results": [
+    "https://bullfincher.io/",
+    "https://research2guidance.com/the-1m-revenue-club-what-sets-these-healthtech-startups-apart/",
+    "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-sleep-eight-scores-100m-twin-health-secures-53",
+    "https://www.facebook.com/WKRCTV/posts/the-startup-had-raised-400-million-over-the-course-of-10-years-in-an-effort-to-s/1520872003420343/",
+    "https://advertisingweek.com/aw360/news/the-ai-native-startup-why-your-next-10m-round-wont-triple-your-headcount/10416",
+    "https://www.crunchbase.com/organization/pneumatic-workflow",
+    "https://www.owler.com/company/pneumatech",
+    "https://newmarketpitch.com/blogs/news/ai-infrastructure-revenue-per-employee",
+    "https://pitchbook.com/profiles/company/459308-44",
+    "https://www.thecompanycheck.com/company/b/pneumotec/cb038d32fe5c4c679"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Pneumotec",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/kino9988/n/n712dab997be3"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Pneumotec",
+   "results": [
+    "https://x.com/pneumaticsltd",
+    "https://x.com/pneumonics",
+    "https://x.com/hashtag/pneumatic",
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://x.com/SMC_UA",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/hashtag/boar",
+    "https://x.com/canapensante/status/2127687540433985658"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com Pneumotec",
+   "results": [
+    "https://in.linkedin.com/in/astoria-global-6a3905171",
+    "https://www.linkedin.com/company/pneumatech-pure-air-pure-gas",
+    "https://www.linkedin.com/company/pneumatic-technologies-inc",
+    "https://www.linkedin.com/company/pneumotech-company",
+    "https://www.linkedin.com/company/pneuma-tech",
+    "https://www.linkedin.com/company/pneumonics",
+    "https://www.linkedin.com/company/pneutechtrailer",
+    "https://www.linkedin.com/company/pneumatic-technology",
+    "https://www.linkedin.com/pub/dir/+/Feltges",
+    "https://www.linkedin.com/company/pneumat-systems-inc"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Pneumotec",
+   "results": [
+    "https://www.facebook.com/pneumotec/",
+    "https://www.facebook.com/pneutechaustralia/videos/precision-in-motion-from-individual-components-to-a-complete-solution-a-behind-t/27328014393520478/",
+    "https://www.facebook.com/Onmygogo/",
+    "https://www.facebook.com/fb-answers/top-pneumatic-companies-in-world/",
+    "https://www.facebook.com/pneumofore/",
+    "https://www.facebook.com/pages/Pneumatic-Solutions/105257999513714",
+    "https://www.facebook.com/SMCPneumaticsUSA/",
+    "https://www.facebook.com/100090792705755/posts/thepneumaticstorecom-salesthepneumaticstorecom-248-625-8890-pneumatic-pneumatics/184974801205609/",
+    "https://www.facebook.com/spacpneumaticindia/posts/unleash-the-power-of-pneumatics-calling-all-engineers-and-industry-pros-are-you/734769881994001/",
+    "https://www.facebook.com/pneumotecengineerinsolution/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Pneumotec note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://x.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/tag/CEO%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Pneumotec X 投稿",
+   "results": [
+    "https://pneumotech.net/",
+    "https://pneumotec.in/",
+    "https://www.pneumotec.de/",
+    "https://www.pneumotec.de/en/worldwide.html",
+    "https://pneumotec.in/my-account/",
+    "https://vitalograph.com/products/pneumotrac-with-spirotrac-6-software",
+    "http://pneumotox.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

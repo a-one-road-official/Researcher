@@ -1,0 +1,544 @@
+{
+ "name": "Driessen B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T03:21:08.285581+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Driessen B.V. Company Profile: Financials, Valuation, and Growth | PrivCo",
+    "url": "https://www.privco.com/company/driessen-bv",
+    "pass": 3
+   },
+   {
+    "quote": "No AI Training or Automated Data Extraction.",
+    "url": "https://www.privco.com/company/driessen-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Use of this page or any content or data made available by PrivCo for scraping, crawling, indexing, caching, extracting, copying, reproducing, storing, or for training or developing any artificial intelligence or machine learning system is strictly prohibited without prior written consent. All access to and use of this page and PrivCo's services are subject to the PrivCo Terms of Use:",
+    "url": "https://www.privco.com/company/driessen-bv",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.privco.com/terms-of-use",
+    "url": "https://www.privco.com/company/driessen-bv",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Driessen B.V. Company Profile: Financials, Valuation, and ... — Driessen B.V. is a State Owned company that operates in the technology services industry. Driessen B.V. was founded in 2005. Driessen B.V. headquarters are located in Helmond, Netherlands.",
+    "url": "https://www.privco.com/company/driessen-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Driessen B.V. | Inc.com — Driessen B.V. Shape Company Information Industry Business Products & Services Year Founded 2005 Company Size 1,001-5,000 employees Website http://www.driessen.nl Inc. Honors Inc. 5000 No....",
+    "url": "https://www.inc.com/profile/driessen-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Driessen B.V. Company Profile | Hilversum, Noord-Holland ... — HOME / BUSINESS DIRECTORY / WHOLESALE TRADE / MERCHANT WHOLESALERS, NONDURABLE GOODS / GROCERY AND RELATED PRODUCT MERCHANT WHOLESALERS / NETHERLANDS / NOORD-HOLLAND / HILVERSUM / Driessen B.V.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.driessen_bv.9f478841ab49f6efb9e1701823b073b2.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Driessen Appendages B.V. - LinkedIn Driessen Appendages B.V. | 457 followers on LinkedIn. Our quality is your safety! | Specialist in revisie en modificatie van afsluiters en veiligheden.",
+    "url": "https://www.linkedin.com/company/driessen-appendages-b.v.",
+    "pass": 3
+   },
+   {
+    "quote": "Michel Driessen - Verstegen Spice Group B.V. | LinkedInDriessen | Vacatures in de overheid, het onderwijs en andere ...Michel Driessen (Verstegen) | Leaders in Food Ervaring: Verstegen Spice Group B.V. · Locatie: Randstad · 500+ connecties op LinkedIn. Bekijk het profiel van Michel Driessen op LinkedIn, een professionele community van 1 miljard leden. Driessen biedt vacatures in de overheid, het o",
+    "url": "https://nl.linkedin.com/in/michel-driessen-65140922",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Driessen | Helmond - FacebookDriessen-Techniek BV | Horst - FacebookDriessen B.V. | Eersel - FacebookDriessen BV, Bouw- en timmerbedrijf Peter | Asten - FacebookDriessen BV Profiles - FacebookDriessen grondwerken BV | Horst - FacebookBosch Car Service Norbert Driessen | Woerden - Facebook Oct 16, 2026 · Bij Driessen geloven we dat werk meer is dan alleen een baan. Het gaat om een plek waar je kunt",
+    "url": "https://www.facebook.com/Driessen.nl/",
+    "pass": 3
+   },
+   {
+    "quote": "Driessen B.V. | Eersel - FacebookDriessen BV, Bouw- en timmerbedrijf Peter | Asten - FacebookDriessen BV Profiles - FacebookDriessen grondwerken BV | Horst - FacebookBosch Car Service Norbert Driessen | Woerden - Facebook Jul 24, 2025 · Bekijk ons moderne machinepark, ontdek de mogelijkheden en laat je verrassen door de kwaliteit en flexibiliteit die Driessen te bieden heeft. Kom langs tussen 10.0",
+    "url": "https://www.facebook.com/driessenlasplaatwerk/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.driessen-catering.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/driessen-las--en-plaatwerk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.driessen.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.driessenvreeland.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/driessen-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.driessen.nl/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inc.com/profile/driessen-bv",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.driessen-catering.com/world-of-driessen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creatio-partner.com/cases/driessen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://madebydriessen.nl/en/made-by-driessen/klantcases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/amica-digital/case-study/driessen-insurance-brokers-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.creatio-partner.nl/cases/driessen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scrupp.com/white-label-vs-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/customers/indirect-provider-tasks-in-partner-center",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/driessen-catering-equipment-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/driessen-catering-equipment",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/driessen-verf-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/driessen-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/driessen-appendages-b.v.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Driessen.nl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/driessenlasplaatwerk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/michel-driessen-65140922",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Driessen B.V.",
+   "results": [
+    "https://www.driessen.nl/",
+    "https://www.dub.nl/en/about-us",
+    "https://www.driessenvreeland.nl/",
+    "https://www.driessengroep.nl/en",
+    "https://www.dub.nl/en",
+    "https://www.driessengroep.nl/",
+    "https://www.driessen-catering.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Driessen B.V.",
+   "results": [
+    "https://www.driessen-catering.com/",
+    "https://www.driessen.nl/en",
+    "https://www.dnb.com/business-directory/company-profiles.driessen_bv.9f478841ab49f6efb9e1701823b073b2.html",
+    "https://www.driessengroep.nl/en",
+    "https://www.bloomberg.com/profile/company/3823880Z:NA",
+    "https://www.driessengroep.nl/en/companies",
+    "https://www.rensendriessen.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Driessen B.V. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Ｄｒｉｅｓｓｅｎ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.driessen-catering.com/",
+    "https://www.driessengroep.nl/en",
+    "https://www.driessen.nl/",
+    "https://driesenbv.be/",
+    "https://www.dub.nl/en/about-us",
+    "https://www.creditsafe.com/business-index/en-gb/company/driessen-international-bv-nl01202082",
+    "https://www.privco.com/company/driessen-bv"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DriessenB.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Driessen B.V. Japan",
+   "results": [
+    "https://www.driessen.nl/en",
+    "https://www.privco.com/company/driessen-bv",
+    "https://www.driessen-catering.com/world-of-driessen/",
+    "https://www.bloomberg.com/profile/company/3823880Z:NA",
+    "https://www.inc.com/profile/driessen-bv",
+    "https://www.driessen-catering.com/",
+    "https://jp.linkedin.com/company/driessen-las--en-plaatwerk",
+    "https://www.dnb.com/business-directory/company-profiles.driessen_bv.9f478841ab49f6efb9e1701823b073b2.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Driessen B.V. 日本",
+   "results": [
+    "https://jp.linkedin.com/company/driessen-las--en-plaatwerk",
+    "https://www.driessen-catering.com/",
+    "https://www.driessen.nl/",
+    "https://www.creditsafe.com/business-index/ja-jp/company/driessen-bv-nl00780225",
+    "https://www.creditsafe.com/business-index/ja-jp/company/driessen-international-bv-nl01202082",
+    "https://www.inc.com/profile/driessen-bv",
+    "https://www.privco.com/company/driessen-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Driessen B.V. K.K.",
+   "results": [
+    "https://www.driessengroep.nl/en",
+    "https://www.bloomberg.com/profile/company/3823880Z:NA",
+    "https://www.dnb.com/business-directory/company-profiles.driessen_bv.9f478841ab49f6efb9e1701823b073b2.html",
+    "https://www.driessengroep.nl/en/companies",
+    "https://www.driessen.nl/",
+    "https://www.driessen-catering.com/world-of-driessen/",
+    "https://www.driessen-catering.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Driessen B.V. 日本 導入",
+   "results": [
+    "https://www.driessen-catering.com/",
+    "https://jp.linkedin.com/company/driessen-las--en-plaatwerk",
+    "https://www.driessen.nl/",
+    "https://www.driessenvreeland.nl/",
+    "https://www.driessen-catering.com/aviation/",
+    "https://www.dub.nl/en/logistics",
+    "https://prtimes.jp/main/html/rd/p/000000110.000155184.html",
+    "https://www.driessen-horst.nl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Driessen B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://ja.wikipedia.org/wiki/シーメンス",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://japan.ahk.de/ja/news-und-nachrichten/ahk-news/ahk-japan-survey-2025-german-manufacturing-in-japan",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Driessen B.V. Japan",
+   "results": [
+    "https://www.privco.com/company/driessen-bv",
+    "https://www.driessen.nl/en",
+    "https://www.inc.com/profile/driessen-bv",
+    "https://www.driessen-catering.com/world-of-driessen/",
+    "https://www.dnb.com/business-directory/company-profiles.driessen_bv.9f478841ab49f6efb9e1701823b073b2.html",
+    "https://www.driessen-catering.com/",
+    "https://jp.linkedin.com/company/driessen-las--en-plaatwerk",
+    "https://www.bloomberg.com/profile/company/3823880Z:NA"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Driessen B.V. manufacturing customer case study",
+   "results": [
+    "https://www.creatio-partner.com/cases/driessen",
+    "https://madebydriessen.nl/en/made-by-driessen/klantcases/",
+    "https://www.casestudies.com/company/amica-digital/case-study/driessen-insurance-brokers-customer-case-study",
+    "https://www.creatio-partner.nl/cases/driessen",
+    "https://sea.rensendriessen.com/category/case-study/",
+    "https://www.casestudies.com/customer/driessen-insurance-brokers",
+    "https://www.driessen-catering.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Driessen B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://scrupp.com/white-label-vs-reseller",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://learn.microsoft.com/en-us/partner-center/customers/indirect-provider-tasks-in-partner-center",
+    "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller/",
+    "https://www.boostability.com/partners/reseller/",
+    "https://www.trumpia.com/partner-programs/whitelabel-reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Driessen B.V. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/driessen-catering-equipment-revenue",
+    "https://compworth.com/company/driessen-catering-equipment",
+    "https://prospeo.io/c/driessen-verf-revenue",
+    "https://www.privco.com/company/driessen-bv",
+    "https://growjo.com/company/Driessen_Catering_Equipment",
+    "https://pitchbook.com/profiles/company/12604-69",
+    "https://www.northdata.com/Driessen+Finance+B·V·,+Woudenberg/KVK+82950504",
+    "https://www.crunchbase.com/organization/driessen",
+    "https://prospeo.io/c/bouwcenter-driessen-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Driessen B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/brave_raven4464",
+    "https://note.com/seigo77",
+    "https://note.com/asakoi_558",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/closedalpha/n/n88be599390ae"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Driessen B.V.",
+   "results": [
+    "https://x.com/driessenfood",
+    "https://x.com/driessen_B",
+    "https://x.com/gerdriessen",
+    "https://x.com/gjdriessen",
+    "https://x.com/willdriessen",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Driessen B.V.",
+   "results": [
+    "https://ad.linkedin.com/company/driessen-las--en-plaatwerk",
+    "https://nl.linkedin.com/company/driessen-nl",
+    "https://www.linkedin.com/company/driessen-catering-equipment",
+    "https://www.linkedin.com/company/driessen-appendages-b.v.",
+    "https://nl.linkedin.com/company/driessengroep",
+    "https://be.linkedin.com/in/wim-driessen-4186131b2",
+    "https://be.linkedin.com/in/rolfdriesen"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Driessen B.V.",
+   "results": [
+    "https://www.facebook.com/Driessen.nl/",
+    "https://www.facebook.com/profile.php/?id=61553853729499",
+    "https://www.facebook.com/driessenlasplaatwerk/",
+    "https://www.facebook.com/TimmerbedrijfPeterDriessen/",
+    "https://www.facebook.com/public/Driessen-BV/",
+    "https://www.facebook.com/Driessen-grondwerken-BV-701190256664203/timeline/",
+    "https://www.facebook.com/NorbertDriessenBV/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Driessen B.V. note 社長",
+   "results": [
+    "https://verstegen.nl/blogs/news/michel-driessen-draagt-dagelijkse-leiding-over-als-ceo-verstegen",
+    "https://verstegen.nl/en/blogs/news/michel-driessen-draagt-dagelijkse-leiding-over-als-ceo-verstegen",
+    "https://nl.linkedin.com/posts/vaktijdschriftslagersvak_michel-driessen-draagt-dagelijkse-leiding-activity-7203644184551931906-Umv7",
+    "https://nl.linkedin.com/in/michel-driessen-65140922",
+    "https://www.driessen.nl/",
+    "https://leadersinfood.com/nieuws/in-vogelvlucht-20-september-2024-michel-driessen-de-visie-van-een-duurzaam-pionier-bij-verstegen/",
+    "https://www.slagersvak.biz/nl/nieuws/03-06-2024-nieuwe-ceo-verstegen-spices-sauces/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Driessen B.V. X 投稿",
+   "results": [
+    "https://x.com/driessenmusic",
+    "https://x.com/DriessenMiriam",
+    "https://www.driessen-catering.com/",
+    "https://www.driessenvreeland.nl/",
+    "https://www.driessen.nl/",
+    "https://www.dub.nl/en/logistics",
+    "https://aeronl.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

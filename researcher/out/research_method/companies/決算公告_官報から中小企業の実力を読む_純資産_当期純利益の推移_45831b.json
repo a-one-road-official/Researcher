@@ -8,89 +8,281 @@
  ],
  "context": "決算公告",
  "kind": "market",
- "researched_at": "2026-12-03T04:15:45.176709+00:00",
+ "researched_at": "2026-12-06T03:07:38.497056+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "一次情報の探し方": [
    {
-    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "quote": "日清紡の2026/12期決算（2027年2月）に出る譲渡損益で、簿価との差から価額の水準が読める",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "100%を下回っていたら、短期的な資金繰りに注意が必要です",
+    "quote": "答え合わせは2027年2月の日清紡決算から始まる",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "⑤の譲渡損益が出る日清紡の2026年12月期決算（2027年2月発表）、④の残り約23%の出口、そして2026年10月に組成した10号ファンド（850億円、9号の1.6倍）で1件の投資額をどこまで大きくするか",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告の見方【就活生必見】非上場企業の財務を読み解く完全ガイド | 電子決算公告ドットコムMagazine",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "同じ30%でも、業種によって「良好」にも「要注意」にもなります",
+    "quote": "決算公告の見方【就活生必見】非上場企業の財務を読み解く完全ガイド",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "一方で、純資産がマイナス（債務超過）のスタートアップは、追加調達に失敗した場合に即座に経営危機となるリスクがあります",
+    "quote": "上場企業なら有価証券報告書やIR情報が充実していますが、就活生が受ける企業の多くは非上場企業です",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
+    "quote": "決算公告は、会社法第440条によってすべての株式会社に義務付けられた財務情報の開示制度です",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "2. 純資産（マイナス＝債務超過は要注意）",
+    "quote": "本記事では、決算公告を就活・転職活動に活かすための読み方を、財務の専門知識がなくてもわかるよう実践的に解説します",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "quote": "就活で決算公告が重要な理由——非上場企業の情報はここだけ",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "quote": "就活生が決算公告で確認すべき3つの財務指標",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "quote": "まとめ——決算公告を武器にした就活の財務チェックリスト",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "quote": "上場企業には金融商品取引法による情報開示義務があるため、有価証券報告書・決算短信・決算説明会資料など豊富な財務情報が入手できます",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "quote": "この情報格差の中で、唯一全株式会社に義務付けられているのが「決算公告」です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "30%以上なら比較的安定、10%未満は要注意",
+    "quote": "会社法上、決算公告の内容は会社の規模によって異なります",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "就活で使う前に、決算公告の「射程」を正確に把握しておくことが重要です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "電子公告や官報で過去に遡れば、複数年分の貸借対照表を比べることができます",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中小企業・一般的なベンチャーは貸借対照表のみ開示のため、売上高や営業利益・経常利益・当期純利益は決算公告からは読み取れません",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "就活口コミサイトや求人情報を補完的に使いましょう",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告に売上高が載っていないのはなぜ？理由と調べ方を解説 | 電子決算公告ドットコムMagazine",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
+    "quote": "決算公告に売上高が載っていないのはなぜ？理由と調べ方を解説",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "見落としがちなポイントですが、単位を確認せずに数字を読むと100倍・1,000倍の誤解につながるため注意が必要です",
+    "quote": "取引先の決算公告をせっかく探し当てたのに、肝心の売上高がどこにも書かれていない",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "会社法上の「大会社」（資本金5億円以上または負債総額200億円以上）に該当しない限り、決算公告に売上高を載せる義務はそもそもないのです",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "日本の株式会社の大多数は大会社に該当しないため、世の中の決算公告のほとんどには売上高が記載されていません",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この記事を読めば、決算公告に売上高が載らない法的な理由、売上高なしでも決算公告から企業の実力を読み取るコツ、そして非上場企業の売上高を調べる5つの代替手段まで、一通り理解できます",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "その後、決算公告から読み取れる情報の活用法と代替調査手段を解説し、最後に自社が公告する側になった場合の売上高の扱いにも触れます",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "決算公告に売上高が載っていない理由は会社法440条にある",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "官報・新聞の公告は「要旨」でよいため情報量がさらに絞られる",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "売上高がなくても決算公告から読み取れる情報は多い",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "EDINET：非上場でも有価証券報告書の提出企業なら無料で全開示",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "自社が決算公告を出す側になったら：売上高は載せなくてよい",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Q1. 決算公告に売上高が載っていないのは違法ではないのですか？",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Q2. 大会社かどうかは決算公告のどこで見分けられますか？",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Q3. 決算公告の当期純利益から売上高を推定できますか？",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "官報の決算公告の見方を徹底解説｜貸借対照表要旨から財務状況を読み取る方法【2026年版】 | 電子決算公告ドットコムMagazine",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "官報の決算公告の見方を徹底解説｜貸借対照表要旨から財務状況を読み取る方法【2026年版】",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "官報に掲載された決算公告を実際に開いてみたものの、「どこを見ればよいのか」「数字が何を意味するのか」がわからず困った経験はないでしょうか",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "官報の決算公告は取引先の与信調査や競合分析に活用できる貴重な財務情報ですが、独特のフォーマットや省略表記に慣れていないと正しく読み取るのは難しい面があります",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本記事では、官報に掲載される決算公告の見方・読み方を項目ごとに丁寧に解説し、財務分析への実践的な活用方法まで詳しく説明します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "官報を公告媒体に選択している会社は、国立印刷局が発行する官報に財務情報を掲載する形で、この義務を果たします",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会社法第440条第2項は、官報または日刊新聞紙による公告の場合、「要旨」の掲載で足りると定めています",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会社法上の「大会社」（資本金5億円以上または負債総額200億円以上）と、それ以外の「非大会社」では、官報に掲載しなければならない内容が異なります",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "日本の株式会社の99%以上は非大会社であるため、官報に掲載されている決算公告のほとんどは「貸借対照表の要旨のみ」という形式です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "売上高や営業利益などの損益情報は、非大会社の官報公告からは直接読み取れません",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "官報に掲載される貸借対照表の要旨は、以下の3区分で構成されています",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "土地・建物・機械設備などの有形固定資産、商標権・特許権などの無形固定資産、投資有価証券などの投資その他の資産が含まれます",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "官報に掲載される決算公告では、貸借対照表の数値を「百万円」または「千円」単位で省略して記載することが認められています",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -102,98 +294,352 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説",
+    "quote": "官報で公告できる情報量は会社の規模によって大きく異なります",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "中小企業の経営者や経理担当者が陥りやすい落とし穴が2つあります",
+    "quote": "決算公告の見方をわかりやすく解説｜読み解く5つのポイントと実践活用術 | 電子決算公告ドットコムMagazine",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "20〜40%が一般的な目安（業種によって異なる）、10%未満は要注意",
+    "quote": "決算公告の見方をわかりやすく解説｜読み解く5つのポイントと実践活用術",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "流動比率が100%を下回る場合、短期的な支払い義務が短期間に現金化できる資産を上回っていることを意味し、資金繰りの悪化サインとして注意が必要です",
+    "quote": "取引先の財務状況を確認しようと官報を開いてみたものの、「売上高はどこにあるのか」「この表のどの数字を見ればいいのか」と困惑した経験はないでしょうか",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "ただし、中小企業の決算公告はB/Sのみのため、売上成長率や利益率の比較はできない点に注意が必要です",
+    "quote": "決算公告は決算書（財務諸表）と似て非なるものであり、",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "株式会社の決算公告を調べる際と対象を混同しないようご注意ください",
+    "quote": "一つは「決算公告を見れば会社の全財務情報がわかる」という誤解、もう一つは「売上高や利益が記載されていないのはおかしい」という思い込みです",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点",
+    "quote": "実際には、会社法によって公告に必要な最低限の内容が定められており、大半の中小企業の決算公告には損益計算書の情報が一切掲載されていません",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "定款変更・株主総会決議は不要な手続きの流れと注意点を解説",
+    "quote": "本記事では、この構造的な特殊性を理解した上で、官報・日刊新聞紙・電子公告それぞれの決算公告の見方を体系的に解説します",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点",
+    "quote": "さらに取引先調査や競合分析に活かすための実践的な手順もご紹介しますので、最後まで読めば「決算公告の見方」を自信を持って人に説明できるようになるはずです",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "まず決算公告の基本的な構造を確認し、次に公告方法別の開示範囲の違いを整理します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "決算公告の見方の前提：開示される情報の範囲を正確に知る",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "競合他社・取引先の決算公告を調べる実践手順",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ルート①：インターネット版官報（無料・過去一定期間分）",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ルート②：決算公告データベースサービス（有料・無料あり）",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "決算公告の継続的な活用：経営判断に役立てる3つの視点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "まとめ：決算公告の見方は「開示ルールの構造理解」から始まる",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2023/6期以降はIFRS連結、6月決算",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "：日清紡の2026/12期決算（2027年2月）に出る譲渡損益で、簿価との差から価額の水準が読める",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "答え合わせは2027年の日清紡決算から始まる",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "⑤の譲渡損益が出る日清紡の2026年12月期決算（2027年2月発表）、④の残り約23%の出口、そして9号ファンド（530億円、2022年）の次にくる10号の規模",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/11/20240628_2.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2025/09/20250926.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2026/06/20260630.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2026/08/20260825.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2025/12/20251201.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2025/01/20250116.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/11/20240906.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/11/20240801.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/04/20240401.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/02/20240214.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/11/20240201.pdf",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "安東氏の“2.5倍”と整合する単価で、2005年11月の株価300円台と矛盾しない",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "決算公告ニュース:10/19〜10/25は、取引先の官報決算公告・倒産情報などを一括照合できるサービス「天羅Pro」の機能強化を取り上げます",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "信用調査会社：推定値を含めて売上規模を把握できる",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Q3. 決算公告の当期純利益から売上高を推定できますか？",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "決算書を開示していない企業でも、取材に基づく売上高（推定値を含む）が収録されているケースが多く、与信調査の定番手段です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "決算公告ニュース:10/19〜10/25は、取引先の官報決算公告・倒産情報などを一括照合できるサービス「天羅Pro」の機能強化を取り上げます",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "定款変更・株主総会決議は不要な手続きの流れと注意点を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株主総会の特別決議から登記完了まで全手順と費用（登録免許税3万円）・注意点を完全解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します",
+    "quote": "前期と今期の純資産を比較することで、利益の増減を推定できます",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ",
+    "quote": "ただし、前期と今期の純資産の差額から大まかな利益・損失の傾向を推定することは可能です",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "株主総会の特別決議から登記完了まで全手順と費用（登録免許税3万円）・注意点を完全解説します",
+    "quote": "前期比での純資産の変化から、損益の傾向を間接的に推定できる",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ファクト収集・検証やドラフトにはAIの力を多大に借りるが、",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2. iB考察による投資仮説",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5. 投資リターン、投資仮説の答え合わせ",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "以下は、公開情報からiBが考察した当時の投資仮説",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仮説1：御三家は三菱自動車を潰さない",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仮説2：発行価格100円は、資本増強後の会社の価値より安い",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仮説3：ハンズオンの実績を作れる",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5-2. iBによるリターンの推定（仮定値）",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "出口は市場売却なので、株価から逆算できる",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2005年11月の株価300円台と矛盾しない",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5-3. 仮説の答え合わせ",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仮説1（御三家は潰さない）：○",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仮説2（発行価格は安い）：○",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仮説3（ハンズオンの実績）：△",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仮説1：買値が安すぎて負けにくい",
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
@@ -204,19 +650,31 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します",
+    "quote": "「遅滞なく」の実務解釈、申込スケジュール逆算、決算期別タイムラインを完全解説",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "存続会社になれない整備法37条のルール、消滅会社になる場合の費用・手順を解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "非上場企業の決算公告は義務？会社法の規定と3つの対応方法【2026年最新】",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "会社分割と官報・決算公告の関係を徹底解説｜吸収分割・新設分割の実務手順",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "会社の公告とは？決算公告・合併公告など4種類と公告方法を解説",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
@@ -1150,6 +1608,12 @@
   ],
   "実例": [
    {
+    "quote": "分割公告と決算公告の同時掲載が必要なケース、費用・スケジュール・電子公告への切替まで",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
     "quote": "ただし連続買収まで進めた事例はまだ少なく、最も多くの会社を買っているのはファンドではなく地場の事業会社",
     "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
     "pass": 3,
@@ -1444,279 +1908,87 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "日清紡の2026/12期決算（2027年2月）に出る譲渡損益で、簿価との差から価額の水準が読める",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "答え合わせは2027年2月の日清紡決算から始まる",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "⑤の譲渡損益が出る日清紡の2026年12月期決算（2027年2月発表）、④の残り約23%の出口、そして2026年10月に組成した10号ファンド（850億円、9号の1.6倍）で1件の投資額をどこまで大きくするか",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "決算公告の見方【就活生必見】非上場企業の財務を読み解く完全ガイド | 電子決算公告ドットコムMagazine",
+    "quote": "100%を下回っていたら、短期的な資金繰りに注意が必要です",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "決算公告の見方【就活生必見】非上場企業の財務を読み解く完全ガイド",
+    "quote": "同じ30%でも、業種によって「良好」にも「要注意」にもなります",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "上場企業なら有価証券報告書やIR情報が充実していますが、就活生が受ける企業の多くは非上場企業です",
+    "quote": "一方で、純資産がマイナス（債務超過）のスタートアップは、追加調達に失敗した場合に即座に経営危機となるリスクがあります",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "決算公告は、会社法第440条によってすべての株式会社に義務付けられた財務情報の開示制度です",
+    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "本記事では、決算公告を就活・転職活動に活かすための読み方を、財務の専門知識がなくてもわかるよう実践的に解説します",
+    "quote": "2. 純資産（マイナス＝債務超過は要注意）",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "就活で決算公告が重要な理由——非上場企業の情報はここだけ",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "就活生が決算公告で確認すべき3つの財務指標",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "まとめ——決算公告を武器にした就活の財務チェックリスト",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "上場企業には金融商品取引法による情報開示義務があるため、有価証券報告書・決算短信・決算説明会資料など豊富な財務情報が入手できます",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この情報格差の中で、唯一全株式会社に義務付けられているのが「決算公告」です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "会社法上、決算公告の内容は会社の規模によって異なります",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "就活で使う前に、決算公告の「射程」を正確に把握しておくことが重要です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "電子公告や官報で過去に遡れば、複数年分の貸借対照表を比べることができます",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "中小企業・一般的なベンチャーは貸借対照表のみ開示のため、売上高や営業利益・経常利益・当期純利益は決算公告からは読み取れません",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "就活口コミサイトや求人情報を補完的に使いましょう",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "決算公告に売上高が載っていないのはなぜ？理由と調べ方を解説 | 電子決算公告ドットコムMagazine",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "決算公告に売上高が載っていないのはなぜ？理由と調べ方を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "取引先の決算公告をせっかく探し当てたのに、肝心の売上高がどこにも書かれていない",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "会社法上の「大会社」（資本金5億円以上または負債総額200億円以上）に該当しない限り、決算公告に売上高を載せる義務はそもそもないのです",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "日本の株式会社の大多数は大会社に該当しないため、世の中の決算公告のほとんどには売上高が記載されていません",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この記事を読めば、決算公告に売上高が載らない法的な理由、売上高なしでも決算公告から企業の実力を読み取るコツ、そして非上場企業の売上高を調べる5つの代替手段まで、一通り理解できます",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "その後、決算公告から読み取れる情報の活用法と代替調査手段を解説し、最後に自社が公告する側になった場合の売上高の扱いにも触れます",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "決算公告に売上高が載っていない理由は会社法440条にある",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "官報・新聞の公告は「要旨」でよいため情報量がさらに絞られる",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "売上高がなくても決算公告から読み取れる情報は多い",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "EDINET：非上場でも有価証券報告書の提出企業なら無料で全開示",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "自社が決算公告を出す側になったら：売上高は載せなくてよい",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Q1. 決算公告に売上高が載っていないのは違法ではないのですか？",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Q2. 大会社かどうかは決算公告のどこで見分けられますか？",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Q3. 決算公告の当期純利益から売上高を推定できますか？",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "官報の決算公告の見方を徹底解説｜貸借対照表要旨から財務状況を読み取る方法【2026年版】 | 電子決算公告ドットコムMagazine",
+    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "官報の決算公告の見方を徹底解説｜貸借対照表要旨から財務状況を読み取る方法【2026年版】",
+    "quote": "会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "官報に掲載された決算公告を実際に開いてみたものの、「どこを見ればよいのか」「数字が何を意味するのか」がわからず困った経験はないでしょうか",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "quote": "決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "官報の決算公告は取引先の与信調査や競合分析に活用できる貴重な財務情報ですが、独特のフォーマットや省略表記に慣れていないと正しく読み取るのは難しい面があります",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "本記事では、官報に掲載される決算公告の見方・読み方を項目ごとに丁寧に解説し、財務分析への実践的な活用方法まで詳しく説明します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "quote": "30%以上なら比較的安定、10%未満は要注意",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "官報を公告媒体に選択している会社は、国立印刷局が発行する官報に財務情報を掲載する形で、この義務を果たします",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "会社法第440条第2項は、官報または日刊新聞紙による公告の場合、「要旨」の掲載で足りると定めています",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "会社法上の「大会社」（資本金5億円以上または負債総額200億円以上）と、それ以外の「非大会社」では、官報に掲載しなければならない内容が異なります",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "日本の株式会社の99%以上は非大会社であるため、官報に掲載されている決算公告のほとんどは「貸借対照表の要旨のみ」という形式です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "売上高や営業利益などの損益情報は、非大会社の官報公告からは直接読み取れません",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "官報に掲載される貸借対照表の要旨は、以下の3区分で構成されています",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "土地・建物・機械設備などの有形固定資産、商標権・特許権などの無形固定資産、投資有価証券などの投資その他の資産が含まれます",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "官報に掲載される決算公告では、貸借対照表の数値を「百万円」または「千円」単位で省略して記載することが認められています",
+    "quote": "見落としがちなポイントですが、単位を確認せずに数字を読むと100倍・1,000倍の誤解につながるため注意が必要です",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -1728,352 +2000,98 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "官報で公告できる情報量は会社の規模によって大きく異なります",
+    "quote": "合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "決算公告の見方をわかりやすく解説｜読み解く5つのポイントと実践活用術 | 電子決算公告ドットコムMagazine",
+    "quote": "中小企業の経営者や経理担当者が陥りやすい落とし穴が2つあります",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "決算公告の見方をわかりやすく解説｜読み解く5つのポイントと実践活用術",
+    "quote": "20〜40%が一般的な目安（業種によって異なる）、10%未満は要注意",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "取引先の財務状況を確認しようと官報を開いてみたものの、「売上高はどこにあるのか」「この表のどの数字を見ればいいのか」と困惑した経験はないでしょうか",
+    "quote": "流動比率が100%を下回る場合、短期的な支払い義務が短期間に現金化できる資産を上回っていることを意味し、資金繰りの悪化サインとして注意が必要です",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "決算公告は決算書（財務諸表）と似て非なるものであり、",
+    "quote": "ただし、中小企業の決算公告はB/Sのみのため、売上成長率や利益率の比較はできない点に注意が必要です",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "一つは「決算公告を見れば会社の全財務情報がわかる」という誤解、もう一つは「売上高や利益が記載されていないのはおかしい」という思い込みです",
+    "quote": "株式会社の決算公告を調べる際と対象を混同しないようご注意ください",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "実際には、会社法によって公告に必要な最低限の内容が定められており、大半の中小企業の決算公告には損益計算書の情報が一切掲載されていません",
+    "quote": "決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "本記事では、この構造的な特殊性を理解した上で、官報・日刊新聞紙・電子公告それぞれの決算公告の見方を体系的に解説します",
+    "quote": "定款変更・株主総会決議は不要な手続きの流れと注意点を解説",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "さらに取引先調査や競合分析に活かすための実践的な手順もご紹介しますので、最後まで読めば「決算公告の見方」を自信を持って人に説明できるようになるはずです",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "まず決算公告の基本的な構造を確認し、次に公告方法別の開示範囲の違いを整理します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "決算公告の見方の前提：開示される情報の範囲を正確に知る",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "競合他社・取引先の決算公告を調べる実践手順",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ルート①：インターネット版官報（無料・過去一定期間分）",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ルート②：決算公告データベースサービス（有料・無料あり）",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "決算公告の継続的な活用：経営判断に役立てる3つの視点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "まとめ：決算公告の見方は「開示ルールの構造理解」から始まる",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2023/6期以降はIFRS連結、6月決算",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "：日清紡の2026/12期決算（2027年2月）に出る譲渡損益で、簿価との差から価額の水準が読める",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "答え合わせは2027年の日清紡決算から始まる",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "⑤の譲渡損益が出る日清紡の2026年12月期決算（2027年2月発表）、④の残り約23%の出口、そして9号ファンド（530億円、2022年）の次にくる10号の規模",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/11/20240628_2.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2025/09/20250926.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2026/06/20260630.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2026/08/20260825.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2025/12/20251201.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2025/01/20250116.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/11/20240906.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/11/20240801.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/04/20240401.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/02/20240214.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "https://www.endeavourunited.co.jp/wp-content/uploads/2024/11/20240201.pdf",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "安東氏の“2.5倍”と整合する単価で、2005年11月の株価300円台と矛盾しない",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "決算公告ニュース:10/19〜10/25は、取引先の官報決算公告・倒産情報などを一括照合できるサービス「天羅Pro」の機能強化を取り上げます",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "信用調査会社：推定値を含めて売上規模を把握できる",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Q3. 決算公告の当期純利益から売上高を推定できますか？",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "決算書を開示していない企業でも、取材に基づく売上高（推定値を含む）が収録されているケースが多く、与信調査の定番手段です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "決算公告ニュース:10/19〜10/25は、取引先の官報決算公告・倒産情報などを一括照合できるサービス「天羅Pro」の機能強化を取り上げます",
+    "quote": "決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "前期と今期の純資産を比較することで、利益の増減を推定できます",
+    "quote": "定款変更・株主総会決議は不要な手続きの流れと注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "株主総会の特別決議から登記完了まで全手順と費用（登録免許税3万円）・注意点を完全解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "ただし、前期と今期の純資産の差額から大まかな利益・損失の傾向を推定することは可能です",
+    "quote": "決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "前期比での純資産の変化から、損益の傾向を間接的に推定できる",
+    "quote": "株主総会の特別決議から登記完了まで全手順と費用（登録免許税3万円）・注意点を完全解説します",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ファクト収集・検証やドラフトにはAIの力を多大に借りるが、",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2. iB考察による投資仮説",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5. 投資リターン、投資仮説の答え合わせ",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "以下は、公開情報からiBが考察した当時の投資仮説",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仮説1：御三家は三菱自動車を潰さない",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仮説2：発行価格100円は、資本増強後の会社の価値より安い",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仮説3：ハンズオンの実績を作れる",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5-2. iBによるリターンの推定（仮定値）",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "出口は市場売却なので、株価から逆算できる",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2005年11月の株価300円台と矛盾しない",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5-3. 仮説の答え合わせ",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仮説1（御三家は潰さない）：○",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仮説2（発行価格は安い）：○",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仮説3（ハンズオンの実績）：△",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仮説1：買値が安すぎて負けにくい",
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
@@ -2084,7 +2102,13 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "「遅滞なく」の実務解釈、申込スケジュール逆算、決算期別タイムラインを完全解説",
+    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -2095,7 +2119,17 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "url": "https://note.com/note_ir/n/ncb0591fcb113",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/note_ir/n/n24ef6301a87e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nananopapa/n/n50c9b60dc384",
     "status": "ok",
     "method": "http"
    },
@@ -2105,53 +2139,38 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/jp_gazette_study/n/n8d45f3ed6480",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kanpo_digest/n/nbd5f5247443f",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kanpo_digest/n/nf2e8e3636ae1",
+    "url": "https://kaijiwire.jp/guide/kessan-kokoku",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kanpo_digest/n/n2f57329c2da1",
+    "url": "https://note.com/zaimani_com/n/n55c23417fd36",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kanpo_digest/n/n13b8c09865d5",
+    "url": "https://note.com/yumastudy/n/nc3cf490ca2d1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsuchidagyousei/n/n0f4cd8ac3b3c",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/info/n/n0ecfd65a57f8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.jp/n/n61a5855fc7d0?cdr=1",
-    "status": "ok",
+    "url": "https://biz.moneyforward.com/accounting/basic/75448/",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -2165,17 +2184,27 @@
     "method": "http"
    },
    {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kaijiwire.jp/guide/kessan-kokoku",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://kanpo-ad.com/kaisya-kamoku1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/erp/basic/2193/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-kansho.co.jp/koukoku/article/1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kigyou-houmu.com/secret-4/",
     "status": "ok",
     "method": "http"
    },
@@ -2185,39 +2214,19 @@
     "method": "http"
    },
    {
-    "url": "https://biz.moneyforward.com/accounting/basic/75448/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tokyo-kansho.co.jp/koukoku/article/1",
+    "url": "https://www.infomart.co.jp/seikyu/column/financial-report_02.html",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.kanpo.go.jp/pdf/s_guide.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.densan-kikaku.co.jp/houteikoukoku/kanpou/settlement/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://catr.jp/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kaijiwire.jp/",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3903/en",
     "status": "ok",
     "method": "browser"
+   },
+   {
+    "url": "https://www5.cao.go.jp/zenbun/wp-e/wp-je01/wp-je01-00302.html",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.sec.gov/Archives/edgar/data/1109604/000119312508202577/dex994.htm",
@@ -2235,11 +2244,6 @@
     "method": "http"
    },
    {
-    "url": "https://www.nb.com/handlers/documents.ashx?id=b8c239bf-0e02-43f2-890d-c9f5f9b8c114",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
     "url": "https://www.nber.org/system/files/chapters/c15418/c15418.pdf",
     "status": "ok",
     "method": "pdf"
@@ -2250,99 +2254,97 @@
   {
    "query": "決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移） site:note.com",
    "results": [
-    "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "https://note.com/note_ir/n/ncb0591fcb113",
+    "https://note.com/note_ir/n/n24ef6301a87e",
+    "https://note.com/nananopapa/n/n50c9b60dc384",
     "https://note.com/fpri/n/n25aae9cf041c",
+    "https://note.com/ib_pe_hf/n/n91f16945e33e",
     "https://note.com/jp_gazette_study/n/n8d45f3ed6480",
     "https://note.com/kanpo_digest/n/nbd5f5247443f",
     "https://note.com/kanpo_digest/n/nf2e8e3636ae1",
-    "https://note.com/kanpo_digest/n/n2f57329c2da1",
     "https://note.com/toru1960/n/ne7b3705cbfaa",
-    "https://note.com/machapiko5/n/n2d35900926d1",
-    "https://note.com/honest_fish8094/n/nb3a7b2e6296e"
+    "https://note.com/kanpo_digest/n/n6a667ff69ac4"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 12
   },
   {
    "query": "決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移） note",
    "results": [
-    "https://note.com/kanpo_digest/n/n13b8c09865d5",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "https://note.com/tag/%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A",
-    "https://note.com/tsuchidagyousei/n/n0f4cd8ac3b3c",
+    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "https://kaijiwire.jp/guide/kessan-kokoku",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/yumastudy/n/nc3cf490ca2d1",
+    "https://biz.moneyforward.com/accounting/basic/75448/",
+    "https://shiodome.co.jp/js/blog/13590",
     "https://note.com/info/n/n0ecfd65a57f8",
-    "https://note.jp/n/n61a5855fc7d0",
-    "https://ryo-nakamura1.hatenablog.jp/",
-    "https://irnote.com/",
-    "https://note.com/note_ir/n/nbd816bdfc51b",
-    "https://note.com/isa99999/n/n7aadf977f2e7"
+    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
+    "https://www.tokyo-kansho.co.jp/koukoku/article/1",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/"
    ],
    "engines": [
-    "ddgs:bing",
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 22
+   "n_hits": 15
   },
   {
    "query": "決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移） やり方",
    "results": [
     "https://shiodome.co.jp/js/blog/13590",
     "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "https://kaijiwire.jp/guide/kessan-kokoku",
     "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
     "https://biz.moneyforward.com/erp/basic/2193/",
     "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
-    "https://sw-kaikei.com/archives/1874",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移） 事例",
-   "results": [
-    "https://shiodome.co.jp/js/blog/13590",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://biz.moneyforward.com/accounting/basic/75448/",
-    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
     "https://www.tokyo-kansho.co.jp/koukoku/article/1",
-    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
-    "https://www.densan-kikaku.co.jp/houteikoukoku/kanpou/settlement/",
-    "https://catr.jp/"
+    "https://www.kigyou-houmu.com/secret-4/",
+    "https://keiridriven.mjs.co.jp/171979/",
+    "https://www.foresight-law.gr.jp/column/qa/111101.html",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
   },
   {
+   "query": "決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移） 事例",
+   "results": [
+    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "https://kaijiwire.jp/guide/kessan-kokoku",
+    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://biz.moneyforward.com/accounting/basic/75448/",
+    "https://kanpo-ad.com/kaisya-kamoku1.html",
+    "https://www.tokyo-kansho.co.jp/koukoku/article/1",
+    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
+    "https://www.infomart.co.jp/seikyu/column/financial-report_02.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
    "query": "reading Japanese public financial notices small companies net assets net income",
    "results": [
     "https://www.japaneselawtranslation.go.jp/en/laws/view/3903/en",
+    "https://www5.cao.go.jp/zenbun/wp-e/wp-je01/wp-je01-00302.html",
     "https://www.sec.gov/Archives/edgar/data/1109604/000119312508202577/dex994.htm",
     "https://www.japanpost.jp/en/ir/stock/meetings/pdf/2020_02.pdf",
     "https://am.jpmorgan.com/au/en/asset-management/institutional/investment-strategies/sustainable-investing/sustainable-insights/governance-revolution-in-japan-why-japans-shareholder-return-shift-matters/",
-    "https://www.nb.com/handlers/documents.ashx?id=b8c239bf-0e02-43f2-890d-c9f5f9b8c114",
     "https://www.nber.org/system/files/chapters/c15418/c15418.pdf",
-    "https://kabunew.jp/en/column/kessan-tanshin",
+    "https://www.nb.com/handlers/documents.ashx?id=b8c239bf-0e02-43f2-890d-c9f5f9b8c114",
     "https://www.jbic.go.jp/en/ir/image/2023E_a00_full.pdf",
-    "https://www.globalsuzuki.com/ir/stock/toShareholders/pdf/2020/convocation154.pdf",
+    "https://kabunew.jp/en/column/kessan-tanshin",
     "https://firmnavi.com/en"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -2350,143 +2352,170 @@
   {
    "query": "site:note.com 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）",
    "results": [
-    "https://note.com/jp_gazette_study/n/n8d45f3ed6480",
-    "https://note.com/jp_gazette_study/n/n5da9cc0ad91d",
-    "https://note.com/kanpo_digest/n/nf2e8e3636ae1",
-    "https://note.com/kanpo_digest/n/nbd5f5247443f",
-    "https://note.com/kanpo_digest/n/n2f57329c2da1",
-    "https://note.com/toru1960/n/ne7b3705cbfaa",
-    "https://note.com/machapiko5/n/n2d35900926d1"
+    "https://note.com/kagawatomo/n/n41abb6bcd142",
+    "https://note.com/note_ir/n/n54b3758e7431",
+    "https://note.com/brainy_orchid962/n/n843fab54ecc0",
+    "https://note.com/note_ir/n/nac9ea667d061",
+    "https://note.com/kessankokokku",
+    "https://note.com/irnote1",
+    "https://note.com/keimaruir/n/n79cc488aeee1",
+    "https://note.com/info/n/n0ecfd65a57f8",
+    "https://note.com/magic_swift2546",
+    "https://note.com/note_ir/n/ndb781a96ac17"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）",
    "results": [
-    "https://x.com/kessan_kokoku",
-    "https://x.com/kessan_db/status/2078392500470026515",
-    "https://x.com/compalyze/status/2069233579364917438",
-    "https://x.com/yuki_ktym/status/2088757627371028692",
-    "https://x.com/kessan_db/status/2110953156008137175",
     "https://x.com/kessan_db",
-    "https://x.com/kessan_db/status/2110139820425269444"
+    "https://x.com/kanpo_blog",
+    "https://x.com/irnote",
+    "https://x.com/kanpou_ai",
+    "https://x.com/kessan_kokoku",
+    "https://x.com/compalyze/status/2069233579364917438",
+    "https://x.com/kessan_db/status/2078392500470026515",
+    "https://x.com/yuki_ktym/status/2088757627371028692",
+    "https://x.com/kessan_db/status/2110953156008137175"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:linkedin.com 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）",
    "results": [
+    "https://press.linkedin.com/content/dam/press/Download-Assets/Media%20Resources/Quarterly-Reports/Q3-2016-Consolidated-Metrics.pdf",
+    "https://jp.linkedin.com/learning/practical-finance-and-accounting-insights/28260041",
+    "https://www.linkedin.com/posts/lkunimoto_one-of-the-most-eye-opening-charts-you-will-activity-7353066511252574208-8pRO",
+    "https://jp.linkedin.com/posts/%E5%8E%9A-%E5%85%90%E7%8E%89-98a3081aa_%E4%BA%88%E7%AE%97%E4%BC%9A%E8%A8%88%E3%83%A1%E3%83%BC%E3%83%AB%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3-activity-7120197703891910656-DyUB",
     "https://px.ads.linkedin.com/collect/?pid=7043780&fmt=gif",
+    "https://www.linkedin.com/company/pensioen-pro/posts/",
     "https://jp.linkedin.com/posts/ryoichinakamura_決算公告データ倉庫-activity-7470749559376474113-iulZ",
     "https://jp.linkedin.com/pulse/what-you-own-vs-who-owe-small-business-owners-guide-melissa-cobham-37j0e?tl=ja",
     "https://www.linkedin.com/posts/悠介-佐藤-5045b220a_年功序列-vs-実力主義-どちらを選ぶたった3年で会社規模が2倍に成長する-activity-7058052502067314688-OkTr",
-    "https://de.linkedin.com/in/patricia-dorothee-büttner",
-    "https://jp.linkedin.com/posts/tyaoko_富士通の2025年度2026年3月期第2四半期決算は増収増益調整後営業利益と-activity-7389635927624708096-XgD3",
-    "https://jp.linkedin.com/posts/佳奈-黒沢-521b1b3a6_大企業から中小企業へのキャリア移行における組織適応プロセス-転職者15名のインタビュー-activity-7474669949215535105-bc00"
+    "https://de.linkedin.com/in/patricia-dorothee-büttner"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:facebook.com 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）",
+   "results": [
+    "https://www.facebook.com/p/官報ブログ-100050929632349/",
+    "https://www.facebook.com/100050929632349/posts/まいばすけっと-決算公告第14期-第14期-決算公告売上高2903億6000万円売上総利益746億5600万円営業利益81億3300万円経常利益81億2300万/1297160398658269/",
+    "https://www.facebook.com/100050929632349/posts/日本トイザらス-決算公告第37期-第37期-決算公告売上高809億300万円売上総利益279億2100万円営業利益17億9300万円経常利益16億4500万円当/1275385974169045/",
+    "https://www.facebook.com/100050929632349/posts/クラウド型人事労務システムジンジャーの企画開発運営jinjer決算公告第1期-httpskanpo-kanpoblogjparchives45281173htm/1419302039777437/",
+    "https://www.facebook.com/permalink.php/?story_fbid=1199420601765583&id=100050929632349",
+    "https://www.facebook.com/100050929632349/posts/ついに黒字化smarthr10年間の純利益推移とグループ4社決算まとめ2025年12月期/1564269405280699/",
+    "https://www.facebook.com/smrjchubu/posts/基本から学ぶ決算書の読み方講座7月のご案内決算書は日々の企業活動の成果が年度の実績となって表わされるものです決算書の見方が分かると企業の経営状態を把握することが/1405900698238484/"
+   ],
+   "engines": [
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
-   "query": "site:facebook.com 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
    "query": "決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移） note 社長",
    "results": [
-    "https://note.com/k_niimi/n/naaf2e40604b1",
-    "https://note.com/kessan_yomijun/n/n29995d09a263",
-    "https://note.com/murairo/n/n19661241578e",
-    "https://note.com/bold_roses_rism/n/ne8f62b27796d",
-    "https://comtri.jp/kinto-business-model/",
-    "https://news.infoseek.co.jp/article/jprime_44970/?tpgnr=busi-econ",
-    "https://www.future-procurement.com/insight/",
-    "https://note.com/rei20000815/n/na89a40e537b2",
-    "http://firmnavi.com/",
+    "https://note.com/info/n/n0ecfd65a57f8",
+    "https://note.com/kagawatomo/n/n41abb6bcd142",
+    "https://note.jp/n/n61a5855fc7d0",
+    "https://www.youtube.com/watch?v=Pet-A3WuHD4",
+    "https://note.com/tatsuya_sabato/n/n11dc38801f5e",
+    "https://irnote.com/",
+    "https://kasama-cpa.jp/tax/tax2/1257",
+    "https://diamond.jp/articles/-/400691",
+    "https://note.com/note_ir/n/nac9ea667d061",
     "https://catr.jp/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移） X 投稿",
    "results": [
-    "https://kaijiwire.jp/guide/kessan-kokoku",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "https://x.com/kessan_db/status/2119976253654749672",
-    "https://kanpo-kanpo.blog.jp/archives/46035247.html",
-    "https://ismec.jp/real-estate-developer-profit-inventory-debt/",
-    "https://www.youtube.com/watch?v=GREgmdj6uLY",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "https://twitter.com/OginoKohei0807/status/2127321232697676222",
-    "https://www.rieti.go.jp/jp/publications/summary/17040006.html",
-    "https://kaijiwire.jp/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "reading Japanese public financial notices small companies net assets net income site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/in/anthony-scalese-619b361",
-    "https://www.linkedin.com/company/blue-owl-capital",
-    "https://www.linkedin.com/company/bank-of-america",
-    "https://ca.linkedin.com/company/psp-investments",
-    "https://www.linkedin.com/in/susan-sheffield",
-    "https://www.linkedin.com/in/benjamin-hesse-81334387",
-    "https://www.linkedin.com/posts/wellingtonholbrook_i-think-the-most-important-word-in-banking-activity-7526141359414624256-wZ6w",
-    "https://www.linkedin.com/in/sean-s-358a621",
-    "https://www.linkedin.com/in/karlpichler",
-    "https://au.linkedin.com/company/macquariegroup"
+    "https://x.com/kessan_db",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://www.youtube.com/watch?v=7s6XiiQpR9M",
+    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
+    "https://www.tsr-net.co.jp/data/detail/1197761_1527.html",
+    "https://biz.moneyforward.com/accounting/basic/75448/",
+    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
+    "https://www.zeiri4.com/c_1032/q_109094/",
+    "https://www.tokyo-kansho.co.jp/koukoku/article/1",
+    "https://catr.jp/"
    ],
    "engines": [
     "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 15
+  },
+  {
+   "query": "reading Japanese public financial notices small companies net assets net income site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/pulse/reading-company-financials-japanese-adam-pode",
+    "https://www.linkedin.com/posts/taiwoagbaje_ive-reviewed-enough-seven-figure-books-to-activity-7398707364880646144-pkHS",
+    "https://www.linkedin.com/posts/juliuslillyjapan_reading-japan-from-the-balance-sheet-part-activity-7499451661963333632-y-b7",
+    "https://www.linkedin.com/in/anthony-scalese-619b361",
+    "https://www.linkedin.com/in/michaelkitces",
+    "https://www.linkedin.com/learning/reading-corporate-financial-statements",
+    "https://www.linkedin.com/in/kelly-lang-59719a7",
+    "https://www.linkedin.com/company/bank-of-america",
+    "https://www.linkedin.com/posts/ndpsmith_corporategovernance-japan-japanesebusiness-activity-7404011124100120576-lsE4",
+    "https://ca.linkedin.com/company/psp-investments"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   }
  ],
  "missing": {},
  "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
   "手順・やり方": [
    {
-    "quote": "会社の公告とは？決算公告・合併公告など4種類と公告方法を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "quote": "存続会社になれない整備法37条のルール、消滅会社になる場合の費用・手順を解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "公告と広告の違い、官報・新聞・電子公告の方法、違反時の法的責任までわかりやすく解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "quote": "非上場企業の決算公告は義務？会社法の規定と3つの対応方法【2026年最新】",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "会社分割と官報・決算公告の関係を徹底解説｜吸収分割・新設分割の実務手順",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "分割公告と決算公告の同時掲載が必要なケース、費用・スケジュール・電子公告への切替まで",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/",
+    "pass": 3,
+    "first_seen": "2026-12-06"
    }
   ]
  },
- "runs": 27,
+ "runs": 28,
  "first_researched_at": "2026-11-05T03:08:33.513845+00:00"
 }

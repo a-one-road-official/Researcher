@@ -1,0 +1,476 @@
+{
+ "name": "Applied Materials Netherlands",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-06T03:28:14.290190+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Applied Materials Netherlands | Company.info — Bekijk bedrijfsinformatie over Applied Materials Netherlands (33288817-000016253442) in Hoofddorp, sector 46500 - Groothandel in informatie- en communicatieapparatuur.",
+    "url": "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.appliedmaterials.com/jp/ja.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2610/19/news094.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.provej.jp/column/st/applied-materials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Applied_Materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appliedmaterials.com/eu/en/about/europe-overview.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.acat.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ameurometals.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Applied_Materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appliedmaterials.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312511332050/d250870dex21.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/260248474/TSC-CaseStudy-AppliedMaterials-Supply-Chain-pdf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slideshare.net/slideshow/tsc-case-studyappliedmaterials-supply-chain/46441097",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/applied-materials",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.progress.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Applied_Materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/applied-materials/hzz5f8nlftp9l68f6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/applied-materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/amat/revenue/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Applied Materials Netherlands",
+   "results": [
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://www.appliedmaterials.com/",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-europe-b-v-hoofddorp-34062769-000016075331",
+    "https://jobs.appliedmaterials.com/location/netherlands-jobs/95/2750405/2",
+    "https://www.liza.nl/en/33288817/applied-materials-netherlands",
+    "https://www.fme.nl/onze-leden/applied-materials-netherlands",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0522250425"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社Applied Materials Netherlands",
+   "results": [
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-europe-b-v-hoofddorp-34062769-000016075331",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0522250425",
+    "https://jobs.appliedmaterials.com/location/netherlands-jobs/95/2750405/2",
+    "https://www.asm.com/",
+    "https://www.appliedmaterials.com/eu/en/pages/company.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands 株式会社",
+   "results": [
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://www.appliedmaterials.com/",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-europe-b-v-hoofddorp-34062769-000016075331",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0522250425",
+    "https://jobs.appliedmaterials.com/location/netherlands-jobs/95/2750405/2",
+    "https://www.verif.com/en/company/Applied-Materials-Netherlands-B-V--68d9c6d7129923033847abcf/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ａｐｐｌｉｅｄ　Ｍａｔｅｒｉａｌｓ　Ｎｅｔｈｅｒｌａｎｄｓ",
+   "results": [
+    "https://en.wikipedia.org/wiki/ASML",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://www.appliedmaterials.com/",
+    "https://www.asml.com/en",
+    "https://www.creditsafe.com/business-index/en-gb/company/applied-materials-netherlands-bv-nl01995721",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://www.asm.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AppliedMaterialsNetherlands",
+   "results": [
+    "https://en.wikipedia.org/wiki/Applied_Materials",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://jobs.appliedmaterials.com/location/netherlands-jobs/95/2750405/2",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-europe-b-v-hoofddorp-34062769-000016075331",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0522250425"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Applied_Materials",
+    "https://www.appliedmaterials.com/",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://www.sec.gov/Archives/edgar/data/6951/000119312511332050/d250870dex21.htm",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://jobs.appliedmaterials.com/location/japan-jobs/95/1861060/2",
+    "https://www.sec.gov/Archives/edgar/data/6951/000000695116000068/ex21_subsidiariesofapplied.htm"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands 日本",
+   "results": [
+    "https://www.appliedmaterials.com/jp/ja.html",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://jobs.appliedmaterials.com/location/japan-jobs/95/1861060/2",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://www.asm.com/",
+    "https://www.asml.com/en",
+    "https://www.asm.com/japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands K.K.",
+   "results": [
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://www.appliedmaterials.com/",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0522250425",
+    "https://www.liza.nl/en/33288817/applied-materials-netherlands",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-europe-b-v-hoofddorp-34062769-000016075331",
+    "https://www.northdata.com/Applied+Materials+Netherlands+B·V·,+Hoofddorp/KVK+33288817"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands 日本 導入",
+   "results": [
+    "https://www.appliedmaterials.com/jp/ja.html",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://eetimes.itmedia.co.jp/ee/articles/2610/19/news094.html",
+    "https://www.provej.jp/column/st/applied-materials/",
+    "https://technews.tw/2026/09/14/applied-materials-japan/",
+    "https://www.advantest.com/ja/news/2026/20260421.html",
+    "https://prtimes.jp/main/html/rd/p/000000104.000053218.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Applied_Materials",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview.html",
+    "https://www.acat.com/en/",
+    "https://ameurometals.nl/",
+    "https://www.asm.com/japan",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country",
+    "https://www.appliedmaterials.com/eu/en/careers.html",
+    "https://www.huntsman.com/contact/advanced-materials"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Applied Materials Netherlands Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Applied_Materials",
+    "https://www.appliedmaterials.com/",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://www.sec.gov/Archives/edgar/data/6951/000119312511332050/d250870dex21.htm",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://jobs.appliedmaterials.com/location/japan-jobs/95/1861060/2",
+    "https://www.sec.gov/Archives/edgar/data/6951/000000695116000068/ex21_subsidiariesofapplied.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands manufacturing customer case study",
+   "results": [
+    "https://www.scribd.com/document/260248474/TSC-CaseStudy-AppliedMaterials-Supply-Chain-pdf",
+    "https://www.slideshare.net/slideshow/tsc-case-studyappliedmaterials-supply-chain/46441097",
+    "https://www.casestudies.com/customer/applied-materials",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://www.kinaxis.com/sites/default/files/2024-08/FY24_Q2_CaseStudy_Applied-Materials_V2.pdf",
+    "https://www.appliedmaterials.com/eu/en/about/manufacturing.html",
+    "https://appliedmfg.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.progress.com/partners",
+    "https://www.daniel-one.com/create-reseller-channel-partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Applied_Materials",
+    "https://www.thecompanycheck.com/company/b/applied-materials/hzz5f8nlftp9l68f6",
+    "https://corpdigest.com/company/applied-materials",
+    "https://stockanalysis.com/stocks/amat/revenue/",
+    "https://www.appliedmaterials.com/us/en/newsroom/press-releases/111226-applied-materials-announces-fourth-qtr-fiscal-year-end-2026-results.html",
+    "https://ir.appliedmaterials.com/financial-information/fundamentals/income-statement",
+    "https://corpdigest.com/company/applied-materials/financials"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Applied Materials Netherlands",
+   "results": [
+    "https://note.com/medicalconsult/n/n2a6fbe343707?hl=en",
+    "https://note.com/one_dollar_data/n/n9d9f2e9128c4",
+    "https://note.com/tech_summarize/n/nfbcba11ed2d7",
+    "https://note.com/kaori_insight/n/n16a12ca55e6a?hl=en",
+    "https://note.com/seigo77",
+    "https://note.com/medicalconsult/n/n2da25f347060?hl=en",
+    "https://note.com/umaki11/n/n2b7ee8353042?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Applied Materials Netherlands",
+   "results": [
+    "https://x.com/Applied4Tech",
+    "https://x.com/jukan05/status/2038926893785788532",
+    "https://transparency.x.com/assets/dsa/transparency-report/dsa-transparency-report-april-2025.pdf",
+    "https://help.x.com/en/using-x/x-premium",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/kevinnbass/status/2129114448388325522",
+    "https://x.com/danbulmer70/status/2128455184481489099"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Applied Materials Netherlands",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Applied Materials Netherlands",
+   "results": [
+    "https://www.facebook.com/appliedmaterialseurope/",
+    "https://www.facebook.com/broadviewmaterialseurope/",
+    "https://www.facebook.com/AppliedMaterialsInc/",
+    "https://www.facebook.com/HeidelbergMaterialsNederland/",
+    "https://www.facebook.com/ueamsterdam/",
+    "https://www.facebook.com/AppliedMaterialsInc/posts/-we-are-honored-to-be-recognized-again-by-forbes-as-a-net-zero-leader-for-2025-o/1211222514371901/",
+    "https://www.facebook.com/frontmaterials/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Gary_E._Dickerson",
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-netherlands-hoofddorp-33288817-000016253442",
+    "https://www.appliedmaterials.com/",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/applied-materials-europe-b-v-hoofddorp-34062769-000016075331",
+    "https://graph.swiss/people/applied-materials-netherlands-b-v/1765719",
+    "https://www.qcc.com/firm/z013109ef4e344a9591b02792ec806ee.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Applied Materials Netherlands X 投稿",
+   "results": [
+    "https://www.appliedmaterials.com/eu/en/about/europe-overview/netherlands-overview.html",
+    "https://x.com/Applied4Tech",
+    "https://www.sciencedirect.com/journal/applied-materials-today",
+    "https://jobs.appliedmaterials.com/location/netherlands-jobs/95/2750405/2",
+    "https://www.sciencedirect.com/journal/applied-materials-today/publish/guide-for-authors",
+    "https://pubs.aip.org/aip/apm",
+    "https://www.appliedmaterials.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}
