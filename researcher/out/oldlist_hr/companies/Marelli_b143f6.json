@@ -1,0 +1,1450 @@
+{
+ "name": "Marelli",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-06T05:53:33.972867+00:00",
+ "official_url": "https://www.marelli.com/",
+ "identified_by": "search:ddgs:google:株式会社Marelli",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社 所在地",
+    "value": "日本 〒 331-8501 埼玉県 さいたま市 北区 宮原町 2丁目19番地4",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1938年 8月25日 （日本ラヂヱーター製造株式會社）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "連結：9,986億円 単独：3,523億7,100万円 （2018年3月期）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "連結：2万2,382名（2019年3月31日時点）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "主要 株主",
+    "value": "マレリホールディングス 100%",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your browser does not support HTML video.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Marelli presents its new data foundation for motorsport intelligence at the Professional MotorSport World Expo 2026",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Amidst the automotive industry’s most significant transformation in history, Marelli prioritizes innovation and speed.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This allow us to deliver cutting-edge technology that will shape the vehicles of the future. With a focus on collaboration and consumer-based thinking, our advanced solutions empower automakers to deliver customized driving experiences tailored to individual preferences and lifestyles",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Co-Creation is the engagement model we foster with our customers, suppliers, and leading technology partners. It drives innovation, resiliency, sustainability, and actionable insights to produce tangible business results.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Success is rooted in roadmap alignment, uncovering synergies that promote joint value creation.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Marelli enables the Software-Defined Vehicle by providing automakers with powerful platforms and tools to customize their vehicle architecture.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With our propulsion, exhaust, thermal, and chassis solutions, we help automakers’ transition to sustainable mobility, enhancing safety, comfort, and agility while reducing environmental impact.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our commitment to sustainability remains steadfast, embedded in new products, processes and risk reduction strategies.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "More than 100 years of predominant presence in the racing world at your fingertips.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are entrepreneurial",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support HTML video.",
+    "url": "https://www.marelli.com/jp.html",
+    "pass": 1
+   },
+   {
+    "quote": "マレリ、モータースポーツ・インテリジェンス向けの新データ基盤を 「Professional MotorSport World Expo 2026」で発表",
+    "url": "https://www.marelli.com/jp.html",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support HTML video.",
+    "url": "https://www.marelli.com/jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support HTML video.",
+    "url": "https://www.marelli.com/jp/company/management-team.html",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support HTML video.",
+    "url": "https://www.marelli.com/jp/company/board-of-directors.html",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support HTML video.",
+    "url": "https://www.marelli.com/jp/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "従業員価値提案（EMPLOYEE VALUE PROPOSITION）",
+    "url": "https://www.marelli.com/jp/careers/culture-and-values.html",
+    "pass": 1
+   },
+   {
+    "quote": "マレリの「従業員価値提案」（Employee Value Proposition; EVP）は、「私のマレリは、私たちのマレリでもある」という精神を現しています",
+    "url": "https://www.marelli.com/jp/careers/culture-and-values.html",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support HTML video.",
+    "url": "https://www.marelli.com/jp/careers/culture-and-values.html",
+    "pass": 1
+   },
+   {
+    "quote": "recruiting@marelli.com",
+    "url": "https://www.marelli.com/jp/careers/fraudulent-jobs.html",
+    "pass": 1
+   },
+   {
+    "quote": "Company Profile and History",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Focused on developing world-class solutions for customers and suppliers specifically in electrification of compressors, heat pump system and heating, ventilation & air conditioning (“HVAC”) systems.",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide an array of solutions for customers specifically in electrification of compressors, heat pump system and heating, ventilation & air conditioning (“HVAC”) systems.",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Compressors are key components of the air conditioning cycle. Compressors use the engine’s driving force to draw in and compress refrigerant, which is vaporized via an evaporator using heat from the cabin, then send the high temperature, high pressure refrigerant gas to the condenser.",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "HMTH Practices Corporate Social Responsibility, Focusing on Early Childhood Development",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Premium Content only available in Craft’s Intelligence Portal",
+    "url": "https://craft.co/marelli-holdings/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Share price data provided by IEX",
+    "url": "https://craft.co/marelli-holdings/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Magneti Marelli uses a Desktop NVH Simulator for product development and marketing",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "when communicating with their customers throughout the development process. For their Exhaust Systems department,",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "mension to the process of component design that is more integrated and customer-focused.",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "vehicle market and the aviation sectors. developing from the production of electrical equipment in",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the 1930s, the company started the mass production of radios, before moving into television com-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the production of radios and televisions altogether as they concentrated on automotive markets,",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "producing hi-tech systems and",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "With a turnover of € 4.5 billion in 2009, 32 000 employees, 77 production units, and 26 application",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "centres, Magneti Marelli group has a presence in 18 countries. Recognising that innovation of prod-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ucts and processes is critical, the company reinvests approximately 5.4% of its turnover to support",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "32,000 employees, approximately 3,000 are involved in product innovation and improvement pro-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "demand for more and more advanced products that promote",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "has prompted the companies operating in Magneti Marelli’s",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "gaging their customers in the development process. this ap-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "proach is paying off, and assisting their general drive to sup-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“It provides more than we expected from the demonstration, in terms of what you can do with it,”",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "opment process. “We typically have a visit from customers every week, so they can hear the latest",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the desktop NVH simulator is a powerful marketing tool for",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Magneti Marelli, as it allows them to demonstrate their prod-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "can start by showing them the technical approach and specifi-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Critically, the simulator provides extra context that affects the noise perception of the ‘driver’, as",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "factor in the impressive sound and the functional instrument display, it is easy to be fully absorbed",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "representatives from the manufacturers who are Magneti Marelli’s customers can jury-evaluate the",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "faithfully reproduced",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Both headphones and the surrounding speakers are used, with headphones often preferred for",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Our services include on-site construction management, budget control & optimization, managing and selecting architects, engineers and designers, bidding & contractor selection, permits and approvals, plan review and value engineering, quality control, project scheduling, bank requisitions, estimating project costs & cash flow projections and more..",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Momentum Marketing Agency",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "MARELLI has approximately",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Co-create automotive industry's transformation | Marelli",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Marelli wins two honors at the 2026 Automotive News PACE and PACE Pilot Awards",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Amidst the automotive industry’s most significant transformation in history, Marelli prioritizes innovation and speed.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The next automotive revolution is here.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "マレリ、2026年 Automotive News PACE Awards で2部門受賞",
+    "url": "https://www.marelli.com/jp.html",
+    "pass": 1
+   },
+   {
+    "quote": "これまでGKN AutomotiveおよびDowlais Groupで法務部門の要職を歴任し、直近ではグローバル・ゼネラル・カウンセル兼カンパニー・セクレタリーを務めました",
+    "url": "https://www.marelli.com/jp/company/management-team/john-nicholson.html",
+    "pass": 1
+   },
+   {
+    "quote": "GLOBAL AUTOMOTIVE SYSTEM SUPPLIER",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Plants and R&D Centers",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Highly Marelli has 24 plants and R&D institutions in the world, with its business covering China, Japan, Asia, Europe, and North America.",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/marelli-holdings/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Magneti Marelli is a tier-one supplier to automotive manufacturers throughout the world, developing components such",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the production of radios and televisions altogether as they concentrated on automotive markets,",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to manufacturers is key to gaining and maintaining business,",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "can do. We believe we are the first tier-one automotive supplier to adopt this technology, so it is a",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "representatives from the manufacturers who are Magneti Marelli’s customers can jury-evaluate the",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "sino says, “I was really impressed with the expertise of the technicians.” Learning how to use the",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ing, such as where a manufacturer might experi-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tor positions. It may be caused by the exhaust or",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "investigating other things. It’s also useful for road and tyre noise assessments, and has been used by",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "automotive engineers understand how noise",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Most automotive manufacturers have an associated tuning house, which is another brand that of-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "process between suppliers and manufacturers.",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "At Marelli you are part of an inclusive and diverse team with a global perspective.",
+    "url": "https://www.marelli.com/",
+    "pass": 1
+   },
+   {
+    "quote": "これ以前には、商用車向けブレーキおよびステアリング・システムの分野でNYSE上場企業であるWABCOにてCFOを務めました",
+    "url": "https://www.marelli.com/jp/company/management-team/roberto-fioroni.html",
+    "pass": 1
+   },
+   {
+    "quote": "Helenはダウレイ設立当初から参画し、エグゼクティブ・コミッティの一員として、人材、サステナビリティ、コミュニケーション戦略の構築を指揮し、同社をロンドン上場企業として確立する重要な役割を果たしました",
+    "url": "https://www.marelli.com/jp/company/management-team/helen-redfern.html",
+    "pass": 1
+   },
+   {
+    "quote": "M&A（企業の合併・買収）、ジョイントベンチャーの組成、事業変革など幅広い案件に携わっており、大規模な事業再編や上場企業に関する取引を主導してきました",
+    "url": "https://www.marelli.com/jp/company/management-team/john-nicholson.html",
+    "pass": 1
+   },
+   {
+    "quote": "2017年5月8日上場廃止",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "、同年5月11日付でCKホールディングス株式会社の完全子会社となった",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "大手自動車部品会社としてグループ企業も有し、2017年3月31日時点で34の子会社と、14の",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "までに再上場の構想を有していたが、2019年以降の",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和53年）- 東京証券取引所第2部に上場する",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "（平成17年）- 日産自動車が第三者割当増資を引き受け、日産の連結子会社となる",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "日産自動車が全株式を売却し、当社は日産グループから離脱してKKRの完全子会社となる",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "5月8日 - 東京証券取引所第1部の上場を廃止する",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "5月11日 - CKホールディングスが株式売渡請求により当社の全株式を取得し、同社の完全子会社となる",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "CKホールディングス株式会社による当社株式に係る株式売渡請求を行うことの決定、当該株式売渡請求に係る承認及び当社株式の上場廃止に関するお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "日産が見放した旧カルカンが再上場断念へ、「救世主」も頭を抱えるインフレがとどめを刺した",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "1962年上場の企業",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "We provide an array of solutions for customers specifically in electrification of compressors, heat pump system and heating, ventilation & air conditioning (“HVAC”) systems.",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "201 Garrett Pkwy #1399",
+    "url": "https://craft.co/marelli-holdings/locations",
+    "pass": 3
+   },
+   {
+    "quote": "and Motorsport. Part of the FIat",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "With a turnover of € 4.5 billion in 2009, 32 000 employees, 77 production units, and 26 application",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "32,000 employees, approximately 3,000 are involved in product innovation and improvement pro-",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the simulator sits in a large quiet room where an array of comfortable chairs sits in front of a 60-inch",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "where the driver sits behind an array of three smaller screens and is fully immersed in the scenario –",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "MARELLI Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At MARELLI",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of MARELLI?",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "MARELLI generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does MARELLI have?",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "工場長 - インテリア事業部（日本、苅田）",
+    "url": "https://www.marelli.com/jp/careers/marelli-people-stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "山本昇氏は、XIB 株式会社の最高経営責任者です",
+    "url": "https://www.marelli.com/jp/company/board-of-directors.html",
+    "pass": 1
+   },
+   {
+    "quote": "以前は、BNP パリバ証券東京支店でマネージングディレクター兼投資銀行本部共同本部長を務めていました",
+    "url": "https://www.marelli.com/jp/company/board-of-directors.html",
+    "pass": 1
+   },
+   {
+    "quote": "カルソニックカンセイ株式会社とマニエッティ・マレリ社の経営統合によって2019年に誕生したのが、新たなグローバル自動車部品サプライヤーであるマレリ社です",
+    "url": "https://www.marelli.com/jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "2019 年のカルソニックカンセイ株式会社とマニエッティ・マレリ社の経営統合は、両社の製品ラインナップと地理的ネットワークを高いレベルで相互補完するものでした",
+    "url": "https://www.marelli.com/jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "カルソニックカンセイ社は拠点のある日本からアジアや欧州へとその事業を展開し、インテリアエクスペリエンス (コックピットモジュール／インテリア)、空調システム、熱交換器、コンプレッサーの分野でリーディングカンパニーとしての地位を確立しました",
+    "url": "https://www.marelli.com/jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "この項目では、日本の企業(旧：カルソニックカンセイ)について説明しています",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "に本社を置く、日本の大手",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "、同年5月11日付でCKホールディングス株式会社の完全子会社となった",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "7月7日に東京地裁に簡易再生を申請し、手続き開始の決定を受けた",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "の業績悪化により資金繰りが厳しくなったことから、2025年6月11日に日本の民事再生法ではなく",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和27年）- 日本ラヂヱーター株式会社に社名変更",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和63年）- カルソニック株式会社に社名変更",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和53年）- 東京証券取引所第2部に上場する",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "（平成2年）- 東京証券取引所第1部に指定替えとなる",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "（平成20年）- 東京・中野からさいたま市に本社移転",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "傘下のCKホールディングス株式会社が、議決権所有割合ベースで95.21%の株式を取得する",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "5月8日 - 東京証券取引所第1部の上場を廃止する",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "CKホールディングス株式会社による当社株式に対する公開買付けの結果並びに親会社及び主要株主である筆頭株主の異動に関するお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "CKホールディングス株式会社による当社株式に係る株式売渡請求を行うことの決定、当該株式売渡請求に係る承認及び当社株式の上場廃止に関するお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "マレリホールディングス株式会社 自動車部品製造では過去最大の倒産 民事再生法の適用を申請 負債1兆1856億2600万円",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "マレリ（MARELLI）の日本国内生産拠点再編のお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "日本経済新聞 2019年9月13日",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "東京オートサロンでギネス認定書贈呈式が行われる",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "TEAM IMPULが2025年に向けて東京ラヂエーター製造とメインスポンサー契約を締結",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "pass": 3
+   },
+   {
+    "quote": "ハイリマレリ、日産自動車株式会社様より 『2026 Global Quality Award』を受賞",
+    "url": "https://jp.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "業務は日本、中国、アジアの他の地域、ヨーロッパ、北米に広がっています",
+    "url": "https://jp.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Highly Marelli has 24 plants and R&D institutions in the world, with its business covering China, Japan, Asia, Europe, and North America.",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli is headquartered in Tokyo, 2 Chome-1917 Nisshincho, Japan, and has 26 office locations.",
+    "url": "https://craft.co/marelli-holdings/locations",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "HMEU、MISM 2026に参加しOEMとの協力関係を深化",
+    "url": "https://jp.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "HMEU Strengthens OEM Engagement at MISM 2026",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Highly Marelli - ハイリマレリについて — グローバルレイアウト Highly Marelliは世界で24カ所の工場と研究開発機構を持っています。 業務は日本、中国、アジアの他の地域、ヨーロッパ、北米に広がっています。",
+    "url": "https://jp.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | マレリ - marelli.com — マレリは、自動車産業におけるグローバルな独立技術パートナーであり、イノベーションと卓越した製造技術において確固たる実績を持っています。 モビリティが急速に進化し、グローバルなトレンドがかつてないイノベーションを推進する中、当社はソフトウェアとハードウェアの統合に ...",
+    "url": "https://www.marelli.com/jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "モビリティの未来の共創 | マレリ - marelli.com — マレリ、モータースポーツ・インテリジェンス向けの新データ基盤を 「Professional MotorSport World Expo 2026」で発表",
+    "url": "https://www.marelli.com/jp.html",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli - LinkedIn — Marelli | 499,501 followers on LinkedIn. Co-creating the future of mobility with our customers and technology partners | Marelli is a global mobility technology supplier to the automotive sector ...",
+    "url": "https://www.linkedin.com/company/marelligroup/",
+    "pass": 3
+   },
+   {
+    "quote": "マーレジャパンの評判・口コミ - エン カイシャの評判Highly Marelliシーメンス・エナジー - Wikipedia — マーレジャパン株式会社の総合評価は3.1点です（26人の正社員の回答）。マーレジャパン株式会社で働く社員や元社員が投稿した、給与・年収、勤務時間、休日・休暇、面接などの評判・口コミを161件掲載中。スコアの算出方法については こちら をご確認ください。 Highly Marelli Highly Marelli is a global automotive systems supplier that combines Highly's leading edge in new energy vehicle compressor technology and strong business network with Marelli's automotive inn",
+    "url": "https://en-hyouban.com/company/10001215743/",
+    "pass": 3
+   },
+   {
+    "quote": "Highly Marelli — Highly Marelli Highly Marelli is a global automotive systems supplier that combines Highly's leading edge in new energy vehicle compressor technology and strong business network with Marelli's automotive innovation and global market expertise. The company creates a leading cabin comfort business, focused on developing world-class solutions for customers and suppliers specifically ",
+    "url": "https://www.highly-marelli.com/",
+    "pass": 3
+   },
+   {
+    "quote": "マレリ (企業) - Wikipedia — 同社に買収される前のイタリアの企業については「マニエッティ・マレリ」をご覧ください。 ... マレリ株式会社 （英: Marelli Corporation）は、 埼玉県 さいたま市 に本社を置く、日本の大手 自動車 部品 メーカーである。",
+    "url": "https://ja.wikipedia.org/wiki/マレリ_(企業)",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli Holdings - Wikipedia — On October 22, 2018, Calsonic Kansei announced that it would be merged with components manufacturer Magneti Marelli from Fiat Chrysler Automobiles (FCA), acquired by the parent fund KKR for $7.1 billion (€6.2 billion).",
+    "url": "https://en.wikipedia.org/wiki/Marelli_Holdings",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli Corporate Headquarters, Office Locations and ... - Craft — Marelli Headquarters and Office Locations Marelli is headquartered in Tokyo, 2 Chome-1917 Nisshincho, Japan, and has 26 office locations.",
+    "url": "https://craft.co/marelli-holdings/locations",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | マレリ - marelli.com — マレリは、自動車産業におけるグローバルな独立技術パートナーで、イノベーションと卓越した製造技術において確固たる実績を持っています。次世代自動車のための技術を設計および開発し、ソフトウェア定義型自動車の重要なイネーブラーとしての地位を確立することを目指しています。",
+    "url": "https://www.marelli.com/jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "モビリティの未来の共創 | マレリ - marelli.com — 当社の先進的なソリューションは、コラボレーションと消費者ベースの思考に重点を置き、自動車メーカーに個人の嗜好とライフスタイルに合わせてカスタマイズされたドライビング体験を提供する力を与えます。 共創とは、私たちが顧客、サプライヤー、一流のテクノロジーパートナーとともに作り上げるエンゲージメントモデルです。 それによって、イノベーションやレジリエンス、サステナビリティ、そして実用的な洞察を促すことで、具体的な業績を生み出すのです。 当社は顧客、サプライヤー、パートナーと初期段階から連携し、将来の開発に向けて情報を共有しています。 デザイン主導のエクスペリエンスとデジタルツールによって、マレリのポートフォリオから技術を活用し、共創を促進します。",
+    "url": "https://www.marelli.com/jp.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Marelli reduces project development time by 50% ... — The solution resulted in a 63% decrease in time spent on repetitive tasks and cut overall project development time by 50%. This efficiency gain allowed DriveWorks to help Marelli launch products faster and greatly improve customer satisfaction. View this case study…",
+    "url": "https://www.casestudies.com/company/driveworks/case-study/marelli-cuts-project-development-time-by-50-with-driveworks",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Marelli cuts design time by 50% with DriveWorks — This solution from DriveWorks resulted in a 63% reduction in time spent on repetitive tasks, a lower design error rate, and freed up engineering time for new product development. These improvements led to faster product launches and a significantly improved customer experience. View this case study…",
+    "url": "https://www.casestudies.com/company/driveworks/case-study/marelli-reduces-design-time-by-50-with-driveworks",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli Digital Transformation Journey - Accenture — Marelli’s transformation journey uses digital technologies to improve manufacturing operations.",
+    "url": "https://www.accenture.com/ch-en/case-studies/industry-x-0/marelli",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Magneti Marelli uses a Desktop NVH Simulator for ... — Part of the FIat group, Magneti Marelli mainly works with Fiat companies, but is increasingly widening its customer base to supply all the leading car makers in europe, North and south america, and asia, focusing its efforts especially on intelligent systems for active and passive vehicle safety.",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli accelerating finance transformation | Genpact — Discover how Marelli transformed its finance function, enhancing performance, control, and cost-efficiency with a new center of excellence.",
+    "url": "https://www.genpact.com/case-studies/accelerating-finance-transformation-for-marelli",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli - 2026 Company Profile, Team, Funding, Competitors ...Marelli – Financial Footprint & Growth Factors – 2026Marelli - 2026 Company Profile, Funding & Investors | The ...MARELLI Revenue, Funding & Valuation - prospeo.ioMarelli Holdings 2026 Company Profile: Valuation, Funding ...Marelli: Revenue, Competitors, Alternatives - GrowjoHighly Marelli Revenue, Funding & Valuation - prospeo.io — Oct",
+    "url": "https://tracxn.com/d/companies/marelli/__q5FNCskLualbuLMJWsi6xLS6AXD6WLXmOSuq-7GtFMY",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli – Financial Footprint & Growth Factors – 2026 — Discover Marelli's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/marelli",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli - 2026 Company Profile, Funding & Investors | The ... — Oct 19, 2026 · Marelli is a Transportation, Automotive & Logistics company based in Saitama, Japan, founded in 1919. It has raised $1.21B across 28 funding rounds.",
+    "url": "https://www.thecompanycheck.com/company/b/marelli/q4pbayf5urp8wdqew",
+    "pass": 3
+   },
+   {
+    "quote": "MARELLI Revenue, Funding & Valuation - prospeo.io — MARELLI generates an estimated annual revenue of $1,368,880. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli Holdings 2026 Company Profile: Valuation, Funding ...Marelli: Revenue, Competitors, Alternatives - GrowjoHighly Marelli Revenue, Funding & Valuation - prospeo.io — Nov 18, 2026 · Information on valuation, funding, acquisitions, investors, and executives for Marelli Holdings. Use the PitchBook Platform to explore the full profile. Marelli top competitors are Nikola Motor Company, EchoPark A",
+    "url": "https://pitchbook.com/profiles/company/82871-92",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Telephone: +45 77 41 20 00 · Fax: +45 45 80 14 05 · www.bksv.com · info@bksv.com",
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "3年で2度の破綻劇！自動車部品大手のマレリ、なぜ米連邦破産法第11条... Jun 20, 2025 · 【楽天市場】【エントリーでポイント10倍!マラソン期間中】 マレリー Marelli MR404 ビジネス メンズシューズ 靴 MADE IN JAPAN 日本製 ダークブラウン 茶：高級靴 Discount Shop precious MARELLI 超軽量 マレリー ボロネーゼ製法。",
+    "url": "https://note.com/cute_plover378/n/n0f7b6c5b6bca",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Marelli (@MarelliTech) / X As we welcome the Year of the Horse, we celebrate the energy, resilience, and forward momentum that this symbol represents. At #Marelli, these qualities inspire us as we work together to shape the future of mobility. Wishing you a successful and prosperous year ahead.",
+    "url": "https://x.com/MarelliTech",
+    "pass": 3
+   },
+   {
+    "quote": "Magneti Marelli Parts & Services (@MMarelli_PS) / X Magneti Marelli Parts & Services strengthens its engine timing portfolio with new Timing Chain Kits, Super-Kits, VVT phasers and OCV valves, expanding vehicle coverage and supporting comprehensive repair solutions for modern engines.",
+    "url": "https://x.com/MMarelli_PS",
+    "pass": 3
+   },
+   {
+    "quote": "marelli (@beautifulpop) / X Mention Follow PostsPosts RepliesReplies RepostsReposts MediaMedia marelli @beautifulpop Mar 12",
+    "url": "https://x.com/beautifulpop",
+    "pass": 3
+   },
+   {
+    "quote": "Mary Marelli (@MarelliMary) / Posts / X Mary Marelli (@MarelliMary) - Posts - Author! Mom and Oma. What could be more special than that? | X (formerly Twitter)",
+    "url": "https://x.com/MarelliMary",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli (@jianamarelli) / X https://t.co/7DKD1GGw83",
+    "url": "https://x.com/jianamarelli",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Marelli - FacebookMarelli Exclusive Boutique - FacebookMarelli Cafe | Birkirkara - FacebookFacebookMarelli O ambiente motiva - FacebookMarelli e Pozzi Srl | Gavirate - FacebookMarelli spa - Facebook Nov 8, 2026 · At Marelli, we keep working to build a workplace where people feel respected, supported and able to speak openly. Today, listen to yourself and, if you can, to someone else. Oct 16, 2026 ",
+    "url": "https://www.facebook.com/MarelliTech/",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli Exclusive Boutique - FacebookMarelli Cafe | Birkirkara - FacebookFacebookMarelli O ambiente motiva - FacebookMarelli e Pozzi Srl | Gavirate - FacebookMarelli spa - Facebook Oct 16, 2026 · Marelli Exclusive Boutique. 1,451 followers · 97 talking about this. Luxury Couture Bridal and Special Occasion Gowns. Marelli Cafe, Birkirkara. 13,427 followers · 86 talking about this · 1,243 were here.",
+    "url": "https://www.facebook.com/MarelliExclusive/",
+    "pass": 3
+   },
+   {
+    "quote": "Marelli Cafe | Birkirkara - FacebookFacebookMarelli O ambiente motiva - FacebookMarelli e Pozzi Srl | Gavirate - FacebookMarelli spa - Facebook Marelli Cafe, Birkirkara. 13,427 followers · 86 talking about this · 1,243 were here. Little cafe serving breakfast, lunch and homemade treats When this happens, it's usually because the owner only shared it with a small group of people, changed who can se",
+    "url": "https://www.facebook.com/marellicafee/",
+    "pass": 3
+   },
+   {
+    "quote": "FacebookMarelli O ambiente motiva - FacebookMarelli e Pozzi Srl | Gavirate - FacebookMarelli spa - Facebook When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. O Marelli Universe é um convite para ir além, aproximando profissionais da arquitetura e do design da nossa essência, dos nossos processos e das possibi",
+    "url": "https://www.facebook.com/MarelliTechNA/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Makoto Ishibashi - Marelli - Senior Vice President | LinkedInMarelli on X: \"マレリ取締役 副社長執行役員COO の藤井 司は本日、日...Marelli Taps Auto Veterans to Steer Chapter 11 Exit and EV ... Marelli - Senior Vice President · 職歴: Knorr Bremse Commercial Vehicle System Japan Ltd · 場所: 日本 · LinkedInのつながり214人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでMakoto Ishibashiさんのプロフィールを閲覧しましょう。 Mar 8, 2021 · マレリ取締役 副社長執行役員COO の藤井 司は",
+    "url": "https://jp.linkedin.com/in/makoto-ishibashi-1a57ba9a",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.marelli.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/careers/marelli-people-stories.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/management-team.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/board-of-directors.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/suppliers.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/management-team/laurent-favre.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/management-team/roberto-fioroni.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/management-team/helen-redfern.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/management-team/serena-salame.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/company/management-team/john-nicholson.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/careers.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/careers/join-us.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/careers/culture-and-values.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marelli.com/jp/careers/fraudulent-jobs.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.highly-marelli.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/marelligroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en-hyouban.com/company/10001215743/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highly-marelli.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%AA_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Marelli_Holdings",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/marelli-holdings/locations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/driveworks/case-study/marelli-cuts-project-development-time-by-50-with-driveworks",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/driveworks/case-study/marelli-reduces-design-time-by-50-with-driveworks",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.accenture.com/en/services/digital-engineering-manufacturing?country=US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bksv.com/media/doc/bn1109.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/marelli/__q5FNCskLualbuLMJWsi6xLS6AXD6WLXmOSuq-7GtFMY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/marelli",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/marelli/q4pbayf5urp8wdqew",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/marelli-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cute_plover378/n/n0f7b6c5b6bca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MarelliTech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MMarelli_PS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/beautifulpop",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MarelliMary",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MarelliTech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MarelliExclusive/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/marellicafee/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MarelliTechNA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/makoto-ishibashi-1a57ba9a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MarelliTech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/jianamarelli",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Marelli",
+   "results": [
+    "https://ja.wikipedia.org/wiki/MALLIKA",
+    "https://grokipedia.com/page/michele_marelli"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "株式会社Marelli",
+   "results": [
+    "https://ja.wikipedia.org/wiki/マレリ_(企業)",
+    "https://en.wikipedia.org/wiki/Marelli_Holdings",
+    "https://ja.wikipedia.org/wiki/マニエッティ・マレリ",
+    "https://www.marelli.com/jp/company.html",
+    "https://www.marelli.com/",
+    "https://jp.highly-marelli.com/company-profile-and-history.html",
+    "https://www.marelli.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marelli 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/マレリ_(企業)",
+    "https://jp.highly-marelli.com/",
+    "https://www.marelli.com/jp/company.html",
+    "https://www.marelli.com/jp.html",
+    "https://www.jp.mahle.com/ja/",
+    "https://o9solutions.com/ja/articles/event-report-marelli-go-and-see-japan-2025",
+    "https://www.jp.mahle.com/ja/mahle-in-japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marelli 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://www.linkedin.com/company/marelligroup/",
+    "https://en-hyouban.com/company/10001215743/",
+    "https://www.highly-marelli.com/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.marelli.com/jp/company.html",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marelli Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/マレリ_(企業)",
+    "https://en.wikipedia.org/wiki/Marelli_Holdings",
+    "https://craft.co/marelli-holdings/locations",
+    "https://www.marelli.com/jp/company.html",
+    "https://www.marelli.com/jp.html",
+    "https://jp.highly-marelli.com/",
+    "https://www.marelli.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marelli manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/driveworks/case-study/marelli-cuts-project-development-time-by-50-with-driveworks",
+    "https://www.casestudies.com/company/driveworks/case-study/marelli-reduces-design-time-by-50-with-driveworks",
+    "https://www.accenture.com/ch-en/case-studies/industry-x-0/marelli",
+    "https://www.bksv.com/media/doc/bn1109.pdf",
+    "https://www.genpact.com/case-studies/accelerating-finance-transformation-for-marelli",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/magneti-marelli.pdf",
+    "https://ansys.synopsys.com/resource-center/case-study/marelli"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marelli white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.disneyplus.com/welcome/partner-program",
+    "https://www.merriam-webster.com/dictionary/reseller"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marelli founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/marelli/__q5FNCskLualbuLMJWsi6xLS6AXD6WLXmOSuq-7GtFMY",
+    "https://compworth.com/company/marelli",
+    "https://www.thecompanycheck.com/company/b/marelli/q4pbayf5urp8wdqew",
+    "https://prospeo.io/c/marelli-revenue",
+    "https://pitchbook.com/profiles/company/82871-92",
+    "https://growjo.com/company/Marelli",
+    "https://prospeo.io/c/highly-marelli-revenue"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Marelli",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/cute_plover378/n/n0f7b6c5b6bca",
+    "https://note.com/nrating_kk/n/nc6980b8b7f21?hl=en",
+    "https://note.com/dopodomani/n/n91549391a0f1",
+    "https://note.com/huge_acacia4916/n/n1aa08b7c527f?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Marelli",
+   "results": [
+    "https://x.com/MarelliTech",
+    "https://x.com/MMarelli_PS",
+    "https://x.com/beautifulpop",
+    "https://x.com/MarelliMary",
+    "https://x.com/mrllcu",
+    "https://x.com/LucaMarelli72",
+    "https://x.com/MareliSystems"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Marelli",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Marelli",
+   "results": [
+    "https://www.facebook.com/MarelliTech/",
+    "https://www.facebook.com/MarelliExclusive/",
+    "https://www.facebook.com/marellicafee/",
+    "https://www.facebook.com/MarelliTechNA/",
+    "https://www.facebook.com/MarelliOficial/",
+    "https://www.facebook.com/marelliepozzi/",
+    "https://www.facebook.com/marellispa/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marelli note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://jp.linkedin.com/in/makoto-ishibashi-1a57ba9a",
+    "https://briefglance.com/articles/marelli-taps-auto-veterans-to-steer-chapter-11-exit-and-ev-pivot",
+    "https://www.marelli.com/jp/company/board-of-directors.html",
+    "https://www.marelli.com/jp/company/management-team.html",
+    "https://x.com/marellitech/status/1368937349254680580"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marelli X 投稿",
+   "results": [
+    "https://x.com/MarelliTech",
+    "https://www.instagram.com/marelli.x/",
+    "https://www.instagram.com/marellitech/",
+    "https://x.com/jianamarelli",
+    "https://www.marelli.com/jp/company.html",
+    "https://www.marelli.com/jp.html",
+    "https://yamanaka-bengoshi.jp/2026/11/10/marelli-chapter11-kankashinri-tsuchi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部33頁・検索14回）"
+ }
+}

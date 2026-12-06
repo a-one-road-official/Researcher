@@ -1,0 +1,341 @@
+{
+ "name": "Industria Lighting Group B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T05:24:56.576069+00:00",
+ "official_url": "https://www.industria.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ", onze 'fit & forget' oplossing die superieure koeling combineert met uitzonderlijke lichtprestaties. Deze armaturen zijn ontworpen voor diverse omgevingen en klaar voor de toekomst, in Nederland en daarbuiten.",
+    "url": "https://www.industria.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "die naadloos aansluiten op uw specifieke projecteisen. Wij denken mee over functionaliteit, design en bovenal: circulariteit.",
+    "url": "https://www.industria.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "centraal. Elk product wordt met zorg ontworpen, geproduceerd en getest om een betrouwbare en duurzame prestatie te garanderen. Wilt u meer weten over hoe we uw visie kunnen omzetten in een tastbare oplossing? Neem contact op met onze vertegenwoordigers, of bezoek direct onze productpagina.",
+    "url": "https://www.industria.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Bekijk onze producten",
+    "url": "https://www.industria.nl/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.industria.nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://industria.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ral-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industria.co.jp/introduction-results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digima-japan.com/knowhow/indonesia/d-globalbusiness-250312.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanmina.com/pr_resource/global-supply-chain-redesign-to-achieve-consistent-10-day-system-delivery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tridium.com/content/dam/tridium/en/documents/document-lists/case-study/2024-0031-CaseStudy-FactoryLighting-Leap.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanmina.com/pr_resource/on-time-delivery-and-high-quality-manufacturing-of-advanced-led-lighting-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://arecontvision.com/reseller-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/industria-78e5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Industria-Lighting-Group-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/industria-04ec",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/industria",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Industria Lighting Group B.V. 日本 導入",
+   "results": [
+    "https://www.industria.nl/",
+    "http://www.industria.co.jp/",
+    "http://ral-japan.co.jp/",
+    "https://industria.co.jp/introduction-results/",
+    "https://www.ngl-j.com/",
+    "https://www.liberty-lighting.com/",
+    "https://www.eikol.co.jp/topics_999.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industria Lighting Group B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.digima-japan.com/knowhow/indonesia/d-globalbusiness-250312.php",
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.benichu.com/network/group_overseas/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.marriott.com/ja/marriott/aboutmarriott.mi",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://ltg.jp/",
+    "https://www.lynnbelys.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Industria Lighting Group B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Industria Lighting Group B.V. manufacturing customer case study",
+   "results": [
+    "https://www.sanmina.com/media-center/case-studies/industrial/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.tridium.com/content/dam/tridium/en/documents/document-lists/case-study/2024-0031-CaseStudy-FactoryLighting-Leap.pdf",
+    "https://www.sanmina.com/media-center/case-studies/led/",
+    "https://www.luminatelightinggroup.com/post/led-lighting-heavy-industrial-operations-case-studies",
+    "https://commercialledlights.com/case-studies/",
+    "https://lsicorp.com/adl/case-studies/case-study-2-industrial-lighting/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industria Lighting Group B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://arecontvision.com/reseller-partner-program",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://learn.microsoft.com/en-us/partner-center/customers/indirect-provider-tasks-in-partner-center",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industria Lighting Group B.V. founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/industria-78e5",
+    "https://www.datocapital.nl/companies/Industria-Lighting-Group-Bv.html",
+    "https://www.crunchbase.com/organization/industria-04ec",
+    "https://www.cbinsights.com/company/industria/financials",
+    "https://rocketreach.co/industria-lighting-group-bv-profile_b45fc25afc68abbb",
+    "https://prospeo.io/c/industria-vzw-revenue",
+    "https://pitchbook.com/profiles/company/124260-49"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Industria Lighting Group B.V.",
+   "results": [
+    "https://note.com/uraraaonami/n/n815b879f18b9?hl=en",
+    "https://note.com/hideo1114/n/nb1ab12664a2c?hl=en",
+    "https://note.com/gostockexchange/n/n9a08ae73806a?hl=en",
+    "https://note.com/china_case/n/n3405836a4e92?hl=en",
+    "https://note.com/yuusuke1012/n/n999a60ef3757",
+    "https://note.com/draft_candidate/n/nb6eb09592c5f",
+    "https://note.com/templatehubfree/n/n92850c075e8b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Industria Lighting Group B.V.",
+   "results": [
+    "https://x.com/DLightingG",
+    "https://x.com/Lightgrouptech",
+    "https://jf.x.com/images/media-preview/2102983442371932504",
+    "https://jf.x.com/images/media-preview/1728755347442245936",
+    "https://x.com/uslightinggrp",
+    "https://x.com/ILMVFX",
+    "https://x.com/prism_lighting"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Industria Lighting Group B.V.",
+   "results": [
+    "https://www.linkedin.com/company/industria-lighting",
+    "https://www.linkedin.com/company/industria-technische-verlichting-b.v.",
+    "https://ca.linkedin.com/company/linea-light-group",
+    "https://nl.linkedin.com/posts/industria-lighting_verlichtingsproducten-van-industria-lighting-activity-7376246587691528192-v-ZK",
+    "https://be.linkedin.com/company/brands-group-b-v-",
+    "https://nl.linkedin.com/in/joaquin-doggen-6a0b7438",
+    "https://in.linkedin.com/company/g&g-led"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Industria Lighting Group B.V.",
+   "results": [
+    "https://www.facebook.com/hlgbv/",
+    "https://www.facebook.com/IndustrialLightNL/",
+    "https://www.facebook.com/p/Industria-Group-100084726005958/",
+    "https://www.facebook.com/industriallightandmodeling/",
+    "https://www.facebook.com/LIGHTINGG/",
+    "https://www.facebook.com/luxionagroup/",
+    "https://www.facebook.com/ILPinc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industria Lighting Group B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.datocapital.nl/companies/Industria-Lighting-Group-Bv.html",
+    "https://www.industria.nl/",
+    "https://www.linkedin.com/company/industria-lighting",
+    "https://www.linkedin.com/company/industria-technische-verlichting-b.v.",
+    "https://www.datocapital.nl/companies/Industria-Horti-Lighting-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/industria-lighting-group-bv-nl04799726"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industria Lighting Group B.V. X 投稿",
+   "results": [
+    "https://www.instagram.com/industrialighting/",
+    "https://www.industria.nl/",
+    "https://www.datocapital.nl/companies/Industria-Lighting-Group-Bv.html",
+    "https://x.com/INDUSTRIA_game/status/1839361404899643770",
+    "https://www.linkedin.com/company/industria-lighting",
+    "https://www.fme.nl/onze-leden/industria-lighting-group-bv",
+    "https://indelaguegroup.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

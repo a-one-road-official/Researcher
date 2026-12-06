@@ -1,0 +1,917 @@
+{
+ "name": "KSB",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T05:44:54.780139+00:00",
+ "official_url": "https://www.ksb.com/de-de",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "USA, United States",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.ksb.com/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "steuern und sichern Ihre Prozesse – in jeder Anwendung.",
+    "url": "https://www.ksb.com/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "KSB SupremeServ entdecken",
+    "url": "https://www.ksb.com/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "Übersicht über alle Nettopreise und die Produktverfügbarkeit",
+    "url": "https://www.ksb.com/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "Digitale Produktkonfiguration",
+    "url": "https://www.ksb.com/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "Jede Woche neue Insights – technisch fundiert und praxisnah",
+    "url": "https://www.ksb.com/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "Hya-Rain & Hya-Rain N: Produktsicherheitsrückruf",
+    "url": "https://www.ksb.com/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "die Ihre Prozesse am Laufen hält.",
+    "url": "https://www.ksb.com/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "Through its pumps, valves and services, KSB ensures worldwide that clean water keeps flowing, energy is available and industrial plants operate reliably. We improve people’s lives by striving to provide",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "countries where KSB is represented",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "With over 150 locations worldwide, we combine a global presence with a clear focus on our customers. We listen to our customers, understand their challenges and develop tailored solutions.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "We are committed to sustainable technologies, promote fair working conditions and comply with legal requirements worldwide. At the same time, we support our customers in achieving their sustainability goals.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "By harnessing our curiosity, courage and creativity, we develop innovations that solve our customers’ challenges, delivering tailored products and services that boost efficiency and create competitive advantages.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "Our mission statement and principles",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "We are delighted to have big-wave surfer Natxo González on board as a partner. His values and global presence make him the perfect ambassador for KSB.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "The right products for your requirements",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "Discover our product portfolio",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "and predictive maintenance ensure the highest level of reliability.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "As a global company, we know that success also means taking responsibility. That is why we combine profitable growth with an active commitment to society and the environment.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "A career with KSB is more than just a job. It means being part of a team that overcomes challenges together, grows across borders and truly makes a difference. Visit our careers page to get to know the people behind KSB and discover the opportunities available to you.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "Product safety recall of older rainwater harvesting systems",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "The onboarding phase for KSB’s switch from the previous MPLS network to the new SD-WAN platform began in September 2019. Over the next few months, GTT worked with KSB to develop a custom-fit solution to deploy SD-WAN across its sites. It was essential to build an agile and future-proof infrastructure that could grow in line with the company’s requirements.",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Based on the successful implementation of the project and the reliable connectivity service from GTT, KSB is already planning further cooperation projects.",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "products and services",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "KSB has been growing continuously since it was founded in 1871. Today the Group has a presence on all continents with its own sales and marketing companies, manufacturing facilities, and service operations. More than 14,500 employees generate annual consolidated sales revenue of almost two billion euros.",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Staffordshire University Students' Union",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ksb Us has approximately",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "October is the month to get next year's version of the Super Organizer planner. I glue the newly purchased next year's version into the accordion-style schedule book. It shows two weeks per spread, and if you open the accordion, you can see more than two months at a glance. I've liked it and used it for over 20 years.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I can't let my family member's \"fan activity carrot\" that I write in the accordion get the better of me. I go to my part-time job four days a week, and if I dangle a \"carrot\" on one of the remaining three days, it will create a rhythm with the pre- and post-tasks. The accordion will also get filled.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KSB - 150年の歴史を持つ、世界有数のポンプメーカー | KSB — ポンプ・バルブのKSB : お客様に最高の製品を 弊社のポンプ・バルブは優れた効率性を持ち幅広い用途に適しております。 ポンプでは標準的な水ポンプであるEtanorm をはじめとする数々のシリーズを設けております。",
+    "url": "https://www.ksb.com/ja-jp",
+    "pass": 3
+   },
+   {
+    "quote": "KSB in Japan I KSB Ltd | KSB — When it comes to pumps, valves and related services, the Japan industry relies on KSB Ltd. Learn all about our company and its history, products and extensive service portfolio.",
+    "url": "https://www.ksb.com/en-jp/about-ksb",
+    "pass": 3
+   },
+   {
+    "quote": "KSB瀬戸内海放送 — 会社見学 KSB交通安全キャンペーン 夏の高校野球 高校バスケットボール ウインターカップ Park KSBアプリ ドキュメンタリー映画「OiBokkeShi 99歳の看板俳優」 企業対抗ゴルフ大会 KSB杯 企業紹介 経営理念・クレド 会社概要 「民間放送ガバナンス指針」に基づく ...",
+    "url": "https://www.ksb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KSB - 150年の歴史を持つ、世界有数のポンプメーカー — 革新的な研究開発により、KSB はお客様のさまざまな要求にお応えすることが可能です。 有名なポンプメーカーとして、KSB には長年にわたる経験と技術的なノウハウが備わっています。 ポンプ・バルブのKSB : お客様に最高の製品を",
+    "url": "https://live-resources-e2e-sales.ksb.com/ja-jp",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社KSB｜国際物流のコスト削減を実現します｜国際Ksb | 日本 - yusaki.ne.jp株式会社 KSBソリューション — About 株式会社KSBの強み 総合物流企業ならではの 物流サービスをご案内いたします。 当社は総合物流サービスの専門家として、 物流コスト削減はもちろんのこと、 通関業者のノウハウも駆使し、 迅速かつ高品質な国際物流サービスをご提供いたします。 日本 で Ksb の製品を購入するにはどうすればよいですか？ Ksb の製品は ユサキ・オートメーション合同会社 で購入できます。 幅広い種類のオリジナル Ksb 製品を取り揃え、お客様の産業ニーズにお応えします。 株式会社 KSBソリューションサイト。 防災業界における特殊なニーズをふまえ、商品・サービスの企画・調達に関する高効率で付加価値の高い総合的なソリューションサービスをご提供し、企業の競争力のさらなる",
+    "url": "https://ksb-logi.com/",
+    "pass": 3
+   },
+   {
+    "quote": "KSB – A global champion for pumps and valves | KSB — Through its pumps, valves and services, KSB ensures worldwide that clean water keeps flowing, energy is available and industrial plants operate reliably.",
+    "url": "https://go.ksb.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Setonaikai Broadcasting - Wikipedia — Setonaikai Broadcasting Co., Ltd. (株式会社瀬戸内海放送, Kabushiki-gaisha Setonaikai Hōsō; KSB) is a TV station broadcasting in Kagawa and Okayama Prefectures. It is a member station of the All-Nippon News Network (ANN).",
+    "url": "https://en.wikipedia.org/wiki/Setonaikai_Broadcasting",
+    "pass": 3
+   },
+   {
+    "quote": "KSB - 150年の歴史を持つ、世界有数のポンプメーカー | KSB — KSBは世界有数のポンプ・バルブメーカーとして、様々な用途に合わせたカスタムメイドのポンプソリューションとサービスを提供しています。",
+    "url": "https://www.ksb.com/ja-jp",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Ltd. - japan.ahk.de — KSB Ltd. is the Japanese subsidiary of KSB SE & Co. KGaA, a German manufacturer of industrial pumps and valves. The company provides high-quality centrifugal pumps and valves for domestic and international industries, serving a wide range of sectors including energy, chemical, water and wastewater, and construction.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/ksb-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Company | LinkedIn — KSB has been growing continuously since it was founded in 1871. Today the Group has a presence on all continents with its own sales and marketing companies, manufacturing facilities and service...",
+    "url": "https://jp.linkedin.com/company/ksb",
+    "pass": 3
+   },
+   {
+    "quote": "Success Stories | KSB — Learn how KSB mastered the challenges of a complex plant upgrade with innovative technology, innovative installation techniques and customer-focused service to transform Alexandria's treatment plant into a future-ready facility that is already planning the next expansion phase.",
+    "url": "https://www.ksb.com/en-us/about-ksb/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "From Eight Months to Nine Weeks: KSB Accelerates Impeller ... — By combining KSB’s application and process expertise with the production capabilities of the EOS M 400-4, the project shows how 3D printing for energy applications can provide a qualified production route for critical spare parts when conventional manufacturing lead times are too long.",
+    "url": "https://www.eos.info/industries/customer-success-stories/energy/ksb-accelerates-impeller-production-with-am",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Case Study | GTT — KSB partnered with GTT to deliver a more secure and reliable network. Read the case study now.",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: KSB Group achieves 40% faster cycle times and ... — KSB Group, a global leader in pumps, valves and related systems with about 14,000 employees and more than 30 manufacturing sites worldwide, faced pressure to shorten production time for complex molds while maintaining quality.",
+    "url": "https://www.casestudies.com/company/3dsystems/case-study/ksb-group-reduces-mold-design-and-production-cycle-times-by-40-with-cimatron-cadcam-software",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: KSB achieves nine-week impeller production with ... — EOS GmbH's technology enabled KSB to complete and deliver all 14 parts in just nine weeks, a drastic reduction from the expected multi-month wait. This successful project not only met the immediate customer need but also resulted in a follow-up order. View this case study…",
+    "url": "https://www.casestudies.com/company/eos-gmbh/case-study/ksb-delivers-14-impeller-blanks-in-9-weeks-with-eos-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Financial reports – our quarterly and annual reports | KSB — Mar 31, 2026 · Current and previous financial statements of KSB SE & Co. KGaA are available to download here. Half-year financial reports, interim reports and annual reports of the KSB Group at a glance: as downloads, online reports or for mail order.",
+    "url": "https://www.ksb.com/en-global/investor-relations/financial-reports",
+    "pass": 3
+   },
+   {
+    "quote": "Ksb Us Revenue, Funding & Valuation - prospeo.io — KSB has been growing continuously since it was founded in 1871. Today the Group has a presence on all continents with its own sales and marketing companies, manufacturing facilities, and service operations.",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KSB SE & Co - 2026 Company Profile, Team, Funding ... - Tracxn — Nov 26, 2026 · KSB SE & Co is a public company based in Frankenthal (Germany), founded in 1871 by Friedrich Schanzlin, Jakob Becker and Johannes Klein. It operates as a Manufacturer of industrial pumps and valves for fluid transfer applications.",
+    "url": "https://tracxn.com/d/companies/ksb-se-co/__Xr1heTVJgcxghwxxhWsx0m0LZRL7xQHglcW-qFhcnWc",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Limited – Overview – Funding, Revenue & Growth – 2026 — KSB has been growing continuously since it was founded in 1871. Today the Group has a presence on all continents with its own sales and marketing companies, manufacturing facilities and service operations. More than 15,600 employees generate annual consolidated sales revenue of two billion euros.",
+    "url": "https://compworth.com/company/ksb-limited",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Company: Employees, Headcount Growth, Org Chart, Layoffs ... — KSB SE & Co. KGaA, commonly known as KSB Company, is a global manufacturer of pumps, valves, and related systems. Founded in 1871 in Frankenthal, Germany, KSB has grown into a family-owned enterprise with over 15,000 employees and operates 27 production locations worldwide.",
+    "url": "https://6figr.com/company/ksb-company",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Through its pumps, valves and services, KSB ensures worldwide that clean water keeps flowing, energy is available and industrial plants operate reliably. We improve people’s lives by striving to provide",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "KSB modernizes its IT infrastructure for connected manufacturing with GTT",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "KSB SE & Co. KGaA, headquartered in Frankenthal, Germany, is a leading manufacturer of pumps, valves and associated services with annual sales of more than 2.2 billion euros.",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "A network for global manufacturing and supply chains",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "“The future of manufacturing relies on us being ever more connected, and working with our new, secure and flexible network from GTT is already opening up exciting opportunities for KSB and our customers.”",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Röchling Automotive Case Study",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": ": Röchling Automotive Case Study",
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KSB has been growing continuously since it was founded in 1871. Today the Group has a presence on all continents with its own sales and marketing companies, manufacturing facilities, and service operations. More than 14,500 employees generate annual consolidated sales revenue of almost two billion euros.",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "sales revenue in 2025 (EUR)",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "A career with KSB is more than just a job. It means being part of a team that overcomes challenges together, grows across borders and truly makes a difference. Visit our careers page to get to know the people behind KSB and discover the opportunities available to you.",
+    "url": "https://www.ksb.com/en-global",
+    "pass": 3
+   },
+   {
+    "quote": "Ksb Us Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Ksb Us",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KSB has been growing continuously since it was founded in 1871. Today the Group has a presence on all continents with its own sales and marketing companies, manufacturing facilities, and service operations. More than 14,500 employees generate annual consolidated sales revenue of almost two billion euros.",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Ksb Us?",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ksb Us generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Ksb Us have?",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "My family member's schedule is written on the living room calendar. It's already filled out six months in advance. Her favorite is a B.League team, and it's filled with the schedule for going to watch games with our second daughter. Since we'll be eating out then, I have to arrange my own meals. This is what fills the empty spaces in my accordion.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I decided to dangle a \"carrot\" once a week.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I can't let my family member's \"fan activity carrot\" that I write in the accordion get the better of me. I go to my part-time job four days a week, and if I dangle a \"carrot\" on one of the remaining three days, it will create a rhythm with the pre- and post-tasks. The accordion will also get filled.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Takashi Atoda's recent book, \"90 Years Old, Living Alone as a Man,\" there was a mention of the \"importance of Kyouyou.\" It's not \"education\" (kyouyou), but \"things to do today\" (kyou, you). It's a humorous way of saying that if you have things you need to do, a feeling of wanting to do your best will emerge. Yes, a \"carrot\" is one of those things.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Should I go see the autumn leaves at Mount Tanigawa this weekend? That's perfect; my family member and daughter's carrot is watching a game in Nagoya.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Moriryu Bldg. 6F, 1-3-9 Shibakoen, Minato-ku, Tokyo 105-0011",
+    "url": "https://japan.ahk.de/en/membership/member-directory/ksb-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | ジェネレーティブデザインによる3DプリントLNG気化器が、実地試験で測定不確かさを50％以上低減",
+    "url": "https://www.eos.info/ja/industries/customer-success-stories/energy/ksb-accelerates-impeller-production-with-am",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Carrot｜ksb東風堂 - note（ノート） October is the month to get next year's version of the Super Organizer planner. I glue the newly purchased next year's version into the accordion-style schedule book. It shows two weeks per spread, and if you open the accordion, you can see more than two months at a glance. I've liked it and use",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "October is the month to get next year's version of the Super Organizer planner. I glue the newly purchased next year's version into the accordion-style schedule book. It shows two weeks per spread, and if you open the accordion, you can see more than two months at a glance. I've liked it and used it for over 20 years.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When I was working, my schedule would be almost completely filled once I wrote everything in. Now, it's as if the colors have inverted, and it's full of empty space. Appointments and plans are sparse, and there are even months without a single drinking party. I don't even open the accordion anymore. It's not like things are filled up that far in advance.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "My family member's schedule is written on the living room calendar. It's already filled out six months in advance. Her favorite is a B.League team, and it's filled with the schedule for going to watch games with our second daughter. Since we'll be eating out then, I have to arrange my own meals. This is what fills the empty spaces in my accordion.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I decided to dangle a \"carrot\" once a week.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I can't let my family member's \"fan activity carrot\" that I write in the accordion get the better of me. I go to my part-time job four days a week, and if I dangle a \"carrot\" on one of the remaining three days, it will create a rhythm with the pre- and post-tasks. The accordion will also get filled.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Takashi Atoda's recent book, \"90 Years Old, Living Alone as a Man,\" there was a mention of the \"importance of Kyouyou.\" It's not \"education\" (kyouyou), but \"things to do today\" (kyou, you). It's a humorous way of saying that if you have things you need to do, a feeling of wanting to do your best will emerge. Yes, a \"carrot\" is one of those things.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Should I go see the autumn leaves at Mount Tanigawa this weekend? That's perfect; my family member and daughter's carrot is watching a game in Nagoya.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Well, what should I do for the rest? Maybe I'll decide on a day for a haircut.",
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KSB US - LinkedIn KSB US | 34,207 followers on LinkedIn. KSB US is a member of the KSB family of companies and combines innovative technology and excellent service to provide intelligent solutions. This approach ...",
+    "url": "https://www.linkedin.com/company/ksb-us",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Company - LinkedIn KSB Company | 237,588 followers on LinkedIn. ABOUT KSB KSB is one of the world’s leading suppliers of pumps, valves and related systems. KSB combines innovative technology and excellent service ...",
+    "url": "https://www.linkedin.com/company/ksb/",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Tech Pvt. Ltd. | LinkedIn KSB Tech Pvt. Ltd. | 11,142 followers on LinkedIn. For Us, Technology is Both - A Passion and An Obligation | **FOLLOW OUR COMPANY PAGE FOR JOB-RELATED UPDATES. PLEASE NOTE THAT KSB TECH PVT. LTD.",
+    "url": "https://in.linkedin.com/company/ksb-tech-pvt-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Pakistan - LinkedIn KSB Pakistan | 14,800 followers on LinkedIn. Pumps . Valves . Service | “KSB Group” finds its origin in Frankenthal, Germany and is a leading international supplier of pumps, valves and related systems for industrial applications, building services, process engineering, energy conversion, water treatment, water transport, solids transportation and other related applications",
+    "url": "https://pk.linkedin.com/company/ksb-pumps-company-limited-pakistan",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "KSB Solutions in the USA - FacebookKSB Company | Frankenthal - FacebookFacebook - log in or sign upKSB Contracting, LLC | Gulfport MS - FacebookKSB Performance - FacebookFacebookKSB GIW, Inc. | Grovetown GA - Facebook KSB Solutions in the USA. 3,645 followers · 206 talking about this · 31 were here. Learn about the fascinating world of KSB, Inc. KSB Company, Frankenthal. 114,146 followers · 1,604 ",
+    "url": "https://www.facebook.com/KSBUSA/",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Company | Frankenthal - FacebookFacebook - log in or sign upKSB Contracting, LLC | Gulfport MS - FacebookKSB Performance - FacebookFacebookKSB GIW, Inc. | Grovetown GA - Facebook KSB Company, Frankenthal. 114,146 followers · 1,604 talking about this. Welcome to the official page of the KSB Group – a leading supplier of pumps, valves and services Create an account or log into Facebook. Connect ",
+    "url": "https://www.facebook.com/KSB.Company/",
+    "pass": 3
+   },
+   {
+    "quote": "KSB Contracting, LLC | Gulfport MS - FacebookKSB Performance - FacebookFacebookKSB GIW, Inc. | Grovetown GA - Facebook Jul 15, 2026 · KSB Contracting, LLC, Gulfport. 258 likes. KSB Contracting, LLC specializes in designing and building turnkey residential, commercial, and remodeling projects. With over 25 years of experience,... KSB Performance. 1,491 followers · 42 were here. Speed is our goal. Y",
+    "url": "https://www.facebook.com/KSBContracting/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "み on X: \"KSBニュース【公式】の投稿動画を楽しみましょう！#TikTok ... Nov 24, 2026 · KSBニュース【公式】の投稿動画を楽しみましょう！ #TikTok TikTok · KSBニュース【公式】 From tiktok.com 8:59 AM · Nov 24, 2026 · 108 Views",
+    "url": "https://x.com/szy_428_szy/status/2125152349798998318",
+    "pass": 3
+   },
+   {
+    "quote": "あさみなみ砲 （公式） on X: \"KSBニュース【公式】の投稿動画を楽し... 5 days ago · KSBニュース【公式】の投稿動画を楽しみましょう！ #TikTok TikTok · KSBニュース【公式】 From tiktok.com 2:42 PM · Dec 1, 2026 · 8 Views",
+    "url": "https://x.com/asaminami110/status/2127775254164754686",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ksb.com/de-de",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ksb.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://live-resources-e2e-sales.ksb.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ksb.com/en-global",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Setonaikai_Broadcasting",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/ksb-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories/energy/ksb-accelerates-impeller-production-with-am",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gtt.net/resources/ksb-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/3dsystems/case-study/ksb-group-reduces-mold-design-and-production-cycle-times-by-40-with-cimatron-cadcam-software",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.samsung.com/us/business/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/ksb-us-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ksb-se-co/__Xr1heTVJgcxghwxxhWsx0m0LZRL7xQHglcW-qFhcnWc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/ksb-limited",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ksb-us",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ksb/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/ksb-tech-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pk.linkedin.com/company/ksb-pumps-company-limited-pakistan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KSBUSA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KSB.Company/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KSBContracting/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/szy_428_szy/status/2125152349798998318",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/asaminami110/status/2127775254164754686",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KSB 日本 導入",
+   "results": [
+    "https://www.ksb.com/ja-jp",
+    "https://www.ksb.com/en-jp/about-ksb",
+    "https://www.ksb.co.jp/",
+    "https://live-resources-e2e-sales.ksb.com/ja-jp",
+    "https://ksb-logi.com/",
+    "https://www.yusaki.ne.jp/ブランド/Ksb",
+    "https://www.ksbs.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSB 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://go.ksb.com/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSB Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Setonaikai_Broadcasting",
+    "https://www.ksb.com/en-jp/about-ksb",
+    "https://www.ksb.com/ja-jp",
+    "https://japan.ahk.de/en/membership/member-directory/ksb-ltd",
+    "https://jp.linkedin.com/company/ksb",
+    "https://www.ksb.co.jp/?lang=en",
+    "https://ksbjapan.co.jp/",
+    "https://ja.wikipedia.org/wiki/K-JAPAN"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "KSB manufacturing customer case study",
+   "results": [
+    "https://www.ksb.com/en-us/about-ksb/success-stories",
+    "https://www.eos.info/industries/customer-success-stories/energy/ksb-accelerates-impeller-production-with-am",
+    "https://www.gtt.net/resources/ksb-case-study/",
+    "https://www.casestudies.com/company/3dsystems/case-study/ksb-group-reduces-mold-design-and-production-cycle-times-by-40-with-cimatron-cadcam-software",
+    "https://www.casestudies.com/company/eos-gmbh/case-study/ksb-delivers-14-impeller-blanks-in-9-weeks-with-eos-gmbh",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Case_Study_KSB_EN.pdf",
+    "https://resources.gtt.net/hubfs/Resources/ksb-case-study-us.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSB white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.canva.com/partners/reseller/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSB founded funding employees revenue",
+   "results": [
+    "https://www.ksb.com/en-global/investor-relations/financial-reports",
+    "https://prospeo.io/c/ksb-us-revenue",
+    "https://tracxn.com/d/companies/ksb-se-co/__Xr1heTVJgcxghwxxhWsx0m0LZRL7xQHglcW-qFhcnWc",
+    "https://compworth.com/company/ksb-limited",
+    "https://6figr.com/company/ksb-company",
+    "https://www.ksb.com/online-report/2025/index.html",
+    "https://prospeo.io/c/ksb-services-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KSB",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ksb127787/n/n3332fc9b2399?hl=en",
+    "https://note.com/seigo77",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/kochistartupbase",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KSB",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com KSB",
+   "results": [
+    "https://www.linkedin.com/company/ksb-us",
+    "https://www.linkedin.com/company/ksb/",
+    "https://in.linkedin.com/company/ksb-tech-pvt-ltd",
+    "https://pk.linkedin.com/company/ksb-pumps-company-limited-pakistan",
+    "https://ca.linkedin.com/company/ksb-pumps-inc-canada",
+    "https://ke.linkedin.com/company/ksb-pumps-and-valves-ltd-eastern-africa",
+    "https://in.linkedin.com/company/ksb-india"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KSB",
+   "results": [
+    "https://www.facebook.com/KSBUSA/",
+    "https://www.facebook.com/KSB.Company/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/KSBContracting/",
+    "https://www.facebook.com/kseriesbrothers/",
+    "https://www.facebook.com/GIWPumps/",
+    "https://www.facebook.com/ksbhospital/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSB note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.ksb.co.jp/company/index",
+    "https://note.com/sadaaki",
+    "https://news.ksb.co.jp/article/17098205"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSB X 投稿",
+   "results": [
+    "https://x.com/szy_428_szy/status/2125152349798998318",
+    "https://x.com/asaminami110/status/2127775254164754686",
+    "https://www.ksb.co.jp/sns/",
+    "https://search.yahoo.co.jp/realtime/search/KSB/",
+    "https://myksbx.ksb.com/?view=homepage",
+    "https://www.ksb.co.jp/?lang=en",
+    "https://blog.csdn.net/qq_39763246/article/details/135329679"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

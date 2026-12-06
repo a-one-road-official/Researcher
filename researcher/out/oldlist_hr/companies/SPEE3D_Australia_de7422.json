@@ -1,0 +1,554 @@
+{
+ "name": "SPEE3D Australia",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T05:46:30.888225+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SPEE3D (@OfficialSPEE3D) / X The 2025 Australian Defence Export Catalogue is out, highlighting Australian companies driving innovation in defence. SPEE3D is proud to be featured for delivering our deployable 3D printing technology, training, and support—helping strengthen defence capabilities worldwide. 🔗",
+    "url": "https://x.com/officialspee3d",
+    "pass": 3
+   },
+   {
+    "quote": ".@OfficialSPEE3D has successfully wrapped up its ... Australian Manufacturing (@AustralianM). 89 views. .@ OfficialSPEE3D has successfully wrapped up its participation in Trident Warrior, the experimental phase of the Rim of the Pacific (RIMPAC) exercise, at Marine Corps Air Station, Kaneohe Bay, Hawaii.",
+    "url": "https://x.com/AustralianM/status/1823985695444041780",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Steven Camilleri - Co-Founder and CTO at SPEE3D | LinkedInDaniel Lim - SPEE3D | LinkedInThe Australian AM business operating in a category of one ...Byron Kennedy - SPEE3D | LinkedInBen Hockley - Head of Sales Australasia at SPEE3D | LinkedInAccounts Spee3d - LinkedIn My former company In Motion Technologies developed high efficiency brushless motor drives for a range of industries like the EV ind",
+    "url": "https://au.linkedin.com/in/steven-camilleri-a78597189",
+    "pass": 3
+   },
+   {
+    "quote": "Daniel Lim - SPEE3D | LinkedInThe Australian AM business operating in a category of one ...Byron Kennedy - SPEE3D | LinkedInBen Hockley - Head of Sales Australasia at SPEE3D | LinkedInAccounts Spee3d - LinkedIn Experienced technology leader with 20+ years delivering IT strategy, cybersecurity… · Experience: SPEE3D · Education: Edith Cowan University · Location: Melbourne · 500+ connections on... A",
+    "url": "https://au.linkedin.com/in/daniellimwb",
+    "pass": 3
+   },
+   {
+    "quote": "The Australian AM business operating in a category of one ... According to Steven Camilleri, CTO and co-founder of cold spray additive manufacturing company SPEE3D, there’s an Australian approach to innovating that is under-appreciated.",
+    "url": "https://www.linkedin.com/posts/spee3d_the-australian-am-business-operating-in-a-activity-7160915786373500928-J_Z-",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SPEE3D - FacebookSPEE3D - The 2025 Australian Defence Export Catalogue is ...Australia has everything it takes to lead in advanced ...SPEE3D – Expeditionary | manufacturing | Making Manufacturing ...SPEE3D - SPEE3D to feature in a new six-part series on ...This automotive alternator shield, a part originally made by ...SPEE3D - SPEE3D is attending NT Defence Week ... - Facebook Aug 24, 2026 · We h",
+    "url": "https://www.facebook.com/SPEE3Dofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "SPEE3D - The 2025 Australian Defence Export Catalogue is ... Mar 27, 2025 · The 2025 Australian Defence Export Catalogue is out, highlighting Australian companies driving innovation in defence. SPEE3D is proud to be featured for...",
+    "url": "https://www.facebook.com/SPEE3Dofficial/posts/the-2025-australian-defence-export-catalogue-is-out-highlighting-australian-comp/1236518408477359/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.spee3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stage.spee3d.com/ja/speee3d%E3%80%81%E3%83%A1%E3%83%AB%E3%83%9C%E3%83%AB%E3%83%B3%E3%83%BB%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA%E3%81%A7%E4%B8%96%E7%95%8C%E6%9C%80%E9%80%9F%E3%81%AE%E9%87%91%E5%B1%9E3d%E3%83%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal-am.com/spee3d-brings-its-cold-spray-additive-manufacturing-to-japan-with-defence-partnership/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3/%E3%83%8B%E3%83%83%E3%82%B5%E3%83%B3%E3%81%AF%E9%87%91%E5%B1%9E3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%ABspee3d%E3%81%AE%E6%8A%80%E8%A1%93%E3%82%92%E6%8E%A1%E7%94%A8%E3%81%97%E3%81%A6%E3%81%84-2/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spee3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spee3d.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://au.linkedin.com/company/spee3d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://3dprint.com/311028/australias-spee3d-the-most-american-3d-printing-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spee3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spee3d.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/spee3d-plans-50-manufacturing-sites-across-asia-pacific",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.asminternational.org/bridging-innovation-and-defense-in-the-asia-pacific-spee3ds-3d-printers-to-transform-japans-military-operations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spee3d.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spee3d.com/case_study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://australiasnorthernterritory.com.au/invest/invest-news-and-insights/case-study-spee3d2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://stage.spee3d.com/wp-content/uploads/2022/07/SPEE3D_Manifold-A4-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://resellerstore.au/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelseo.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/246872-26",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/spee3d/l2n1qq1lo0pndgva4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/spee3d-pty-ltd/408809887",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/spee3d-profile_b45cb0fafc6d3cda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/officialspee3d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AustralianM/status/1823985695444041780",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/steven-camilleri-a78597189",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/daniellimwb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/spee3d_the-australian-am-business-operating-in-a-activity-7160915786373500928-J_Z-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SPEE3Dofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SPEE3Dofficial/posts/the-2025-australian-defence-export-catalogue-is-out-highlighting-australian-comp/1236518408477359/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/officialspee3d",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SPEE3D Australia",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://www.spee3d.com/product/xspee3d/",
+    "https://australiasnorthernterritory.com.au/invest/invest-news-and-insights/case-study-spee3d2",
+    "https://page.spee3d.com/makestuffhere",
+    "https://3dprint.com/311028/australias-spee3d-the-most-american-3d-printing-company/",
+    "https://www.facebook.com/SPEE3Dofficial/",
+    "https://email.spee3d.com/hubfs/SPEE3D+WEBSITE+FILES/SPEE3D.WarpLightSPEE3D.Brochure.07.08.24+Rev+3.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SPEE3D Australia",
+   "results": [
+    "https://au.companiesdb.net/companies/spee3d-pty-ltd/",
+    "https://australiasnorthernterritory.com.au/invest/invest-news-and-insights/case-study-spee3d2",
+    "https://www.spee3d.com/",
+    "https://www.spee3d.com/product/",
+    "https://pitchbook.com/profiles/company/246872-26",
+    "https://www.linkedin.com/company/spee3d",
+    "https://tct-clone-rng.expoplatform.com/exhibitor/spee3d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia 株式会社",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://www.linkedin.com/company/spee3d",
+    "https://www.dnb.com/business-directory/company-profiles.spee3d_pty_ltd.16b985ac27b3f919cb81f162f7e92b8e.html",
+    "https://australiasnorthernterritory.com.au/invest/invest-news-and-insights/case-study-spee3d2",
+    "https://au.companiesdb.net/companies/spee3d-pty-ltd/",
+    "https://www.thecompanycheck.com/company/b/spee3d/l2n1qq1lo0pndgva4",
+    "https://www.spee3d.com/ja/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＰＥＥ３Ｄ　Ａｕｓｔｒａｌｉａ",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://www.spee3d.com/about/",
+    "https://australiasnorthernterritory.com.au/invest/invest-news-and-insights/case-study-spee3d2",
+    "https://page.spee3d.com/makestuffhere",
+    "https://email.spee3d.com/hubfs/SPEE3D+WEBSITE+FILES/SPEE3D.WarpLightSPEE3D.Brochure.07.08.24+Rev+3.pdf",
+    "https://page.spee3d.com/download-spee3d-metal-in-minutes-brochure-metal-am-redirect",
+    "https://www.facebook.com/SPEE3Dofficial/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3DAustralia",
+   "results": [
+    "https://en.wikipedia.org/wiki/Speed_(Australian_band)",
+    "https://www.spee3d.com/",
+    "https://www.spee3d.com/product/xspee3d/",
+    "https://australiasnorthernterritory.com.au/invest/invest-news-and-insights/case-study-spee3d2",
+    "https://tct-clone-rng.expoplatform.com/exhibitor/spee3d",
+    "https://www.youtube.com/@SPEE3D",
+    "https://global.vic.gov.au/get-help-to-export/exporter-stories/spee3d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia Japan",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://www.spee3d.com/ja/",
+    "https://www.janes.com/defence-intelligence-insights/defence-news/industry/spee3d-plans-50-manufacturing-sites-across-asia-pacific",
+    "https://www.asminternational.org/bridging-innovation-and-defense-in-the-asia-pacific-spee3ds-3d-printers-to-transform-japans-military-operations/",
+    "https://darwininnovationhub.com.au/spee3ds-3d-printers-to-transform-japans-military-operations/",
+    "https://www.australianmanufacturing.com.au/spee3ds-3d-printers-to-revolutionise-japans-military-operations-with-new-partnership/",
+    "https://3dprint.com/303335/japan-ground-self-defense-force-buys-spee3d-metal-3d-printers/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia 日本",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://fabscene.com/new/news/spee3d-criticalspee3d-nodezero-50-factory-asia-pacific-cold-spray/",
+    "https://3druck.com/ja/産業/spee3d、bryan-oconnor氏をceoに任命、防衛分野向けの金属3dプリン/",
+    "https://idarts.co.jp/3dp/light-spee3d/",
+    "https://sekapri.com/3dprinter/20240524-17692/",
+    "https://www.spee3d.com/ja/",
+    "https://idarts.co.jp/3dp/jgdsf-spee3d/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia K.K.",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://www.spee3d.com/criticalspee3d/",
+    "https://www.linkedin.com/company/spee3d",
+    "https://au.companiesdb.net/companies/spee3d-pty-ltd/",
+    "https://au.linkedin.com/in/byronjkennedy",
+    "https://3dprint.com/311028/australias-spee3d-the-most-american-3d-printing-company/",
+    "https://www.dnb.com/business-directory/company-profiles.spee3d_pty_ltd.16b985ac27b3f919cb81f162f7e92b8e.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia 日本 導入",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://stage.spee3d.com/ja/speee3d、メルボルン・グランプリで世界最速の金属3dプ/",
+    "https://www.metal-am.com/spee3d-brings-its-cold-spray-additive-manufacturing-to-japan-with-defence-partnership/",
+    "https://3druck.com/ja/ケーススタディ/ニッサンは金属3dプリントにspee3dの技術を採用してい-2/",
+    "http://www.nihonbinary.co.jp/Products/3DModeling/SPEE3D.html",
+    "https://www.spee3d.com/ja/",
+    "https://idarts.co.jp/3dp/jgdsf-spee3d/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://www.spee3d.com/contact/",
+    "https://au.linkedin.com/company/spee3d",
+    "https://3dprint.com/311028/australias-spee3d-the-most-american-3d-printing-company/",
+    "https://australiasnorthernterritory.com.au/invest/invest-news-and-insights/case-study-spee3d2",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.spea.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia Japan",
+   "results": [
+    "https://www.spee3d.com/",
+    "https://www.spee3d.com/ja/",
+    "https://www.janes.com/defence-intelligence-insights/defence-news/industry/spee3d-plans-50-manufacturing-sites-across-asia-pacific",
+    "https://www.asminternational.org/bridging-innovation-and-defense-in-the-asia-pacific-spee3ds-3d-printers-to-transform-japans-military-operations/",
+    "https://darwininnovationhub.com.au/spee3ds-3d-printers-to-transform-japans-military-operations/",
+    "https://www.australianmanufacturing.com.au/spee3ds-3d-printers-to-revolutionise-japans-military-operations-with-new-partnership/",
+    "https://3dprint.com/303335/japan-ground-self-defense-force-buys-spee3d-metal-3d-printers/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia manufacturing customer case study",
+   "results": [
+    "https://www.spee3d.com/resources/case-studies/",
+    "https://www.spee3d.com/case_study/",
+    "https://australiasnorthernterritory.com.au/invest/invest-news-and-insights/case-study-spee3d2",
+    "https://stage.spee3d.com/wp-content/uploads/2022/07/SPEE3D_Manifold-A4-2.pdf",
+    "https://stage.spee3d.com/wp-content/uploads/2022/07/SPEE3D_Stainless-Steel-Multi-tool-A4-1.pdf",
+    "https://page.spee3d.com/spee3d-hamr-case-study-metalam-2024",
+    "https://www.imcrc.org/case-study-spee3d/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://resellerstore.au/",
+    "https://whitelabelseo.com/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/246872-26",
+    "https://www.thecompanycheck.com/company/b/spee3d/l2n1qq1lo0pndgva4",
+    "https://www.zoominfo.com/c/spee3d-pty-ltd/408809887",
+    "https://rocketreach.co/spee3d-profile_b45cb0fafc6d3cda",
+    "https://www.cbinsights.com/company/spee3d/financials",
+    "https://www.crunchbase.com/organization/spee3d",
+    "https://craft.co/spee3d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SPEE3D Australia",
+   "results": [
+    "https://note.com/boxx_div/n/n47695eaf81b5?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/great_lion3463/n/nf512346d1dcf?hl=en",
+    "https://note.com/gucho_run/n/nad42bac209c1?hl=en",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/mai1110/n/n05ed49dddc49?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SPEE3D Australia",
+   "results": [
+    "https://x.com/officialspee3d",
+    "https://x.com/CUAS_NEWS/status/2123449115266728337",
+    "https://x.com/hashtag/SPEE3D",
+    "https://x.com/AustralianM/status/1823985695444041780",
+    "https://x.com/AlboMP/status/1720641945759105472",
+    "https://x.com/Spee3D",
+    "https://x.com/AusIndiaCentre/status/2016758114855637134"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SPEE3D Australia",
+   "results": [
+    "https://www.linkedin.com/company/spee3d",
+    "https://au.linkedin.com/in/steven-camilleri-a78597189",
+    "https://au.linkedin.com/in/daniellimwb",
+    "https://www.linkedin.com/posts/spee3d_the-australian-am-business-operating-in-a-activity-7160915786373500928-J_Z-",
+    "https://au.linkedin.com/in/byronjkennedy",
+    "https://au.linkedin.com/in/ben-hockley",
+    "https://au.linkedin.com/in/accounts-spee3d-30068b2a0"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SPEE3D Australia",
+   "results": [
+    "https://www.facebook.com/SPEE3Dofficial/",
+    "https://www.facebook.com/SPEE3Dofficial/posts/the-2025-australian-defence-export-catalogue-is-out-highlighting-australian-comp/1236518408477359/",
+    "https://www.facebook.com/SPEE3Dofficial/videos/australia-has-everything-it-takes-to-lead-in-advanced-industriesbut-we-keep-watc/938681341402948/",
+    "https://www.facebook.com/SPEE3Dofficial/videos/spee3d-expeditionary/291945155779751/",
+    "https://www.facebook.com/SPEE3Dofficial/posts/spee3d-to-feature-in-a-new-six-part-series-on-abcsee-spee3ds-high-speed-metal-3d/4309766029087692/",
+    "https://www.facebook.com/SPEE3Dofficial/photos/spee3d-is-attending-nt-defence-week-2026-27th-april-1st-may-the-northern-territo/1587958859999977/",
+    "https://www.facebook.com/SPEE3Dofficial/videos/this-automotive-alternator-shield-a-part-originally-made-by-the-australian-army-/807489375570413/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia note 社長",
+   "results": [
+    "https://www.spee3d.com/spee3d-welcomes-new-global-ceo/",
+    "https://3druck.com/en/industry-2/spee3d-appoints-bryan-oconnor-as-ceo-and-expands-metal-3d-printing-for-the-defense-sector-15162995/",
+    "https://www.newscentralaustralia.com/article/941131898-spee3d-appoints-bryan-o-connor-as-global-ceo",
+    "https://www.australiamarcomreport.com/article/941131898-spee3d-appoints-bryan-o-connor-as-global-ceo",
+    "https://www.australiandefence.com.au/news/news/spee3d-appoints-global-ceo",
+    "https://www.metal-am.com/spee3d-appoints-bryan-oconnor-as-global-ceo/",
+    "https://www.spee3d.com/criticalspee3d/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPEE3D Australia X 投稿",
+   "results": [
+    "https://x.com/officialspee3d",
+    "https://www.spee3d.com/product/xspee3d/",
+    "https://www.spee3d.com/",
+    "https://x.com/Spee3D",
+    "https://www.youtube.com/watch?v=Tzl3R-5dOlw",
+    "https://3dprint.com/311028/australias-spee3d-the-most-american-3d-printing-company/",
+    "https://email.spee3d.com/hubfs/Lead+Gen+2024/SPEE3D+Metal+In+Minutes+Brochure+2024.pdf?hsLang=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）"
+ }
+}

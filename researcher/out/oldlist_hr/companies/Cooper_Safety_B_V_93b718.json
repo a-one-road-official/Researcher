@@ -1,0 +1,460 @@
+{
+ "name": "Cooper Safety B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T06:01:08.498928+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Cooper Safety B.V. - 企查查 — 企查查为您提供Cooper Safety B.V.的最新工商信息、公司简介、公司地址、电话号码、招聘信息、信用信息、财务信息、法律诉讼等多维度详细信息查询，让您对Cooper Safety B.V.能够做到全面的了解！",
+    "url": "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coopersafety.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cooperstandard.com/ja",
+    "status": "http_307",
+    "method": "http"
+   },
+   {
+    "url": "https://coopersurgical-medicaldevice.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bms.com/jp/about-us/key-facts.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercial.allianz.com/global-offices/japan/jp.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coopersafety.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.coursehero.com/file/135550441/Case-Study-on-Cooper-Manufacturingdocx/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coursehero.com/file/179779371/Cooper-Manufacturing-Company-Case-Studydocx/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/cooper",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cooper.co.uk/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zebra.com/us/en/partners/partner-application-locator.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atlantictraining.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arecontvision.com/reseller-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/cooper-safety-supply-profile_b5d45de1f42e3f47",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/cooper-safety-supply",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pappers.be/nl/company/cooper-safety-bv-0459543933",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cooper Safety B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://www.coopersafety.com/",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0516067512",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-nl01017264",
+    "https://opencorpdata.com/lei/549300NXCBMJFZ6JK832",
+    "https://opencorporates.com/companies/nl/20029985",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Cooper Safety B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-nl01017264",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487",
+    "https://www.datocapital.nl/companies/Cooper-Safety-Bv.html",
+    "https://opencorporates.com/companies/nl/20029985",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0516067512"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. 株式会社",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-nl01017264",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487",
+    "https://www.coopersafety.com/",
+    "https://opencorpdata.com/lei/549300NXCBMJFZ6JK832",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0516067512"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｃｏｏｐｅｒ　Ｓａｆｅｔｙ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.coopersafety.com/",
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0516067512",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487",
+    "https://www.pappers.be/nl/company/cooper-safety-bv-0459543933",
+    "https://www.cooperlighting.com/global",
+    "https://www.creditsafe.com/business-index/en-ie/company/cooper-safety-bv-nl01017264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CooperSafetyB.V.",
+   "results": [
+    "https://www.coopersafety.com/",
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0516067512",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487",
+    "https://www.creditsafe.com/business-index/en-ie/company/cooper-safety-bv-nl01017264",
+    "https://opencorpdata.com/lei/549300NXCBMJFZ6JK832",
+    "https://opencorporates.com/companies/nl/20029985"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "https://www.coopersafety.com/",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487",
+    "https://coopersurgical-medicaldevice.jp/company/",
+    "https://www.cooperindustries.jp/",
+    "https://www.cooperindustries.jp/about/about_cooper_japan.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. 日本",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "https://www.coopersafety.com/",
+    "https://www.cooperstandard.com/ja/node/289",
+    "https://coopersurgical-medicaldevice.jp/company/",
+    "https://www.cooperindustries.jp/",
+    "https://www.cooperindustries.jp/about/about_cooper_japan.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. K.K.",
+   "results": [
+    "https://www.coopersafety.com/",
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-nl01017264",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0516067512",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487",
+    "https://opencorpdata.com/lei/549300NXCBMJFZ6JK832",
+    "https://opencorporates.com/companies/nl/20029985"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. 日本 導入",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://www.coopersafety.com/",
+    "https://www.cooperstandard.com/ja",
+    "https://coopersurgical-medicaldevice.jp/company/",
+    "https://www.cooperindustries.jp/",
+    "https://www.cooperindustries.jp/about/about_cooper_japan.html",
+    "https://www.safetyweb.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://commercial.allianz.com/global-offices/japan/jp.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.kuehne-nagel.com/jp/company/local-contacts",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "https://www.coopersafety.com/",
+    "https://www.creditsafe.com/business-index/en-gb/company/cooper-safety-bv-be00362487",
+    "https://coopersurgical-medicaldevice.jp/company/",
+    "https://www.cooperindustries.jp/",
+    "https://www.cooperindustries.jp/about/about_cooper_japan.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. manufacturing customer case study",
+   "results": [
+    "https://www.coursehero.com/file/135550441/Case-Study-on-Cooper-Manufacturingdocx/",
+    "https://www.coursehero.com/file/179779371/Cooper-Manufacturing-Company-Case-Studydocx/",
+    "https://www.casestudies.com/company/cooper",
+    "https://www.cooper.co.uk/case-studies/",
+    "https://www.featuredcustomers.com/vendor/cooper/case-studies",
+    "https://www.andrews-cooper.com/tech-talks/safety-engineering-safety-risk-assessment-case-studies",
+    "https://vcollab.com/case-studies/case-study-cooper-standard/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.zebra.com/us/en/partners/partner-application-locator.html",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://www.atlantictraining.com/reseller-program",
+    "https://arecontvision.com/reseller-partner-program",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://trainanddevelop.ca/online-course-reseller-program/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. founded funding employees revenue",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://rocketreach.co/cooper-safety-supply-profile_b5d45de1f42e3f47",
+    "https://www.privco.com/company/cooper-safety-supply",
+    "https://www.pappers.be/nl/company/cooper-safety-bv-0459543933",
+    "https://www.crunchbase.com/organization/cooper-safety-supply",
+    "https://rocketreach.co/cooper-safety-ltd-profile_b791c4c3c5fed4e3",
+    "https://investor.coopercos.com/financial-information/annual-reports-proxy-statements"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cooper Safety B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Cooper Safety B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Cooper Safety B.V.",
+   "results": [
+    "https://www.linkedin.com/company/cooper-safety-supply",
+    "https://nl.linkedin.com/company/cooper-safety-limited",
+    "https://nl.linkedin.com/in/bert-bols-034943a",
+    "https://www.linkedin.com/company/cooper-lighting-&-safety",
+    "https://bv.linkedin.com/company/cooper-standard-automotive",
+    "https://uk.linkedin.com/in/neil-cooper-2b90b86",
+    "https://uk.linkedin.com/in/john-hamilton-b66a8849"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cooper Safety B.V.",
+   "results": [
+    "https://www.facebook.com/p/Cooper-Trench-Safety-100070772779138/",
+    "https://www.facebook.com/p/Cooper-Safety-Resources-100064917582141/",
+    "https://www.facebook.com/people/Allen-Cooper-Safety/61590850520351/",
+    "https://www.facebook.com/p/Bv-Cooper-61556001609099/",
+    "https://www.facebook.com/CooperStandardOfficial/posts/our-culture-is-defined-by-creating-a-safe-environment-and-following-safety-measu/806203558179843/",
+    "https://www.facebook.com/vertexsafetybv/",
+    "https://www.facebook.com/CooperSafety/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. note 社長",
+   "results": [
+    "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "https://www.pappers.be/nl/company/cooper-safety-bv-0459543933",
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://be.welipro.com/c/cooper-safety-bv-475990238",
+    "https://www.datocapital.nl/companies/Cooper-Safety-Bv.html",
+    "https://opencorporates.com/companies/nl/20029985",
+    "https://qapital.ai/companies/nl/cooper-safety-b-v-20029985"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cooper Safety B.V. X 投稿",
+   "results": [
+    "https://www.coopersafety.com/",
+    "https://www.qcc.com/firm/z013301a161e6bbf1c21a7984b8dd4f6.html",
+    "https://www.bloomberg.com/profile/company/1195684D:NA",
+    "https://opencorporates.com/companies/nl/20029985",
+    "https://opencorpdata.com/lei/549300NXCBMJFZ6JK832",
+    "https://x.com/HBCoop_/status/2103483688625508771",
+    "https://www.coopersafety.com/cooper-safety-about-the-company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

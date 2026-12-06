@@ -1,0 +1,1418 @@
+{
+ "name": "WASP",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-06T05:00:14.976645+00:00",
+ "official_url": "https://www.3dwasp.com/en/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "製造元企業の所在地",
+    "value": "イタリア",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "WASPLab® is our preanalytical automation ecosystem that begins at the inoculation phase and ends at reading, interpreting, and picking activities. Discover in this video all its modules!",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "UZ Leuven Laboratory Interview about WASPLab® Ecosystem",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "In Leuven, Belgium, the UZ Laboratory installed Copan’s WASPLab® Ecosystem in 2018 to handle thousands of samples every day, with improved standardization and shortened time to results.",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "A Comparative Evaluation of Automated (Copan WASP®) Versus Manual Methods for Plate Streaking and Specimen Processing",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "Preneshni Naicker, Keithea Mentoor, Clive Misland, V. Mischka Moodley, Pascal Musoni,",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "Evaluating the preservation and isolation of stool pathogens using the COPAN FecalSwab™ transport system and walk-away specimen processor",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "Evaluation of the Copan BC+™ for the Automated Management of Positive Blood Cultures: Microscope Slides and Subcultures Preparation",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "C.F. e numero iscrizione Registro delle Imprese di Brescia: 01740560170. -P. IVA - ID VAT nr. IT 01740560171",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "Taiwan, Province of China",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "Hachinoko (bee larvae) served on rice. This is prepared by cooking methods such as tsukudani (simmering in sweet soy sauce) or stir-frying.",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": "Photo provided by Assistant Professor Tatsuya Saga of Kobe University",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": "The number of food species was almost the same between wild and reared nests, but more vertebrates were detected in the wild nests, indicating they were feeding on carcasses. In the reared nests, DNA from chickens, deer, and quail that had been provided as feed was detected at high frequency.",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": ". The practice of enthusiasts providing bird and mammal meat when rearing these wasps overlaps with wild food selection, demonstrating that the experiential knowledge of wasp keeping is scientifically valid.",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": "The research was conducted with Assistant Professor Haruna Fujioka of the Graduate School of Environmental and Life Science at Okayama University and was published in the electronic version of",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": "Original article was provided by the Science Portal and has been translated by Science Japan.",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": "C.F. e numero iscrizione Registro delle Imprese di Brescia: 01740560170. -P. IVA - ID VAT nr. IT 01740560171",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp-flo/",
+    "pass": 3
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp-flo/",
+    "pass": 3
+   },
+   {
+    "quote": "Taiwan, Province of China",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp-flo/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー名：Proteintech Group, Inc.",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "■ Proteintech Group（プロテインテック）とは?",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "Proteintech Group, Inc. 社は、2001年に設立された抗体製造メーカーです",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "Proteintechは「世界で評価されている抗体サプライヤー」",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "Proteintechは、引用数ランキング付き抗体検索サイトを運営する英国の「",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "以下のリンクから、Proteintechの主なカテゴリー製品をご覧いただけます",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROの仕様、互換性&スライサーガイド - SimplyPrint",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROの概要",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROはWASP製の3Dプリンターで、造形サイズは200 x 200 x 400 mmです",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROをSimplyPrintに接続",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PRO 3DプリンターはSimplyPrint、OctoPrint、Mainsail、Fluiddに対応していますか？",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROでSimplyPrintを設定する方法",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "OctoPrintを実行し、USBケーブルでプリンターに接続したRaspberry Pi",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROでOctoPrintを設定する方法",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "OctoPrintで接続すると、SimplyPrintはWASP Delta WASP 2040 PROが他のソフトウェアに許可するすべての操作に対応します：カメラとAIによる失敗検出, リモートプリント, 温度と動作の制御とAutoPrint",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "SimplyPrintへの接続方法別のSimplyPrintの全機能",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "OctoPrintでSimplyPrintに接続",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "OctoPrintプラグインCancel Objectsが必要",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "OctoPrintプラグインBGCodeが必要",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "SimplyPrintプラグインのバージョン4.2.0以降が必要",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "SimplyPrintのWASP Delta WASP 2040 PRO所有者",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROに使用するスライサー",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "SimplyPrintのクラウドにはWASP Delta WASP 2040 PRO用の既成プロファイルはありませんが、標準のG-codeに対応しています",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROのプロファイルはありません",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "SimplyPrintのクラウドで使用できるスライサーのみを掲載しています",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROには他にも対応するスライサーがある場合があります",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PRO向けクラウドスライサー",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "SimplyPrintのオンラインクラウドスライサー",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "世界中どこからでも、どのデバイスでもWASP Delta WASP 2040 PRO用モデルをスライスできます！",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PROで正常に動作する場合もあります",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PRO用アプリ",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社3D Printing Corporation",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Corporation",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "Edible insects are often talked about as a possible \"food of the future\" - but what does insect eating actually look like in the here and now? Guest producer",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "In the West, we tend to think of entomophagy, or the eating of insects, as the domain of “friendly” bugs like crickets and mealworms: bugs that are amenable to being processed into flours, chips, and protein bars. In 2013, the",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": ". The key idea is, we can use edible insects to bring our global food system into the future because they’re nutritious, sustainable, and efficient. But wasps, which kind of terrify us out West, aren’t often included in the conversation. They’re, unsurprisingly, a pain to deal with. So why go through all that trouble?",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": ", which is held on November 3rd, I learned just how intimate and meaningful that relationship could be. The people of this region have been eating and celebrating their edible insects for centuries. The practice is as casual as keeping an apple tree in the yard.",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "The Nakagakis’ story is pretty typical for the area: their adult children sought out opportunities in the big cities while their parents keep up the old way of life at home. Tetsuo is also a prolific hunter of another insect endemic to the area: Japanese giant hornets, which they call",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "In preparation for the annual wasp festival, or",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "It meant a lot to me to know that Joost agreed with me. My misgivings about the edible insect trade in the West were why I’d come all the way to Kushihara, after all. In the end, I walked away from the conversation with the impression that he carried some regret over the small part he’d played in turning edible insects into a fad.",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "The Splendid Table guest producer",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "* このパンフレットに記載されているシステムが関与する診断結果における信頼性を高め、システムを安全かつ正常に機能させるため、交換部品、消耗品、および技術サポートは Copan (または当社の認定代理店) が提供しなければなりません",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "特に熱帯医学研究所に代表されるように、感染症診断・治療において、日本国内でも有数の実績を誇る",
+    "url": "https://www.beckmancoulter.co.jp/dx/blog/blog_detail_00050/",
+    "pass": 3
+   },
+   {
+    "quote": "検査部の水準を可能な限り引き上げ、「微生物検査のレベルは日本一」との目標に向かう",
+    "url": "https://www.beckmancoulter.co.jp/dx/blog/blog_detail_00050/",
+    "pass": 3
+   },
+   {
+    "quote": "日本は、抗菌薬の使用量はそれほど多くはないが、広域スペクトルの抗菌薬の使用比率が高い",
+    "url": "https://www.beckmancoulter.co.jp/dx/blog/blog_detail_00050/",
+    "pass": 3
+   },
+   {
+    "quote": "DNA analysis by Kobe University reveals edible wasps feed on 324 species including vertebrates | News | Science Japan",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": "Original article was provided by the Science Portal and has been translated by Science Japan.",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": "* このパンフレットに記載されているシステムが関与する診断結果における信頼性を高め、システムを安全かつ正常に機能させるため、交換部品、消耗品、および技術サポートは Copan (または当社の認定代理店) が提供しなければなりません",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp-flo/",
+    "pass": 3
+   },
+   {
+    "quote": "WASP 抗体 | コスモ・バイオ株式会社",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー・代理店の一覧をご確認いただけます",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "国内におけるテクニカルサポート等は、2016年より株式会社プロテインテック・ジャパン（",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社3D Printing Corporation",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "海洋プラスチックごみの増加が問題となっている現在、日本でも海洋プラスチックごみを再利用した買い物かごや、文房具など、リサイクル製品が開発されている",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "日本HP、高温対応の産業用フィラメント3Dプリンター「600 HT」を国内展開",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "これから始める3D設計 ZW3D体験セミナー （2/13＠東京）",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "楽しみながら3Dプリンタを理解する オマケ付きワークショップ （2/14＠東京）",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタの可能性を限界まで高める！ nTop体験ワークショップ（3/7＠東京）",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "TCT Japan 2025主催者に聞く！3Dプリンター展示会来場のポイントとは？",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "ShareLabは日本の業務用3Dプリンタ―およびAM（アディティブ・マニュファクチャリング）に関するあらゆる情報が集まるポータルサイトです",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "業務用プリンタ―の価格・造形方式など基礎知識の解説から、樹脂・金属3Dプリンタ―の検索・比較、業界のニュースやイベント情報など業務用プリンタ―の導入検討に役立つ情報を満載に揃え、3Dプリンタ―の活用推進を通して、日本の製造業の発展に寄与します",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Additive Manufacturing Meet-up (JAMM) #12 参加申込フォーム",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Additive Manufacturing Meet-up (JAMM) #13 参加申込フォーム",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Additive Manufacturing Meet-up (JAMM) #14 参加申込フォーム",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター 国内代理店一覧",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese tradition of raising and eating wasps | The Splendid Table",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": ". She went to Kushihara, a mountain village in Japan where wasps are a seasonal delicacy, to learn more about the region's traditional eating of insects.",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "—a species of flying insect known in Central Japan for its exquisite deliciousness. In this rural mountain village, the wasp is celebrated as a seasonal wild food, like matsutake mushrooms, that peaks in late autumn as their nests swell with wiggly, buttery larvae.",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "The Nakagakis’ story is pretty typical for the area: their adult children sought out opportunities in the big cities while their parents keep up the old way of life at home. Tetsuo is also a prolific hunter of another insect endemic to the area: Japanese giant hornets, which they call",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "Giant hornets in shochu, Japanese liquor. Used for medicinal purposes as the alcohol infused with the hornets' essence. The liquid is also use to drown the hornets when people hunt them.",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese wasp cuisine: wasp tempura (left) and wasp onigiri/rice balls (right)",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "There are approximately 70 species of hornets in the world, and 17 species in Japan. Large yellow hornets and small hornets are commonly seen in areas south of Honshu, while smaller black hornets and giant hornets are commonly seen in Hokkaido.",
+    "url": "https://shimada-co-ltd.co.jp/en/column/16360/",
+    "pass": 3
+   },
+   {
+    "quote": "Bug-Friendly Radio is a podcast where I, Kosaka from Osaka, a designer with kids who loves insects and podcasts, talk endlessly about the things I love. This time, I'd like to talk all about the Cuckoo Wasp.",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That was Mushi no Ii Radio, brought to you by Kosaka from Osaka, a parent and designer who loves insects and loves podcasts.",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I obtained a total of three: one male and two females. There was almost nothing written in Japanese about how to keep them, so I had no choice but to refer to papers written in English.",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(Japanese blue mud-dauber wasp)",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Name: Yamato Ruri Jigabachi",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "English Name: Japanese blue mud-dauber wasp",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(JAPANESE BLUE MUD-DAUBER WASP)",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#JapaneseBlueMudDauberWasp",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#JAPANESEBLUEMUDDAUBERWASP",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "JAPANESEBLUEMUDDAUBERWASP",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "I consent to receiving personalized communications from Copan by email. I may withdraw my consent at any time. I acknowledge that I have read the",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "I consent to receiving personalized communications from Copan by email. I may withdraw my consent at any time. I acknowledge that I have read the",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp-flo/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "WASP ® - Copan — WASP ® - Copan Copan https://www.copangroup.com > 取扱製品",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "pass": 3
+   },
+   {
+    "quote": "When to go to Japan to avoid wasp (-like) insects - Reddit — When to go to Japan to avoid wasp (-like) insects - Reddit Reddit https://www.reddit.com > comments",
+    "url": "https://www.reddit.com/r/JapanTravel/comments/w64m6b/when_to_go_to_japan_to_avoid_wasplike_insects/",
+    "pass": 3
+   },
+   {
+    "quote": "「 WASP 」 導入 で分離培養精度高める - ベックマン・コールター — 「 WASP 」 導入 で分離培養精度高める - ベックマン・コールター ベックマン・コールター https://www.beckmancoulter.co.jp > blog_detail_00050",
+    "url": "https://www.beckmancoulter.co.jp/dx/blog/blog_detail_00050/",
+    "pass": 3
+   },
+   {
+    "quote": "DNA analysis by Kobe University reveals edible wasps feed ... — DNA analysis by Kobe University reveals edible wasps feed ... Science Japan https://sj.jst.go.jp > news",
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Delta WASP 2040 PRO: 仕様、SimplyPrintとの互換性 ... — WASP Delta WASP 2040 PRO: 仕様、SimplyPrintとの互換性 ... SimplyPrint https://simplyprint.io > ... > WASP Delta WASP 2040 PRO",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "検体自動仕分け WASP -FLO - Copan Group — 検体自動仕分け WASP -FLO - Copan Group Copan https://www.copangroup.com > 取扱製品",
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp-flo/",
+    "pass": 3
+   },
+   {
+    "quote": "WASP 抗体 | コスモ・バイオ株式会社 — WASP 抗体 | コスモ・バイオ株式会社 コスモ・バイオ https://www.cosmobio.co.jp > anti-wasp-antibody-pgi",
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "pass": 3
+   },
+   {
+    "quote": "3DPCが新たに WASP 社の3Dプリンター4機種の販売を開始 — 3DPCが新たに WASP 社の3Dプリンター4機種の販売を開始 ShareLab NEWS https://news.sharelab.jp > ... > その他材料3Dプリンター",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "世界が注目するイタリアの3Dプリント企業「 WASP 」の挑戦 ... — 世界が注目するイタリアの3Dプリント企業「 WASP 」の挑戦 ... SK本舗 https://skhonpo.com > 【3Dプリンター】業界ニュース",
+    "url": "https://skhonpo.com/blogs/blog/wasp3s",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese tradition of raising and eating wasps — The Japanese tradition of raising and eating wasps The Splendid Table https://www.splendidtable.org > story",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "What to do if you find a hornet | SHIMADA Co., Ltd. — What to do if you find a hornet | SHIMADA Co., Ltd. 株式会社SHIMADA https://shimada-co-ltd.co.jp > ... > wasp",
+    "url": "https://shimada-co-ltd.co.jp/en/column/16360/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies Archive - Wasp Barcode Technologies — Case Studies Archive - Wasp Barcode Technologies Wasp Barcode Technologies https://www.waspbarcode.com > case-...",
+    "url": "https://www.waspbarcode.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Wasp - Crunchbase Company Profile & Funding — Wasp - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > wasp-...",
+    "url": "https://www.crunchbase.com/organization/wasp-493d",
+    "pass": 3
+   },
+   {
+    "quote": "Wasp Barcode Technologies Revenue 2025: $6.5M Est. — Wasp Barcode Technologies Revenue 2025: $6.5M Est. GetLatka https://getlatka.com > waspbarcode",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "WASP enters a new phase with long-term funding secured — WASP enters a new phase with long-term funding secured Wallenberg AI, Autonomous Systems and Software Program https://wasp-sweden.org > News",
+    "url": "https://wasp-sweden.org/wasp-enters-a-new-phase-with-long-term-funding-secured/",
+    "pass": 3
+   },
+   {
+    "quote": "Following YC, Wasp raised $1.5M Seed Round led by Lunar ... — Following YC, Wasp raised $1.5M Seed Round led by Lunar ... Wasp framework https://wasp.sh > blog > seed-round",
+    "url": "https://wasp.sh/blog/2021/11/21/seed-round",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "WASP Delta WASP 2040 INDUSTRIAL X",
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Additive Manufacturing Meet-up (JAMM) #12 参加申込フォーム",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Additive Manufacturing Meet-up (JAMM) #13 参加申込フォーム",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Additive Manufacturing Meet-up (JAMM) #14 参加申込フォーム",
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "pass": 3
+   },
+   {
+    "quote": "However, if you experience anaphylactic symptoms such as hives all over your body or difficulty breathing, call an ambulance immediately. Most deaths from hornet stings are caused by anaphylaxis.",
+    "url": "https://shimada-co-ltd.co.jp/en/column/16360/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer's explanation! Practical guide to dealing with mice at home",
+    "url": "https://shimada-co-ltd.co.jp/en/column/16360/",
+    "pass": 3
+   },
+   {
+    "quote": "With many new PhD students joining the program through these two trajectories, the decision has been made to pause the academic and industrial PhD student calls.",
+    "url": "https://wasp-sweden.org/wasp-enters-a-new-phase-with-long-term-funding-secured/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "When I went to Kushihara this past November, I carried questions like that with me. Questions like, are wasps all that tasty? Why are they so meaningful for the people in Kushihara? And what does it mean to have such a symbiotic relationship with creatures that we so often fear in the West? During the town’s wasp festival,",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "The stages of gohei mochi: hot rice is pounded, formed around cedar sticks, air-dried with assistance from fans, and then grilled as part of the hebo matsuri celebration.",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "It meant a lot to me to know that Joost agreed with me. My misgivings about the edible insect trade in the West were why I’d come all the way to Kushihara, after all. In the end, I walked away from the conversation with the impression that he carried some regret over the small part he’d played in turning edible insects into a fad.",
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "pass": 3
+   },
+   {
+    "quote": "It is also a good idea to carry first aid items such as poison remover and antihistamines just in case.",
+    "url": "https://shimada-co-ltd.co.jp/en/column/16360/",
+    "pass": 3
+   },
+   {
+    "quote": "Interview with senior employees",
+    "url": "https://shimada-co-ltd.co.jp/en/column/16360/",
+    "pass": 3
+   },
+   {
+    "quote": "Wasp Barcode Technologies Revenue 2025: $6.5M Est.",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wasp Barcode Technologies revenue",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wasp Barcode Technologies has not published its revenue. GetLatka estimates it at about $6.5M a year (December 2025).",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wasp Barcode Technologies employees",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wasp Barcode Technologies has 59 employees (December 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Wasp Barcode Technologies' revenue?",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Wasp Barcode Technologies' revenue at about",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Wasp Barcode Technologies have?",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of December 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "pass": 3
+   },
+   {
+    "quote": "The program has seen a shift in how PhD students are admitted to the Graduate School. While most previously joined through open PhD project calls, an increasing number now enter through other large project calls and as part of WASP Fellows’ recruitment packages.",
+    "url": "https://wasp-sweden.org/wasp-enters-a-new-phase-with-long-term-funding-secured/",
+    "pass": 3
+   },
+   {
+    "quote": "The chance to keep that wasp has arrived",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In 2019, the chance to keep an Emerald Cockroach Wasp finally arrived. An acquaintance who works at a pet shop mentioned they sometimes see them overseas, so I asked them to try and import one, even though I thought it was a long shot. I never imagined my wish would come true in this way, and I've been restless ever since I got the call.",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A few days later, the long-awaited day of receipt arrived. When I looked at the long-awaited wasp, I gasped at its incredible, shimmering brilliance. This is truly a living jewel.",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Also, as a rare habit, unlike other mud-daubers, it lays its eggs once it has carried in about half of the spiders that will serve as food for the larvae. The spiders brought inside as larval food are eaten by the larvae while in a state of suspended animation—that is, while still alive. The creature in the hit movie 'Alien' was inspired by this type of wasp.",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the past, people observed that these wasps would carry other insects into nests made of mud, seal them up, and then hatch from within. Wishing for the wasp to 'be reborn as a wasp that resembles me,' they assigned the kanji for 'Nigabachi' (resembling-me wasp).",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Isekai Reincarnation Bee: The Cuckoo Wasp (Chrysis ... - note Isekai Reincarnation Bee: The Cuckoo Wasp (Chrysis ... - note note https://note.com > ホビー > ホビー全般",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 1: I Tried Keeping That Cockroach-Hunting Wasp - note Part 1: I Tried Keeping That Cockroach-Hunting Wasp - note note https://note.com > ホビー > ホビー全般",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yamato Ruri Jigabachi: A beautiful wasp with a slim, blue ... Yamato Ruri Jigabachi: A beautiful wasp with a slim, blue ... note https://note.com > ホビー > 釣り",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Isekai Reincarnation Bee: The Cuckoo Wasp (Chrysis shanghaiensis)｜6411radio",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Isekai Reincarnation Bee: The Cuckoo Wasp (Chrysis shanghaiensis)",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bug-Friendly Radio Vol. 31",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bug-Friendly Radio is a podcast where I, Kosaka from Osaka, a designer with kids who loves insects and podcasts, talk endlessly about the things I love. This time, I'd like to talk all about the Cuckoo Wasp.",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Brood-Parasitic Insect, the Cuckoo Wasp",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This might be sudden, but you know the cuckoo bird, right? We even learn about it in songs. That cuckoo has a fascinating reproductive behavior, um, was it 'takuwan'? No, that's not the yellow side dish for rice. 'Kakuran'? No, that's not when a healthy person gets sick. It's 'takuran' (brood parasitism). This brood parasitism doesn't mean entrusting the school uniform you were wearing to your you",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The side is beautiful, but I gave up on painting it",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The back is also beautiful, but I gave up on painting it",
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 1: I Tried Keeping That Cockroach-Hunting Wasp｜ブンイチ（文一総合出版）",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 1: I Tried Keeping That Cockroach-Hunting Wasp",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An insectarium that breeds and exhibits all sorts of strange creatures.",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What kind of ingenuity and hard work goes on behind the scenes there?",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Shizuma Yanagisawa, a buzzing, up-and-coming insect enthusiast also known as a \"cockroach-ist\" from the",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ryuyo Insect Nature Observation Park in Iwata City",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", talks about the struggles in the",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "insectarium's backyard",
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yamato Ruri Jigabachi: A beautiful wasp with a slim, blue metallic body｜EGGSEED",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yamato Ruri Jigabachi: A beautiful wasp with a slim, blue metallic body",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yamato Ruri Jigabachi",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(Japanese blue mud-dauber wasp)",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Classified under the order Hymenoptera and the family Sphecidae, this is a beautiful insect with a metallic blue sheen over its entire body, belonging to the tribe Sceliphronini.",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A 'Jigabachi' (mud-dauber) is a type of wasp that hunts other insects, brings them back to its nest, and lays eggs on them.",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Its beautiful blue metallic body features the characteristic style of the mud-dauber family, with a smart, slender proportion where the thorax and abdomen are connected by a thread-like petiole.",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Unlike other mud-daubers, this Yamato Ruri Jigabachi reuses existing cavities such as bamboo tubes or old nests made by other wasps, partitioning them with mud; in extreme cases, it may even utilize nests built by other mud-daubers.",
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Wasp (@StinglessWasp) / X Wasp (@StinglessWasp) / X X https://x.com > StinglessWasp",
+    "url": "https://x.com/StinglessWasp",
+    "pass": 3
+   },
+   {
+    "quote": "W.A.S.P. Nation (@WASPOfficial) / X W.A.S.P. Nation (@WASPOfficial) / X X https://x.com > WASPOfficial",
+    "url": "https://x.com/WASPOfficial",
+    "pass": 3
+   },
+   {
+    "quote": "wasp (@waspsalads) / X wasp (@waspsalads) / X X https://x.com > waspsalads",
+    "url": "https://x.com/waspsalads",
+    "pass": 3
+   },
+   {
+    "quote": "༒ WASP ༒ (@peinlike) / X ༒ WASP ༒ (@peinlike) / X X https://x.com > peinlike",
+    "url": "https://x.com/peinlike",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Wasp Barcode Technologies - LinkedIn Wasp Barcode Technologies - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/wasp-barcode-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "WASP – Wallenberg AI, Autonomous Systems and Software ... WASP – Wallenberg AI, Autonomous Systems and Software ... LinkedIn Sverige https://se.linkedin.com > company",
+    "url": "https://se.linkedin.com/company/wasp-wallenberg-ai-autonomous-systems-and-software-program",
+    "pass": 3
+   },
+   {
+    "quote": "WASP - LinkedIn WASP - LinkedIn LinkedIn Italia https://it.linkedin.com > wasp-project",
+    "url": "https://it.linkedin.com/company/wasp-project",
+    "pass": 3
+   },
+   {
+    "quote": "WASP (Web Application Security Platform) - LinkedIn WASP (Web Application Security Platform) - LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/op-innovate-wasp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Enthusiasts of Social Wasps - Facebook Enthusiasts of Social Wasps - Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/Vespids/",
+    "pass": 3
+   },
+   {
+    "quote": "WASP (@WaspFanClub) - Facebook WASP (@WaspFanClub) - Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/WaspFanClub/",
+    "pass": 3
+   },
+   {
+    "quote": "Wasp friends | Facebook Wasp friends | Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/2098362150487285/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.3dwasp.com/en/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/JapanTravel/comments/w64m6b/when_to_go_to_japan_to_avoid_wasplike_insects/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.beckmancoulter.co.jp/dx/blog/blog_detail_00050/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp-flo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Asian_giant_hornet",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/JapanTravel/comments/w64m6b/when_to_go_to_japan_to_avoid_wasplike_insects/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shimada-co-ltd.co.jp/en/column/16360/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961TE-nXoqEsjjH1Y_HB7N-IPXnF684e6yNeToakoIDRYWPOi8N2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/manufacturing/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fergusonindustrial.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/startups/comments/w857z8/b2b_white_label_saas_reselling/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/wasp-493d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/waspbarcode.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wasp-sweden.org/wasp-enters-a-new-phase-with-long-term-funding-secured/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_wasp-has-raised-37m-in-seed-funding-to-activity-7318709844759232512-E4Gf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/StinglessWasp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/WASPOfficial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/waspsalads",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/wasp-barcode-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/company/wasp-wallenberg-ai-autonomous-systems-and-software-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/wasp-project",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/op-innovate-wasp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/Vespids/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WaspFanClub/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/2098362150487285/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/WASPOfficial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/peinlike",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WASP 日本 導入",
+   "results": [
+    "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "https://www.reddit.com/r/JapanTravel/comments/w64m6b/when_to_go_to_japan_to_avoid_wasplike_insects/",
+    "https://www.beckmancoulter.co.jp/dx/blog/blog_detail_00050/",
+    "https://sj.jst.go.jp/news/202509/n0911-01p.html",
+    "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "https://ja.wikipedia.org/wiki/WASP",
+    "https://www.youtube.com/watch?v=OA4pmEowhzU&vl=ja",
+    "https://zenn.dev/branch/articles/004ab27dcba328",
+    "https://3druck.com/ja/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A8%E8%A3%BD%E5%93%81/%E3%83%AF%E3%82%B9%E3%83%97%E3%80%81%E3%83%AD%E3%83%BC%E3%82%BF%E3%83%AA%E3%83%BC%E6%8A%BC%E5%87%BA%E6%A9%9F%E3%82%92%E5%B0%8E%E5%85%A5-0030837/?/MIbetjuw/",
+    "https://3druck.com/ja/産業/ワスプ、デジタルクレイファクトリーを日本に-28119079/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WASP 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp-flo/",
+    "https://www.cosmobio.co.jp/product/detail/anti-wasp-antibody-pgi.asp?entry_id=41333",
+    "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-pro",
+    "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "https://skhonpo.com/blogs/blog/wasp3s",
+    "https://www.3dpc.co.jp/products/wasp",
+    "https://www.wasp.co.jp/",
+    "https://faq.wadax.ne.jp/s/article/554",
+    "https://www.fts-ltd.jp/product-list/delta-wasp-3mt/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "WASP Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Asian_giant_hornet",
+    "https://www.reddit.com/r/JapanTravel/comments/w64m6b/when_to_go_to_japan_to_avoid_wasplike_insects/",
+    "https://www.splendidtable.org/story/2019/02/08/the-japanese-tradition-of-raising-and-eating-wasps",
+    "https://shimada-co-ltd.co.jp/en/column/16360/",
+    "https://justjapanstuff.com/2020/06/30/theyre-not-murder-hornets-giant-japanese-hornets/comment-page-1/",
+    "https://www.youtube.com/watch?v=cSHnPoO9RXI",
+    "https://nautil.us/how-a-twitter-post-discovered-a-new-wasp-species-to-japan-1282405",
+    "https://ja.wikipedia.org/wiki/West_Japan_Railway_Company",
+    "https://en.wikipedia.org/wiki/Polistes_snelleni",
+    "https://www.waspexpert.com/posts/japanese-wasp-complete-identification-species-guide"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "WASP manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961TE-nXoqEsjjH1Y_HB7N-IPXnF684e6yNeToakoIDRYWPOi8N2",
+    "https://aws.amazon.com/manufacturing/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.waspbarcode.com/case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://wild-tech.com/au/customer-stories/transforming-legacy-it-to-target-4x-growth-in-manufacturing/",
+    "https://www.aesseal.com/en/resources/case-studies/",
+    "https://www.shapediver.com/blog/getting-to-know-wasp-italian-3d-printing-innovation"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "WASP white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.reddit.com/r/startups/comments/w857z8/b2b_white_label_saas_reselling/",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://www.waspbarcode.com/partners/programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WASP founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/wasp-493d",
+    "https://getlatka.com/companies/waspbarcode.com",
+    "https://wasp-sweden.org/wasp-enters-a-new-phase-with-long-term-funding-secured/",
+    "https://www.linkedin.com/posts/y-combinator_wasp-has-raised-37m-in-seed-funding-to-activity-7318709844759232512-E4Gf",
+    "https://wasp.sh/blog/2021/11/21/seed-round",
+    "https://tracxn.com/d/companies/wasp/__ZsWwEK_aREhWfBlB0GSfcaQJ_5n5HS4whFp-ldFqMcQ/funding-and-investors",
+    "https://www.zoominfo.com/c/wasp-barcode-technologies/262029314",
+    "https://rocketreach.co/fast-global-solutions-wasp-inc-profile_b5fae183f687a778",
+    "https://pitchbook.com/profiles/company/160344-82",
+    "https://getlatka.com/companies/wasp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com WASP",
+   "results": [
+    "https://note.com/6411radio/n/nff0d82bda283?hl=en",
+    "https://note.com/bunichi_books/n/n853994729de5?hl=en",
+    "https://note.com/3233400r/n/nf0925c7b0480?hl=en",
+    "https://note.com/eggseed13/n/n0414531264a4?hl=en",
+    "https://note.com/legal_macaw3448/n/n4570a8709167",
+    "https://note.com/lush_egret9525/n/ncc5aef581a40?hl=en",
+    "https://note.com/beefriendly_88/n/nc4aad39c4920?hl=en",
+    "https://note.com/kind_camel103/n/n885703a08c1d?hl=en",
+    "https://note.com/ko21ikiguru50/n/n3bf2657c6530?hl=en",
+    "https://note.com/momiji_man_10/n/n59a45f9862f3?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com WASP",
+   "results": [
+    "https://x.com/StinglessWasp",
+    "https://x.com/WASPOfficial",
+    "https://x.com/HymenopteraJour",
+    "https://x.com/waspsalads",
+    "https://x.com/WaspLang",
+    "https://x.com/WaspBarcode",
+    "https://x.com/VespidiaWasp",
+    "https://x.com/WASP_Research",
+    "https://x.com/AriTheDumb"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com WASP",
+   "results": [
+    "https://www.linkedin.com/company/wasp-barcode-technologies",
+    "https://se.linkedin.com/company/wasp-wallenberg-ai-autonomous-systems-and-software-program",
+    "https://it.linkedin.com/company/wasp-project",
+    "https://www.linkedin.com/products/op-innovate-wasp/",
+    "https://www.linkedin.com/company/wasp-sh",
+    "https://www.linkedin.com/company/waspmobile",
+    "https://hr.linkedin.com/in/martinsosic",
+    "https://www.linkedin.com/company/wasp-ventures/",
+    "https://uk.linkedin.com/company/wasp-switching-products-ltd",
+    "https://www.linkedin.com/company/wasp-project"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com WASP",
+   "results": [
+    "https://www.facebook.com/W.A.S.P.Nation/",
+    "https://www.facebook.com/groups/Vespids/",
+    "https://www.facebook.com/WaspFanClub/",
+    "https://www.facebook.com/groups/2098362150487285/",
+    "https://www.facebook.com/W.A.S.P.Nation/posts/blackie-lawless-is-back-at-it-with-his-merry-band-of-headless-children-for-anoth/1651406016354905/",
+    "https://www.facebook.com/groups/waspnationofficialgroup/",
+    "https://www.facebook.com/100090673943205/posts/the-wasp-building-a-small-open-nest-under-your-eave-isnt-the-one-that-stings-at/949744574724665/",
+    "https://www.facebook.com/groups/Vespids/posts/7016395035133863/",
+    "https://www.facebook.com/nationalwaspww2museum/",
+    "https://www.facebook.com/CAFWASPSquadron/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "WASP note 社長",
+   "results": [
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/ygoodcaregr_ceo",
+    "https://note.com/tag/%E3%83%AF%E3%82%B9%E3%83%97",
+    "https://lastwordonnothing.com/2019/11/13/manifesto-of-a-wasp-scientist-2/",
+    "https://github.com/facebookresearch/wasp",
+    "https://www.youtube.com/watch?v=0y9rCzoNeLw",
+    "https://keiei-note.wizbiz.jp/28-1/",
+    "https://note.com/taimee/n/n7791057786ce",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "WASP X 投稿",
+   "results": [
+    "https://x.com/WASPOfficial",
+    "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-industrial-x",
+    "https://x.com/peinlike",
+    "https://www.tiktok.com/@dappestcontrol/video/7148620305739599105",
+    "https://www.reddit.com/r/WASP_Fans/comments/g4f2qt/waspscream_until_you_like_ittop_of_the_pops_1987/?tl=ja",
+    "https://www.discogs.com/ja/release/3658834-WASP-3CD-Box-Set?srsltid=AY6E961AQ8Cw-0_AB4ddRtkTK21SXU3hwuw1FFWmF-inzL6htAHHGQZ_",
+    "https://www.instagram.com/reel/DV3qpm2kgYN/",
+    "https://www.patreon.com/theericks/posts/wasp-x-kamen-113983783?l=ja-JP",
+    "https://space.bilibili.com/80138584/dynamic",
+    "https://x.com/studio_wasp/status/2122527097042477461"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）"
+ }
+}

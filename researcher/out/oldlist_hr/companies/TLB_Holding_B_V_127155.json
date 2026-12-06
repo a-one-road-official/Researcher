@@ -1,0 +1,482 @@
+{
+ "name": "TLB Holding B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T06:15:25.272129+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Premium plans starting from",
+    "url": "https://www.northdata.com/TLB+Holding+B%C2%B7V%C2%B7,+Papendrecht/KVK+88552845",
+    "pass": 3
+   },
+   {
+    "quote": "A dossier provides comprehensive company details as a PDF, together",
+    "url": "https://www.northdata.com/TLB+Holding+B%C2%B7V%C2%B7,+Papendrecht/KVK+88552845",
+    "pass": 3
+   },
+   {
+    "quote": "have errors, and is provided on an \"as is\" basis with no guarantees of",
+    "url": "https://www.northdata.com/TLB+Holding+B%C2%B7V%C2%B7,+Papendrecht/KVK+88552845",
+    "pass": 3
+   },
+   {
+    "quote": "Printing is only available to North Data premium service",
+    "url": "https://www.northdata.com/TLB+Holding+B%C2%B7V%C2%B7,+Papendrecht/KVK+88552845",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email notifications for new publications, people, addresses",
+    "url": "https://www.northdata.com/TLB+Holding+B%C2%B7V%C2%B7,+Papendrecht/KVK+88552845",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TLB Holding B.V., Papendrecht, Netherlands, Kamer van ... — TLB Holding B.V., Papendrecht, Netherlands, Kamer van Koophandel 88552845: Financial information Financials Key Performance IndicatorsFinancial · Mktg & TechPremium Premium Total assets Revenue Revenue CAGR Equity Equity ratio Cash on hand Receivables Liabilities Upgrade to unlock all features Premium plans starting from €49/month Learn m",
+    "url": "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "pass": 3
+   },
+   {
+    "quote": "Tlb Holding Bv 88552845 - datocapital.nl — TLB Holding B.V. (Netherlands) Page visits ©2026 https://en.datocapital.com 2022-12 0 1",
+    "url": "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://cht.tlb-group.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tlbjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tlb.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tlb-t.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/HYBE_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starlink.com/jp/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/jp/company/contact/office-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tlbholdings.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/TLB+Holding+B%C2%B7V%C2%B7,+Papendrecht/KVK+88552845",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liza.nl/en/88552845/tlb-holding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liza.nl/nl/88552845/tlb-holding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/TLB+Holding+B%C2%B7V%C2%B7,+Papendrecht/KVK+88552845",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tlb-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tlb-enterprises-group-holdings-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liza.nl/en/88552845/tlb-holding",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TLB Holding B.V.",
+   "results": [
+    "https://tlbholdings.nl/",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047",
+    "https://www.liza.nl/nl/88552845/tlb-holding",
+    "https://tlbholdings.com/",
+    "https://www.papen-drecht.nl/tlb-holding-bv-3356lj/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社TLB Holding B.V.",
+   "results": [
+    "https://tlbholdings.nl/index.html",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047",
+    "https://www.liza.nl/nl/88552845/tlb-holding",
+    "https://in.kompass.com/c/tlb-holding-b-v/nld0026190/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. 株式会社",
+   "results": [
+    "https://tlbholdings.nl/",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.tlb-lc.com/",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047",
+    "http://tlb-t.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＴＬＢ　Ｈｏｌｄｉｎｇ　Ｂ．Ｖ．",
+   "results": [
+    "https://tlbholdings.nl/",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.liza.nl/nl/88552845/tlb-holding",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047",
+    "https://lb.kompass.com/en/c/tlb-holding-b-v/nld0026190/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLBHoldingB.V.",
+   "results": [
+    "https://tlbholdings.nl/index.html",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047",
+    "https://tlbholdings.com/",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://lb.kompass.com/en/c/tlb-holding-b-v/nld0026190/",
+    "https://www.liza.nl/nl/88552845/tlb-holding"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. Japan",
+   "results": [
+    "https://tlbholdings.nl/",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.liza.nl/nl/88552845/tlb-holding",
+    "https://tlbjapan.com/",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. 日本",
+   "results": [
+    "https://tlbholdings.nl/",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://tlbjapan.com/",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047",
+    "http://tlb-t.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. K.K.",
+   "results": [
+    "https://tlbholdings.nl/index.html",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047",
+    "https://www.liza.nl/nl/88552845/tlb-holding",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://tlbholdings.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. 日本 導入",
+   "results": [
+    "https://cht.tlb-group.com/",
+    "https://tlbjapan.com/",
+    "https://tlb.co.jp/",
+    "http://tlb-t.jp/",
+    "https://tlbholdings.nl/",
+    "https://biz.chosun.com/jp/jp-finance/2026/04/14/F6B736NZVVAPBH5SV5GP7JXQCM/",
+    "https://thepharmanews.net/jp/article/neoimyuntek-pateuneo-tlb-33-doim-2027nyeon-2sang-yego"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/HYBE_JAPAN",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://starlink.com/jp/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc",
+    "https://www.databricks.com/jp/company/contact/office-locations",
+    "https://www.tcl.com/jp/ja/about-tcl",
+    "https://support.trivago.com/hc/ja/articles/360016107353-トリバゴの会社情報",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. Japan",
+   "results": [
+    "https://tlbholdings.nl/",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.liza.nl/nl/88552845/tlb-holding",
+    "https://tlbjapan.com/",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TLB Holding B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.mailjet.com/about/partners/resellers/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. founded funding employees revenue",
+   "results": [
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://prospeo.io/c/tlb-revenue",
+    "https://prospeo.io/c/tlb-enterprises-group-holdings-revenue",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://www.crunchbase.com/organization/tlb-holdings",
+    "https://www.northdata.com/TLB+Holding+ApS,+Randers/CVR+42466840"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TLB Holding B.V.",
+   "results": [
+    "https://note.com/tag/ChatGPT+Images+2.5",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/ゴジラ‑0.0",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/narumi/n/n5fa598e40140"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TLB Holding B.V.",
+   "results": [
+    "https://x.com/Fractal_TLB/status/2063376891214794873",
+    "https://x.com/thelipbar",
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://x.com/slimepuppie/status/2093476491895927008",
+    "https://x.com/VAfamefuma54331/status/2125324716944830530",
+    "https://x.com/The_LonelyBit/status/2115070882880077954",
+    "https://x.com/JonHeyman/status/2127483215006839099"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TLB Holding B.V.",
+   "results": [
+    "https://br.linkedin.com/company/tlb-holdings-inc-",
+    "https://www.linkedin.com/pub/dir/TLB/Holding",
+    "https://www.linkedin.com/company/thelawboutiqueuk",
+    "https://in.linkedin.com/company/tlbco",
+    "https://hk.linkedin.com/company/tlbgroup",
+    "https://ae.linkedin.com/in/tlb-holding-560a7b82",
+    "https://in.linkedin.com/company/thelandbankers-tlb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TLB Holding B.V.",
+   "results": [
+    "https://www.facebook.com/TLB-Holdings-227411214259902/",
+    "https://www.facebook.com/tlb.holdings/",
+    "https://www.facebook.com/TLB-Holdings-INC-102236402891932/",
+    "https://www.facebook.com/TLB.Enterprises/",
+    "https://www.facebook.com/p/TLB-Holdings-100077318805238/",
+    "https://www.facebook.com/TLBPools/",
+    "https://www.facebook.com/TLBGroup/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. note 社長",
+   "results": [
+    "https://tlbholdings.nl/",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://companyinfo.nl/organisatieprofiel/overige-activiteiten-van-hoofdkantoren/tlb-holdings-b-v-rijnsburg-42076255-000065802047",
+    "https://tlbholdings.com/",
+    "https://in.kompass.com/c/tlb-holding-b-v/nld0026190/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLB Holding B.V. X 投稿",
+   "results": [
+    "https://tlbholdings.nl/",
+    "https://www.liza.nl/en/88552845/tlb-holding",
+    "https://www.datocapital.nl/companies/Tlb-Holding-Bv.html",
+    "https://www.northdata.com/TLB+Holding+B·V·,+Papendrecht/KVK+88552845",
+    "https://www.liza.nl/nl/88552845/tlb-holding",
+    "https://x.com/TLBGmbH",
+    "https://tlbholdings.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

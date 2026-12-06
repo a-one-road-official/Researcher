@@ -1,0 +1,392 @@
+{
+ "name": "E-Max Billets B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜送付済み",
+ "researched_at": "2026-12-06T05:36:12.739465+00:00",
+ "official_url": "https://e-max.eu/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "PRICE OF PRIMARY ALUMINIUM",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "DE BESTE PRODUCTEN VOOR DE JUISTE PRIJS",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "X-ECO aluminium heeft een CO₂-voetafdruk van 2,03 ton per ton, geverifieerd door DNV. Dezelfde kwaliteit als primair aluminium. Geschikt voor bouw, transport, industrie en meer. Doe de gratis test en ontdek of uw toepassing in aanmerking komt.",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "E-MAX is specialist in het gieten en extruderen van circulair aluminium. Vanuit een eigen gieterij in Kerkrade en zeven vestigingen in België, Nederland en Duitsland produceren we aluminiumprofielen en billets voor klanten in de bouw, transport, automotive, industrie en tuinbouw.",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Klanten hebben altijd één vast aanspreekpunt. We denken mee vanaf de eerste uitwerking tot aan levering. Dat is hoe we langetermijnrelaties bouwen. Because we care.",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Snelle levertijden en betrouwbare kwaliteit zijn geen belofte bij E-MAX, maar het resultaat van een eigen logistiek centrum, zeven vestigingen in België, Nederland en Duitsland en een productiecapaciteit van 80.000 ton per jaar.",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "X-ECO ALUMINIUMPROFIELEN",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Die duurzaamheid gaat hand in hand met premium kwaliteit. X-ECO heeft dezelfde mechanische eigenschappen als primair aluminium. Geen concessies aan kwaliteit, met een aantoonbaar lagere impact op het milieu.",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Het verhaal van E-MAX is er een van ondernemen, maar ook van verantwoordelijkheid nemen. Meer dan 30 jaar geleden startten we met een heldere ambitie: aluminium produceren op een betere manier. Vandaag is X-ECO het bewijs daarvan. Circulair, geverifieerd en zonder concessies aan kwaliteit.",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "E-MAX is specialist in het gieten en extruderen van circulair aluminium. Vanuit een eigen gieterij in Kerkrade en zeven vestigingen in België, Nederland en Duitsland produceren we aluminiumprofielen en billets voor klanten in de bouw, transport, automotive, industrie en tuinbouw.",
+    "url": "https://e-max.eu/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Lucien Deckers - Controller at E-Max Billets | LinkedInE-MAX N.V. - LinkedInGertie Gielkens on LinkedIn: Zomerstop – Verduurzaming KerkradeE-MAX N.V. | LinkedInDimitri Fotij - E-Max COMPANY | LinkedIn Controller at E-Max Billets · Ervaring: E-Max Billets · Locatie: Maastricht · 186 connecties op LinkedIn. Bekijk het profiel van Lucien Deckers op LinkedIn, een professionele... E-MAX heeft een moder",
+    "url": "https://nl.linkedin.com/in/lucien-deckers-1050205",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Emax - FacebookE-MAX Solutions - FacebookMax Billet - FacebookMax Billet (@cfae.max) • Facebook, Connect with friendsLimburgse Koelindustrie Liko B.V. | Heerlen - FacebookMAX Europe B.V. | Almere-Stad - Facebook Oct 23, 2026 · Emax. 412,362 followers · 566 talking about this. Emax is the largest electronics retail chain in the Middle East. E-MAX Solutions. 141 followers. E-MAX Solutions Private Lt",
+    "url": "https://www.facebook.com/emaxme/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://e-max.eu/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.importgenius.com/importers/e-max-billets-bv",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://importkey.com/i/e-max-billets-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/contact/locations/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vialtopartners.com/ja/home-page",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.americanexpress.com/ja-jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.benichu.com/network/group_overseas/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.b2eeceb84cca79d979023f5746e7fdc9.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.importgenius.com/importers/e-max-billets-bv",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.importgenius.com/importers/e-max-billets-bv",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/e-max-remelt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmi.com/blog/understanding-the-reseller-model-a-complete-guide-for-payments-companies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exagrid.com/reseller-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/e-max-co/431615315",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/E_Max-Billets-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.b2eeceb84cca79d979023f5746e7fdc9.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/lucien-deckers-1050205",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/emaxme/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "E-Max Billets B.V. 日本 導入",
+   "results": [
+    "https://e-max.eu/en/products/billets/",
+    "https://e-max.eu/producten/billets/",
+    "https://www.importgenius.com/importers/e-max-billets-bv",
+    "https://importkey.com/i/e-max-billets-bv",
+    "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.b2eeceb84cca79d979023f5746e7fdc9.html",
+    "https://www.trademo.com/companies/e-max-billets-bv/9331367",
+    "https://lei.bloomberg.com/leis/view/549300JUW4H0CS9UT173"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E-Max Billets B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.emag.com/contact/locations/japan/",
+    "https://vialtopartners.com/ja/home-page",
+    "https://www.americanexpress.com/ja-jp/company/",
+    "https://www.benichu.com/network/group_overseas/",
+    "https://jp.brinks.com/local-overview",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://vialtopartners.com/ja/会社情報"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E-Max Billets B.V. Japan",
+   "results": [
+    "https://e-max.eu/en/products/billets/",
+    "https://e-max.eu/producten/billets/",
+    "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.b2eeceb84cca79d979023f5746e7fdc9.html",
+    "https://www.importgenius.com/importers/e-max-billets-bv",
+    "https://www.linkedin.com/company/e-max-remelt",
+    "https://www.creditsafe.com/business-index/en-gb/company/e-max-billets-bv-nl05664486",
+    "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.4b52ff999bd3eafd9b78fd9c88bcccd7.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E-Max Billets B.V. manufacturing customer case study",
+   "results": [
+    "https://e-max.eu/en/products/billets/",
+    "https://e-max.eu/en/products/recycling/",
+    "https://www.importgenius.com/importers/e-max-billets-bv",
+    "https://www.linkedin.com/company/e-max-remelt",
+    "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.b2eeceb84cca79d979023f5746e7fdc9.html",
+    "https://www.thermserve.com/news/installation-and-commissioning-of-a-280n-dross-press-for-e-max-billets-b-v/",
+    "https://scholarworks.moreheadstate.edu/cgi/viewcontent.cgi?article=1073&context=msu_theses_dissertations"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E-Max Billets B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.nmi.com/blog/understanding-the-reseller-model-a-complete-guide-for-payments-companies/",
+    "https://www.exagrid.com/reseller-partner-program/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E-Max Billets B.V. founded funding employees revenue",
+   "results": [
+    "https://e-max.eu/en/products/billets/",
+    "https://www.zoominfo.com/c/e-max-co/431615315",
+    "https://www.datocapital.nl/companies/E_Max-Billets-Bv.html",
+    "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.b2eeceb84cca79d979023f5746e7fdc9.html",
+    "https://growjo.com/company/E-MAX_N.V.",
+    "https://companyinfo.nl/organisatieprofiel/productie-van-aluminium/e-max-billets-b-v-kerkrade-81622511-000016488970",
+    "https://www.pappers.be/nl/company/e-max-billets-bv-0784301418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com E-Max Billets B.V.",
+   "results": [
+    "https://note.com/tjima/n/ncfdbf5240e40",
+    "https://note.com/cody_o/n/n7450a79e2836",
+    "https://note.com/tag/遺体",
+    "https://note.com/eminyurumazu",
+    "https://note.com/tag/Alexa+",
+    "https://note.com/kino9988/n/n260be175d911",
+    "https://note.com/zunda_dd/n/ncc81b0456705"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com E-Max Billets B.V.",
+   "results": [
+    "https://help.x.com/_next/image?url=/api/image/sanity/f2bd0977542cb9d35d0bb760550e730dbf252460-1200x630.png?w=1200&h=630&w=1200&q=90",
+    "https://jf.x.com/images/media-preview/2095632930853028064",
+    "https://jf.x.com/images/media-preview/2111792660855869788",
+    "https://x.com/hellfestopenair/status/2126327726856417370",
+    "https://x.com/FirstSquawk/status/2122639175291949409",
+    "https://x.com/financialjuice/status/2110423899343306843",
+    "https://x.com/HatixheRaba/status/2122426293530849463"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com E-Max Billets B.V.",
+   "results": [
+    "https://www.linkedin.com/company/e-max-remelt",
+    "https://be.linkedin.com/company/emaxnv",
+    "https://nl.linkedin.com/in/lucien-deckers-1050205",
+    "https://nl.linkedin.com/company/emaxnv",
+    "https://www.linkedin.com/posts/gertie-gielkens-72879b3a_zomerstop-verduurzaming-kerkrade-e-max-activity-6958117495584997376-c6BY",
+    "https://de.linkedin.com/company/emaxnv",
+    "https://be.linkedin.com/in/dimitri-fotij-a747a438"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com E-Max Billets B.V.",
+   "results": [
+    "https://www.facebook.com/E-max-billets-507102459374708/",
+    "https://www.facebook.com/emaxme/",
+    "https://www.facebook.com/people/E-MAX-Solutions/100054517402182/",
+    "https://www.facebook.com/max.billet.1/",
+    "https://www.facebook.com/cfae.max/",
+    "https://www.facebook.com/likokoeltechniek/",
+    "https://www.facebook.com/maxeuropebv/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E-Max Billets B.V. note 社長",
+   "results": [
+    "https://e-max.eu/en/products/billets/",
+    "https://e-max.eu/",
+    "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.b2eeceb84cca79d979023f5746e7fdc9.html",
+    "https://www.linkedin.com/company/e-max-remelt",
+    "https://companyinfo.nl/organisatieprofiel/productie-van-aluminium/e-max-billets-b-v-kerkrade-81622511-000016488970",
+    "https://www.pappers.be/nl/company/e-max-billets-bv-0784301418",
+    "https://lei.bloomberg.com/leis/view/549300JUW4H0CS9UT173"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E-Max Billets B.V. X 投稿",
+   "results": [
+    "https://e-max.eu/en/products/billets/",
+    "https://e-max.eu/en/",
+    "https://www.linkedin.com/company/e-max-remelt",
+    "https://www.importgenius.com/importers/e-max-billets-bv",
+    "https://www.dnb.com/business-directory/company-profiles.e-max_billets_bv.b2eeceb84cca79d979023f5746e7fdc9.html",
+    "https://importkey.com/i/e-max-billets-bv",
+    "https://opencorpdata.com/lei/549300JUW4H0CS9UT173"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

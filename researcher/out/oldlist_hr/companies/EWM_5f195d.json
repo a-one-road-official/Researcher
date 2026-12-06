@@ -1,0 +1,1666 @@
+{
+ "name": "EWM",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-06T05:19:04.702705+00:00",
+ "official_url": "https://ewm.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "SAP EWM（Extended Warehouse Management）とは、複合倉庫における各種在庫移動処理と在庫管理を実現するソリューションです",
+    "url": "https://erp.dentsusoken.com/blog/ewm-vol-82/",
+    "pass": 3
+   },
+   {
+    "quote": "SAPのExtended Warehouse Management（EWM）は、入荷から出荷までの倉庫業務をリアルタイムに見える化・最適化するソリューションです",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、国内外において多数のSAP Extended Warehouse Management（EWM）導入実績を有しており、大規模・複雑なプロジェクトにも数多く携わってきました",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、Extended Warehouse Management（EWM）単体ではなく、ERP（販売・購買・生産）やTM（輸送管理）、MES、モバイル端末、帳票・ラベル印刷など、倉庫業務に関わる周辺ソリューションも含めたトータルな視点でのソリューション提案が可能です",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "SAP Extended Warehouse Management UNIE",
+    "url": "https://www.qunie.com/wp-content/uploads/2021/11/enterprise_solutions_theme_06.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "SAP Extended Warehouse Managementとは",
+    "url": "https://www.nhs.co.jp/sap/solution/speedi/ewm-solution.html",
+    "pass": 3
+   },
+   {
+    "quote": "SAP Extended Warehouse Management（以下、SAP EWM）とは、複合倉庫における各種在庫移動処理と在庫管理を可能とする柔軟性の高いソリューションです",
+    "url": "https://www.nhs.co.jp/sap/solution/speedi/ewm-solution.html",
+    "pass": 3
+   },
+   {
+    "quote": "倉庫管理ソリューション「SAP Extended Warehouse Management」の導入検 …",
+    "url": "https://www.nhs.co.jp/sap/solution/speedi/ewm-solution.html",
+    "pass": 3
+   },
+   {
+    "quote": "© EWM Japan,Ltd. and EWM Factory,Ltd.",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "and needed help to ensure the business is able to run the warehouse with EWM and exit the hyper-care.",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "global manufacturing company",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "ensure the orders taken were fulfilled on-time by a 3PL warehouse while still being fully integrated with core SAP ERP",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing company",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Extended Warehouse Management",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Abstract: In the dynamic landscape of supply chain optimization, effective warehouse management emerges",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "capabilities of SAP Extended Warehouse Management (EWM), a robust solution designed to revolutionize",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and streamline warehouse operations. Delving into key functionalities, real -world case studi es, and best",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and fosters scalability in warehouse management. Through exploration of industry -specific success stories",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "potential of SAP EWM in modern warehouse optimization.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In the dynamic supply chain management landscape, efficient warehouse operations are essential for meeting",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "customer demands and ensuring overall business success. SAP Extended Warehouse Management (EWM) is",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "a robust solution to optimize and streamline warehouse processes. This comprehensive guide explores the",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "intricacies of SAP EWM, its key functionalities, and how it revolutionizes warehouse management for modern",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Definition: SAP Extended Warehouse Management (EWM) is an advanced and comprehensive solution",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "designed to revolutionize warehouse operations within the SAP ecosystem . Unlike traditional",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "warehouse management systems (WMS), SAP EWM goes beyond basic inventory management and",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "order processing, offering sophisticated features that optimize warehouse logistics.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Key Features: SAP EWM boasts several key features that set it apart as a leading solution in warehouse",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "movement and location of goods within the warehouse yard.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "within the warehouse.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "industries and warehouse structures:",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Features like cross-docking and dynamic slotting enhance the efficiency of retail warehouse",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " SAP's commitment to innovation ensures that EWM remains at the forefront of warehouse",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "warehouse management but also goes above and beyond, offering advanced features, industry -specific",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "SAP Extended Warehouse Management (EWM) encompasses a spectrum of core functionalities , inbound,",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "warehouse operations' efficiency, accuracy, and transparency.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Automated alerts and notifications inform warehouse personnel about incoming shipments,",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "goods within the warehouse yard.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "EWM GmbH (Rheinland-Pfalz) is an Industrial Manufacturing company that employs",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Benteler Automotive Skultuna AB",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EWM（Extended Warehouse Management）は、SAPの倉庫管理のソリューションです",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "EWM（Extended Warehouse Management）",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "公式トレーニングでは、S/4HANAの中で使う場合、EWMを「Basic Warehouse Management」か「Advanced Warehouse Management」のどちらかとして使えると説明されています",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "SAP Learning「Positioning Warehouse Management」（2026年10月24日閲覧）",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "https://learning.sap.com/courses/exploring-business-processes-for-supply-chain-execution-in-sap-s-4hana-cloud-private-edition/positioning-warehouse-management",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "SAP Learning「Differentiating the SAP Solutions for Warehouse Management」（2026年10月24日閲覧）",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "https://learning.sap.com/courses/processes-in-sap-s-4hana-ewm/differentiating-the-sap-solutions-for-warehouse-management",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "こうした中で、SAPユーザーを中心に急速に導入が進んでいるのが**SAP EWM（Extended Warehouse Management）**です",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "SAPユーザーにとって、長年親しまれてきた**LE-WM（Logistics Execution - Warehouse Management）**は、S/4HANAへの移行に伴い「Compatibility Scope（互換性範囲）」に指定され、利用期限が設定されています",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "SAPにおける在庫管理には、大きく分けて**IM（Inventory Management）とWM/EWM（Warehouse Management）**の2つのレイヤーが存在します",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "Logistics Execution - Warehouse Managementの略称です",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "5. 倉庫モニター（Warehouse Management Monitor）",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "「旧来のSAP WM（Warehouse Management）のサポート終了期限が目前に迫っている」",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "「SAP EWM（Extended Warehouse Management）」**",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "システムが最適な作業順序（Warehouse Task）や最短の移動ルートを計算して割り当て",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWM（Extended Warehouse Management）",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "WM（Warehouse Management）",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "EWM（Extended Warehouse Management）",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "倉庫タスク（Warehouse Task）",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "S/4HANAにおいて、棚番レベルで在庫管理を行なう際に必要となるSAP EWMですが、日本語による解説は少ないかと思います",
+    "url": "https://erp.dentsusoken.com/blog/ewm-vol-82/",
+    "pass": 3
+   },
+   {
+    "quote": "冒頭で述べた通り、SAP EWMについて日本語の解説はあまりないと思います",
+    "url": "https://erp.dentsusoken.com/blog/ewm-vol-82/",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWMについて、いつの日か、日本語で有益な多くの情報を見つけられるようになることを願っています",
+    "url": "https://erp.dentsusoken.com/blog/ewm-vol-82/",
+    "pass": 3
+   },
+   {
+    "quote": "SAP拡張倉庫管理（EWM) 導入支援サービス | フォーティエンスコンサルティング株式会社｜NTTデータグループ",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "長年のEWM導入のプロジェクト経験を積み、日本の製造業を支えてきたコンサルティングファームとして、現場目線のコンサルティングで、持続可能な業務改革を実現します",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "これまで様々なお客様の導入事例から、業務や業種に応じた“ちょうどよい組み合わせ”を見極め、全体最適の構成でご支援いたします",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "SAP NOW AI Tour Tokyo & JSUG Conference",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "日本型ロジスティクス4.0",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "ぐ 日本支社がSAP EWM導入のパイロット拠点に選定され、グ",
+    "url": "https://www.qunie.com/wp-content/uploads/2021/11/enterprise_solutions_theme_06.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〒 100-8101東京都千代田区大手町2-3-2 大手町プレイスイーストタワー11F",
+    "url": "https://www.qunie.com/wp-content/uploads/2021/11/enterprise_solutions_theme_06.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Speed-I＼スピードアイは日鉄日立システムソリューションズ株式会社の登録商標です",
+    "url": "https://www.nhs.co.jp/sap/solution/speedi/ewm-solution.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京・佐賀のWeb制作・地域活性化支援会社｜EWMグループ",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マベック採用サイトを構築 — 構築・コンテンツ制作の一貫サポートで、想いが届く採用サイトへ",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は東京・佐賀・福島の拠点をつなげ、",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イールドマーケティング様が運営するブログに当社がおすすめのSEO対策会社として掲載されました",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社eclore様が運営するブログに当社がおすすめホームページ制作会社として掲載されました",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区神田須田町2-3-12",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "© EWM Japan,Ltd. and EWM Factory,Ltd.",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社EWMジャパン | サポーター宣言 グローバル人材・CSR・BOPビジネスの可能性 - JICA海外協力隊",
+    "url": "https://www.jica.go.jp/volunteer/supporter/company/ewm/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "今は日本の産業界全体がスピーディーに変化しているときで、請け負うプロジェクトも、進めながらプランに変更を加えていくものが多い",
+    "url": "https://www.jica.go.jp/volunteer/supporter/company/ewm/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "本社所在地：東京都中央区東日本橋3-3-17 Re-Know東日本橋6階",
+    "url": "https://www.jica.go.jp/volunteer/supporter/company/ewm/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.ewmjapan.com/",
+    "url": "https://www.jica.go.jp/volunteer/supporter/company/ewm/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "「代理店アカウント」をご用意いたしますので、エンドユーザー企業様へのCDN提供（再販）はパートナー企業様で自由に行っていただけます",
+    "url": "https://www.stream.co.jp/casestudy/case-14246/",
+    "pass": 3
+   },
+   {
+    "quote": "ご利用金額の算出は、代理店アカウントに紐づいた各アカウントの総配信量で行います",
+    "url": "https://www.stream.co.jp/casestudy/case-14246/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イーダブリュエムファクトリーの会社情報 - Wantedly",
+    "url": "https://www.wantedly.com/companies/ewmfactory",
+    "pass": 3
+   },
+   {
+    "quote": "首都圏への集中を地方に分散し、地方の良さを日本全体に活かす",
+    "url": "https://www.wantedly.com/companies/ewmfactory",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社EWMファクトリー | 佐賀県産業スマート化センター",
+    "url": "https://www.saga-smart.jp/support/ewm/",
+    "pass": 3
+   },
+   {
+    "quote": "東京と国内拠点（佐賀・福島）を結ぶニアショアスタイルで、Webマーケティングや広報企画、デザインからシステム開発、セキュリティサービスまで、総合的なICTソリューションを一貫した自社体制で提供します",
+    "url": "https://www.saga-smart.jp/support/ewm/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "【NIPPON EXPRESSホールディングス】今あるデータとAIで新たな価値を",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "こだわりのデザインをContent Hub（Hubspot）で実装 — ツカモトコーポレーション「ユニフォーム・SP事業部」サイトリニューアル",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "青山・外苑前「PRBAR」サイトリニューアル ノーコード「Studio」で叶えた、ブランドの世界観とスピード感の両立",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たち、未経験からスタートしました！【EWM’s interview Vol.3】",
+    "url": "https://www.wantedly.com/companies/ewmfactory",
+    "pass": 3
+   },
+   {
+    "quote": "アルバイトから正社員へ！【EWM’s interview Vol.4】",
+    "url": "https://www.wantedly.com/companies/ewmfactory",
+    "pass": 3
+   },
+   {
+    "quote": "EWM pilot project was a must win in order to ensure a future-proof WMS solution",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "EWM BBP, Demo and Prototyping",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "based in Italy. The implementation project included the most important SAP modules; among these",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Looking for the best support for your Digital Supply Chain project?",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "as a critical determinant of business success. This comprehensive guide navigates through the transformative",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "practices, the article illuminates how SAP EWM enhances process efficiency, provides real -time visibility,",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Index Terms – Supply Chain Transformation, Productivity, Efficiency , SAP S/4 HANA , Extended",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "a robust solution to optimize and streamline warehouse processes. This comprehensive guide explores the",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Definition: SAP Extended Warehouse Management (EWM) is an advanced and comprehensive solution",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "order processing, offering sophisticated features that optimize warehouse logistics.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "batch picking, optimizing order fulfillment processes.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Packing functionality ensures efficient packaging and shipment preparation, reducing errors",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM provides robust labor management tools, enabling businesses to optimize workforce",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "allocation and productivity.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Labor standards, performance monitoring, and incentive pro grams are integral components",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM seamlessly integrates with SAP S/4HANA, ensuring a unified approach to enterprise",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM provides a smooth integration process for businesses using SAP ERP, allowing for a",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " This integration ensures consistency in financial data, inventory levels, and order processing.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "monitoring of goods, leading to improved accuracy and efficiency.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM users benefit from regular updates introducing new features, improvements, and",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "outbound, and inventory management processes. These functionalities are meticulously designed to enhance",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM streamlines the goods receipt process through advanced receiving strategies, such as",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM integrates quality management processes into goods receipt, allowing for real -time",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM extends its capabilities to yard management, providing real -time visibility into yard",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "simultaneous processing.",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM supports dynamic packing processes, allowing for on -the-fly adjustments to",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Automated packing instructions and label printing contribute to accurate and efficient",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Real-time tracking information is updated to provide warehouse personnel and customers",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " EWM's Warehouse Monitor provides a centralized dashboard for real -time visibility into",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Private Capital Firms",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "EWM Global promotes a dynamic, entrepreneurial, working atmosphere",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing agile solutions to complex problems is in our DNA. Sustainability and giving back to the community are key pillars of our business strategy.",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Incentive and Retention Award",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Incentive and Retention Awards are an essential part of the Executive Compensation pay package for",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "while ensuring that the administration of these programs",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "and does not become a limiting factor. We have uniquely positioned ourselves by providing a",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "focusing on all types of incentive and retention plans including share, cash and fund deferral, carried interest and co-investment programs.",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Our approach is to run the implementation and administration of incentive compensation plans and programs for our clients while they stay",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "fully empowered to manage, approve, control",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "and monitor their data along the entire life cycle of these programs. EWM Global’s seasoned team of experts provide the clients the",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "if any questions arise while our proprietary IT Platform provides a solid,",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "targeted to replace all manual processes. Our offering provides",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "EWM Global promotes a",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "team of seasoned experts provide clients the highest level of task-related expertise within established risk and compliance standards. Providing agile solutions to complex problems is in our DNA.",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "\"EWM provides job satisfaction and a degree of comfort by promoting responsibility, growth, achievement and recognition.\"",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "\"EWM Global has cultivated a strong, supportive work environment that feels unique in this current workforce climate.\"",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "News and Product Updates",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Update your advertising tracking preferences",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "By checking this box, you consent to allow EWM Global to store and process the personal information submitted above to provide you the content requested. For more information, visit our",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": ", according to Revelio Labs workforce intelligence data.",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Coverage: Global workforce,",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "active job postings in",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "see job openings & hiring trends",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EWM's workforce has declined",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Q2 before recovering. Its workforce is concentrated most in Western Europe (",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "www.qunie.com E-MAIL: info@qunie.com TEL: 03(3517)2292",
+    "url": "https://www.qunie.com/wp-content/uploads/2021/11/enterprise_solutions_theme_06.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SAP EWM とは？（vol.82） — SAP EWM とは？（vol.82） 電通総研 https://erp.dentsusoken.com > ブログ",
+    "url": "https://erp.dentsusoken.com/blog/ewm-vol-82/",
+    "pass": 3
+   },
+   {
+    "quote": "SAP拡張倉庫管理（ EWM ) 導入 支援サービス — SAP拡張倉庫管理（ EWM ) 導入 支援サービス フォーティエンスコンサルティング株式会社 https://www.fortience.com > sap-ewm-implementation",
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWM ソリューション | SAP ERP Solution NHS — SAP EWM ソリューション | SAP ERP Solution NHS 日鉄日立システムソリューションズ株式会社(NHS) https://www.nhs.co.jp > solution > speedi > ewm-solution",
+    "url": "https://www.nhs.co.jp/sap/solution/speedi/ewm-solution.html",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWM | ビジネスエンジニアリング株式会社 B-EN-G — SAP EWM | ビジネスエンジニアリング株式会社 B-EN-G ビジネスエンジニアリング株式会社 B-EN-G https://www.b-en-g.co.jp > solution > sap > ewm",
+    "url": "https://www.b-en-g.co.jp/jp/solution/sap/ewm.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京・佐賀のWeb制作・地域活性化支援会社｜ EWM グループ — 東京・佐賀のWeb制作・地域活性化支援会社｜ EWM グループ EWMグループ https://ewm.co.jp",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "WEBサイト制作 EWM グループ (@EWM_JF) / X — WEBサイト制作 EWM グループ (@EWM_JF) / X X https://x.com > EWM_JF",
+    "url": "https://x.com/EWM_JF",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 EWM ジャパン | サポーター宣言 グローバル ... - JICA — 株式会社 EWM ジャパン | サポーター宣言 グローバル ... - JICA JICA - 国際協力機構 https://www.jica.go.jp > supporter > company > ewm",
+    "url": "https://www.jica.go.jp/volunteer/supporter/company/ewm/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "CDNext販売パートナー（ EWM ファクトリー様） - Jストリーム — CDNext販売パートナー（ EWM ファクトリー様） - Jストリーム Ｊストリーム https://www.stream.co.jp > 導入事例",
+    "url": "https://www.stream.co.jp/casestudy/case-14246/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 EWM ファクトリー - 佐賀県産業スマート化センター — 株式会社 EWM ファクトリー - 佐賀県産業スマート化センター 佐賀県産業スマート化センター https://www.saga-smart.jp > support > ewm",
+    "url": "https://www.saga-smart.jp/support/ewm/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イーダブリュエムファクトリーの会社情報 - Wantedly — 株式会社イーダブリュエムファクトリーの会社情報 - Wantedly Wantedly https://www.wantedly.com > companies > ewmfactory",
+    "url": "https://www.wantedly.com/companies/ewmfactory",
+    "pass": 3
+   },
+   {
+    "quote": "EWM Case Studies — Koretrust SRL — EWM Case Studies — Koretrust SRL koretrust.com https://www.koretrust.com > ewm-cas...",
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWM Lessons Learned Case Studies From The ... - Scribd — SAP EWM Lessons Learned Case Studies From The ... - Scribd Scribd https://www.scribd.com > document",
+    "url": "https://www.scribd.com/document/189811318/SAP-EWM-Lessons-Learned-Case-Studies-From-the-Warehouse-Floor",
+    "pass": 3
+   },
+   {
+    "quote": "EWM Global - LinkedIn — EWM Global - LinkedIn LinkedIn https://www.linkedin.com > ewmglobal",
+    "url": "https://www.linkedin.com/company/ewmglobal",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - EWM Global — About Us - EWM Global EWM Global https://www.ewmglobal.com > about-us",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "EWM Global - Crunchbase Company Profile & Funding — EWM Global - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > ewm-...",
+    "url": "https://www.crunchbase.com/organization/ewm-global",
+    "pass": 3
+   },
+   {
+    "quote": "EWM Number of Employees 2026 - Revelio Labs — EWM Number of Employees 2026 - Revelio Labs Revelio Labs https://www.reveliolabs.com > ewm",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "ESAB Corporation to Acquire EWM GmbH, Expanding Global ... — ESAB Corporation to Acquire EWM GmbH, Expanding Global ... ESAB Corporation https://investors.esabcorporation.com > ...",
+    "url": "https://investors.esabcorporation.com/news/news-details/2025/ESAB-Corporation-to-Acquire-EWM-GmbH-Expanding-Global-Equipment-Capabilities-and-Strengthening-Strategic-Position/default.aspx",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "行政機関や上場企業をはじめ豊富な支援実績をもつEWMが、SEOパートナーとして伴走します",
+    "url": "https://ewm.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": " EWM seamlessly integrates with shipping carriers and systems, automating the generation",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "o User Training Impact: Investing in comprehensive user training programs proved crucial. Employees",
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Carried Interest & Co-Investment",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "where our employees are considered our most valuable asset.",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Incentive and Retention Awards are an essential part of the Executive Compensation pay package for",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": ", usually in revenue generating positions or for material risk takers. The structure of these pay packages is intended to",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "focusing on all types of incentive and retention plans including share, cash and fund deferral, carried interest and co-investment programs.",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "via mobile friendly intuitive and user-friendly screens for our clients’ key employees and allows client stakeholders including HR, Finance and Risk teams to benefit from our",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "where our employees are considered our",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Here's what our employees have to say...",
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "EWM Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "total employees worldwide as of",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "from 509 employees in 2023 to 493 in 2026",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "of total employees, followed by Eastern Europe and North America.",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EWM employees by region",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EWM employees by department",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in North America receive the highest compensation, with median pay approximately",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "employees, down from",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Where are EWM employees located?",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Most EWM employees are based in Western Europe (",
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "SAP EWM コンサルの仕事｜WMとの違いと、倉庫管理の案件 ... SAP EWM コンサルの仕事｜WMとの違いと、倉庫管理の案件 ... note https://note.com > ビジネス > キャリア・働き方",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "【第1章】SAP EWM とは？従来型WM（LE-WM）との違いと ... 【第1章】SAP EWM とは？従来型WM（LE-WM）との違いと ... note https://note.com > コンピュータ・IT > コンピュータ・IT全般",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "【SAP EWM 】物流2024年問題の「その先」へ。SAP ... - note 【SAP EWM 】物流2024年問題の「その先」へ。SAP ... - note note https://note.com > コンピュータ・IT > コンピュータ・IT全般",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWM 入門——倉庫管理の最適化を実現する｜大垣伸悟 SAP EWM 入門——倉庫管理の最適化を実現する｜大垣伸悟 note https://note.com > コンピュータ・IT > コンピュータ・IT全般",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "SAP EWMコンサルの仕事｜WMとの違いと、倉庫管理の案件で求められる経験｜アサインコネクト｜SAP案件・キャリア",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWMコンサルの仕事｜WMとの違いと、倉庫管理の案件で求められる経験",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "S/4HANAへの移行の話の中で、「WMはEWMに移る」「Stock Room Management」といった言葉を聞いて、自分の倉庫管理の経験がこれからどう活きるのか、迷う方もいると思います。",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "この記事は、MMや従来の倉庫管理（WM）の経験があり、EWMの領域で次の案件を考えるSAPコンサルタントの目線でまとめました。EWMが倉庫の中で何を受け持つのか、WMやStock Room Managementとどう違うのかを、SAPの公式トレーニングで整理します。",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "このnoteは、SAP人材に特化した案件紹介サービス「アサインコネクト」が書いています。",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "当社には、SAPの導入・移行・運用保守など、さまざまな領域の案件が継続的に届いています。",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "在庫・倉庫・物流の業務とシステムの経験を活かせる案件を探している方には、これまでのご経験と、稼働率・リモートの可否などの希望条件をうかがったうえで、合う案件を個別にご案内しています。",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "下の画像か、その下のリンクを押すと、アサインコネクトのページが開きます。案件の例やご利用の流れを確認でき、LINEから希望条件を登録できます。",
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "pass": 3
+   },
+   {
+    "quote": "【第1章】SAP EWMとは？従来型WM（LE-WM）との違いと進化の歴史｜まつげ【SAPコンサルタント × 個人投資家】",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "【第1章】SAP EWMとは？従来型WM（LE-WM）との違いと進化の歴史",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "まつげ【SAPコンサルタント × 個人投資家】",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "サプライチェーンの複雑化やEC需要の拡大により、物流・倉庫現場のデジタル化（DX）は企業の競争力を左右する最重要課題となっています。",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "こうした中で、SAPユーザーを中心に急速に導入が進んでいるのが**SAP EWM（Extended Warehouse Management）**です。",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "「名前は聞くけれど、これまでのWMと何が違うの？」",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "「2027年問題に向けて、なぜEWMへの移行が叫ばれているの？」",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、SAP EWMの基本的な概念から、従来の倉庫管理モジュール（LE-WM）との違い、そして誕生に至る進化の歴史までをわかりやすく解説します。",
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "pass": 3
+   },
+   {
+    "quote": "【SAP EWM 】物流2024年問題の「その先」へ。SAP EWM（拡張倉庫管理）への移行とサプライチェーン現場の劇的変化｜まつげ【SAPコンサルタント × 個人投資家】",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "【SAP EWM 】物流2024年問題の「その先」へ。SAP EWM（拡張倉庫管理）への移行とサプライチェーン現場の劇的変化",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "まつげ【SAPコンサルタント × 個人投資家】",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "1. はじめに：なぜ今、SAPの「倉庫管理」が最注目されているのか？",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "「旧来のSAP WM（Warehouse Management）のサポート終了期限が目前に迫っている」",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "「物流業界の深刻な人手不足に伴い、倉庫内の自動化・省人化が待ったなしの課題になっている」",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "基幹システム（ERP）の刷新プロジェクトといえば、これまでは会計（FI/CO）や販売・購買（SD/MM）といったバックオフィスや商流のモジュールが中心になりがちでした。",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、現在の企業現場において最も激しい変革を迫られ、プロジェクトの主役に躍り出ているのが**「",
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWM入門——倉庫管理の最適化を実現する｜大垣伸悟",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "SAP EWM入門——倉庫管理の最適化を実現する",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "「倉庫の中」を変えなければ、サプライチェーンは変わらない",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "「在庫データはリアルタイムで見えるようになった。でも、倉庫の中の作業効率が上がらない」。",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "筆者がSAPコンサルタントとしてS/4HANA移行プロジェクトを支援する中で、最も多く耳にする悩みの1つがこれです。ERPの在庫管理機能で「何が、どこに、いくつあるか」は把握できる。しかし、",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "ピッキングの経路は最適化されているか、入庫品は最適な棚に配置されているか、作業者の負荷は均等に配分されているか",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "——こうした「倉庫の中の最適化」は、在庫管理だけでは解決できません。",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   },
+   {
+    "quote": "筆者はワークスアプリケーションズでERP「COMPANY」の製品開発に携わった後、SAPの世界に転身しました。ERP開発者としてデータモデルの設計に関わった経験から断言できるのは、",
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "EWM (@ewmonline) / X EWM (@ewmonline) / X X https://x.com > ewmonline",
+    "url": "https://x.com/ewmonline",
+    "pass": 3
+   },
+   {
+    "quote": "Alan Cauchi (@EWMCauchi) / X Alan Cauchi (@EWMCauchi) / X X https://x.com > EWMCauchi",
+    "url": "https://x.com/EWMCauchi",
+    "pass": 3
+   },
+   {
+    "quote": "WEBサイト制作 EWM グループ (@EWM_JF) / X WEBサイト制作 EWM グループ (@EWM_JF) / X X https://x.com > EWM_JF",
+    "url": "https://x.com/EWM_JF?lang=ar",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "EWM Global - LinkedIn EWM Global - LinkedIn LinkedIn https://www.linkedin.com > ewmglobal",
+    "url": "https://www.linkedin.com/company/ewmglobal",
+    "pass": 3
+   },
+   {
+    "quote": "Sap Ewm Jobs in United States (6,000+ Open Roles) | LinkedIn Sap Ewm Jobs in United States (6,000+ Open Roles) | LinkedIn LinkedIn https://www.linkedin.com > jobs > sa...",
+    "url": "https://www.linkedin.com/jobs/sap-ewm-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Ewm Ag Jobs in Worldwide (7 Open Roles) | LinkedIn Ewm Ag Jobs in Worldwide (7 Open Roles) | LinkedIn LinkedIn https://www.linkedin.com > jobs > ew...",
+    "url": "https://www.linkedin.com/jobs/ewm-ag-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Creating business value through SAP EWM - LinkedIn Creating business value through SAP EWM - LinkedIn LinkedIn https://www.linkedin.com > top-content",
+    "url": "https://www.linkedin.com/top-content/business-strategy/maximizing-business-value/creating-business-value-through-sap-ewm/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "EWM Welding Machine Effectiveness and User Experiences EWM Welding Machine Effectiveness and User Experiences Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/485362748969702/posts/1313937706112198/",
+    "pass": 3
+   },
+   {
+    "quote": "EWM Hightec Welding Österreich | Eberstallzell - Facebook EWM Hightec Welding Österreich | Eberstallzell - Facebook Facebook https://www.facebook.com > ewm.oesterreich",
+    "url": "https://www.facebook.com/ewm.oesterreich/",
+    "pass": 3
+   },
+   {
+    "quote": "Join us in discovering the future of welding. ‍   The ... - Facebook Join us in discovering the future of welding. ‍   The ... - Facebook Facebook https://www.facebook.com > ... > EWM GmbH > Videos",
+    "url": "https://www.facebook.com/ewmhightecwelding/videos/join-us-in-discovering-the-future-of-welding-the-next-generation-of-our-software/1772089330698742/",
+    "pass": 3
+   },
+   {
+    "quote": "EWM NOW | Los Angeles CA - Facebook EWM NOW | Los Angeles CA - Facebook Facebook https://www.facebook.com > ... > Advertising/Marketing",
+    "url": "https://www.facebook.com/EWMNOW/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ewm.de/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://erp.dentsusoken.com/blog/ewm-vol-82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qunie.com/wp-content/uploads/2021/11/enterprise_solutions_theme_06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nhs.co.jp/sap/solution/speedi/ewm-solution.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ewm.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EWM_JF",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jica.go.jp/volunteer/supporter/company/ewm/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stream.co.jp/casestudy/case-14246/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ewm.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/ewmfactory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saga-smart.jp/support/ewm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EWM_JF",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.koretrust.com/ewm-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/189811318/SAP-EWM-Lessons-Learned-Case-Studies-From-the-Warehouse-Floor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e2msolutions.com/book-a-growth-call/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/blog/white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ewmglobal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ewmglobal.com/site/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/ewm-global",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/ewm/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/assign_sap/n/n4894ec640f3e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gen_002005/n/n5ecb70233d10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gen_002005/n/n69cabe1ec715",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ewmonline",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EWMCauchi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EWM_JF?lang=ar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ewmglobal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/sap-ewm-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/ewm-ag-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/top-content/business-strategy/maximizing-business-value/creating-business-value-through-sap-ewm/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/485362748969702/posts/1313937706112198/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ewm.oesterreich/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ewmhightecwelding/videos/join-us-in-discovering-the-future-of-welding-the-next-generation-of-our-software/1772089330698742/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EWMNOW/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EWM 日本 導入",
+   "results": [
+    "https://erp.dentsusoken.com/blog/ewm-vol-82/",
+    "https://www.fortience.com/solutions/enterprise/sap-ewm-implementation/",
+    "https://www.qunie.com/wp-content/uploads/2021/11/enterprise_solutions_theme_06.pdf",
+    "https://www.nhs.co.jp/sap/solution/speedi/ewm-solution.html",
+    "https://www.b-en-g.co.jp/jp/solution/sap/ewm.html",
+    "https://noeldcosta.com/ja/sap-enterprise-warehouse-management-sap-ewm-essentials/",
+    "https://nttdata-gsl.hmup.jp/blog/implementation-of-sap-ewm",
+    "https://www.nomura-system.co.jp/contents/sap-ewm/",
+    "https://learning.sap.com/courses/customizing-core-processes-in-sap-s-4hana-ewm-jp/sap-ewm-%E3%81%AE%E5%9F%BA%E6%9C%AC%E3%81%AE%E6%A6%82%E8%A6%81_c32967b6-2c57-46c6-92cc-5b949c5f4b87_ja-JP",
+    "https://westernacher.com/ja/sap-ewm/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "EWM 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ewm.co.jp/",
+    "https://x.com/EWM_JF",
+    "https://www.jica.go.jp/volunteer/supporter/company/ewm/index.html",
+    "https://www.stream.co.jp/casestudy/case-14246/",
+    "https://www.saga-smart.jp/support/ewm/",
+    "https://help.sap.com/docs/SUPPORT_CONTENT/sewm/5114917187.html?locale=ja-JP",
+    "https://ewm.co.jp/about/info",
+    "https://speakerdeck.com/ewm_hr/ewmgurupu-hui-she-shao-jie-zi-liao",
+    "https://morejob.co.jp/mirai/ewm/",
+    "https://ja.wikipedia.org/wiki/日本エマソン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "EWM Japan",
+   "results": [
+    "https://ewm.co.jp/",
+    "https://www.wantedly.com/companies/ewmfactory",
+    "https://www.saga-smart.jp/support/ewm/",
+    "https://x.com/EWM_JF",
+    "https://morejob.co.jp/mirai/ewm/",
+    "https://editors-saga.jp/editors/editorssaga/20190814_712.html",
+    "https://ja.wikipedia.org/wiki/EY_Japan",
+    "https://www.ewm-sales.com/en/",
+    "https://www.bloomberg.com/profile/company/1821296D:JP",
+    "https://ewm.co.jp/about/info"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "EWM manufacturing customer case study",
+   "results": [
+    "https://www.koretrust.com/ewm-case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.scribd.com/document/189811318/SAP-EWM-Lessons-Learned-Case-Studies-From-the-Warehouse-Floor",
+    "https://www.ijcrt.org/papers/IJCRT2110452.pdf",
+    "https://qventra.com/en/insights/case-studies/",
+    "https://www.ltm.com/insights/case-studies/warehouse-automation-using-SAP-EWM-MFS",
+    "https://www.conexess.com/sap-ewm-implementation-case-study/",
+    "https://blog.rocket-consulting.com/rocket-sap-supply-chain-news-and-blog/sap-extended-warehouse-management-customer-success-stories",
+    "https://acbaltica.com/press/real-world-success-with-sap-ewm-stories-from-retail-manufacturing-and-more/",
+    "https://www.scribd.com/document/333373030/0302-SAP-EWM-Lessons-Learned-Case-Studies-From-the-Warehouse-Floor"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "EWM white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.e2msolutions.com/book-a-growth-call/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://webinone.com/reseller-program",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EWM founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/ewmglobal",
+    "https://www.ewmglobal.com/site/about-us/",
+    "https://www.crunchbase.com/organization/ewm-global",
+    "https://www.reveliolabs.com/companies/ewm/employees",
+    "https://investors.esabcorporation.com/news/news-details/2025/ESAB-Corporation-to-Acquire-EWM-GmbH-Expanding-Global-Equipment-Capabilities-and-Strengthening-Strategic-Position/default.aspx",
+    "https://www.appsruntheworld.com/customers-database/products/view/sap-s-4-hana-ewm",
+    "https://www.nasdaq.com/press-release/esab-corporation-acquire-ewm-gmbh-expanding-global-equipment-capabilities-and",
+    "https://www.zoominfo.com/c/the-edinburgh-woollen-mill-ltd/43813030",
+    "https://www.gartner.com/reviews/product/sap-extended-warehouse-management",
+    "https://compworth.com/company/ewm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com EWM",
+   "results": [
+    "https://note.com/assign_sap/n/n4894ec640f3e",
+    "https://note.com/gen_002005/n/n5ecb70233d10",
+    "https://note.com/gen_002005/n/n69cabe1ec715",
+    "https://note.com/ibm_automation/n/n9315c7dcb1ad?hl=en",
+    "https://note.com/tag/vm/investment_money/us_company-EWM",
+    "https://note.com/gen_002005/n/n5ecb70233d10?hl=ko",
+    "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "https://note.com/sap_kaisetsu/n/nda7bd3190137",
+    "https://note.com/ewmgroup/n/n687217119441",
+    "https://note.com/tender_peony902/n/n9f02f5a99cd6"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com EWM",
+   "results": [
+    "https://x.com/ewmonline",
+    "https://x.com/DailyDarkWeb/status/2115434774982439056",
+    "https://x.com/EWMCauchi",
+    "https://x.com/EWM_JF?lang=ar",
+    "https://x.com/igrowsoftindia/status/2128103447815999965",
+    "https://x.com/EWM_JF",
+    "https://x.com/prod42net/status/2128564805141160297",
+    "https://x.com/prod42net/status/2128565596904177804",
+    "https://x.com/athambile/status/1208650055286247429",
+    "https://x.com/EWMInteractive/status/911177144587440128"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com EWM",
+   "results": [
+    "https://www.linkedin.com/company/ewmglobal",
+    "https://www.linkedin.com/jobs/sap-ewm-jobs",
+    "https://www.linkedin.com/jobs/ewm-ag-jobs-worldwide",
+    "https://www.linkedin.com/top-content/business-strategy/maximizing-business-value/creating-business-value-through-sap-ewm/",
+    "https://www.linkedin.com/jobs/ewm-global-jobs-worldwide",
+    "https://mq.linkedin.com/jobs/view/sap-extended-warehouse-management-ewm-solution-architect-at-abb-4399368923",
+    "https://www.linkedin.com/jobs/ewm-gmbh-jobs-worldwide?f_C=15089251",
+    "https://www.linkedin.com/company/evolving-world-marketing",
+    "https://ge.linkedin.com/jobs/view/senior-sap-ewm-consultant-at-epam-systems-4461982650",
+    "https://www.linkedin.com/company/ewm-electrical-work-and-maintenance"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com EWM",
+   "results": [
+    "https://www.facebook.com/groups/485362748969702/posts/1313937706112198/",
+    "https://www.facebook.com/ewm.oesterreich/",
+    "https://www.facebook.com/ewmhightecwelding/videos/join-us-in-discovering-the-future-of-welding-the-next-generation-of-our-software/1772089330698742/",
+    "https://www.facebook.com/EWMNOW/",
+    "https://www.facebook.com/igrowsoft/posts/sap-ewm-online-training-free-demo-session-ready-to-build-your-career-in-sap-exte/1675517327607498/",
+    "https://www.facebook.com/ewmNL/",
+    "https://www.facebook.com/ewmhightecwelding/",
+    "https://www.facebook.com/EuroWoMaths/",
+    "https://www.facebook.com/p/EWM-61594969501769/",
+    "https://www.facebook.com/ewmmasonry/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "EWM note 社長",
+   "results": [
+    "https://note.com/gigathlete_inc/n/n5b1599e93fc6",
+    "https://note.com/ewmgroup/n/nf42a897ec588",
+    "https://learning.sap.com/courses/customizing-core-processes-in-sap-s-4hana-ewm-jp/sap-ewm-%E3%81%AE%E5%9F%BA%E6%9C%AC%E3%81%AE%E6%A6%82%E8%A6%81_c32967b6-2c57-46c6-92cc-5b949c5f4b87_ja-JP",
+    "https://x.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/assign_sap/n/n4894ec640f3e",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/ewmgroup/n/nc60b95daf125"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "EWM X 投稿",
+   "results": [
+    "https://www.reddit.com/r/emacs/comments/1rbyoui/introducing_ewm_a_new_generation_wayland_window/?tl=ja",
+    "https://www.ewmglobal.com/ewmParticipant/ewms/login",
+    "https://www.myewm.com/",
+    "https://www.instagram.com/ewm_global/",
+    "https://publish.x.com/",
+    "https://www.tiktok.com/tag/ewm",
+    "https://mobile.ewm.com/",
+    "https://us.kabutan.jp/stocks/EWM",
+    "https://x.com/EWM_JF",
+    "https://x.com/ke_ewm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）"
+ }
+}

@@ -8,8 +8,108 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-03T06:06:18.849392+00:00",
+ "researched_at": "2026-12-06T05:14:07.608875+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "pitfalls of commonly used trade asymmetry measures and is therefore more suited for",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "trade balance using unmirrored (one-sided) data will naturally be biased due to the structural",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "(Farhad et al., 2023). Alternatively, compositional bias can be addressed using complex",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "4 For IFFs, see for example: https://www.oecd.org/corruption/Illicit_Financial_Flows_from_Developing_Countries.pdf",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "5 For more information, see https://unstats.un.org/unsd/trade/eg-imts/IMTS%202010%20(English).pdf",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www150.statcan.gc.ca/n1/en/pub/13-605-x/2018001/article/54962-eng.pdf?st=DUPYB3kM",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://unstats.un.org/unsd/tradekb/Knowledgebase/50231/Asymmetry-in-foreign-trade-statistics-in-Mediterranean-",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "trade-statistics-in-Mediterranean-partner-countries",
+    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ies_in_International_Trade_Statistics.pdf.",
+    "url": "https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "4 UNDESA, 2012, see http://unstats.un.org/unsd/publication/Seriesm/seriesM_86Rev1e.pdf",
+    "url": "https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "strategy for coordinated implementation of BPM7 (PDF, 252 KB)",
+    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Classification of Product by Activity (CPA) (PDF, 3.6 MB)",
+    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Extended Balance of Payments (EBOP) services groups (PDF, 3.4MB)",
+    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Travel Workshop, established by EUROSTAT (PDF, 569 KB)",
+    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "US International Economic accounts report (PDF, 7.3 MB)",
+    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The UN Comtrade databases, the primary source of official merchandise trade data collected",
+    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "Seaborne Trade Estimates – Archive",
@@ -301,86 +401,6 @@
    },
    {
     "quote": "mirror data remains the only way to estimate imports. All visualizations relate to 2017, and",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "4 For IFFs, see for example: https://www.oecd.org/corruption/Illicit_Financial_Flows_from_Developing_Countries.pdf",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "5 For more information, see https://unstats.un.org/unsd/trade/eg-imts/IMTS%202010%20(English).pdf",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www150.statcan.gc.ca/n1/en/pub/13-605-x/2018001/article/54962-eng.pdf?st=DUPYB3kM",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://unstats.un.org/unsd/tradekb/Knowledgebase/50231/Asymmetry-in-foreign-trade-statistics-in-Mediterranean-",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "trade-statistics-in-Mediterranean-partner-countries",
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ies_in_International_Trade_Statistics.pdf.",
-    "url": "https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4 UNDESA, 2012, see http://unstats.un.org/unsd/publication/Seriesm/seriesM_86Rev1e.pdf",
-    "url": "https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "strategy for coordinated implementation of BPM7 (PDF, 252 KB)",
-    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Classification of Product by Activity (CPA) (PDF, 3.6 MB)",
-    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Extended Balance of Payments (EBOP) services groups (PDF, 3.4MB)",
-    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Travel Workshop, established by EUROSTAT (PDF, 569 KB)",
-    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "US International Economic accounts report (PDF, 7.3 MB)",
-    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The UN Comtrade databases, the primary source of official merchandise trade data collected",
     "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -1109,31 +1129,16 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "pitfalls of commonly used trade asymmetry measures and is therefore more suited for",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "trade balance using unmirrored (one-sided) data will naturally be biased due to the structural",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "(Farhad et al., 2023). Alternatively, compositional bias can be addressed using complex",
-    "url": "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/yukionoguchi/n/n1b5323fe3b46",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/toshi_matsuura/n/n950d86e8ad41",
     "status": "ok",
@@ -1145,17 +1150,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/great_chimp5478/n/n01e65b21aded",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/fundalia_fxinout/n/nb0c138242444",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/toshi_matsuura/n/ned1a774ec0b0",
+    "url": "https://note.com/great_chimp5478/n/n01e65b21aded",
     "status": "ok",
     "method": "http"
    },
@@ -1165,37 +1165,12 @@
     "method": "http"
    },
    {
-    "url": "https://tradigi.jp/tradigi-plus/post-1182/",
+    "url": "https://www.customs.go.jp/toukei/sankou/howto/faq.htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://comtradeapi.un.org/files/v1/app/wiki/MethodologyGuideforComtradePlus.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jfc.go.jp/n/finance/keiei/pdf/nouhau_top/yusyutu_note.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F3051625&contentNo=1",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.altmetric.com/details/doi/10.4103/jpn.JPN_48_22",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.customs.go.jp/toukei/sankou/howto/faq.htm",
+    "url": "https://tradigi.jp/tradigi-plus/post-1182/",
     "status": "ok",
     "method": "http"
    },
@@ -1203,6 +1178,11 @@
     "url": "https://www.ide.go.jp/library/Japanese/Publish/Reports/InterimReport/2010/pdf/203_ch1.pdf",
     "status": "http_403",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://blog.conocer.jp/haga-overseas-sales66/",
@@ -1215,12 +1195,17 @@
     "method": "http"
    },
    {
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "url": "https://www.j-lpgas.gr.jp/stat/CIF_price.pdf?no=2",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kanzei.or.jp/tradestats/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.kanzei.or.jp/tradestats/",
+    "url": "https://www.nx-soken.co.jp/topics/logistics-2012-01",
     "status": "ok",
     "method": "http"
    },
@@ -1233,11 +1218,6 @@
     "url": "https://iti.or.jp/09/0917.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.nx-soken.co.jp/topics/logistics-2012-01",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://uncomtrade.org/docs/bilateral-asymmetries/",
@@ -1260,14 +1240,14 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.wcoesarocb.org/wp-content/uploads/2017/03/11-Mirror-analysis-guide-FINAL-EN.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.wcoesarocb.org/wp-content/uploads/2017/03/11-Mirror-analysis-guide-FINAL-EN.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -1275,31 +1255,33 @@
   {
    "query": "二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検） site:note.com",
    "results": [
+    "https://note.com/yukionoguchi/n/n1b5323fe3b46",
     "https://note.com/toshi_matsuura/n/n950d86e8ad41",
     "https://note.com/ianak_20251121/n/n43e3dbafea1a",
-    "https://note.com/great_chimp5478/n/n01e65b21aded",
     "https://note.com/fundalia_fxinout/n/nb0c138242444",
-    "https://note.com/toshi_matsuura/n/ned1a774ec0b0",
+    "https://note.com/great_chimp5478/n/n01e65b21aded",
     "https://note.com/skater_24/n/n8b2baf742fcc",
-    "https://note.com/toshi_matsuura/n/n9fce1a065a10"
+    "https://note.com/toshi_matsuura/n/n9fce1a065a10",
+    "https://note.com/toshi_matsuura/n/ned1a774ec0b0"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検） note",
    "results": [
+    "https://www.customs.go.jp/toukei/sankou/howto/faq.htm",
     "https://tradigi.jp/tradigi-plus/post-1182/",
+    "https://www.ide.go.jp/library/Japanese/Publish/Reports/InterimReport/2010/pdf/203_ch1.pdf",
+    "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
+    "https://blog.conocer.jp/haga-overseas-sales66/",
+    "https://uncomtrade.org/docs/trade-valuation/",
     "https://comtradeapi.un.org/files/v1/app/wiki/MethodologyGuideforComtradePlus.pdf",
-    "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf",
-    "https://www.jfc.go.jp/n/finance/keiei/pdf/nouhau_top/yusyutu_note.pdf",
-    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F3051625&contentNo=1",
-    "https://www.altmetric.com/details/doi/10.4103/jpn.JPN_48_22",
-    "https://researchmap.jp/naro_carc_sato/presentations/35803153/attachment_file.pdf",
-    "https://note.com/tag/CIF",
-    "https://www.sice.jp/wp-content/uploads/file/org/B2.pdf"
+    "https://www.nx-soken.co.jp/topics/logistics-2012-01",
+    "https://www.kanzei.or.jp/tradestats/"
    ],
    "engines": [
     "yahoo_jp"
@@ -1313,11 +1295,11 @@
     "https://tradigi.jp/tradigi-plus/post-1182/",
     "https://www.ide.go.jp/library/Japanese/Publish/Reports/InterimReport/2010/pdf/203_ch1.pdf",
     "https://blog.conocer.jp/haga-overseas-sales66/",
+    "https://www.j-lpgas.gr.jp/stat/CIF_price.pdf?no=2",
     "https://uncomtrade.org/docs/trade-valuation/",
     "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html",
     "https://www.kanzei.or.jp/tradestats/",
-    "https://www.nx-soken.co.jp/topics/logistics-2012-01",
-    "https://comtradeapi.un.org/files/v1/app/wiki/MethodologyGuideforComtradePlus.pdf"
+    "https://www.nx-soken.co.jp/topics/logistics-2012-01"
    ],
    "engines": [
     "yahoo_jp"
@@ -1331,8 +1313,8 @@
     "https://tradigi.jp/tradigi-plus/post-1182/",
     "https://www.ide.go.jp/library/Japanese/Publish/Reports/InterimReport/2010/pdf/203_ch1.pdf",
     "https://blog.conocer.jp/haga-overseas-sales66/",
-    "https://uncomtrade.org/docs/trade-valuation/",
     "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research12.pdf",
+    "https://uncomtrade.org/docs/trade-valuation/",
     "https://www.iti.or.jp/09/0917.pdf",
     "https://www.nx-soken.co.jp/topics/logistics-2012-01",
     "https://www.kanzei.or.jp/tradestats/"
@@ -1349,26 +1331,26 @@
     "https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf",
     "https://www.unescap.org/sites/default/files/AWP%20No.%20156.pdf",
     "https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf",
-    "https://www.wcoesarocb.org/wp-content/uploads/2017/03/11-Mirror-analysis-guide-FINAL-EN.pdf",
     "https://analysisfunction.civilservice.gov.uk/policy-store/a-user-guide-to-international-trade-statistics-and-trade-asymmetries/",
-    "https://www.nature.com/articles/s41597-025-06488-2",
-    "https://libguides.princeton.edu/trade/multinational",
-    "https://gfintegrity.org/reports/methodology/trade-misinvoicing-mirror-analysis/",
-    "https://casrai.org/guides/un-comtrade"
+    "https://www.wcoesarocb.org/wp-content/uploads/2017/03/11-Mirror-analysis-guide-FINAL-EN.pdf",
+    "https://downloads.unido.org/ot/10/07/10079519/WP19.pdf",
+    "https://growthlab.hks.harvard.edu/sites/projects.iq.harvard.edu/files/2025-07-glwp-251-tackling-discrepancies-in-trade-data.pdf",
+    "https://casrai.org/guides/un-comtrade",
+    "https://comtrade.un.org/en/bilateral-comparison"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 13
   },
   {
    "query": "site:note.com 二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検）",
    "results": [
-    "https://note.com/ianak_20251121/n/n43e3dbafea1a",
     "https://note.com/toshi_matsuura/n/n950d86e8ad41",
-    "https://note.com/fundalia_fxinout/n/nb0c138242444",
     "https://note.com/yukionoguchi/n/n1b5323fe3b46",
+    "https://note.com/ianak_20251121/n/n43e3dbafea1a",
+    "https://note.com/fundalia_fxinout/n/nb0c138242444",
     "https://note.com/skater_24/n/n8b2baf742fcc",
     "https://note.com/lofty_minnow5999/n/n33d1a06e4340",
     "https://note.com/behindthenumber/n/ndefc8226e3e0"
@@ -1387,32 +1369,28 @@
   {
    "query": "site:linkedin.com 二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検）",
    "results": [
-    "https://www.linkedin.com/posts/poojan-patel-321456243_exportchallenge-day12-globaldemand-activity-7369365048219164674-k1W9",
-    "https://de.linkedin.com/in/dr-daniel-stromer-bba638164/en",
-    "https://de.linkedin.com/company/xing",
-    "https://www.linkedin.com/posts/shokamura_近況報告-english-follows-japanese-udemy-activity-7227161629266784256-UyOJ",
-    "https://rs.linkedin.com/in/milica-jevtic",
-    "https://jp.linkedin.com/posts/fronteo_1222-セミナーサプライチェーン研究の新展開産業連関表企業データai-activity-7406257880074530816-IuCP",
-    "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c"
+    "https://www.linkedin.com/posts/oscar-lemmers_how-can-we-identify-and-measure-re-exports-activity-7530943232583577600-_5jS",
+    "https://kr.linkedin.com/learning/91486fd1-aa3d-3461-874d-f20355be3929/4297421",
+    "https://kr.linkedin.com/learning/91486fd1-aa3d-3461-874d-f20355be3929/4297419"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 3
   },
   {
    "query": "site:facebook.com 二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検）",
    "results": [
     "https://www.facebook.com/Japan.Customs/posts/貿易統計神戸税関は令和8年8月分の神戸港貿易概況速報を発表しました-8月分の神戸港の輸出は重電機器などが減少したものの精油香料及び化粧品類プラスチックなどが増加/1495097772653734/",
     "https://www.facebook.com/Japan.Customs/posts/貿易統計神戸税関は令和7年分及び令和7年12月分の神戸港貿易概況速報を発表しました-令和7年の神戸港は輸出が無機化合物などが減少したものの非鉄金属原動機などが増/1295742605922586/",
-    "https://www.facebook.com/thaitrade.osaka/",
-    "https://www.facebook.com/knslogisticsltd/photos/-全球15個官方免費海關數據平台做國際貿易一定會用到的一份清單找市場查需求分析進出口量一篇幫你整理清楚-一全球通用型平台4個-1-un-comtrade聯合國商/1305749254688143/",
     "https://www.facebook.com/SASJapan/posts/sas-は国連統計局が27年間にわたり集計してきた3億行を超えるun-comtrade国連商品貿易統計データベースへのアクセスが初めて可能となるsasvisua/1007852105899160/",
-    "https://www.facebook.com/threethreads.official/posts/関税措置に関する日米間の合意内容の認識の食い違いが話題になっているがつくづく我が国の政治家連中の英語力にガッカリさせられる英語となると何故か僕たち日本人は途端に/1349981087129900/",
-    "https://www.facebook.com/lovenou/photos/114上學期全新課程國際貿易與區域整合想看懂複雜的國際貿易談判想了解全球經濟局勢如何牽動你我生活空大商學系全新課程國際貿易與區域整合帶您深入剖析全球經貿的動機規/1151519177007180/"
+    "https://www.facebook.com/knslogisticsltd/photos/-全球15個官方免費海關數據平台做國際貿易一定會用到的一份清單找市場查需求分析進出口量一篇幫你整理清楚-一全球通用型平台4個-1-un-comtrade聯合國商/1305749254688143/",
+    "https://www.facebook.com/lovenou/photos/114上學期全新課程國際貿易與區域整合想看懂複雜的國際貿易談判想了解全球經濟局勢如何牽動你我生活空大商學系全新課程國際貿易與區域整合帶您深入剖析全球經貿的動機規/1151519177007180/",
+    "https://www.facebook.com/hakusuit/posts/見てみてモトランサー3倍ミラーモトランサー等倍ミラー最後臼歯部の見え方が違います白水貿易-モトランサーミラー-3倍ミラー歯科医師歯科衛生士/1636895967974176/",
+    "https://www.facebook.com/pic.or.jp/posts/2023年2024年にかけて実施した太平洋島嶼国経済復興支援事業業務委託先株式会社クニエの中で主たる目的であった太平洋島嶼国14か国2地域の貿易投資分野における/1140763444754543/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -1420,14 +1398,14 @@
    "query": "二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検） note 社長",
    "results": [
     "https://tradigi.jp/tradigi-plus/post-1182/",
-    "https://www.customs.go.jp/toukei/sankou/howto/faq.htm",
-    "https://www.ide.go.jp/library/Japanese/Publish/Reports/InterimReport/2010/pdf/203_ch1.pdf",
-    "https://blog.conocer.jp/haga-overseas-sales66/",
-    "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research12.pdf",
-    "https://uncomtrade.org/docs-category/methodology-and-manuals/",
-    "https://comtradeapi.un.org/files/v1/app/wiki/MethodologyGuideforComtradePlus.pdf",
-    "https://www-cycle.nies.go.jp/magazine/mame/201712.html",
-    "https://hunade.com/trade-tools/trade-insight"
+    "https://www.jfc.go.jp/n/finance/keiei/pdf/nouhau_top/yusyutu_note.pdf",
+    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F3051625&contentNo=1",
+    "https://iti.or.jp/08/0820.pdf",
+    "https://note.com/yukionoguchi/n/n1b5323fe3b46",
+    "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0422pdf/ks042204.pdf",
+    "https://www.altmetric.com/details/doi/10.4103/jpn.JPN_48_22",
+    "https://www.youtube.com/watch?v=EVq9bhkbUyo",
+    "https://hps-connect.com/column/page/46/"
    ],
    "engines": [
     "yahoo_jp"
@@ -1441,11 +1419,11 @@
     "https://www.customs.go.jp/toukei/sankou/howto/faq.htm",
     "https://www.ide.go.jp/library/Japanese/Publish/Reports/InterimReport/2010/pdf/203_ch1.pdf",
     "https://blog.conocer.jp/haga-overseas-sales66/",
-    "https://uncomtrade.org/docs/trade-valuation/",
-    "https://www.nx-soken.co.jp/topics/logistics-2012-01",
-    "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research12.pdf",
-    "https://comtrade.un.org/",
-    "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf"
+    "https://www-cycle.nies.go.jp/magazine/mame/201712.html",
+    "https://comtradeapi.un.org/files/v1/app/wiki/MethodologyGuideforComtradePlus.pdf",
+    "https://uncomtrade.org/docs/bilateral-asymmetries/",
+    "https://www2.econ.osaka-u.ac.jp/jsie/14-1.pdf",
+    "https://jp.weforum.org/stories/financial-and-monetary-systems/how-to-analyse-trade-policies"
    ],
    "engines": [
     "yahoo_jp"
@@ -1455,24 +1433,26 @@
   {
    "query": "bilateral trade asymmetry analysis guidelines UN Comtrade mirror statistics site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/rachelarthur_sustainablefashion-usedtextiles-atacamadesert-activity-7223687795767193600-u2In",
     "https://www.linkedin.com/posts/tafadzwa-l-mupingashato-phd-economics-45267446_tradedata-trademisinvoicing-zimbabwe-activity-7428811424916959232-1CJR",
-    "https://www.linkedin.com/posts/jonjoel_un-comtrade-activity-7512925894383132672-S8rm",
-    "https://www.linkedin.com/posts/gael-kuakuvi-9ba2783a8_uknigeriatrade-tradedata-importexport-activity-7497593658892836865-MlSi",
-    "https://ca.linkedin.com/company/comtrade-group",
-    "https://si.linkedin.com/company/comtrade-fintech",
-    "https://si.linkedin.com/company/comtrade-360",
-    "https://ch.linkedin.com/company/comtrade-system-integration",
-    "https://es.linkedin.com/in/clara-van-der-pol-b953529"
+    "https://www.linkedin.com/top-content/supply-chain-management/cross-border-shipping-regulations/global-trade-analytics/",
+    "https://www.linkedin.com/top-content/economics/international-trade-impacts/challenges-in-analyzing-trade-statistics/",
+    "https://www.linkedin.com/posts/unctad_exporters-often-need-to-meet-different-requirements-activity-7459127657490874369-dhTc",
+    "https://in.linkedin.com/in/areesha-firdaus1055",
+    "https://ch.linkedin.com/in/abdoulkarim-saidali-998126b4",
+    "https://www.linkedin.com/posts/the-journal-nigeria_tracking-bilateral-trade-flows-how-to-screen-activity-7474553430259224576-JB4C",
+    "https://www.linkedin.com/posts/metricshour_chinamalaysia-bilateral-trade-analysis-activity-7514641483140886528-LsQ6",
+    "https://si.linkedin.com/company/comtrade-360"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 14
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-09T07:22:13.394615+00:00"
 }

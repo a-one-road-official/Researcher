@@ -1,0 +1,466 @@
+{
+ "name": "CAN-PACK NL Holdings B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T05:08:43.677957+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "can-pack nl holdings b.v. - Crunchbase Company Profile & Funding — Active Website Tech Count 7 can-pack nl holdings b.v. is actively using 7 technologies for its website, according to BuiltWith. These include Microsoft Exchange Online, Office 365 Mail, and Microsoft Azure DNS.",
+    "url": "https://www.crunchbase.com/organization/can-pack-nl-holdings-b-v",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Can-Pack NL Holdings B.V. - Facebook Can-Pack NL Holdings B.V.",
+    "url": "https://www.facebook.com/Can-Pack-NL-Holdings-BV-144196619469877/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://netherlands.canpack.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canpack.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canpack.com/investor-relations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hokkanholdings.co.jp/en/company/group/nihoncanpack/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanpack.com.sg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canyonpartners.com/japanese-investors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.benichu.com/network/group_overseas/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://netherlands.canpack.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canpack.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canpack.com/investor-relations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://netherlands.canpack.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canpack.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canpack.com/investor-relations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://canonical.com/partners/find-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Can-Pack-NL-Holdings-BV-144196619469877/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CAN-PACK NL Holdings B.V.",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.canpack.com/",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-netherlands-bv-nl04243586",
+    "https://www.linkedin.com/company/canpack-group",
+    "https://www.instagram.com/canpacknetherlands/",
+    "https://cbonds.com/company/18811/",
+    "https://www.luxse.com/issuer/Canpack/101283",
+    "https://www.canpack.com/investor-relations/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://www.liza.nl/nl/65844467/can-pack-nl-holdings"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社CAN-PACK NL Holdings B.V.",
+   "results": [
+    "https://netherlands.canpack.com/wp-content/uploads/sites/11/2025/07/PRIVACY-POLICY-REGARDING-RECRUITMENT-AT-CANPACK-IN-THE-NETHERLANDS-1.pdf",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-netherlands-bv-nl04243586",
+    "https://netherlands.canpack.com/",
+    "https://www.packaging-labelling.com/suppliers/can-pack-s-a",
+    "https://nl.linkedin.com/company/canpack-group",
+    "https://www.facebook.com/100069362330637/photos/",
+    "https://www.instagram.com/canpacknetherlands/",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-verpakkingsmiddelen-van-licht-metaal/can-pack-netherlands-b-v-helmond-65982584-000034649417",
+    "https://cbonds.es/company/288289/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. 株式会社",
+   "results": [
+    "https://netherlands.canpack.com/wp-content/uploads/sites/11/2025/07/PRIVACY-POLICY-REGARDING-RECRUITMENT-AT-CANPACK-IN-THE-NETHERLANDS-1.pdf",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-netherlands-bv-nl04243586",
+    "https://www.linkedin.com/company/canpack-group",
+    "https://netherlands.canpack.com/",
+    "https://www.instagram.com/canpacknetherlands/",
+    "https://www.packaging-labelling.com/suppliers/can-pack-s-a",
+    "https://www.instagram.com/reel/DDhxbjdM73L/",
+    "https://www.fitchratings.com/entity/canpack-group-inc-97570677",
+    "https://www.luxse.com/issuer/Canpack/101283",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＣＡＮ－ＰＡＣＫ　ＮＬ　Ｈｏｌｄｉｎｇｓ　Ｂ．Ｖ．",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-netherlands-bv-nl04243586",
+    "https://netherlands.canpack.com/wp-content/uploads/sites/11/2025/07/PRIVACY-POLICY-REGARDING-RECRUITMENT-AT-CANPACK-IN-THE-NETHERLANDS-1.pdf",
+    "https://www.linkedin.com/company/canpack-group",
+    "https://www.fitchratings.com/research/corporate-finance/fitch-rates-canpack-sa-canpack-us-co-issued-notes-final-bb-02-11-2021",
+    "https://www.crowncork.com/",
+    "https://www.instagram.com/canpacknetherlands/",
+    "https://www.luxse.com/issuer/Canpack/101283",
+    "https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/12971395",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CAN-PACKNLHoldingsB.V.",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://www.crunchbase.com/organization/can-pack-nl-holdings-b-v",
+    "https://www.canpack.com/",
+    "https://www.canpack.com/about-us/",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-nl-holdings-bv-nl04229839",
+    "https://cbonds.com/company/288289/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. Japan",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://www.canpack.com/",
+    "https://www.canpack.com/investor-relations/",
+    "https://www.crunchbase.com/organization/can-pack-nl-holdings-b-v",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-nl-holdings-bv-nl04229839",
+    "https://nihoncanpack.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. 日本",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.canpack.com/",
+    "https://www.canpack.com/investor-relations/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://hokkanholdings.co.jp/en/company/group/nihoncanpack/",
+    "https://gb.kompass.com/c/can-pack-nl-holdings-b-v/nln3111071/",
+    "https://nihoncanpack.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. K.K.",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://www.canpack.com/",
+    "https://www.canpack.com/investor-relations/",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-nl-holdings-bv-nl04229839",
+    "https://www.liza.nl/nl/65844467/can-pack-nl-holdings",
+    "https://overit.nl/en/company/can-pack-nl-holdings-b-v-65844467/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. 日本 導入",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.canpack.com/",
+    "https://www.canpack.com/investor-relations/",
+    "https://hokkanholdings.co.jp/en/company/group/nihoncanpack/",
+    "https://hokkanholdings.co.jp/en/company/group/nihoncanpack/malaysia/",
+    "https://nihoncanpack.jp/",
+    "https://nihoncanpack.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://japanpack.com.sg/",
+    "https://www.canyonpartners.com/japanese-investors/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.benichu.com/network/group_overseas/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.parker.com/jp/ja/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. Japan",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://www.canpack.com/",
+    "https://www.canpack.com/investor-relations/",
+    "https://www.crunchbase.com/organization/can-pack-nl-holdings-b-v",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-nl-holdings-bv-nl04229839",
+    "https://nihoncanpack.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. manufacturing customer case study",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.canpack.com/",
+    "https://www.canpack.com/investor-relations/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://www.nordson.com/en/About-Us/Newsroom/Industrial-Coating-Systems-News/Nordson-Container-Coating-in-The-Netherlands",
+    "https://netherlands.canpack.com/meet-us/",
+    "https://www.glassdoor.com/Reviews/Can-Pack-Reviews-E533915.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://canonical.com/partners/find-a-partner",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://canonical.com/partners",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com CAN-PACK NL Holdings B.V.",
+   "results": [
+    "https://note.com/lovely_sorrel935/n/nda763debf597?hl=en",
+    "https://note.com/tanayan_poi/n/nc840a3708726",
+    "https://note.com/fond_clam2634/n/n39b1c42c070f",
+    "https://note.com/selfcarekaizen/n/n62b726650d6f",
+    "https://note.com/koichi1978/n/n1d032e2bf2a3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:x.com CAN-PACK NL Holdings B.V.",
+   "results": [
+    "https://x.com/BerlinPackNL",
+    "https://x.com/SkillpackBV",
+    "https://jf.x.com/images/media-preview/2098021161279885670",
+    "https://jf.x.com/images/media-preview/2090413876621836624",
+    "https://x.com/superpacknl",
+    "https://x.com/bvpacknation",
+    "https://x.com/alpackap"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CAN-PACK NL Holdings B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com CAN-PACK NL Holdings B.V.",
+   "results": [
+    "https://www.facebook.com/Can-Pack-NL-Holdings-BV-144196619469877/",
+    "https://www.facebook.com/CanpackNetherlands/",
+    "https://www.facebook.com/packnl/",
+    "https://www.facebook.com/packbagsnl/",
+    "https://www.facebook.com/IQPackbv/",
+    "https://www.facebook.com/CanFilters.nl/",
+    "https://www.facebook.com/bspackbv/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. note 社長",
+   "results": [
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://www.canpack.com/leadership-team/",
+    "https://www.canpack.com/investor-relations/",
+    "https://netherlands.canpack.com/",
+    "https://cbonds.com/company/288289/",
+    "https://www.creditsafe.com/business-index/en-gb/company/can-pack-nl-holdings-bv-nl04229839",
+    "https://overit.nl/en/company/can-pack-nl-holdings-b-v-65844467/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN-PACK NL Holdings B.V. X 投稿",
+   "results": [
+    "https://netherlands.canpack.com/",
+    "https://www.canpack.com/investor-relations/",
+    "https://www.canpack.com/",
+    "https://www.datocapital.nl/companies/Can_Pack-Nl-Holdings-Bv.html",
+    "https://www.crunchbase.com/organization/can-pack-nl-holdings-b-v",
+    "https://overit.nl/en/company/can-pack-nl-holdings-b-v-65844467/",
+    "https://www.lei.kdpw.pl/en/lei-code-verification/can-pack-nl-holdings-b-v/259400ZZ1TLL4VB9EV55.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）"
+ }
+}

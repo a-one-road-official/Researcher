@@ -4022,6 +4022,10 @@
 - 「日本で初めてとなるSIMS IMS-4f（カメカ）を導入」（https://www.mst.or.jp/about/history/）
 - 「JST/日本標準時とMST/米国山岳部標準時の変換と時差の計算 - 時差計算ドットコム」（https://www.jisakeisan.com/?t1=jst&t2=mst）
 
+## NANJING KERUN LUBRICANTS CO.,LTD.（https://kerunchem.en.made-in-china.com/）
+- 「North America, East Asia(Japan/ South Korea), Domestic」（https://kerunchem.en.made-in-china.com/company-NANJING-KERUN-LUBRICANTS-CO-LTD-.html）
+- 「北米, 東アジア(日本/韓国), ドメスティック」（https://jp.made-in-china.com/co_kerunchem/product_Kerun-General-Type-Metalworking-Fluid-Kr-C8211_eounguusy.html）
+
 ## NANJING TECHNICAL EQUIPMENT MANUFACTURE CO., LTD.（https://njyigong.en.made-in-china.com/）
 - 「South America, Southeast Asia/ Mideast, East Asia(Japan/ South Korea)」（https://njyigong.en.made-in-china.com/company-Nanjing-Technical-Equipment-Manufacture-Co-Ltd-.html）
 - 「Japanese Mitsui thread machine」（https://njyigong.en.made-in-china.com/company-Nanjing-Technical-Equipment-Manufacture-Co-Ltd-.html）
@@ -4038,6 +4042,9 @@
 ## OSG TURKEY KESİCİ TAKIMLAR SAN. İÇ VE DIŞ TİC.A.Ş（）
 - 「Aichi, Japan-based OSG Corporation is the world’s largest manufacturer of round cutting tools. Established in 1938, OSG has a longstanding reputation as a total solution cutting tool provider throughout the manufacturing industry.」（https://www.maktekfuari.com/en/katilimci-listesi/osg-turkey-kesici-takimlar-san-ic-ve-dis-ticas-126693-2991）
 - 「Aichi, Japan-based OSG Corporation is the world’s largest manufacturer of round cutting tools. Established in 1938, OSG has a longstanding reputation as a total solution cutting tool provider throughout the manufacturing industry.」（https://www.maktekfuari.com/en/brand/osg-turkey-kesici-takimlar-san-ic-ve-dis-ticas）
+
+## PA INDUSTRIES（https://www.paindustries.in/）
+- 「Omi merchants refers to the merchants who were based in Omi Province (present-day Shiga Prefecture) and conducted commercial activities across Japan, primarily during the Edo period.」（https://note.com/pai0304_t3o4/n/n917d072e074a?hl=en）
 
 ## PALMARY MACHINERY CO. LTD（）
 - 「JIMTOF2026 第33回日本国際工作機械見本市」（https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012）
@@ -4076,6 +4083,9 @@
 - 「of deep hole drilling machine exported to the UK, Germany, Japan,Holland, Brazil, india, Thailand」（https://www.httgundrill.com/）
 - 「Exhibitor/Exhibits Search | About the Show | INTERMOLD/Die & Mold Asia/Japan Metal Stamping Technology Exhibition」（https://www.intermold.jp/2023/nagoya/english/outline/search_2023_detail/191/）
 - 「We have hundreds of machines installed in United States, Germany, Britain, Japan, the Netherlands, Brazil, South Africa, India,… .」（https://www.htt-global.com/page.aspx?node=54&f=en）
+
+## SHINZAWA（https://www.dmscnc.com/）
+- 「Every Shinzawa machine embodies the lean precision of Japanese design and the confident craftsmanship of European engineering.」（https://www.shinzawa-cnc.com/en/products）
 
 ## SHOWA TOOL（）
 - 「Our products are being used widely not only in Japan but also overseas such as Europe, Asia, Oceania.」（https://www.showatool.com/english/）
@@ -4290,8 +4300,17 @@
 - 「"Ikigai - The Japanese Secret to a Long, Happy Life" by Walter Dixon, et al. (ep. 012) - Justin Harter」（https://justinharter.com/ikigai-the-japanese-secret-to-a-long-happy-life-by-walter-dixon-et-al-ep-012/）
 - 「“Ikigai – The Japanese Secret to a Long, Happy Life” by Walter Dixon, et al. (ep. 012)」（https://justinharter.com/ikigai-the-japanese-secret-to-a-long-happy-life-by-walter-dixon-et-al-ep-012/）
 
+## Hirschvogel（https://www.hirschvogel.com/）
+- 「日本の (株) コタニと合弁会社Hirschvogel Kotani Poland Sp. z.o.o.をポーランドに設立」（https://www.marklines.com/ja/top500/hirschvogel-automotive-group）
+- 「HUDメーカーに液晶ディスプレイを売り込みたく、日本国内のコンタクト先の会社名、組織名、責任者名をリスト化して」（https://www.marklines.com/ja/news/316326）
+- 「日本ダイカスト会議・展示会 2026：Mgダイカスト、ギガキャスト」（https://www.marklines.com/ja/news/316326）
+- 「新組織は、同社の9つの生産子会社と2つの関連会社を統一した事業体の下に統合」（https://www.marklines.com/ja/top500/hirschvogel-automotive-group）
+
 ## ima Klessmann（https://www.num.com/references/ima-klessmann-gmbh/）
 - 「Japan (+81)」（https://toolzon.com/ima）
+
+## Index-Werke（https://www.index-group.com/en/）
+- 「JIMTOF2026 第33回日本国際工作機械見本市」（https://bizexpo.jp/companies/index-group）
 
 ## Jankowski（https://jankowski.de）
 - 「[OCR] 日本都市社会学会年報 29・2011 (143)」（https://www.jstage.jst.go.jp/article/jpasurban/2011/29/2011_143/_pdf/-char/ja）
@@ -4405,6 +4424,16 @@
 ## ABB Switzerland（）
 - 「: A Japanese manufacturer holding the world's top share in industrial robots and CNC systems. It competes directly with Yaskawa Electric's robotics and motion control businesses. It is also in competition with ABB's robotics division in global markets. It boasts high operating margins and an excepti」（https://note.com/kabutabi2000/n/na6924d582fe0?hl=en）
 - 「: >170 manufacturing sites, 110,000 employees, and proven restructuring (e.g., post-1988 growth, 2010s automation focus), positioning it as a top employer and Dow Jones Sustainability Index leader historically.[1][2][3]」（https://startupintros.com/orgs/abb-switzerland-ltd）
+
+## Acutronic（https://www.acutronic.com/）
+- 「フィジカルAI 日本の処方箋［前編］国を挙げて議論渦巻く、今何に取り組むべきか」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00003/080600015/）
+- 「フィジカルAI 日本の処方箋［後編］日本のスタートアップエコシステムは巨額資金必要のフィジカルAIを支えきれるのか」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00003/080600015/）
+- 「ロボ研究の権威・金出武雄氏が提言「日本のフィジカルAI、大学に希望あり」」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00003/080600015/）
+
+## Nagra Kudelski（https://www.nagra.com/）
+- 「As no one country or constituency alone can solve the issues of science and technology facing the humankind, a collaboration among academia, industry and government is needed. Held each year in Kyoto, Japan, STS forum is a platform to form collaborative networks among global leaders in academia, ind」（https://www.nagra.com/group/partnerships）
+- 「As a practical recording device, it is said that the motorcycle engine sounds in the Japanese film "Dirty Hero" were recorded by placing an SN inside the cowl.」（https://note.com/large_swift1218/n/nc715749b6657?hl=en）
+- 「実用の録音機材としても、日本映画「汚れた英雄」のバイク走行音はSNをカウル内に納めて録音したらしい」（https://note.com/large_swift1218/n/nc715749b6657）
 
 ## Marel Poultry B.V.（）
 - 「MAREL POULTRY B.V. Japan Export Data | Customs Records and Trade Data Analysis」（https://www.tradeindata.com/exporter/jp/marel-poultry-b.v./）

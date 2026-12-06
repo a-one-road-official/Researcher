@@ -8,209 +8,15 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-03T07:41:07.409741+00:00",
+ "researched_at": "2026-12-06T05:12:47.255405+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "その力は、結果に恋をする前に適用することにあります",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "そして、いかなる結果も見る前に、その好みを抱いておいてください",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "バックテストと韻を踏む 3〜4 週間のペーパーの結果は、個人の検証が生み出せるもっとも強い証拠です",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "いくつの設定を探索したか、データは生存者バイアスがなくポイントインタイムか、ループのなかのどの LLM も窓を記憶できたか、結果は台地の上に載っているか頂の上か、そして取り置いたデータを生き延びたか",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "もし結果が数千の試した設定のなかの最良なら、大幅に割り引いてください",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "だから複雑さは、インサンプルの曲線ではなく、アウトオブサンプルの結果を改善することによって、その居場所を勝ち取らねばなりません",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "妥当なパイプラインは、強いバックテストをペーパートレードの許可として、強いペーパーの結果を小さく本番投入する許可として、そして本番のスケールアップを、証拠が少しずつ勝ち取るものとして扱います",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Survivorship bias occurs because we have a tendency to focus on successful outcomes while overlooking examples of failure, but why do we do this? Why don’t we weigh a group’s successes and failures equally when judging their behavior? Here are a few behavioral science insights that might explain this tendency:",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "See real world examples",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Had this research group been unable to identify this critical fact, the aircraft reinforcements they would have suggested would have ignored entirely a subset of planes that arguably had the most valuable data points regarding the project. The research study results provided an example of how Abraham Wald and his research group at Columbia overcame survivorship bias, saving hundreds of lives.",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 1 – Financial Systems",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Survivorship bias can be examined more specifically in the case of mutual funds. A mutual fund is a financial vehicle that pools money collected from investors and is managed by a professional fund manager. Fund managers take that money and invest in things like stocks, bonds, and other assets.",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 2 – Medical Research",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 1 - Financial systems",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example 2 - Medical research",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Look-ahead bias uses information before it was available. Common examples include trading on an earnings report before release, applying a later restatement to an earlier decision, or generating a signal from a close and assuming an earlier fill.",
-    "url": "https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Learn the difference between price return and total return, see a simple dividend example, and understand how cash dividends affect portfolio comparisons.",
-    "url": "https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Survivorship Bias: Definition & Examples — CASRAI",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Survivorship bias is the error of drawing conclusions from only the surviving, successful, or completed cases while the eliminated cases go unrecorded. Covers the WWII bomber example, business and financial-data versions, and how it differs from attrition bias and the healthy worker effect.",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The example endures because it isolates the mechanism so cleanly: the selection process (which planes return to be inspected) is correlated with the very outcome being studied (which parts of a plane can absorb damage), and the missing cases are not a random, ignorable subset — they are the most informative cases in the whole population, and they are the ones nobody gets to examine.",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Ask what the full set of cases looked like before whatever filter (survival, success, continued participation, still being in business) was applied, rather than starting the analysis from the filtered set already in hand.",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "For historical or archival data, check whether the source excludes discontinued, delisted, or defunct cases (a fund database that has been “survivorship-bias corrected” will say so explicitly) and use a corrected source when one exists.",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Even partial information about eliminated cases (cause of exit, timing, baseline characteristics) can reveal whether the elimination process was related to the outcome under study, similar to how a",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Run a sensitivity check on what the unobserved cases might look like.",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Even without full data on the non-survivors, stating an explicit assumption about them (best case, worst case, and a plausible middle case) and checking whether the conclusion survives that range is more honest than treating the surviving sample as the whole story.",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What is a real-world example of survivorship bias outside the bomber story?",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Historical mutual fund and hedge fund performance databases that include only currently-operating funds are a widely cited example: funds that closed or were liquidated, disproportionately the worst performers, are absent from the average return calculation, which overstates what an investor holding a random fund from that period could actually have expected to earn.",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "— the broader category covering any process that makes a sample fail to represent the population it is meant to describe. What distinguishes survivorship bias within that category is the specific mechanism: cases are excluded because they did not survive, succeed, or persist through some filtering process, and the excluded cases are frequently not just missing but entirely unrecorded.",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ", the longitudinal-dropout-specific case, and the",
-    "url": "https://casrai.org/guides/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "the sample was drawn, which is why it is best understood as one specific case of the broader problem covered in",
-    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Start with the simplest possible case. Suppose a set of funds has true excess returns that are normally distributed with mean zero and standard deviation σ. No fund has any skill. Now remove the worst fraction",
-    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3. Worked Example: Zero-Alpha Funds Over Ten Years",
-    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "失敗・落とし穴": [
+   {
+    "quote": "Survivorship Bias: Definition, WWII Plane Example — CASRAI",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "バックテストの過剰適合：代償を払う前に罠を見抜く | Obside",
     "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
@@ -991,394 +797,14 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/good_dill292/n/n93c0053a3deb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ichi_twnovel/n/nefb3b6c86d61",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/automationjp/n/nedc6c5889a1e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/right_minnow9076/n/n62a51fb5e91c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tata_15/n/n11ebe7d5b8be",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kite_vrc/n/n1ec0dae76693",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/noted_jacana411/n/n0482c82e8010",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO40003001-00002016-3190.pdf?file_id=126917",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.saa.or.jp/learning/journal/each_title/2023/05.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "http://www.ffr-plus.jp/material/pdf/0006/risk_meter_quantification_04.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://recruit.group.gmo/engineer/jisedai/blog/cv-in-financial-time-series/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.gate.com/ja/learn/articles/what-is-backtesting/160",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%83%86%E3%82%B9%E3%83%88",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://fxreplay.com/ja/playbooks/education/the-5-kpis-that-matter-most-in-backtesting-a-strategy",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.boj.or.jp/finsys/c_aft/workshop/data/fsc1012a1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://wkc.who.int/docs/librariesprovider24/hedrm-documents/research-methods/9789240076259-ja-c4-5.pdf?sfvrsn=5209cd77_2",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fsa.go.jp/cpaaob/shinsakensa/kouhyou/20140714/01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/tad_shimizu/n/nc866bb279f4b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.belletk.com/atarasiikigyoukachikoujyouhenosonae201709.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.bellstatistics.com/glossary/survivorship-bias",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://algoseek.com/blog/data-guides/survivorship-bias-in-backtesting-what-to-ask-a-data-vendor/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/statistics/comments/okvglq/q_how_does_survivorship_bias_impact_survival/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://quant.stackexchange.com/questions/81631/simple-approach-to-estimate-survivorship-bias-in-backtest",
-    "status": "ok",
-    "method": "browser"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） site:note.com",
-   "results": [
-    "https://note.com/good_dill292/n/n93c0053a3deb",
-    "https://note.com/ichi_twnovel/n/nefb3b6c86d61",
-    "https://note.com/automationjp/n/nedc6c5889a1e",
-    "https://note.com/right_minnow9076/n/n62a51fb5e91c",
-    "https://note.com/tata_15/n/n11ebe7d5b8be",
-    "https://note.com/kite_vrc/n/n1ec0dae76693",
-    "https://note.com/qvb/n/n931062c31482",
-    "https://note.com/ocaml/n/n8f68d0fce028",
-    "https://note.com/ocaml/n/n9c32fca2750b",
-    "https://note.com/ezuremanagement/n/n3e69d2b40cb9"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） note",
-   "results": [
-    "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "https://note.com/noted_jacana411/n/n0482c82e8010",
-    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO40003001-00002016-3190.pdf?file_id=126917",
-    "https://www.saa.or.jp/learning/journal/each_title/2023/05.html",
-    "https://doi.org/10.15017/7183617",
-    "http://www.ffr-plus.jp/material/pdf/0006/risk_meter_quantification_04.pdf",
-    "https://note.com/mercari_data/n/n8877a6cdfef0",
-    "https://money-bu-jpx.com/news/article008352/",
-    "https://www.belletk.com/atarasiikigyoukachikoujyouhenosonae201709.pdf",
-    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） やり方",
-   "results": [
-    "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "https://recruit.group.gmo/engineer/jisedai/blog/cv-in-financial-time-series/",
-    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
-    "https://www.gate.com/ja/learn/articles/what-is-backtesting/160",
-    "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%83%86%E3%82%B9%E3%83%88",
-    "https://fxreplay.com/ja/playbooks/education/the-5-kpis-that-matter-most-in-backtesting-a-strategy",
-    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
-    "https://mersol.mri.co.jp/column/0129/",
-    "https://www.pimco.com/jp/ja/resources/education/bond-basic/fixed-income-2/evaluation-index",
-    "https://sggroup.jp/ja/article/macro-research-workbench/macro-regime-point-in-time/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） 事例",
-   "results": [
-    "http://www.ffr-plus.jp/material/pdf/0006/risk_meter_quantification_04.pdf",
-    "https://www.boj.or.jp/finsys/c_aft/workshop/data/fsc1012a1.pdf",
-    "https://wkc.who.int/docs/librariesprovider24/hedrm-documents/research-methods/9789240076259-ja-c4-5.pdf?sfvrsn=5209cd77_2",
-    "https://www.fsa.go.jp/cpaaob/shinsakensa/kouhyou/20140714/01.pdf",
-    "https://note.com/tad_shimizu/n/nc866bb279f4b",
-    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
-    "https://www.belletk.com/atarasiikigyoukachikoujyouhenosonae201709.pdf",
-    "https://www.biometrics.gr.jp/news/all/ASA.pdf",
-    "https://www.biprogy.com/pdf/tec_info/21.pdf",
-    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "point in time data survivorship bias research analyst method",
-   "results": [
-    "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "https://www.bellstatistics.com/glossary/survivorship-bias",
-    "https://thedecisionlab.com/biases/survivorship-bias",
-    "https://algoseek.com/blog/data-guides/survivorship-bias-in-backtesting-what-to-ask-a-data-vendor/",
-    "https://www.reddit.com/r/statistics/comments/okvglq/q_how_does_survivorship_bias_impact_survival/",
-    "https://quant.stackexchange.com/questions/81631/simple-approach-to-estimate-survivorship-bias-in-backtest",
-    "https://www.sciencedirect.com/science/article/pii/S0304405X99000409",
-    "https://metricgate.com/blogs/survivorship-bias/",
-    "https://medium.com/data-science-collective/survivorship-bias-for-humans-how-to-spot-the-data-that-isnt-there-973dff1a8a00"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:note.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
-   "results": [
-    "https://note.com/good_dill292/n/n93c0053a3deb",
-    "https://note.com/automationjp/n/nedc6c5889a1e",
-    "https://note.com/right_minnow9076/n/n62a51fb5e91c",
-    "https://note.com/tata_15/n/n11ebe7d5b8be",
-    "https://note.com/qvb/n/n931062c31482",
-    "https://note.com/ocaml/n/n8f68d0fce028",
-    "https://note.com/masa13_/n/n1f4df2dd4113",
-    "https://note.com/",
-    "https://note.com/todd547/n/nf06d432f2d9b",
-    "https://note.com/kzi_workshop/n/n8e37278e651a"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:x.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
-   "results": [
-    "https://x.com/okikusan_public/status/2125104908898869670",
-    "https://x.com/structure_mind/status/2115763410755637522",
-    "https://communitynotes.x.com/guide/ja/contributing/writing-and-rating-impact",
-    "https://communitynotes.x.com/guide/ja/contributing/rating-notes",
-    "https://x.com/uchita_success/status/2113562547790217698",
-    "https://x.com/engneer678/status/2115761592000483801",
-    "https://x.com/kojiteshigawara/article/2072066140239794665"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
-   "results": [
-    "https://jp.linkedin.com/pulse/how-interpret-rating-scale-without-historical-6xw9c?tl=ja",
-    "https://jp.linkedin.com/pulse/評価調整会議の進め方と目的納得感を生む目線合わせの技術-伸幸-石井-7qavc",
-    "https://www.linkedin.com/posts/intetour_24252627卒生対象業界別イメージ調査コンサル業界編-資料ダウンロード-activity-7105754314081538048-c7eP",
-    "https://www.linkedin.com/posts/青地-豊間根-b617811ba_研修資料はとはなぜなにどうで組み立てる-研修だけでなくすべての説明-activity-7240010163804422144-t0xx",
-    "https://jp.linkedin.com/pulse/turning-historical-data-future-valuation-insights-guide-5mduc?tl=ja",
-    "https://jp.linkedin.com/posts/秀徳-豊丸-3b424237a_田中角栄の格言-いいか現場の汗を知らない奴が上で偉そうにするな会議室で腕を組-activity-7508433656034611201-Wizk",
-    "https://jp.linkedin.com/posts/健佑-大原-664537208_組織を腐らせる人事考課のngパターンについて-最も罪深いのは現場の一次評価-activity-7440973479673327616-JHcw"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
-   "results": [
-    "https://www.facebook.com/impress.madonomori/posts/windows-11の新しい復旧オプションポイントインタイム-リストアが一般提供ユーザーデータも復旧対象osがぶっ壊れても24時間以内のシステム状態に戻せる/1645920194208837/",
-    "https://www.facebook.com/dsol.sijirei/posts/cisco-secure-endpoint旧amp-for-endpointsのページを更新しました巧妙化する脅威に対してポイントインタイムpoint-in-t/1867138923486087/",
-    "https://www.facebook.com/dsol.sijirei/photos/cisco-secure-endpoint旧amp-for-endpointsのページを更新しました巧妙化する脅威に対してポイントインタイムpoint-in-t/1867865660080080/",
-    "https://www.facebook.com/helpyou.jp/videos/aiで資料をつくれる時代だからこそ伝わる資料の価値が問われています今回のテーマはaiにはつくれないプロの資料とはプロが手がける資料には情報を整理するだけでなく見/1767282861026267/",
-    "https://www.facebook.com/hidezero/videos/仕事に合わせて選ぶai活用術資料を読むだけで疲れたりスライドの1枚目で手が止まったりそんな作業からaiの使い方を選んでみませんか11個を一度に覚える必要はありま/1139937918437812/",
-    "https://www.facebook.com/strategicfunnel/videos/ひとつの資料を1日で完成させる/28634201626211331/",
-    "https://www.facebook.com/yoshinori.mogami/videos/コロナ禍東京都の情報発信は適切だったのか当時東京都の公式hpではワクチンについて感染予防効果があるとの情報発信がなされ接種が推奨されていましたしかしその後感染予/1733827457709886/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） note 社長",
-   "results": [
-    "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "https://www.saa.or.jp/learning/journal/each_title/2023/05.html",
-    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO40003001-00002016-3190.pdf?file_id=126917",
-    "https://www.nikkoir.co.jp/lab/whisper/post-4.html",
-    "https://note.com/noted_jacana411/n/n0482c82e8010",
-    "https://doi.org/10.15017/7183617",
-    "https://www.belletk.com/atarasiikigyoukachikoujyouhenosonae201709.pdf",
-    "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "https://money-bu-jpx.com/news/article008352/",
-    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） X 投稿",
-   "results": [
-    "https://jp.weforum.org/stories/leadership/people-who-think-further-into-the-future-less-likely-to-take-risks",
-    "https://www.acams.org/ja/training/webinars/afc-trends-typologies-detecting-complex-bribery-in-high-risk-scenarios",
-    "https://www.reddit.com/r/Bogleheads/comments/1u4h4e0/if_past_performance_is_not_indicative_of_future/?tl=ja",
-    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
-    "https://zenn.dev/ageonsen/articles/476ab4c13db038",
-    "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/pdf/180117_houkokusho.pdf",
-    "https://www.unic.or.jp/news_press/info/42473/",
-    "https://www.boj.or.jp/research/wps_rev/wps_2016/wp16j13.htm",
-    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "point in time data survivorship bias research analyst method site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/pulse/survivorship-bias-training-rick-jacobs-he-him-",
-    "https://www.linkedin.com/advice/3/how-can-you-avoid-survivorship-bias-when-backtesting-f7hxc",
-    "https://www.linkedin.com/pulse/invest-intelligently-backtesting-bias-how-we-avoid-mark-lyck",
-    "https://www.linkedin.com/pulse/how-does-quant-researcher-actually-discover-new-trading-mehul-mehta-3qw4f",
-    "https://www.linkedin.com/pulse/survivorship-bias-higher-education-stuart-norton-wcjcc",
-    "https://www.linkedin.com/in/taemin-kang",
-    "https://www.linkedin.com/posts/david-innocent-5427a3199_one-of-the-fastest-ways-to-weaken-a-study-activity-7487054800744951808-09_b",
-    "https://au.linkedin.com/in/andrew-skabar",
-    "https://ca.linkedin.com/jobs/view/vp-quantitative-research-td-asset-management-at-td-4490524979",
-    "https://in.linkedin.com/in/nirvaansanghi"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  }
- ],
- "missing": {},
- "new_this_run": {
+  ],
   "実例": [
+   {
+    "quote": "Survivorship Bias: Definition, WWII Plane Example — CASRAI",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います",
     "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
@@ -1426,105 +852,422 @@
     "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
     "pass": 3,
     "first_seen": "2026-12-03"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "バックテストの過剰適合：代償を払う前に罠を見抜く | Obside",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
    },
    {
-    "quote": "本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Survivorship bias occurs because we have a tendency to focus on successful outcomes while overlooking examples of failure, but why do we do this? Why don’t we weigh a group’s successes and failures equally when judging their behavior? Here are a few behavioral science insights that might explain this tendency:",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "古典的なバイアス：生存者バイアスとルックアヘッド",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "See real world examples",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "最初に発表された値ではなく後に改定された経済データ、全サンプルの窓で計算された指標、あるいは、後に公表された日付ではなく会計期間の日付を刻まれたファンダメンタルズ",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Had this research group been unable to identify this critical fact, the aircraft reinforcements they would have suggested would have ignored entirely a subset of planes that arguably had the most valuable data points regarding the project. The research study results provided an example of how Abraham Wald and his research group at Columbia overcame survivorship bias, saving hundreds of lives.",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "新しい失敗の型：あなたの LLM はすでに答えを読んでいた",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Example 1 – Financial Systems",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "いくつの設定を探索したか、データは生存者バイアスがなくポイントインタイムか、ループのなかのどの LLM も窓を記憶できたか、結果は台地の上に載っているか頂の上か、そして取り置いたデータを生き延びたか",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Survivorship bias can be examined more specifically in the case of mutual funds. A mutual fund is a financial vehicle that pools money collected from investors and is managed by a professional fund manager. Fund managers take that money and invest in things like stocks, bonds, and other assets.",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "新しい失敗の型：あなたの LLM はすでに答えを読んでいた",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Example 2 – Medical Research",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "AI トレーディングエージェントのバックテスト方法",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Example 1 - Financial systems",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "本番投入の前に AI トレーディングエージェントをバックテストする方法",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Example 2 - Medical research",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "バックテストソフトウェア:選び方、使い方、信頼の置き方",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Look-ahead bias uses information before it was available. Common examples include trading on an earnings report before release, applying a later restatement to an earlier decision, or generating a signal from a close and assuming an earlier fill.",
+    "url": "https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead",
     "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "だからペーパーのランは、手で写した近似ではなく、あなたが検証した戦略そのものをテストします",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "バックテストと韻を踏む 3〜4 週間のペーパーの結果は、個人の検証が生み出せるもっとも強い証拠です",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Learn the difference between price return and total return, see a simple dividend example, and understand how cash dividends affect portfolio comparisons.",
+    "url": "https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "パラメーターのひとつひとつが探索空間を掛け算し、オプティマイザーにノイズを掴むための取っ手をもうひとつ与えます",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Survivorship Bias: Definition & Examples — CASRAI",
+    "url": "https://casrai.org/guides/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "AIエージェントのペーパートレード：信頼する前に検証する",
-    "url": "https://obside.com/ja/trading-ai-agents/backtest-overfitting",
+    "quote": "Survivorship bias is the error of drawing conclusions from only the surviving, successful, or completed cases while the eliminated cases go unrecorded. Covers the WWII bomber example, business and financial-data versions, and how it differs from attrition bias and the healthy worker effect.",
+    "url": "https://casrai.org/guides/survivorship-bias",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The example endures because it isolates the mechanism so cleanly: the selection process (which planes return to be inspected) is correlated with the very outcome being studied (which parts of a plane can absorb damage), and the missing cases are not a random, ignorable subset — they are the most informative cases in the whole population, and they are the ones nobody gets to examine.",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Ask what the full set of cases looked like before whatever filter (survival, success, continued participation, still being in business) was applied, rather than starting the analysis from the filtered set already in hand.",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "For historical or archival data, check whether the source excludes discontinued, delisted, or defunct cases (a fund database that has been “survivorship-bias corrected” will say so explicitly) and use a corrected source when one exists.",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Even partial information about eliminated cases (cause of exit, timing, baseline characteristics) can reveal whether the elimination process was related to the outcome under study, similar to how a",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Run a sensitivity check on what the unobserved cases might look like.",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Even without full data on the non-survivors, stating an explicit assumption about them (best case, worst case, and a plausible middle case) and checking whether the conclusion survives that range is more honest than treating the surviving sample as the whole story.",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What is a real-world example of survivorship bias outside the bomber story?",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Historical mutual fund and hedge fund performance databases that include only currently-operating funds are a widely cited example: funds that closed or were liquidated, disproportionately the worst performers, are absent from the average return calculation, which overstates what an investor holding a random fund from that period could actually have expected to earn.",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "— the broader category covering any process that makes a sample fail to represent the population it is meant to describe. What distinguishes survivorship bias within that category is the specific mechanism: cases are excluded because they did not survive, succeed, or persist through some filtering process, and the excluded cases are frequently not just missing but entirely unrecorded.",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ", the longitudinal-dropout-specific case, and the",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "the sample was drawn, which is why it is best understood as one specific case of the broader problem covered in",
+    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Start with the simplest possible case. Suppose a set of funds has true excess returns that are normally distributed with mean zero and standard deviation σ. No fund has any skill. Now remove the worst fraction",
+    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3. Worked Example: Zero-Alpha Funds Over Ten Years",
+    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
    }
   ]
  },
- "runs": 14,
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sggroup.jp/ja/article/macro-research-workbench/macro-regime-point-in-time/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.tcdigital.jp/ai-knowledge-flow/articles/prediction-model-data-leakage-prevention/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/todd547/n/nf06d432f2d9b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sggroup.jp/ja/article/macro-research-workbench/macro-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/docs/ja/cognos-analytics/11.2.x?topic=metrics-how-metric-data-is-gathered",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://tradepolaris.com/research/point-in-time-data-and-survivorship-bias",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://powakadata.com/survivorship-bias-backtesting.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arizmic.com/education/foundations/research-design/data-integrity-survivorship-point-in-time-inputs-and-missing-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.getswoopr.com/stocks/backtesting/research-protocols-experiment-design/data-lineage-and-point-in-time-research/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） site:note.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） note",
+   "results": [
+    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest",
+    "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-regime-point-in-time/",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/prediction-model-data-leakage-prevention/",
+    "https://note.com/todd547/n/nf06d432f2d9b",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-guide/",
+    "https://www.ibm.com/docs/ja/cognos-analytics/11.2.x?topic=metrics-how-metric-data-is-gathered"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） やり方",
+   "results": [
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-regime-point-in-time/",
+    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest",
+    "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/prediction-model-data-leakage-prevention/",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-guide/",
+    "https://note.com/todd547/n/nf06d432f2d9b",
+    "https://www.ibm.com/docs/ja/cognos-analytics/11.2.x?topic=metrics-how-metric-data-is-gathered"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） 事例",
+   "results": [
+    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest",
+    "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-regime-point-in-time/",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/prediction-model-data-leakage-prevention/",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-guide/",
+    "https://note.com/todd547/n/nf06d432f2d9b",
+    "https://www.ibm.com/docs/ja/cognos-analytics/11.2.x?topic=metrics-how-metric-data-is-gathered"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "point in time data survivorship bias research analyst method",
+   "results": [
+    "https://en.wikipedia.org/wiki/Survivorship_bias",
+    "https://tradepolaris.com/research/point-in-time-data-and-survivorship-bias",
+    "https://powakadata.com/survivorship-bias-backtesting.html",
+    "https://casrai.org/guides/survivorship-bias",
+    "https://arizmic.com/education/foundations/research-design/data-integrity-survivorship-point-in-time-inputs-and-missing-data",
+    "https://www.getswoopr.com/stocks/backtesting/research-protocols-experiment-design/data-lineage-and-point-in-time-research/",
+    "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/alternative-data-engineering/survivorship-bias"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
+   "results": [
+    "https://note.com/major_duck1729/n/n1425d76ac17b",
+    "https://note.com/ore_ore/n/n44a250debaba",
+    "https://note.com/magic_cosmos1054/n/nf65d16b74878",
+    "https://note.com/k_abe_raxus/n/n9bfc1aabc922",
+    "https://note.com/todd547/n/nf06d432f2d9b",
+    "https://note.com/sherpa1922/n/n708ac3de46e1",
+    "https://note.com/kotatsu_ai_jadc/n/nce4c339d0880"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
+   "results": [
+    "https://jp.linkedin.com/pulse/how-interpret-rating-scale-without-historical-6xw9c?tl=ja",
+    "https://jp.linkedin.com/pulse/評価調整会議の進め方と目的納得感を生む目線合わせの技術-伸幸-石井-7qavc",
+    "https://www.linkedin.com/posts/青地-豊間根-b617811ba_研修資料はとはなぜなにどうで組み立てる-研修だけでなくすべての説明-activity-7240010163804422144-t0xx",
+    "https://www.linkedin.com/posts/intetour_24252627卒生対象業界別イメージ調査コンサル業界編-資料ダウンロード-activity-7105754314081538048-c7eP",
+    "https://jp.linkedin.com/pulse/turning-historical-data-future-valuation-insights-guide-5mduc?tl=ja",
+    "https://jp.linkedin.com/pulse/your-performance-appraisal-only-looks-backward-career-robinson-n6qwe?tl=ja",
+    "https://jp.linkedin.com/posts/健佑-大原-664537208_組織を腐らせる人事考課のngパターンについて-最も罪深いのは現場の一次評価-activity-7440973479673327616-JHcw"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
+   "results": [
+    "https://www.facebook.com/impress.madonomori/posts/windows-11の新しい復旧オプションポイントインタイム-リストアが一般提供ユーザーデータも復旧対象osがぶっ壊れても24時間以内のシステム状態に戻せる/1645920194208837/",
+    "https://www.facebook.com/dsol.sijirei/photos/cisco-secure-endpoint旧amp-for-endpointsのページを更新しました巧妙化する脅威に対してポイントインタイムpoint-in-t/1867865660080080/",
+    "https://www.facebook.com/helpyou.jp/videos/aiで資料をつくれる時代だからこそ伝わる資料の価値が問われています今回のテーマはaiにはつくれないプロの資料とはプロが手がける資料には情報を整理するだけでなく見/1767282861026267/",
+    "https://www.facebook.com/strategicfunnel/videos/ひとつの資料を1日で完成させる/28634201626211331/",
+    "https://www.facebook.com/guricoproduce/videos/書いただけで授業が変わるとは考えにくい国の資料にこう書いてありました自分たちの打ち手についてです内容は表形式になりデジタルで届くようになるここまでが前回までの話/1068667069105014/",
+    "https://www.facebook.com/hidezero/videos/chatgpt短縮プロンプト4選-質問の先頭に短い指示をつけるだけでchatgptの回答を目的に合わせて整えやすくなります-formal雑なメモから相手に送りや/1058118236961407/",
+    "https://www.facebook.com/yoshinori.mogami/videos/コロナ禍東京都の情報発信は適切だったのか当時東京都の公式hpではワクチンについて感染予防効果があるとの情報発信がなされ接種が推奨されていましたしかしその後感染予/1733827457709886/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） note 社長",
+   "results": [
+    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest",
+    "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-regime-point-in-time/",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/prediction-model-data-leakage-prevention/",
+    "https://note.com/todd547/n/nf06d432f2d9b",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-guide/",
+    "https://www.ibm.com/docs/ja/cognos-analytics/11.2.x?topic=metrics-how-metric-data-is-gathered"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） X 投稿",
+   "results": [
+    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest",
+    "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-regime-point-in-time/",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/prediction-model-data-leakage-prevention/",
+    "https://note.com/todd547/n/nf06d432f2d9b",
+    "https://sggroup.jp/ja/article/macro-research-workbench/macro-guide/",
+    "https://www.ibm.com/docs/ja/cognos-analytics/11.2.x?topic=metrics-how-metric-data-is-gathered"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "point in time data survivorship bias research analyst method site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/mohammadzafari_machinelearning-quantitativefinance-financialdatascience-activity-7513194495816159233-r6Qs",
+    "https://kr.linkedin.com/pulse/your-metrics-maybe-lying-survivorship-bias-product-data-mohandas-oy9tc?tl=ko",
+    "https://ch.linkedin.com/jobs/view/financial-analyst-at-grey-brick-capital-4488738529",
+    "https://www.linkedin.com/pulse/survivorship-bias-starts-data-problem-raymond-mullaney-1cx3e",
+    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/avoiding-survivorship-bias-in-analytics/",
+    "https://www.linkedin.com/posts/quant-guild_3-backtesting-pitfalls-that-ruin-your-trading-activity-7439369906346737664-qzwO",
+    "https://www.linkedin.com/posts/carlozarattini_many-backtests-look-too-good-for-a-simple-activity-7407441450419998720-fZzc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {},
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "Survivorship Bias: Definition, WWII Plane Example — CASRAI",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Survivorship Bias: Definition, WWII Plane Example — CASRAI",
+    "url": "https://casrai.org/guides/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ]
+ },
+ "runs": 15,
  "first_researched_at": "2026-11-06T17:25:05.206776+00:00"
 }

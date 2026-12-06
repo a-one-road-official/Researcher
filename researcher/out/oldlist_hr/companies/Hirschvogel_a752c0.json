@@ -1,0 +1,1263 @@
+{
+ "name": "Hirschvogel",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-06T05:27:20.021688+00:00",
+ "official_url": "https://www.hirschvogel.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$1,243,000",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "DR.-MANFRED-HIRSCHVOGEL-STR. 6, Denklingen, 86920, DE",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Dr.-Manfred-Hirschvogel-Straße 6, Denklingen, Bayern 86920, DE",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "-シリンダーヘッド (Cylinder heads)",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "-スチールピストンヘッド (Steel piston heads)",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "Patrizia Appoints Takizawa, Hirschvogel Co-Heads of Japan - Mingtiandi",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Patrizia on Tuesday announced the appointment of Masami Takizawa and Thomas Hirschvogel as co-heads of Japan, effectively immediately, as the German real asset manager ramps up its expansion in Asia’s second-largest economy.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Takizawa will act as Patrizia’s representative director in Japan and assume responsibility for transactions alongside her existing role as head of capital markets for the country. Hirschvogel will lead asset management and fund operations in Japan while continuing as regional head of Asia Pacific and fund manager for Patrizia’s Japan residential fund.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "“We are very excited to appoint Masami and Thomas as our new co-heads of Japan to drive our growth in the market,” said Patrizia CEO Asoka Woehrmann. “The country is central to our global expansion strategy and a key market for capitalising on the major transition megatrends shaping our societies and communities.”",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Takizawa joined Patrizia in 2020 from JP Morgan Asset Management, where she served as an executive director and real estate investment specialist. Previously she held real estate roles at UBS Asset Management, Shinsei Bank and Societe Generale.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel joined Patrizia in 2017 from Brookfield Financial. Earlier he worked for a boutique investment bank focused on real assets, in particular property, power and infrastructure.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Real Estate Professionals",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "ESR Hires Greystar’s Adam Pillay to Lead Capital Strategy in Post-Buyout Push",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "More Industry Professionals>>",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Queensland Freezes Zerra DC’s $10B Anthropic-Leased Data Centre Project",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Proposed Sale of Menara Tun Perak in Kuala Lumpur, Malaysia",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Principal: The Rise of Rentership",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "to provide the best user experience on Mingtiandi and to safeguard user data. By continuing to browse you consent to the policy.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Marketing Manager",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Digital maintenance based on Total Productive Maintenance, later expanded to other areas",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "€250,000 saved per site by relying less on external service providers",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "50% fewer process deviations",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "In the automotive supply industry, every hour of machine downtime costs money and puts delivery commitments to customers at risk. That made the two challenges Hirschvogel faced in 2018 all the more serious: maintenance work took too long to complete, and many tasks could only be covered by external service providers. Both led to high costs.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Many companies with several plants will recognize this situation: as long as knowledge sits with a few people and processes are spread across paper and Excel, it is impossible to shorten response times or enforce consistent standards across all sites. For Hirschvogel, it was clear that a fundamental rethink was needed.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "With Operations1, Hirschvogel digitalized all of its maintenance processes in line with Total Productive Maintenance. Excel planning, paper documentation and manual data transfer were replaced by a fully digital maintenance approach on a cloud-based platform. Three levers made the difference:",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Process knowledge in real time:",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Standardized digital maintenance instructions provide knowledge where it is needed. This allows a wider group of people to carry out maintenance tasks instead of relying on a few specialists or external service providers.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Deviations and faults are recorded directly from the process and resolved together.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel is reducing its costs for external service providers because its own employees handle more tasks themselves.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "50% fewer process deviations:",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Standardized digital processes have replaced the previous, poorly standardized paper documentation.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "an Olympian production and logistical effort to ensure that the",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "customer always has a sufficient amount of products on site.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "issued is very time-consuming and error-prone in and of itself.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "same is true for high depreciations on the annual stock inventory.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Other problems arise when old stocks are not removed in",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "accordance with the “first in & first out” principle or leftover",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and automate this process at its business locations in Germany at",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with the forging specialists as part of their auxiliary production",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "anymore without digitalized processes. Taking this into account, automotive",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processes used for its customer Schaeffler – with the help of SupplyOn.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "// With SupplyOn, we had a specialized service provider",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the implementation process considerably.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "returns processing and invoicing – our work has improved",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "much more productively.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The initial preparations began in 2015 after a kick-off . For this",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "purpose, Schaeffl er brought its preferred solution partner,",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "phase followed in order to ensure all data are correctly processed",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Zimmermann, who oversaw the IT aspect of the project for",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "provider with whom we could conduct detailed discussions about",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "stocks that are managed in batches, it placed a high priority on",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "automatically processed.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the productive system over night and to immediately update all",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "only once a week, a practice that was a continuous source of",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "problems at the turn of the month. After all, the calculated alloy",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "invoice processing with them. This is no longer a problem as stock",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Holding has approximately",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Group has approximately",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "-2022年初頭に組織再編プロセスを経て、社名をヒルシュフォーゲル・オートモーティブ・グループ(Hirschvogel Automotive Group)からヒルシュフォーゲル・グループ(Hirschvogel Group)に変更",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "How Hirschvogel Cuts Downtime in Its International Plants by 60% with Digital Maintenance",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Automotive Group, automotive (forging of steel and aluminum)",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "60% less downtime in the international plants",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "In the automotive supply industry, every hour of machine downtime costs money and puts delivery commitments to customers at risk. That made the two challenges Hirschvogel faced in 2018 all the more serious: maintenance work took too long to complete, and many tasks could only be covered by external service providers. Both led to high costs.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Many companies with several plants will recognize this situation: as long as knowledge sits with a few people and processes are spread across paper and Excel, it is impossible to shorten response times or enforce consistent standards across all sites. For Hirschvogel, it was clear that a fundamental rethink was needed.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Today, Operations1 is used at 8 sites worldwide and in several languages. Its multilingual capabilities make it possible to roll out consistent maintenance standards across all international plants while still giving every employee instructions in their own language.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "60% less downtime in the international plants:",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "The Hirschvogel Automotive Group is one of the largest automotive suppliers operating worldwide in the forging of steel and aluminum and employs more than 6,000 people. The group is headquartered in Denklingen, Upper Bavaria, Germany.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Machine-intensive forming technology places high demands on equipment availability and maintenance. As a supplier to the automotive industry, Hirschvogel must also meet strict requirements for delivery reliability, quality and audit readiness.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "The job of managing consignment warehouses has become much",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "unexpectedly empty warehouse, are almost inevitable. The",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the consignment warehouse there would have to be automated.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "// Consignment warehouses have become trendsetters. But managing them",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "anymore without digitalized processes. Taking this into account, automotive",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Michaela Warth, Specialist Consignment Warehouses",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "From 2001 on, the automotive supplier has been using an array of",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "To create a fully automated consignment warehouse, removals",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of Denklingen, is one of the largest global automotive",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "their subsequent processing. Its customers include all re-",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "nowned automobile manufacturers and suppliers around",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Motor Vehicle Manufacturing",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "EUのOEMメーカー向けに熱間鍛造と機械加工によって製造されている",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "EUのOEM向けに熱間鍛造によって製造された",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "EUのOEM向けにアルミ冷間鍛造によって製造された",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "EUのOEM(中国市場)向けに熱間鍛造によって製造された",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "中国のOEM向けに温間鍛造によって製造された",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "バッテリー内製化に関する主要OEMの最新動向をまとめて",
+    "url": "https://www.marklines.com/ja/news/316326",
+    "pass": 3
+   },
+   {
+    "quote": "ZF LIFETEC、欧州OEM向けにヒーター付きシートベルトを量産開始",
+    "url": "https://www.marklines.com/ja/news/316326",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本の (株) コタニと合弁会社Hirschvogel Kotani Poland Sp. z.o.o.をポーランドに設立",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "〒106-0032 東京都港区六本木7-15-9",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "HUDメーカーに液晶ディスプレイを売り込みたく、日本国内のコンタクト先の会社名、組織名、責任者名をリスト化して",
+    "url": "https://www.marklines.com/ja/news/316326",
+    "pass": 3
+   },
+   {
+    "quote": "日本ダイカスト会議・展示会 2026：Mgダイカスト、ギガキャスト",
+    "url": "https://www.marklines.com/ja/news/316326",
+    "pass": 3
+   },
+   {
+    "quote": "〒106-0032 東京都港区六本木7-15-9",
+    "url": "https://www.marklines.com/ja/news/316326",
+    "pass": 3
+   },
+   {
+    "quote": "Patrizia Appoints Takizawa, Hirschvogel Co-Heads of Japan - Mingtiandi",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Mingtiandi Tokyo Forum 2027",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Patrizia Appoints Takizawa, Hirschvogel to Lead Japan Expansion",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Masami Takizawa, co-head of Japan at Patrizia",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Patrizia on Tuesday announced the appointment of Masami Takizawa and Thomas Hirschvogel as co-heads of Japan, effectively immediately, as the German real asset manager ramps up its expansion in Asia’s second-largest economy.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Takizawa will act as Patrizia’s representative director in Japan and assume responsibility for transactions alongside her existing role as head of capital markets for the country. Hirschvogel will lead asset management and fund operations in Japan while continuing as regional head of Asia Pacific and fund manager for Patrizia’s Japan residential fund.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "“We are very excited to appoint Masami and Thomas as our new co-heads of Japan to drive our growth in the market,” said Patrizia CEO Asoka Woehrmann. “The country is central to our global expansion strategy and a key market for capitalising on the major transition megatrends shaping our societies and communities.”",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas Hirschvogel, co-head of Japan and head of APAC at Patrizia",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan is a core pillar of Patrizia’s global expansion ambition and a key market for attractive investment solutions in real assets, said the firm, which manages €9 billion ($9.7 billion) in assets for its clients based in Asia Pacific.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "新組織は、同社の9つの生産子会社と2つの関連会社を統一した事業体の下に統合",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "-プラネタリキャリア (Planet carriers)",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "-等速ジョイントシャフト (Constant velocity joint shafts (tripots))",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "-ディスクキャリア (Disk carriers)",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "-ホイールキャリア (Wheel carriers)",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "-キャリアシャフト (Carrier shafts)",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "-ローターキャリア (Rotor carriers)",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "中国合弁会社を解消し、同社の完全子会社化",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "ポーランド合弁会社の株式を合弁相手から取得し、完全子会社化",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "インド合弁会社の株式を合弁相手から取得し、完全子会社化",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "メキシコに生産子会社Hirschvogel Components Mexico S.A. de C.V. を設立",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "将来のE-モビリティ市場に向け、Kaufbeurenに新たな完全子会社Hirschvogel E-solutions Gmphを設立",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "Takizawa and Hirschvogel will continue to report to Konrad Finkenzeller, head of global client solutions and a member of the executive committee at Frankfurt-listed Patrizia, whose backers include founder Wolfgang Egger and German asset manager Union Investment.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "The causes ran deeper. Maintenance was planned in Excel, documentation was on paper with little standardization, and many manual data transfers were needed between systems. The knowledge of how to carry out maintenance correctly depended on individual employees. And anyone who later wanted to trace which maintenance had been done, when and how, had to dig through paper records.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Standardized digital maintenance instructions provide knowledge where it is needed. This allows a wider group of people to carry out maintenance tasks instead of relying on a few specialists or external service providers.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel is reducing its costs for external service providers because its own employees handle more tasks themselves.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "with the forging specialists as part of their auxiliary production",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "From 2001 on, the automotive supplier has been using an array of",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Holding Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Holding Revenue",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Hirschvogel Holding",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Hirschvogel Holding?",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Holding generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Hirschvogel Holding have?",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Group Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Group Revenue",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Hirschvogel Group",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Hirschvogel Group?",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Group generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Hirschvogel Group have?",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home | Hirschvogel — Our success is not just happenstance. Rather it is down to the innovative strength and team spirit of the people at Hirschvogel – aspects that have always been our driving force. The Hirschvogel Group – Traditionally innovative.",
+    "url": "https://www.hirschvogel.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "[生成AI分析] Hirschvogel Group (Hirschvogel Holding GmbH) - マー... — -2022年初頭に組織再編プロセスを経て、社名をヒルシュフォーゲル・オートモーティブ・グループ (Hirschvogel Automotive Group)からヒルシュフォーゲル・グループ (Hirschvogel Group)に変更。",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "Company | Hirschvogel — Hirschvogel is a family-owned company. Our shareholders, comprising the family shareholders and the Frank Hirschvogel Foundation, strive for success through sustainable, future-proof corporate management. In addition to a spirit of innovation, we are guided by economic, ecological, and social goals.",
+    "url": "https://www.hirschvogel.com/en/company",
+    "pass": 3
+   },
+   {
+    "quote": "[生成AI分析] Hirschvogel、新型鍛造アルミニウム部品を発表 - マーク... — Oct 23, 2024 · ・Hirschvogel Groupは、現代の自動車の課題に対応する鍛造アルミニウム部品を発表した。 これらの部品は、電気自動車や水素自動車などの車体やシャシーの熱管理を改善するのに貢献する。",
+    "url": "https://www.marklines.com/ja/news/316326",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Group - LinkedIn 日本 — Im Jahr 2025 haben die rund 6.200 Mitarbeitenden der Unternehmensgruppe einen Gesamtumsatz von circa 1,3 Milliarden Euro erwirtschaftet. Muttergesellschaft der Produktionsgesellschaften sowie einer...",
+    "url": "https://jp.linkedin.com/company/hirschvogel-group",
+    "pass": 3
+   },
+   {
+    "quote": "Patrizia Appoints Takizawa, Hirschvogel Co-Heads of Japan ... — Apr 2, 2024 · Patrizia on Tuesday announced the appointment of Masami Takizawa and Thomas Hirschvogel as co-heads of Japan, effectively immediately, as the German real asset manager ramps up its expansion in Asia’s second-largest economy.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "[生成AI分析] Hirschvogel Group (Hirschvogel Holding GmbH) - マー... — -鉄鋼およびアルミニウムの鍛造・機械加工部品を手掛ける、世界最大級の自動車部品サプライヤー。 -2021年、同社は自動車業界のトレンドに合わせ戦略を見直し、eモビリティ及びゼロ・カーボン・モビリティのコンセプトへの事業再編をおこなった。 -2022年初頭に組織再編プロセスを経て、社名をヒルシュフォーゲル・オートモーティブ・グループ (Hirschvogel Automotive Group)からヒルシュフォーゲル・グループ (Hirschvogel Group)に変更。 新組織は、同社の9つの生産子会社と2つの関連会社を統一した事業体の下に統合。",
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "Locations - Hirschvogel — The Hirschvogel Group is one the largest international automotive suppliers in the area of steel and aluminum forging as well as subsequent machining. Our customers include all renowned automotive manufacturers and suppliers worldwide.",
+    "url": "http://hirschvogel.com.dedivirt443.your-server.de/en/company/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Hirschvogel Automotive Group achieves process ... — Hirschvogel Automotive Group (Motor Vehicle Parts Manufacturing) partnered with Vericut (Software Development) to solve key challenges. \"The Hirschvogel Group Relies on Vericut for Process Optimisation\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/vericut/case-study/the-hirschvogel-group-relies-on-vericut-for-process-optimisation",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Story | Hirschvogel - Operations1 — Jul 27, 2022 · With more than 6,000 employees, the Hirschvogel Automotive Group is one of the largest automotive suppliers operating worldwide in the forging of steel and aluminum. In this machine-intensive production, maintenance has a direct impact on delivery reliability.",
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Hirschvogel Automotive Group Uses ... — Explore case studies featuring Hirschvogel Automotive Group as the customer — learn how vendors and partners helped Hirschvogel Automotive Group solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "hirschvogel_case_study_neuesCI_EN - supplyon.com — // Hirschvogel Holding GmbH, based in the Bavarian town of Denklingen, is one of the largest global automotive suppliers in the area of steel and aluminum forging and their subsequent processing. Its customers include all re-nowned automobile manufacturers and suppliers around the world.",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "How Hirschvogel Implemented CSDDD with osapiens HUB — Download Case Study now. Learn how Hirschvogel used osapiens HUB to implement CSDDD due diligence, increasing transparency and efficiency across its supplier network.",
+    "url": "https://osapiens.com/en/resources/customer-case-studies/2026/how-hirschvogel-implemented-csddd-with-the-osapiens-hub",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Holding Revenue, Funding & Valuation — Hirschvogel Holding generates an estimated annual revenue of $1,882,210. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Automotive Group - 2026 Company Profile, Funding ... — Oct 19, 2026 · Hirschvogel Automotive Group is a Transportation, Automotive & Logistics company based in Denklingen, Germany, founded in 1988. It has 497 employees.",
+    "url": "https://www.thecompanycheck.com/company/b/hirschvogel-automotive-group/yz50x1m8ctwgn8myf",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Group Revenue, Funding & Valuation — The Hirschvogel Group is a development partner and manufacturing specialist for automotive components made of steel and aluminum as well as for product solutions in the areas of electronic systems and micromobility.",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Automotive Group – Company Insights & Financial St… — Discover Hirschvogel Automotive Group's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/hirschvogel-automotive-group",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Holding 2026 Company Profile: Valuation, Funding ...Hirschvogel Automotive: Funding, Team & Investors | Startup ...Hirschvogel Automotive Group - Financials, Funding, Investors ... — Information on valuation, funding, acquisitions, investors, and executives for Hirschvogel Holding. Use the PitchBook Platform to explore the full profile. Hirschvogel Automotive was founded in 1938 by Wil",
+    "url": "https://pitchbook.com/profiles/company/61151-86",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Your email address will not be published.",
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "e-mail are virtually impossible: Either there is not enough stock",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "info@SupplyOn.com // SupplyOn.com",
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "安中ハルナ (@hirschvogel_tw) / X 8 followers · 37 following. Joined Sep 2015. See the latest conversations with @hirschvogel_tw",
+    "url": "https://x.com/hirschvogel_tw",
+    "pass": 3
+   },
+   {
+    "quote": "Anuncian inversión de la empresa Hirschvogel Components ... 🏭💰Anuncian inversión de la empresa Hirschvogel Components México en San Juan del Río con 200 nuevos empleos 📌Se estima que esta ampliación duplicará las operaciones Hirschvogel Components México en la planta ubicada en #SanJuandelRío. ⬇️ wp.me/p8iMZT-14dr",
+    "url": "https://x.com/AlertaQro/status/2052106771754262924",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Autohaus Hirschvogel | Straubing - Facebook 3 days ago · Autohaus Hirschvogel, Straubing. 3,191 followers · 62 talking about this · 98 were here. Ihr Partner für Mercedes-Benz und smart in Niederbayern und der...",
+    "url": "https://www.facebook.com/AutohausHirschvogel/",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Group | Denklingen - FacebookHirschvogel Autoteile | Straubing - FacebookHirschvogel Components México | San Juan del Río - FacebookHirschvogels Bio-Hofladen | Maisach - FacebookZahnarztpraxis Dr. Hirschvogel | Tutzing - FacebookBud Hirschvogel - Facebook 🚧 Baustart in Mexiko: Wir wachsen weiter! Am Standort Hirschvogel Components México haben die Bauarbeiten für zwei neue Produktionsh",
+    "url": "https://www.facebook.com/HirschvogelGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Autoteile | Straubing - FacebookHirschvogel Components México | San Juan del Río - FacebookHirschvogels Bio-Hofladen | Maisach - FacebookZahnarztpraxis Dr. Hirschvogel | Tutzing - FacebookBud Hirschvogel - Facebook Hirschvogel Autoteile, Straubing. 2,392 followers · 94 talking about this · 25 were here. Der Onlineshop für Original-Teile für deinen Mercedes-Benz, AMG... Nov 23, 2026 · 🚧",
+    "url": "https://www.facebook.com/HirschvogelAutoteile/",
+    "pass": 3
+   },
+   {
+    "quote": "Hirschvogel Components México | San Juan del Río - Facebook Nov 23, 2026 · 🚧 Baustart in Mexiko: Wir wachsen weiter! Am Standort Hirschvogel Components México haben die Bauarbeiten für zwei neue Produktionshallen mit jeweils 7.500 m² begonnen.",
+    "url": "https://www.facebook.com/p/Hirschvogel-Components-México-100083120719583/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hirschvogel.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marklines.com/ja/news/316326",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%A2%E3%82%B2%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/vericut/case-study/the-hirschvogel-group-relies-on-vericut-for-process-optimisation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://operations1.com/en/customer-stories/hirschvogel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/hirschvogel-automotive-group",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/hirschvogel-automotive-group/yz50x1m8ctwgn8myf",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hirschvogel-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/hirschvogel-automotive-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hirschvogel_tw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlertaQro/status/2052106771754262924",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AutohausHirschvogel/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HirschvogelGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HirschvogelAutoteile/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Hirschvogel-Components-México-100083120719583/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Hirschvogel 日本 導入",
+   "results": [
+    "https://www.hirschvogel.com/en",
+    "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "https://www.hirschvogel.com/en/company",
+    "https://www.marklines.com/ja/news/316326",
+    "https://jp.linkedin.com/company/hirschvogel-group",
+    "https://www.dmgmori.co.jp/theme/case/id=8125",
+    "https://fagorarrasate.com/ja/カスタマーストーリー/ヒルシュフォーゲル/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hirschvogel 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/キアゲン",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://jobs.netflix.com/locations/tokyo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hirschvogel Japan",
+   "results": [
+    "https://www.hirschvogel.com/en",
+    "https://www.hirschvogel.com/en/company",
+    "https://www.mingtiandi.com/real-estate/people/patrizia-appoints-takizawa-hirschvogel-co-heads-of-japan/",
+    "https://www.marklines.com/ja/top500/hirschvogel-automotive-group",
+    "http://hirschvogel.com.dedivirt443.your-server.de/en/company/locations",
+    "https://jp.linkedin.com/company/hirschvogel-group",
+    "https://fagorarrasate.com/ja/カスタマーストーリー/ヒルシュフォーゲル/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hirschvogel manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/vericut/case-study/the-hirschvogel-group-relies-on-vericut-for-process-optimisation",
+    "https://operations1.com/en/customer-stories/hirschvogel",
+    "https://www.casestudies.com/customer/hirschvogel-automotive-group",
+    "https://www.supplyon.com/wp-content/uploads/2017/07/hirschvogel_case_study_EN.pdf",
+    "https://osapiens.com/en/resources/customer-case-studies/2026/how-hirschvogel-implemented-csddd-with-the-osapiens-hub",
+    "https://www.scribd.com/document/657841915/CaseStudy-Hirschvogel-SteeringKnuckle",
+    "https://nikon-slm-solutions.com/addictive-additive/innovative-solutions-with-3d-printing-at-hirschvogel-automotive-group/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hirschvogel white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.thenationalcouncil.org/get-involved/partner-with-us/partnership-program/",
+    "https://www.shopify.com/partners/blog/shopify-partner-program-tiers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hirschvogel founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/hirschvogel-holding-revenue",
+    "https://www.thecompanycheck.com/company/b/hirschvogel-automotive-group/yz50x1m8ctwgn8myf",
+    "https://prospeo.io/c/hirschvogel-group-revenue",
+    "https://compworth.com/company/hirschvogel-automotive-group",
+    "https://pitchbook.com/profiles/company/61151-86",
+    "https://startupintros.com/orgs/hirschvogel-automotive",
+    "https://www.zoominfo.com/financial/hirschvogel-automotive-group/54381933"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Hirschvogel",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Hirschvogel",
+   "results": [
+    "https://x.com/hirschvogel_tw",
+    "https://x.com/",
+    "https://x.com/AlertaQro/status/2052106771754262924",
+    "https://x.com/EdKrassen/status/2118318768543641934",
+    "https://help.x.com/en",
+    "https://x.com/BobHGL/status/2116480054280736787",
+    "https://x.com/jndkgrf/status/2109956612924575979"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Hirschvogel",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Hirschvogel",
+   "results": [
+    "https://www.facebook.com/AutohausHirschvogel/",
+    "https://www.facebook.com/HirschvogelGroup/",
+    "https://www.facebook.com/HirschvogelAutoteile/",
+    "https://www.facebook.com/p/Hirschvogel-Components-México-100083120719583/",
+    "https://www.facebook.com/hirschvogelshofladen/mentions/",
+    "https://www.facebook.com/hirschvogelzahnarzt.de/",
+    "https://www.facebook.com/bud.hirschvogel.94/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hirschvogel note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.hirschvogel.com/en/company",
+    "https://www.hirschvogel.com/en/news-media/newsletter/detail/the-hirschvogel-group-has-a-new-coo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.wantedly.com/companies/company_1284824/members",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hirschvogel X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

@@ -1,0 +1,499 @@
+{
+ "name": "NEO DRESS AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T05:33:05.371645+00:00",
+ "official_url": "https://www.neodress.ch/",
+ "identified_by": "search:ddgs:google:NEO DRESS AG",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 1 categories",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "In particular, these are many years of experience and development. In addition, we maintain long-standing customer relationships in which exciting and challenging projects have arisen. We take the tried and tested into the future and redesign",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home - Neo Dress AG — Willkommen auf der neuen Website der NEODRESS AG Seit kurzem ist unsere neue Website online. Unser Relaunch war nach ein paar Jahren notwendig, auch weil die Digitalisierung immer weiter fortschreitet. Mit wenigen Klicks haben […]",
+    "url": "https://www.neodress.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "Neo Dress AG - Neo Dress AG — NEO DRESS AG stands for qualified, professional advice for customers, from the project planning phase to implementation and beyond. We are also pleased to produce completely unique, tailor-made dressing tools in single lots for you.",
+    "url": "https://www.neodress.ch/en/neo-dress-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - NEO DRESS AG — Contact NEO DRESS AG Gewerbering 30 5610 Wohlen +41 56 6644 420 +41 56 6644 420 Phone Message HomepageChatVideo-Call vCard LocationsImprint",
+    "url": "https://tr.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Neo Dress AG — Fax: +41 56 66424-23 info@neodress.ch www.neodress.ch",
+    "url": "https://www.neodress.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - NEO DRESS AG — NEO DRESS AG Home - As early as 1948, the Hans Fisch Company in Zug (Switzerland) was developing and distributing the first multi-grain diamond dressing tools. The company today is in its third generation, and NEO DRESS AG continues to develop these tools continuously. As a manufac-turer of diamond dressing tools and Borazon and diamond tools, NEO DRESS AG company uses its nu",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Kontakt - Neo Dress AG — NEO DRESS AG Postfach 1215 5610 Wohlen Schweiz +41 56 66444-20 +41 56 66424-23 info@neodress.ch www.neodress.ch",
+    "url": "https://www.neodress.ch/kontakt/",
+    "pass": 3
+   },
+   {
+    "quote": "Neo Dress AG - Neo Dress AG — NEO DRESS AG stands for qualified, professional advice for customers, from the project planning phase to implementation and beyond. We are also pleased to produce completely unique, tailor-made dressing tools in single lots for you. Our standard is whatever the customer wants!",
+    "url": "https://www.neodress.ch/en/neo-dress-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - NEO DRESS AG — As a manufac-turer of diamond dressing tools and Borazon and diamond tools, NEO DRESS AG company uses its numerous years of experience to provide you with solutions to your dressing tasks.",
+    "url": "https://en.industryarena.com/neodress",
+    "pass": 3
+   },
+   {
+    "quote": "Neo Dress AG, Wohlen AG | business-monitor.ch — Neo Dress AG, company active in \"Manufacture of tools\" - Commerce registry, network, industry, decision-makers and contacts, SOGC",
+    "url": "https://business-monitor.ch/en/companies/152926-neo-dress-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Neo Dress AG, Wohlen AG | business-monitor.ch — About Neo Dress AG Neo Dress AG is a Limited based in Wohlen (AG), in the canton of Argovia, founded in 1989. Its identification number UID is CHE-106.515.639. It is active in \"manufacture of tools\". Currently, the people holding decision-making roles are Martial Fisch (Member of the board of directors) and Gabriela Fisch (Authorized signatory).",
+    "url": "https://business-monitor.ch/en/companies/152926-neo-dress-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Neo G 2026 Company Profile: Valuation, Funding & Investors ...Neo - Overview, News & Similar companies | ZoomInfo.comNeo Dress AG - Companies - IndexBox Platform — Information on valuation, funding, cap tables, investors, and executives for Neo G. Use the PitchBook Platform to explore the full profile. The company aims to support budding entrepreneurs and tech professionals in their growth and dev",
+    "url": "https://pitchbook.com/profiles/company/342125-65",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Neockwon on X: \"He wears it well\" Nov 2, 2026 · He wears it well Elliot Page dressed up as Neo from 'THE MATRIX' for Halloween.",
+    "url": "https://x.com/N3OCK1/status/2117296772230123643",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.neodress.ch/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.neo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/neodress",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/neodress",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nest-clothing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/neodress",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/neodress",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/gibson/case-study/neo-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.stratasys.com/contentassets/6ae3ccf003f4474286c321260822c4df/neo-case-studies-overview.pdf?v=49d1ba",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.verizon.com/business/resources/partner-network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/neo-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business-monitor.ch/en/companies/152926-neo-dress-ag",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/neo-g-profile_b5d6effdf42e3c23",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/N3OCK1/status/2117296772230123643",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NEO DRESS AG",
+   "results": [
+    "https://www.neodress.ch/",
+    "https://business-monitor.ch/en/companies/152926-neo-dress-ag",
+    "https://en.industryarena.com/neodress",
+    "https://yellowpages.swiss/location.cfm?key=245235&company=Neo-Dress-AG",
+    "https://www.allbiz.ch/neo-dress-ag_28-056-664-44-20",
+    "https://www.europages.co.uk/NEO-DRESS-AG/00000005170885-001.html",
+    "https://www.neodress.ch/en/produkte/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEO DRESS AG 日本 導入",
+   "results": [
+    "https://www.neodress.ch/",
+    "https://www.neodress.ch/en/neo-dress-ag/",
+    "https://www.neo.co.jp/",
+    "https://tr.industryarena.com/neodress",
+    "https://neoai.jp/",
+    "https://www.maktekfuari.com/en/brand/neo-dress-ag",
+    "https://shinseiind.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEO DRESS AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.neodress.ch/",
+    "https://en.industryarena.com/neodress",
+    "https://www.neodress.ch/kontakt/",
+    "https://nest-clothing.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://noela.jp/",
+    "https://www.neue-osk.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEO DRESS AG Japan",
+   "results": [
+    "https://www.neodress.ch/",
+    "https://www.neodress.ch/en/neo-dress-ag/",
+    "https://en.industryarena.com/neodress",
+    "https://tr.industryarena.com/neodress",
+    "https://business-monitor.ch/en/companies/152926-neo-dress-ag",
+    "https://www.business-informations.ch/en/NEO-DRESS-AG.html",
+    "https://www.maktekfuari.com/en/brand/neo-dress-ag"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEO DRESS AG manufacturing customer case study",
+   "results": [
+    "https://www.neodress.ch/",
+    "https://www.casestudies.com/company/gibson/case-study/neo-customer-case-study",
+    "https://www.neodress.ch/en/neo-dress-ag/",
+    "https://www.stratasys.com/contentassets/6ae3ccf003f4474286c321260822c4df/neo-case-studies-overview.pdf?v=49d1ba",
+    "https://www.neodigitalindustries.com/en-us/production-planning-cases",
+    "https://www.q-linked.ch/de/project/neo-dress-ag/",
+    "https://www.neodigitalindustries.com/en-us/case-studies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEO DRESS AG white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.verizon.com/business/resources/partner-network/",
+    "https://partner.vw.com/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.shopify.com/partners/blog/shopify-partner-program-tiers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEO DRESS AG founded funding employees revenue",
+   "results": [
+    "https://www.neodress.ch/",
+    "https://prospeo.io/c/neo-group-revenue",
+    "https://business-monitor.ch/en/companies/152926-neo-dress-ag",
+    "https://rocketreach.co/neo-g-profile_b5d6effdf42e3c23",
+    "https://pitchbook.com/profiles/company/342125-65",
+    "https://www.zoominfo.com/c/neo/84510403",
+    "https://app.indexbox.io/companies/profile/1253614/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NEO DRESS AG",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tag/クレヨン",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NEO DRESS AG",
+   "results": [
+    "https://x.com/everymovieplug/status/2060479354014994619",
+    "https://x.com/N3OCK1/status/2117296772230123643",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2125617019227910151",
+    "https://x.com/neo",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NEO DRESS AG",
+   "results": [
+    "https://www.linkedin.com/company/neo3d-ag",
+    "https://de.linkedin.com/jobs/view/business-excellence-manager-m-w-d-at-neoshare-ag-4495597069",
+    "https://de.linkedin.com/jobs/view/internal-auditor-m-w-d-at-neoshare-ag-4490317659",
+    "https://www.linkedin.com/company/neopredics",
+    "https://in.linkedin.com/company/neo-one-ag",
+    "https://ch.linkedin.com/company/neovac",
+    "https://ch.linkedin.com/company/neo-group-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NEO DRESS AG",
+   "results": [
+    "https://www.facebook.com/dress.neo/",
+    "https://www.facebook.com/neo.dressel.9/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/p/Neo-dress-corner-100069803854011/",
+    "https://www.facebook.com/neoofficial.my/",
+    "https://www.facebook.com/100069803854011/",
+    "https://www.facebook.com/neoluxeofficial/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEO DRESS AG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.neodress.ch/",
+    "https://www.neodress.ch/en/neo-dress-ag/",
+    "https://www.note.ag/",
+    "https://business-monitor.ch/en/companies/152926-neo-dress-ag/management",
+    "https://en.industryarena.com/neodress",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEO DRESS AG X 投稿",
+   "results": [
+    "https://www.neodress.ch/",
+    "https://www.neodress.ch/en/neo-dress-ag/",
+    "https://tr.industryarena.com/neodress",
+    "https://en.industryarena.com/neodress",
+    "https://www.maktekfuari.com/brand/neo-dress-ag",
+    "https://x.com/agr1920/status/2096180343355445451",
+    "https://x.com/agcrossdress/status/2128608227990651134"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索13回）"
+ }
+}

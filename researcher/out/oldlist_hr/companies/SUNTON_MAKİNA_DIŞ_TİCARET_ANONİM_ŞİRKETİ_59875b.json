@@ -1,0 +1,468 @@
+{
+ "name": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T06:02:34.795846+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ E-Ticaret Operasyon ... — Kariyer.net'teki SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ firmasına ait E-Ticaret Operasyon Uzmanı iş ilanını hemen inceleyin ve başvurun!",
+    "url": "https://www.kariyer.net/is-ilani/sunton-makina-dis-ticaret-anonim-sirketi-e-ticaret-operasyon-uzmani-4355250",
+    "pass": 3
+   },
+   {
+    "quote": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ Satış Uzmanı İş ... — Kariyer.net'teki SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ firmasına ait Satış Uzmanı iş ilanını hemen inceleyin ve başvurun!",
+    "url": "https://www.kariyer.net/is-ilani/sunton-makina-dis-ticaret-anonim-sirketi-satis-uzmani-4355241",
+    "pass": 3
+   },
+   {
+    "quote": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ | Machineer — Oct 13, 2026 · SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ - Metal İşleme Makineleri - Başakşehir, İstanbul. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma t...",
+    "url": "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "pass": 3
+   },
+   {
+    "quote": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ — Sunton Makina is an innovative and customer-focused technology company operating in the field of advanced laser cutting machines and industrial manufacturing solutions.",
+    "url": "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ — Sunton Makina, yüksek teknolojili lazer kesim makineleri ve endüstriyel üretim çözümleri alanında faaliyet gösteren, yenilikçi ve müşteri odaklı bir teknoloji firmasıdır.",
+    "url": "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ — From pre-sales needs analysis to installation, training, technical service, and spare parts support, Sunton Makina stands by its customers throughout the entire process.",
+    "url": "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Sunton Makina is an innovative and customer-focused technology company operating in the field of advanced laser cutting machines and industrial manufacturing solutions. Through its cooperation with HSG Laser, the company provides the Turkish manufacturing industry with efficient, reliable, and powerful solutions, including sheet metal, tube, and profile laser cutting machines.",
+    "url": "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Sunton Makina is an innovative and customer-focused technology company operating in the field of advanced laser cutting machines and industrial manufacturing solutions. Through its cooperation with HSG Laser, the company provides the Turkish manufacturing industry with efficient, reliable, and powerful solutions, including sheet metal, tube, and profile laser cutting machines.",
+    "url": "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/is-ilani/sunton-makina-dis-ticaret-anonim-sirketi-e-ticaret-operasyon-uzmani-4355250",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://suntonmakina.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntonmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntonmakina.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntonmakina.com/referanslar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntonmakina.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/sunton-precision-makina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.facebook.com/445762898613267/",
+    "https://tr.linkedin.com/company/sunton-precision-makina"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://maktekkonya.com/katilimci-listesi/sunton-makina-dis-tic-as-163062-3264",
+    "https://maktekkonya.com/en/exhibitor-list/sunton-makina-dis-tic-as-163062-3264"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ 株式会社",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://maktekkonya.com/en/exhibitor-list/sunton-makina-dis-tic-as-163062-3264",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://smtech-eurasia.com/en/press-releases/smtech-eurasia.com/en/smtech-eurasia.com/en/brand/sunton-makina-dis-tic-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＵＮＴＯＮ　ＭＡＫİＮＡ　ＤＩŞ　ＴİＣＡＲＥＴ　ＡＮＯＮİＭ　ŞİＲＫＥＴİ",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://suntekmak.com/",
+    "https://tr.linkedin.com/company/sunton-precision-makina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTONMAKİNADIŞTİCARETANONİMŞİRKETİ",
+   "results": [
+    "https://x-sou.com/ja/u/AcFantianyu66/2129123838156013623",
+    "https://www.sunmak.com.tr/",
+    "https://www.sumitomokenki.com/products/country/turkey/",
+    "http://www.sumitomocorp.com.tr/",
+    "https://sonkaya.com.tr/",
+    "https://www.ctn-group.com/",
+    "https://www.turkiye.gov.tr/gtb-ticari-isletme-ve-sirket-sorgulama"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ Japan",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://maktekkonya.com/en/exhibitor-list/sunton-makina-dis-tic-as-163062-3264",
+    "https://maktekkonya.com/katilimci-listesi/sunton-makina-dis-tic-as-163062-3264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ 日本",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://maktekkonya.com/en/exhibitor-list/sunton-makina-dis-tic-as-163062-3264",
+    "https://smtech-eurasia.com/en/press-releases/smtech-eurasia.com/en/smtech-eurasia.com/en/brand/sunton-makina-dis-tic-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ K.K.",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://tr.linkedin.com/company/sunton-precision-makina",
+    "https://maktekkonya.com/en/exhibitor-list/sunton-makina-dis-tic-as-163062-3264",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://maktekkonya.com/katilimci-listesi/sunton-makina-dis-tic-as-163062-3264",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.kariyer.net/is-ilani/sunton-makina-dis-ticaret-anonim-sirketi-e-ticaret-operasyon-uzmani-4355250",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://suntonmakina.com/iletisim/",
+    "https://www.kariyer.net/is-ilani/sunton-makina-dis-ticaret-anonim-sirketi-satis-uzmani-4355241",
+    "https://suntonmakina.com/en/",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://b2bhint.com/en/company/tr/sunton-precision-makina-dis-ticaret-limited-sirketi--253818-5",
+    "https://suntonmakina.com/hakkimizda/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ Japan",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://maktekkonya.com/en/exhibitor-list/sunton-makina-dis-tic-as-163062-3264",
+    "https://maktekkonya.com/katilimci-listesi/sunton-makina-dis-tic-as-163062-3264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://suntonmakina.com/referanslar/",
+    "https://suntonmakina.com/en/",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.linkedin.com/company/sunton-precision-makina",
+    "https://maktekkonya.com/en/exhibitor-list/sunton-makina-dis-tic-as-163062-3264",
+    "https://smtech-eurasia.com/en/press-releases/smtech-eurasia.com/en/smtech-eurasia.com/en/brand/sunton-makina-dis-tic-as",
+    "https://www.coursehero.com/file/58787846/Suntonpdf/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partners.salesforce.com/s/education/general/Partner_Program?language=en",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/nyapuca/n/ne35919f9df1c",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://x.com/hsglaserchina/status/2107626366422458441",
+    "https://x.com/ileridisticaret",
+    "https://x.com/tgsdisticaret",
+    "https://x.com/aerosol2015",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/MitchBannon/status/2127541695881380050",
+    "https://x.com/MikeTriplett/status/2123855565332087015"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://tr.linkedin.com/company/sunton-precision-makina",
+    "https://tr.linkedin.com/company/bestmakina",
+    "https://www.linkedin.com/company/spm-maki̇na-diş-ti̇caret-a-ş",
+    "https://tr.linkedin.com/company/nela-maki̇na-diş-ti̇caret-li̇mi̇ted-şi̇rketi̇",
+    "https://www.linkedin.com/company/sgt-sanayi-ve-ticari-urunler-dis-tic-a-s",
+    "https://tr.linkedin.com/company/sptcncmakina",
+    "https://www.linkedin.com/company/taurus-maki̇na-teknoloji̇-sanayi̇-i̇ç-ve-diş-ti̇caret-li̇mi̇ted-şi̇rketi̇"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/445762898613267/",
+    "https://www.facebook.com/p/Sunton-Makina-61565673850652/",
+    "https://www.facebook.com/senmakmakine/",
+    "https://www.facebook.com/p/Sunton-Makina-100086664740738/",
+    "https://www.facebook.com/61565673850652/posts/-istanbul-teslimatı-gerçekleşti-hs-g3015x-6-kwsunton-makina-güvencesiyle-istanbu/122186109812522461/",
+    "https://www.facebook.com/61565673850652/posts/-istanbul-teslimatı-gerçekleşti-hs-r1-3kwistanbuldaki-iş-ortağımız-boru-ve-profi/122185968818522461/",
+    "https://www.facebook.com/story.php/?story_fbid=122199521540522461&id=61565673850652"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ note 社長",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://www.linkedin.com/company/sunton-precision-makina",
+    "https://www.endustri.io/firma/sunton-makina/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUNTON MAKİNA DIŞ TİCARET ANONİM ŞİRKETİ X 投稿",
+   "results": [
+    "https://suntonmakina.com/",
+    "https://suntonmakina.com/en/",
+    "https://machineer.com.tr/tr/firmalar/sunton-makina-dis",
+    "https://www.maktekfuari.com/en/brand/sunton-makina-dis-ticaret-anonim-sirketi",
+    "https://maktekkonya.com/en/exhibitor-list/sunton-makina-dis-tic-as-163062-3264",
+    "https://tr.linkedin.com/company/sunton-precision-makina",
+    "https://www.instagram.com/suntonmakina/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

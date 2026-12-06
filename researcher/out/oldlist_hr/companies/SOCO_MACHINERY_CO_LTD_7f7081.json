@@ -1,0 +1,521 @@
+{
+ "name": "SOCO MACHINERY CO LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T05:39:04.309015+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ZuNien Lin - Managing Director at SOCO Machinery Co., Ltd ...Kyle Lo - CEO & Managing Director - SOCO Machinery Group ...SOCO - LinkedInSOCO SYSTEM A/S - LinkedInSOCO CHEM - 领英 Managing Director at SOCO Machinery Co., Ltd. · 工作經歷：SOCO Machinery · 地點：台灣 · 10 位 LinkedIn 聯絡人。 上 LinkedIn 查看ZuNien Lin的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。 CEO & Managing Director - SOCO Machinery Group · 工作經歷：SOCO Group / SOCO",
+    "url": "https://tw.linkedin.com/in/zunien-lin-ba4438a2",
+    "pass": 3
+   },
+   {
+    "quote": "Kyle Lo - CEO & Managing Director - SOCO Machinery Group ...和和機械股份有限公司（統編52579072・負責人林志遠）｜台灣公司登記...和和機械股份有限公司和和機械股份有限公司-公司登記查詢 (台灣)SOCO MachinerySOCO MACHINERY CO., LTD.和和機械股份有限公司-台灣公司網 - 台灣新聞網 Based in Taiwan, we specialize in advanced fabrication solutions, including sheet metal laser systems, tube and profile lasers, laser welders, press brakes, deburring machines, and storage systems.... 和和機械股",
+    "url": "https://tw.linkedin.com/in/kyle-lo-83273520",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SOCO Machinery - Tube Lasers, Tube Benders & Sawing - Facebooksoco machinery co., ltd. - FacebookSoco Machinery - FacebookFoshan SOCO Precision Instrument Co.ltd - FacebookSOCO MACHINERY CO., LTD SOCO... - Manufacturing Review - FacebookTaiwan Soco (@soco.taiwan.tube) • Facebook, Connect with friendsSo-Co Concrete Pumping | Colorado Springs CO - Facebook May 26, 2026 · Taiwan SOCO 3D Tube Laser Mo",
+    "url": "https://www.facebook.com/TAIWAN.SOCO/",
+    "pass": 3
+   },
+   {
+    "quote": "soco machinery co., ltd. - Facebook soco machinery co., ltd.",
+    "url": "https://www.facebook.com/soco-machinery-co-ltd-509915709094199/",
+    "pass": 3
+   },
+   {
+    "quote": "Foshan SOCO Precision Instrument Co.ltd - FacebookSOCO MACHINERY CO., LTD SOCO... - Manufacturing Review - FacebookTaiwan Soco (@soco.taiwan.tube) • Facebook, Connect with friendsSo-Co Concrete Pumping | Colorado Springs CO - Facebook Welcoming our friends from the Philippines! 🇵🇭 A great Factory Open Day at SOCO — walking through production, sharing quality control details, and exchanging ideas w",
+    "url": "https://www.facebook.com/socodent/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.soco.com.tw/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soco.com.tw/ja/product.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://southco.com/ja_jp_int/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.soco.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soco.com.tw/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soco.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.scmsoco.com/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thefabricator.com/directory/showroom/soco-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soco.com.tw/ja/agents.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soco.com.tw/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.scmsoco.com/en/list/98.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soco.cn/index.php/en/abouts/detail/5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/soco-machinery",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vocuis.com/portfolio/soco-machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soco.com.tw/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://headland.au/wilson-transformer-company-soco-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/soco-machinery-co-ltd/1270899202",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/soco-machinery/149553356",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://revenuebase.ai/companies/profiles/soco-6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://discovery.patsnap.com/company/soco-machinery/financial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/zunien-lin-ba4438a2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TAIWAN.SOCO/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/soco-machinery-co-ltd-509915709094199/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/socodent/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/kyle-lo-83273520",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SOCO MACHINERY CO LTD.",
+   "results": [
+    "https://www.soco.com.tw/en",
+    "https://www.soco.com.tw/en/location.php",
+    "https://www.soco.cn/",
+    "https://www.soco.cn/index.php/en/abouts/detail/5",
+    "https://www.directindustry.com/soc/soco-machinery-39594.html",
+    "https://find-and-update.company-information.service.gov.uk/company/SC773126",
+    "http://www.scmsoco.com/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SOCO MACHINERY CO LTD.",
+   "results": [
+    "https://www.soco.cn/index.php/en/contacts",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.made-in-china.com/showroom/keqiangyu19/",
+    "https://www.soco.com.tw/ja/agents.php",
+    "http://www.scmsoco.com/en/list/123.html",
+    "https://www.soco.com.tw/en",
+    "https://www.soco.cn/index.php/en/product"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. 株式会社",
+   "results": [
+    "https://www.soco.com.tw/en",
+    "https://www.soco.cn/",
+    "https://www.soco.com.tw/en/location.php",
+    "https://www.soco.cn/index.php/en/contacts",
+    "https://www.soco.co.jp/",
+    "https://www.directindustry.com/soc/soco-machinery-39594.html",
+    "https://socotaiwan.en.ec21.com/company_info.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＯＣＯ　ＭＡＣＨＩＮＥＲＹ　ＣＯ　ＬＴＤ．",
+   "results": [
+    "https://www.soco.com.tw/en",
+    "https://www.soco.com.tw/en/location.php",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.soco.cn/",
+    "https://www.soco.cn/index.php/en/contacts",
+    "https://www.socosystem.com/",
+    "https://www.findcompany.com.tw/和和機械股份有限公司"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCOMACHINERYCOLTD.",
+   "results": [
+    "https://www.soco.com.tw/en",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.soco.com.tw/en/location.php",
+    "http://www.scmsoco.com/en/list/123.html",
+    "https://www.soco.cn/",
+    "https://www.komachine.com/companies/soco-machinery",
+    "https://tw105949941.fm.alibaba.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. Japan",
+   "results": [
+    "https://www.soco.com.tw/ja/agents.php",
+    "https://www.soco.com.tw/ja",
+    "http://www.scmsoco.com/en/list/98.html",
+    "https://www.soco.cn/index.php/en/abouts/detail/5",
+    "https://www.soco.cn/",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.soco.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. 日本",
+   "results": [
+    "https://www.soco.com.tw/ja",
+    "https://www.soco.com.tw/ja/product.php",
+    "https://pdf.directindustry.com/ja/pdf/soco-machinery-39594.html",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.sacos.co.jp/",
+    "https://www.sankoshoji.co.jp/",
+    "https://www.k-sasaoka.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. 日本 導入",
+   "results": [
+    "https://www.soco.com.tw/ja",
+    "https://www.soco.com.tw/ja/product.php",
+    "https://southco.com/ja_jp_int/",
+    "https://www.soco.cn/",
+    "https://pdf.directindustry.com/ja/pdf/soco-machinery-39594.html",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.teco-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.soco.com.tw/ja",
+    "https://www.soco.cn/",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.thefabricator.com/directory/showroom/soco-machinery-co-ltd",
+    "https://www.soco.com.tw/en/location.php",
+    "https://www.findcompany.com.tw/和和機械股份有限公司",
+    "https://www.soco.cn/index.php/zh-CN",
+    "https://bizexpo.jp/companies/soco",
+    "https://www.thanko.co.jp/html/page32.html",
+    "https://www.soco.com.tw/ja/agents.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. Japan",
+   "results": [
+    "https://www.soco.com.tw/ja/agents.php",
+    "https://www.soco.com.tw/ja",
+    "http://www.scmsoco.com/en/list/98.html",
+    "https://www.soco.cn/index.php/en/abouts/detail/5",
+    "https://www.soco.cn/",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.soco.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/soco-machinery",
+    "https://www.vocuis.com/portfolio/soco-machinery/",
+    "https://www.soco.com.tw/en",
+    "https://headland.au/wilson-transformer-company-soco-case-study/",
+    "http://www.scmsoco.com/en/index.html",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/SOCO.pdf",
+    "https://www.soco.com.tw/en/news/small-factory-became-a-successful-business"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/soco-machinery-co-ltd/1270899202",
+    "https://www.zoominfo.com/c/soco-machinery/149553356",
+    "https://revenuebase.ai/companies/profiles/soco-6",
+    "https://discovery.patsnap.com/company/soco-machinery/financial/",
+    "https://find-and-update.company-information.service.gov.uk/company/SC773126",
+    "https://prospeo.io/c/soco-system-a-s-revenue",
+    "https://www.cbinsights.com/company/soco-machinery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SOCO MACHINERY CO LTD.",
+   "results": [
+    "https://note.com/soco1204/n/n480d8c4850a0?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/minam_oto/n/n8876bd50f256"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SOCO MACHINERY CO LTD.",
+   "results": [
+    "https://x.com/SOCOindustrial",
+    "https://x.com/SoCo_Co",
+    "https://jf.x.com/images/media-preview/2122842468819542135",
+    "https://x.com/Soco_Ltd",
+    "https://x.com/soco_7",
+    "https://x.com/socochina",
+    "https://x.com/cheraputra/status/2058480832218890290"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SOCO MACHINERY CO LTD.",
+   "results": [
+    "https://www.linkedin.com/company/soco-machinery",
+    "https://www.linkedin.com/company/soco-world",
+    "https://tw.linkedin.com/in/zunien-lin-ba4438a2",
+    "https://tw.linkedin.com/in/kyle-lo-83273520",
+    "https://au.linkedin.com/company/soco-consulting",
+    "https://uk.linkedin.com/company/soco-system-as",
+    "https://cn.linkedin.com/company/ecopolytech"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SOCO MACHINERY CO LTD.",
+   "results": [
+    "https://www.facebook.com/TAIWAN.SOCO/",
+    "https://www.facebook.com/soco-machinery-co-ltd-509915709094199/",
+    "https://www.facebook.com/Soco-Machinery-513490102076835/",
+    "https://www.facebook.com/socodent/",
+    "https://www.facebook.com/ManufacturingReview/posts/soco-machinery-co-ltd-soco-machinery-co-ltd-was-founded-in-1979-and-is-the-manuf/1570573813005555/",
+    "https://www.facebook.com/soco.taiwan.tube/",
+    "https://www.facebook.com/p/So-Co-Concrete-Pumping-100092640017731/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. note 社長",
+   "results": [
+    "https://tw.linkedin.com/in/kyle-lo-83273520",
+    "https://www.findcompany.com.tw/和和機械股份有限公司",
+    "https://www.soco.com.tw/ja/agents.php",
+    "https://www.findcompany.com.tw/en/和和機械股份有限公司",
+    "https://inc.com.tw/c/52579072",
+    "https://www.companys.com.tw/52579072",
+    "https://www.twincn.com/item.aspx?no=52579072"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOCO MACHINERY CO LTD. X 投稿",
+   "results": [
+    "https://www.soco.com.tw/en",
+    "https://www.soco.com.tw/en/location.php",
+    "http://www.scmsoco.com/en/index.html",
+    "https://www.soco.cn/",
+    "https://www.soco.cn/index.php/zh-CN",
+    "https://www.soco.co.jp/",
+    "https://www.linkedin.com/company/soco-machinery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）"
+ }
+}

@@ -1,0 +1,519 @@
+{
+ "name": "Nedschroef Helmond B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T05:31:33.482928+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Nedschroef Helmond B.V. - LinkedIn — Nedschroef Helmond B.V. Motor Vehicle Manufacturing ALWAYS CONNECTING FORWARD About us Nedschroef Helmond B.V. is a fastener company based in Helmond, the Netherlands.",
+    "url": "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "pass": 3
+   },
+   {
+    "quote": "Nedschroef-MacLean International (Nederland) B.V.Koninklijke Nedschroef - ParcomNedschroef Complex | Visit Helmond — Find company research, competitor information, contact details & financial data for Nedschroef-MacLean International (Nederland) B.V. of Helmond, Noord-Brabant. Get the latest business insights from Dun & Bradstreet. Koninklijke Nedschroef was founded in 1894 and has since grown to ",
+    "url": "https://www.dnb.com/business-directory/company-profiles.nedschroef-maclean_international_(nederland)_bv.8f68361d97cf88f223bf6bf8ad5bfaef.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nedschroef Helmond B.V. Information - RocketReachNedschroef: Revenue, Competitors, AlternativesRoyal Nedschroef Revenue, Funding & ValuationNedschroef reportsNEDSCHROEF - Overview, News & Similar companies | ZoomInfo.comAnnual Report 2025 T - nedschroef-prod.storage.googleapis.com — Nedschroef Helmond B.V. is a Motor Vehicle Manufacturing company located in NL with $653.4 million in revenue and 89",
+    "url": "https://rocketreach.co/nedschroef-helmond-bv-profile_b7a98221c53ba3f4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nedschroef Helmond B.V. - LinkedIn Nedschroef Helmond B.V. Motor Vehicle Manufacturing ALWAYS CONNECTING FORWARD About us Nedschroef Helmond B.V. is a fastener company based in Helmond, the Netherlands.",
+    "url": "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nedschroef - FacebookNedschroef Helmond B.V. - FacebookNedschroef HELMOND - FacebookNedschroef B.V. Helmond - FacebookNedschroef Helmond van 1978 tot 2014 - FacebookFacebookOver 2000 people came together in Helmond to celebrate the ... Mar 19, 2026 · Je rapporteert aan de Global HR Director en de Managing Director van Nedschroef Helmond B.V. Jouw taken zijn: - Samen met je team verantwoordelijk vo",
+    "url": "https://www.facebook.com/nedschroef/",
+    "pass": 3
+   },
+   {
+    "quote": "Nedschroef Helmond B.V. - Facebook Nedschroef Helmond B.V.",
+    "url": "https://www.facebook.com/Nedschroef-Helmond-BV-102293585151858/",
+    "pass": 3
+   },
+   {
+    "quote": "Nedschroef B.V. Helmond - Facebook Nedschroef B.V. Helmond",
+    "url": "https://www.facebook.com/Nedschroef-BV-Helmond-111981944894783/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nedschroef.com/en/company/about-nedschroef",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nedschroef.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dcross.impress.co.jp/docs/usecase/002473.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hensoldt.net/company/country-hubs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.benichu.com/network/group_overseas/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nedschroef.com/en/company/about-nedschroef",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nedschroef.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sourceready.com/supplier/detail/nedschroef-helmond-b-v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://edge2web.com/wp-content/uploads/2026/01/edge2web-customer-case-study-nedschroef-machinery.pdf",
+    "status": "network_error:ConnectionError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/slimstock/case-study/nedschroef-improves-forecast-accuracy-by-40-with-slimstock",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.smart-hmi.com/nedschroef-machinery-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nedschroef.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carahsoft.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.personizely.net/blog/white-label-saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/nedschroef",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/nedschroef-helmond-bv-profile_b7a98221c53ba3f4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Nedschroef",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/royal-nedschroef-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nedschroef/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Nedschroef-Helmond-BV-102293585151858/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Nedschroef-BV-Helmond-111981944894783/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nedschroef Helmond B.V.",
+   "results": [
+    "https://nl.wikipedia.org/wiki/Nedschroef",
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.dnb.com/business-directory/company-profiles.nedschroef_weert_bv.27573ed9515a7caf247e67f2d03bba5a.html",
+    "https://www.verif.com/en/company/Koninklijke-Nedschroef-Holding-B-V--68d9c7a3129923033827a7e6/",
+    "https://xk.kompass.com/c/nedschroef-helmond-b-v/nl119954/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Nedschroef Helmond B.V.",
+   "results": [
+    "https://nl.wikipedia.org/wiki/Nedschroef",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.dnb.com/business-directory/company-profiles.nedschroef-maclean_international_(nederland)_bv.8f68361d97cf88f223bf6bf8ad5bfaef.html",
+    "https://www.verif.com/en/company/Koninklijke-Nedschroef-Holding-B-V--68d9c7a3129923033827a7e6/",
+    "https://xk.kompass.com/c/nedschroef-helmond-b-v/nl119954/",
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. 株式会社",
+   "results": [
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.verif.com/en/company/Koninklijke-Nedschroef-Holding-B-V--68d9c7a3129923033827a7e6/",
+    "https://www.sourceready.com/supplier/detail/nedschroef-helmond-b-v",
+    "https://www.creditsafe.com/business-index/en-gb/company/nedschroef-helmond-bv-nl00768783",
+    "https://xk.kompass.com/c/nedschroef-helmond-b-v/nl119954/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｎｅｄｓｃｈｒｏｅｆ　Ｈｅｌｍｏｎｄ　Ｂ．Ｖ．",
+   "results": [
+    "https://nl.wikipedia.org/wiki/Nedschroef",
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://contactout.com/company/Nedschroef-Helmond-BV-36028",
+    "https://www.creditsafe.com/business-index/en-gb/company/nedschroef-helmond-bv-nl00768783",
+    "https://www.verif.com/en/company/Koninklijke-Nedschroef-Holding-B-V--68d9c7a3129923033827a7e6/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NedschroefHelmondB.V.",
+   "results": [
+    "https://nl.wikipedia.org/wiki/Nedschroef",
+    "https://www.nedschroef.com/en",
+    "https://www.nedschroef.com/en/company",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.northdata.com/Nedschroef+Helmond+B·V·,+Helmond/KVK+17015276",
+    "https://www.creditsafe.com/business-index/en-gb/company/nedschroef-helmond-bv-nl00768783",
+    "https://panjiva.com/Nedschroef-Helmond-B-V/28433381"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. Japan",
+   "results": [
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.sourceready.com/supplier/detail/nedschroef-helmond-b-v",
+    "https://www.dnb.com/business-directory/company-profiles.nedschroef-maclean_international_(nederland)_bv.8f68361d97cf88f223bf6bf8ad5bfaef.html",
+    "https://parcom.com/en/partner-companies/koninklijke-nedschroef/",
+    "https://www.visithelmond.nl/en/locations/2776477104/fabriekscomplex-nedschroef-kanaaldijk-n-w-69-71-71a-helmond"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. 日本",
+   "results": [
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.dnb.com/business-directory/company-profiles.nedschroef-maclean_international_(nederland)_bv.8f68361d97cf88f223bf6bf8ad5bfaef.html",
+    "https://www.nedschroefmachinery.com/",
+    "https://www.creditsafe.com/business-index/ja-jp/company/nedschroef-helmond-bv-nl00768783",
+    "https://www.sourceready.com/supplier/detail/nedschroef-helmond-b-v"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Nedschroef Helmond B.V. 日本 導入",
+   "results": [
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company",
+    "https://dcross.impress.co.jp/docs/usecase/002473.html",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.dnb.com/business-directory/company-profiles.nedschroef-maclean_international_(nederland)_bv.8f68361d97cf88f223bf6bf8ad5bfaef.html",
+    "https://www.sourceready.com/supplier/detail/nedschroef-helmond-b-v",
+    "https://nedschroef-prod.storage.googleapis.com/s3fs-public/files/IATF+16949+Nedschroef+Helmond_1.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.hensoldt.net/company/country-hubs",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.benichu.com/network/group_overseas/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.dsm-firmenich.com/ja-jp/home.html",
+    "https://www.aon.com/japan/company-overview",
+    "https://primevigilance.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. Japan",
+   "results": [
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.sourceready.com/supplier/detail/nedschroef-helmond-b-v",
+    "https://www.dnb.com/business-directory/company-profiles.nedschroef-maclean_international_(nederland)_bv.8f68361d97cf88f223bf6bf8ad5bfaef.html",
+    "https://parcom.com/en/partner-companies/koninklijke-nedschroef/",
+    "https://www.visithelmond.nl/en/locations/2776477104/fabriekscomplex-nedschroef-kanaaldijk-n-w-69-71-71a-helmond"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. manufacturing customer case study",
+   "results": [
+    "https://edge2web.com/wp-content/uploads/2026/01/edge2web-customer-case-study-nedschroef-machinery.pdf",
+    "https://www.casestudies.com/company/slimstock/case-study/nedschroef-improves-forecast-accuracy-by-40-with-slimstock",
+    "https://www.smart-hmi.com/nedschroef-machinery-case-study",
+    "https://www.nedschroef.com/en",
+    "https://www.nedschroef.com/en/company/news-reports-and-download/nedschroef-reports",
+    "https://p2-innovate.com/customer-stories/nedschroef-cs/",
+    "https://www.slimstock.com/customers/nedschroef/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.carahsoft.com/partners",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.personizely.net/blog/white-label-saas",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/nedschroef",
+    "https://rocketreach.co/nedschroef-helmond-bv-profile_b7a98221c53ba3f4",
+    "https://growjo.com/company/Nedschroef",
+    "https://prospeo.io/c/royal-nedschroef-revenue",
+    "https://www.nedschroef.com/en/company/news-reports-and-download/nedschroef-reports",
+    "https://www.zoominfo.com/c/nedschroef-fasteners-ltd/346788167",
+    "https://nedschroef-prod.storage.googleapis.com/s3fs-public/files/Nedschroef_Annual_Report_2025-nov.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nedschroef Helmond B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/scenario_video/all",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/seigo77"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nedschroef Helmond B.V.",
+   "results": [
+    "https://x.com/nedschroef",
+    "https://x.com/",
+    "https://x.com/metropolesdf/status/2127865371726164274",
+    "https://x.com/ChrisCotillo/status/2127945178929643538",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496",
+    "https://x.com/hashtag/kapoor",
+    "https://x.com/JMilei/status/2127750763443040761"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nedschroef Helmond B.V.",
+   "results": [
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.linkedin.com/company/nedschroef",
+    "https://nl.linkedin.com/company/nedschroef",
+    "https://de.linkedin.com/company/nedschroef",
+    "https://nl.linkedin.com/in/michel-korff-337a2417",
+    "https://in.linkedin.com/company/nedschroef-herentals",
+    "https://cn.linkedin.com/company/nedschroef"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nedschroef Helmond B.V.",
+   "results": [
+    "https://www.facebook.com/nedschroef/",
+    "https://www.facebook.com/Nedschroef-Helmond-BV-102293585151858/",
+    "https://www.facebook.com/Nedschroef-HELMOND-100246565808321/",
+    "https://www.facebook.com/Nedschroef-BV-Helmond-111981944894783/",
+    "https://www.facebook.com/Nedschroef-Helmond-van-1978-tot-2014-109369727272621/",
+    "https://www.facebook.com/nedschroef/videos/over-2000-people-came-together-in-helmond-to-celebrate-the-125th-anniversary-of-/696442447469319/",
+    "https://www.facebook.com/Nedschroef.Group/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nedschroef Helmond B.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Nedschroef Helmond B.V. X 投稿",
+   "results": [
+    "https://x.com/nedschroef",
+    "https://www.nedschroef.com/en/company/about-nedschroef",
+    "https://www.nedschroef.com/en/company",
+    "https://www.linkedin.com/company/nedschroef-helmond-b.v.",
+    "https://www.nedschroefmachinery.com/",
+    "https://contactout.com/company/Nedschroef-Helmond-BV-36028",
+    "https://nedschroef-prod.storage.googleapis.com/s3fs-public/files/IATF+16949+Nedschroef+Helmond_1.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）"
+ }
+}

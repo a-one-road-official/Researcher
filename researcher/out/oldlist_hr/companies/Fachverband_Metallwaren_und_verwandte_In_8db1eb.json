@@ -1,0 +1,321 @@
+{
+ "name": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜未接触",
+ "researched_at": "2026-12-06T05:19:12.011604+00:00",
+ "official_url": "https://www.fmi.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Der Fachverband Metallwaren- und verwandte Industrien (FMI) e.V. ist ein Industrieverband von Herstellerfirmen mit Sitz in Düsseldorf und repräsentiert mehr als 250 mittelständische Unternehmen aus unterschiedlichen Branchen, die in verschiedenen Fachabteilungen organisiert sind.",
+    "url": "https://fmi.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Stolz präsentiert von WordPress",
+    "url": "https://fmi.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.",
+    "url": "https://fmi.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.",
+    "url": "https://fmi.de/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI ... — Fachverband Metallwaren- und verwandte Industrien e.V. - FMI Leostraße 22 40545 Düsseldorf Tel.: 02 11 - 57 73 91-0 Fax: 02 11 - 57 73 91-10 Internet: https://www.fmi.de Produktbereiche Drehteile Industrieschilder Papier, Bürobedarf, Schreibwaren Sonstige Metallwaren",
+    "url": "https://www.wsm-net.de/ueber-uns/mitglieder/ordentliche-mitglieder/fachverband-metallwaren-und-verwandte-industrien-ev-fmi/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Stefan W. Schauerte – Geschäftsführender Gesellschafter bei ...FMI - LinkedInWir freuen uns, unseren neuen Kooperationspartner begrüßen ...Verbandstagung FMI in Leipzig 07./08. Mai Fachverband ...Fachverband Metalltechnische Industrie - FMTI | LinkedIn#sidcongress2025 #adecat #decolletage #precisionmachining # ...DVS – Deutscher Verband für Schweißen und verwandte Verfahren ... Geschäftsführender ",
+    "url": "https://de.linkedin.com/in/stefan-w-schauerte-32b8a6136",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://fmi.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%BB%E3%83%8F%E3%82%B5%E3%82%A6%E3%82%A7%E3%82%A4",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marriott.com/ja/marriott/aboutmarriott.mi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wsm-net.de/ueber-uns/mitglieder/ordentliche-mitglieder/fachverband-metallwaren-und-verwandte-industrien-ev-fmi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.industrieschilder-fmi.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verbaende.com/verband/fachverband-metallwaren-und-verwandte-industrien-e-v-fmi-2619/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verbandsforum.de/verbaende/fachverband-metallwaren-und-verwandte-industrien-ev,854,de,1607,60085?ad=271c0537",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mscdirect.com/resources/resale-link",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eccouncil.org/partner-with-us/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.namecheap.com/support/knowledgebase/article.aspx/754/63/do-you-have-a-domain-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.netacad.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wsm-net.de/ueber-uns/mitglieder/ordentliche-mitglieder/fachverband-metallwaren-und-verwandte-industrien-ev-fmi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.industrieschilder-fmi.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmeneintrag.creditreform.de/40545/5050156474/FACHVERBAND_METALLWAREN_UND_VERWANDTE_INDUSTRIEN_FMI",
+    "status": "http_247",
+    "method": "http"
+   },
+   {
+    "url": "https://de-academic.com/dic.nsf/dewiki/425819",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/stefan-w-schauerte-32b8a6136",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/バークシャー・ハサウェイ",
+    "https://www.marriott.com/ja/marriott/aboutmarriott.mi",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "https://www.volkswagen.co.jp/ja/volkswagen/company/outline-english.html",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI Japan",
+   "results": [
+    "https://www.wsm-net.de/ueber-uns/mitglieder/ordentliche-mitglieder/fachverband-metallwaren-und-verwandte-industrien-ev-fmi/",
+    "https://www.industrieschilder-fmi.de/",
+    "https://www.verbaende.com/verband/fachverband-metallwaren-und-verwandte-industrien-e-v-fmi-2619/",
+    "https://www.verbandsforum.de/verbaende/fachverband-metallwaren-und-verwandte-industrien-ev,854,de,1607,60085?ad=271c0537",
+    "https://web2.cylex.de/firma-home/fachverband-metallwaren--und-verwandte-industrien-e-v--2230020.html",
+    "https://www.companyhouse.de/Fachverband-Metallwaren-und-verwandte-Industrien-FMI-Duesseldorf",
+    "https://firmeneintrag.creditreform.de/40545/5050156474/FACHVERBAND_METALLWAREN_UND_VERWANDTE_INDUSTRIEN_FMI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI white label OR reseller OR partner program",
+   "results": [
+    "https://www.mscdirect.com/resources/resale-link",
+    "https://www.eccouncil.org/partner-with-us/",
+    "https://www.namecheap.com/support/knowledgebase/article.aspx/754/63/do-you-have-a-domain-reseller-program/",
+    "https://www.netacad.com/",
+    "https://yandex.com/",
+    "https://translate.google.com/",
+    "https://csac.ca.gov/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI founded funding employees revenue",
+   "results": [
+    "https://www.wsm-net.de/ueber-uns/mitglieder/ordentliche-mitglieder/fachverband-metallwaren-und-verwandte-industrien-ev-fmi/",
+    "https://www.industrieschilder-fmi.de/",
+    "https://firmeneintrag.creditreform.de/40545/5050156474/FACHVERBAND_METALLWAREN_UND_VERWANDTE_INDUSTRIEN_FMI",
+    "https://de-academic.com/dic.nsf/dewiki/425819",
+    "https://www.companyhouse.de/Fachverband-Metallwaren-und-verwandte-Industrien-FMI-Duesseldorf",
+    "https://mav.industrie.de/allgemein/ein-ding-drehen/",
+    "https://drehteileverband.de/news"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Fachverband Metallwaren- und verwandte Industrien e.V. - FMI",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/魯山人のかまど",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Fachverband Metallwaren- und verwandte Industrien e.V. - FMI",
+   "results": [
+    "https://x.com/FMI_NL",
+    "https://x.com/FMICorporation",
+    "https://jf.x.com/images/media-preview/2122517684650979597",
+    "https://x.com/FMI_ORG",
+    "https://x.com/lkmetallwaren",
+    "https://x.com/finsquawk_/status/2104885831635026175",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Fachverband Metallwaren- und verwandte Industrien e.V. - FMI",
+   "results": [
+    "https://de.linkedin.com/in/stefan-w-schauerte-32b8a6136",
+    "https://www.linkedin.com/company/fminl",
+    "https://de.linkedin.com/posts/andré-hirschel-4180b4389_verbandstagung-fmi-in-leipzig-0708-mai-activity-7458485853317660672-z1H2",
+    "https://at.linkedin.com/company/metalltechnischeindustrie",
+    "https://im.linkedin.com/company/dvs-verband",
+    "https://www.linkedin.com/posts/fred-carbon-footprint-calculator_co2-klimaneutral-carbonfootprint-activity-7117427554508005377-udGU",
+    "https://pe.linkedin.com/posts/aleix-colom-saborit_sidcongress2025-adecat-decolletage-activity-7337841209412915201-x9Oq"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Fachverband Metallwaren- und verwandte Industrien e.V. - FMI",
+   "results": [
+    "https://www.facebook.com/FMI-Fachverband-Metallwaren-Industrie-415032835018937/",
+    "https://www.facebook.com/koesslertechnologie/posts/besuch-des-fachverbandes-metallwaren-und-verwandte-industrien-evwir-danken-für-e/2281783375239286/",
+    "https://www.facebook.com/metallhandwerknrw/",
+    "https://www.facebook.com/daemmstoff/about/",
+    "https://www.facebook.com/fdiev/",
+    "https://www.facebook.com/famafachverband/",
+    "https://www.facebook.com/baustoffpartner/posts/fmi-brand-und-schallschutz-nicht-nur-in-der-weihnachtszeithttpowlytakv50xrrkrfmi/2627584580696347/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI note 社長",
+   "results": [
+    "https://www.wsm-net.de/ueber-uns/mitglieder/ordentliche-mitglieder/fachverband-metallwaren-und-verwandte-industrien-ev-fmi/",
+    "https://www.industrieschilder-fmi.de/",
+    "https://www.companyhouse.de/Fachverband-Metallwaren-und-verwandte-Industrien-FMI-Duesseldorf",
+    "https://www.supplyon.com/de/ueber_uns/fmi/",
+    "https://www.companyhouse.de/en/p/Thomas-Uebing-gMX--YOk8nembGCQnvfsZkh2W2Q",
+    "https://dreh.info/de/vorstand-geschaeftsfuehrung.html",
+    "https://drehteileverband.de/ansprechpartner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fachverband Metallwaren- und verwandte Industrien e.V. - FMI X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

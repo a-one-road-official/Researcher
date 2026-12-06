@@ -1,0 +1,1523 @@
+{
+ "name": "Eramet",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T05:13:45.665547+00:00",
+ "official_url": "https://www.eramet.com/",
+ "identified_by": "search:yahoo_jp:Eramet",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：18 May 1880",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Paris , France",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "€ 3,652 million (2017) [ 1 ]",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Publications & press releases",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Investors Presentations & Events",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Production & processing",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Process innovation & resource efficiency",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect the environment",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We responsibly produce",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Eramet launches a c. €500 million share capital increase with preferential subscription rights",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Metals are at the heart of the major transformations in today’s world. Through its product portfolio, sustainable mines, and the strength of its teams, Eramet establishes itself as a key player in the new era of metals.",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Centenario-Ratones Lithium Plant Expansion Project: 3 Questions for Jean-Baptiste Hogard, Director of Eramet’s Lithium Business Unit",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Open Innovation: You can now submit your projects year-round!",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Investors presentation",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "View our press releases",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Eramet : solid operational momentum in Q3 and progress on the funding plan",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Eramet confirms its 2026 capital increase project, backed by the support of its reference shareholders and a strategic investment by the French State",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Le stockage ou l’accès technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou la personne utilisant le service.",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "• Tpr Co., Ltd.",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "https://note.com/jpreportocean",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle Global presence subsection",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": ". It is also a major producer of",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "In 2023, a worldwide fall in nickel prices exacerbated shortfalls in SLN's balance sheets, with ERAMET and the French government refusing to subsidise SLN.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "National Mining Enterprise",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "(ENAMI) in the lithium mining project of",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": ". Subsequently it became embroiled in a legal battle with ENAMI over access rights in the project area.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": ", mainly to produce stainless steel.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Christel Bories, Eramet’s CEO, is at the head of the Board of Directors, which comprises nineteen members appointed for four years.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "In October 2023, a video was released that showed uncontacted Hongana Manyawa warning logging companies to stay away from their lands as bulldozers destroyed their forest.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet is also active in mineral sands mining in West Africa through its subsidiary Eramet Grande Côte, based in Senegal. Since 2014, this operation has extracted and processed heavy mineral sands along the Atlantic coast north of Dakar, producing",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "The project has caused environmental degradation and community tensions, especially in the",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": ". Cambridge University Press. p.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "3 April",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "\"¿Qué hay detrás de la batalla judicial entre Enami y Eramet por el proyecto Salares Altoandinos de US$3.200mn en Chile?\"",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.aubertduval.com/wp-media/uploads/sites/2/pdf/2012_01_17_SQuAD_Press_Release_.pdf",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "\"Indigenous protester tells French mining giant: \"Stop the mining or my people will die.\"",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": ": le message d'un représentant autochtone à la France sur la plus grande mine du monde en Indonésie\"",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Grande Cote (GCO) Operation is located approximately 100 km northeast of Dakar, Senegal, and is classified as an active open pit mineral sands mine producing heavy minerals including zircon, rutile, and ilmenite.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Policy note on the extraction of critical minerals in Senegal, discussing the trade-offs between economic growth, environmental sustainability and social equity, and examining projects such as Eramet Grande Côte (EGC) and their impacts on local livelihoods and governance.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Rothschild properties in the Home counties",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Privatised companies of France",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Articles with unsourced statements from April 2024",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": ", a non-profit organization.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet transforms the Earth’s mineral resources to provide sustainable and responsible solutions to the growth of the industry and to the challenges of the energy transition.",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Is it possible to produce manganese alloys without CO2?",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Global Care, a global common base agreement for social protection",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Amazing Jobs - Soledad, process engineer",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet's lithium production plant in Argentina",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Explore Media: how Eramet produces Lithium in 5 days",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Production System Presentation",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "ReLieVe - Preparing the future",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "This is a paid press release. Contact the press release distributor directly with any inquiries.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Return to positive adjusted Free Cash-Flow1 over the year, notably thanks to the results of the performance improvement programme (including ReSolution)",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Continued deleveraging of the Group, with progress on two asset monetisation options and one disposal agreed in 2026",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Two processes underway: one concerning the disposal of a minority stake in Centenario and the other a significant disposal of Eramet's minority stake in PT Weda Bay Nickel3",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Lithium carbonate: production between 20 and 24 kt-LCE",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Mineral Sands: production of around 900 kt-HMC, with a return to full capacity in Q1 2027",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Lithium growth options confirmed, notably with preparation for a potential first phase of expansion of the existing Centenario plant and an upward revision of the salar's long-term potential to close to 150 kt-LCE per year",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Progress under the memorandum of understanding signed in July with the Gabonese State regarding the transformation of the manganese value chain, particularly for steels used in critical applications and for the battery industry",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet is finalising the preparation of its capital increase. On this occasion, we wanted to share our outlook for the Group through to 2027 and provide an update on the progress of our strategic roadmap.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet has tier-one assets and solid development prospects, with growth options, particularly in lithium. We are fully aware that their realisation first requires restoring our balance sheet. This is the purpose of the actions we have initiated and are currently implementing, particularly as part of our funding plan and performance improvement programme.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Discover Centenario Ratones virtual Lithium plant",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Travel 4,000 meters above sea level behind the scenes of Eramet’s first lithium plant.",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Every day, our 10,400 employees play an active part in tackling the industrial and societal challenges of our time. Why not join them in this exciting adventure?",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Centenario-Ratones Lithium Plant Expansion Project: 3 Questions for Jean-Baptiste Hogard, Director of Eramet’s Lithium Business Unit",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "and then transforms it in its metallurgical and chemical factories located in China, in Europe and in the United States.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet - Amazing jobs - Matias, Plant manager",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet's lithium production plant in Argentina",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet inaugurates its direct lithium extraction plant in Argentina",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "AI for Biodiversity: A Groundbreaking Case Study in Gabon",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Lithium growth options confirmed, notably with preparation for a potential first phase of expansion of the existing Centenario plant and an upward revision of the salar's long-term potential to close to 150 kt-LCE per year",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "A greenfield expansion phase involving two new plants (around 50 kt-LCE each). Concept studies were kick-started.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "As a privileged partner of its industrial clients, the Group contributes to making robust and resistant infrastructures and constructions, more efficient means of mobility, safer health tools and more efficient telecommunications devices.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Fabricators, machinists, welders and metal processors",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "High-tech & electronics manufacturing",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "PCB, EMS and high-tech electronics manufacturers",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial machinery & equipment",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "OEMs and manufacturers of industrial equipment",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Energy suppliers, EPCs and industrial operators",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive suppliers and component manufacturers",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace manufacturers and defence suppliers",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Control, confidence and growth in electronics manufacturing",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet is an international mining and metallurgical group with operations across five continents. From nickel production in Indonesia and New Caledonia, to manganese mining in Gabon, mineral sands in Senegal, and lithium in Argentina, the company manages a highly complex global operation. It also runs industrial facilities and transport hubs in Norway, France, and the United States.",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "A core principle guided this transformation: sustainable and innovative industrial growth depends on transparent, well-governed, and accessible data.",
+    "url": "https://www.datagalaxy.com/en/customer-stories/eramet/",
+    "pass": 3
+   },
+   {
+    "quote": "Global industrial performance and responsible growth rely on trusted, traceable data.",
+    "url": "https://www.datagalaxy.com/en/customer-stories/eramet/",
+    "pass": 3
+   },
+   {
+    "quote": "By centralizing knowledge and making governance actionable, DataGalaxy enables Eramet to turn complex data environments into strategic assets — supporting innovation, sustainability, and long-term industrial transformation.",
+    "url": "https://www.datagalaxy.com/en/customer-stories/eramet/",
+    "pass": 3
+   },
+   {
+    "quote": "transported volumes in Gabon, the ramp-up of the Centenario lithium plant in Argentina, the restart",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "to the Gabonese State, including a water treatment plant serving 417 homes, benefiting approxi-",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "In Q3, Centenario’s Direct Lithium Extraction (“DLE”) plant underwent an extended 14-day",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "In Q3 2026, after having reached 90% of its nameplate capacity in June, the plant underwent an",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "time required to restart all the facilities. Since then, the plant has continued to ramp up, confirming",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "The Ex-Works cash cost1 continued to improve as the plant ramps up production, which is gradually",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "The ramp-up of the Centenario plant is continuing well, with the goal of reaching a level close to",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "As a reminder, the PFS14 for the initial phase of a brownfield expansion of the plant for additional",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "be made before 2030, subject to the project’s industrial and financial viability.",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "saprolite and limonite sold were 1.5% and 1.1%, respectively. Internal consumption for the NPI plant",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "Production at the NPI plant came out to 5.5 kt-Ni in Q3 2026, a 42% decline year-on-year, owing to",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "As a reminder, in Senegal, a fire broke out in February in the Wet Concentration Plant (“WCP 20”),",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "Following the restart of the Mineral Separation Plant (“MSP23”) in July, production and shipments of",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "The work to rebuild the damaged Wet Concentration Plant (“WCP”) facilities to their original specifi-",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "As a privileged partner of its industrial clients, the Group contributes to making robust and resistant infrastruc-",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "the surge in sulphur prices is eroding the profitability of the HPAL plants. The revised formula now",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "directed to the ferronickel plant.",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "Manganese alloys activity corresponds to the plants that transform manganese ore into manganese alloys. It",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "includes the three Norwegian plants comprising Eramet Norway (“ENO”, i.e. Porsgrunn, Sauda, and",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "leaving the plant, and which have an impact on EBITDA in the Company's financial statements, over t onnage",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "nickel ore) and local services, which cover all the stages of industrial development of the finished product until",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "19 At the plants on the industrial park, other than the NPI JV plant",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "20 Wet Concentration Plant",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "23 Mineral Separation Plant",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Every day, our 10,400 employees play an active part in tackling the industrial and societal challenges of our time. Why not join them in this exciting adventure?",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Comilog Dunkerque benefits from the EU Just Transition Fund to train its employees",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Eramet Environment Week: our employees commit to biodiversity",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.eramet.com:443/en/",
+    "pass": 1
+   },
+   {
+    "quote": "コマツは前中期経営計画（2019年-2021年度）から重点活動の一つとして、アフリカ市場への取り組み強化を掲げており、アフリカ事業*2を欧州地域の統括子会社である欧州コマツで一元管理するなどの「One Faceサポート」体制構築を掲げて推進してきました",
+    "url": "https://www.komatsu.jp/ja/newsroom/2022/20221021",
+    "pass": 3
+   },
+   {
+    "quote": "company, listed on the",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "(although they were careful to avoid being listed as founders of the company) in 1880. With discretion, the family took full control of the company in 1890.",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "France was owned by Eramet and formed part of its alloy division. The subsidiary was purchased by a consortium of",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Companies listed on Euronext Paris",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet has tier-one assets and solid development prospects, with growth options, particularly in lithium. We are fully aware that their realisation first requires restoring our balance sheet. This is the purpose of the actions we have initiated and are currently implementing, particularly as part of our funding plan and performance improvement programme.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the preparation of its capital increase project, expected by year-end6, Eramet is exceptionally communicating its targets for 2027. This outlook is based on the full execution of the Group's funding plan, particularly operational performance improvement and asset monetisation, in order to sustainably strengthen its financial position.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Group is also outlining the next steps planned as part of the implementation of its strategic plan, particularly in lithium and manganese.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the steps preceding the launch of the capital increase, the APE7 obtained a waiver from the French Financial Markets Authority (\"AMF\") on 26 October related to individual threshold crossings triggered by its agreement with Sorame-CEIR, with the appeal period having expired.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the funding plan announced in February 2026, the Group conducted a strategic review of its portfolio aimed at a targeted monetisation of assets.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Its employees are committed to this through their civic and contributory approach in all the countries where the mining and metallurgical group is present.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "This document does not constitute or form a part of any offer or solicitation to purchase or subscribe for securities in the United States of America, its territories and possessions, any State of the United States of America and the District of Columbia (the \"",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Safety has always been a priority for Eramet, a global mining and metallurgy group. Ensuring the health and safety of its employees and subcontractors and achieving zero fatalities is one of five commitments on the group’s Corporate Social Responsibility (CSR) roadmap.",
+    "url": "https://www.erm.com/projects/eramet/",
+    "pass": 3
+   },
+   {
+    "quote": "By continuing to digitalize key EHS processes, Eramet will be able to boost agility and efficiency and drive greater value creation for its clients, employees, investors, and local communities.",
+    "url": "https://www.erm.com/projects/eramet/",
+    "pass": 3
+   },
+   {
+    "quote": "Miners, quarries and raw material processors",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Frontline employees can suggest changes directly in the system, and those suggestions are automatically routed to the relevant author of that procedure. \"It creates a natural feedback loop that supports ongoing optimization,\" Salathé says.",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "“With DataGalaxy, the mapping of data sources is now clear and shared with everyone, enabling knowledge to be capitalized. Thanks to our Business Glossary, our business terms are defined by various teams, enabling better collaborative work and more reliable reporting. Our employees feel much more involved in the process and contribute to the growth of data governance.”",
+    "url": "https://www.datagalaxy.com/en/customer-stories/eramet/",
+    "pass": 3
+   },
+   {
+    "quote": "The Group reiterates that the safety of its employees and contractors remains its top priority.",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "as part of its Act for Positive Mining roadmap. It follows the IRMA 50 performance level achieved",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "carried out by an independent firm in September. These discrepancies were due to counting errors",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "in 2026. In addition, part of the inventory obsolescence provision12 booked in H1 will be re-",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "the maintenance of two furnaces over the quarter, which have since resumed production. As part of",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "efit from hedging arrangements covering their electricity costs.",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "Its employees are committed to this through their civic and contributory approach in all the countries where the",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "3 Q2 revenue corrected following the double counting of CMM revenue (impact of €11m). This had no impact on total revenue for the",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "calculated as follows: for the companies acquired during the financial year, by eliminating the turnover for the",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "current period and for the companies acquired during the previous period by integrating, in the previous period,",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "for the off-take of all or part of the business activity.",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "This document does not constitute or form a part of any offer or solicitation to purchase or subscribe for securities in the United States of",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "6 TRIFR (Total Recordable Injury Frequency Rate) = FR2: Frequency rate of accidents at work of Eramet employees, temporary staff",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "仏・ギカテレコム社よりコミログ社鉱山向けプライベートLTEシステムを受注｜JRC 日本無線株式会社",
+    "url": "https://www.jrc.co.jp/news/2020/1020-1",
+    "pass": 3
+   },
+   {
+    "quote": "日本無線株式会社（本社：東京都中野区、代表取締役社長：小洗 健、以下 JRC）は、このほど、仏・ギカテレコム社※1よりプライベートLTEシステムを受注しました",
+    "url": "https://www.jrc.co.jp/news/2020/1020-1",
+    "pass": 3
+   },
+   {
+    "quote": "さらに海外のプライベートLTEの経験とノウハウを活用し、日本国内および海外において期待が高まるローカル5G/プライベート5G製品を展開していきます",
+    "url": "https://www.jrc.co.jp/news/2020/1020-1",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場は2035年に3億5,195万米ドルへ拡大予測：高精度金型、先端製造技術、耐摩耗性材料への需要が日本の製造業に新たな成長機会をもたらす | NEWSCAST",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場は2035年に3億5,195万米ドルへ拡大予測：高精度金型、先端製造技術、耐摩耗性材料への需要が日本の製造業に新たな成長機会をもたらす",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場は2025年の2億1,598万米ドルから2035年には3億5,195万米ドルに達すると予測されており、公表された年平均成長率（CAGR）は4.61％です",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場の成長を支える産業構造の変化とは何か――2035年に向けた高付加価値製造と精密加工需要の拡大が企業戦略に与える影響",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場の中長期的な成長を考えるうえで重要なのは、製造業が大量生産中心の競争から、高精度、高耐久性、安定品質を重視する競争へと進化していることです",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "特に日本では、自動車、産業機械、電子部品、精密機器などの分野において、複雑な形状の部品や厳格な寸法精度を求める生産工程が存在し、工具材料の性能が最終製品の品質に直接影響します",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "自動車産業の電動化と次世代部品製造は日本工具鋼市場にどのような商機を生み出すのか――金型技術と生産工程の高度化から考える需要構造",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "自動車産業の技術転換は、日本工具鋼市場の用途構成に影響を及ぼす重要な要素です",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "高性能金型と精密切削工具への投資が日本の工具鋼メーカーの収益機会を拡大する理由――耐摩耗性、耐熱性、長寿命化を軸とした差別化戦略",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場における重要な成長機会の一つは、金型や加工工具の長寿命化を通じて、顧客企業の総製造コストを削減することです",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本の産業機械・半導体関連製造・精密部品加工が工具鋼市場の需要を左右する可能性――製造設備の高度化に対応する材料開発の方向性",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場の将来性を評価する際には、自動車産業以外の製造分野にも目を向ける必要があります",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "脱炭素化、エネルギーコスト、原材料調達リスクへの対応が日本工具鋼市場の競争環境を変える――持続可能な特殊鋼供給体制の構築が経営課題に",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼メーカーは世界市場でどのように競争優位性を維持できるのか――高品質特殊鋼、研究開発、顧客密着型サービスを組み合わせた成長モデル",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本の工具鋼関連企業が競争力を高めるには、鋼材そのものの性能に加え、顧客の製造課題に対応する技術サービスを充実させることが重要です",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業にとっては、高品質な特殊鋼の開発、ロット間の品質安定性、顧客仕様への柔軟な対応、技術的な問題解決能力を継続的に高めることが重要です",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場は、材料、製品、製造工程、および用途に焦点を当てて分類されています",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場への新規参入・設備投資・事業提携を判断する際に経営者が重視すべきポイント――2035年までの成長機会と投資回収の考え方",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場への投資を検討する企業にとって、重要なのは市場全体の成長率だけでなく、対象用途の収益性、顧客基盤、技術的な参入障壁を総合的に評価することです",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "2035年に向けて日本工具鋼市場で成長を実現する企業の条件とは――精密製造、材料技術革新、サプライチェーン強化を結び付ける長期経営戦略",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場が2035年に向けて拡大するという予測は、国内製造業の高度化と高性能材料への需要を考えるうえで、重要な事業環境の指標となります",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場で2035年に向けて最も有望な投資分野はどこか？高性能金型用鋼材、特殊合金、精密加工技術への資本配分が製造業の競争優位を左右する理由",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本工具鋼市場で持続的な収益成長を目指す企業にとって、重要な投資候補となるのが、高性能金型用鋼材、特殊合金工具鋼、高精度加工技術を組み合わせた高付加価値製品分野です",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "電気自動車・次世代自動車部品の製造高度化は日本工具鋼市場に新たな投資機会を生むか？EV向け金型、精密プレス加工、複雑形状部品への対応力を高める成長戦略",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "日本の自動車産業が電動化や部品構成の変化に対応するなか、工具鋼関連企業には、従来の自動車部品需要に加えて、新しい製造工程に適した材料や加工技術を開発する投資機会が生まれる可能性があります",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "Not for release, publication or distribution, directly or indirectly, in or into the United States, Canada, Australia, Japan or South Africa",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "The information contained in this document does not constitute an offer of securities for sale in the United States, Canada, Australia, Japan or South Africa.",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "This document may not be published, forwarded or distributed, directly or indirectly, in or into the United States, Canada, Australia, Japan or South Africa.\"",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Not for release, publication or distribution, directly or indirectly, in or into the United States, Canada, Australia, Japan",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "Japan or South Africa.",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "This document may not be published, forwarded or distributed, directly or indirectly, in or into the United States, Canada, Australia, Japan",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales@reportocean.co.jp",
+    "url": "https://newscast.jp/smart/news/8767122",
+    "pass": 3
+   },
+   {
+    "quote": "How can we help you? Contact us to discuss how we can help your organization.",
+    "url": "https://www.erm.com/projects/eramet/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ERAMET INTERNATIONAL - LinkedIn — ERAMET INTERNATIONAL - LinkedIn LinkedIn https://jp.linkedin.com > company > eramet-international",
+    "url": "https://jp.linkedin.com/company/eramet-international",
+    "pass": 3
+   },
+   {
+    "quote": "フランス資源企業 Eramet 社と包括契約を締結 - コマツ — フランス資源企業 Eramet 社と包括契約を締結 - コマツ komatsu.jp https://www.komatsu.jp > newsroom",
+    "url": "https://www.komatsu.jp/ja/newsroom/2022/20221021",
+    "pass": 3
+   },
+   {
+    "quote": "腐敗防止行動ガイド - Eramet — 腐敗防止行動ガイド - Eramet Eramet PDF https://www.eramet.com > uploads > 2024/10 > Era...",
+    "url": "https://www.eramet.com/wp-content/uploads/2024/10/Eramet-Guide-de-conduite-anticorruption-Japonais-2020.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet - Committed to sustainable metals — Eramet - Committed to sustainable metals Eramet https://www.eramet.com",
+    "url": "https://www.eramet.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet - Wikipedia — Eramet - Wikipedia Wikipedia https://en.wikipedia.org > Eramet",
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Group - YouTube — Eramet Group - YouTube YouTube https://www.youtube.com > channel",
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet outlines its short- and medium-term operational and ... — Eramet outlines its short- and medium-term operational and ... Yahoo Finance https://finance.yahoo.com > articles",
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Marietta, Inc | LinkedIn — Eramet Marietta, Inc | LinkedIn LinkedIn https://jp.linkedin.com > company > eramet-marietta-inc",
+    "url": "https://jp.linkedin.com/company/eramet-marietta-inc",
+    "pass": 3
+   },
+   {
+    "quote": "AI for Biodiversity: A Groundbreaking Case Study in Gabon — AI for Biodiversity: A Groundbreaking Case Study in Gabon Eramet https://www.eramet.com > news > ai-f...",
+    "url": "https://www.eramet.com/en/news/ai-for-biodiversity-a-groundbreaking-case-study-in-gabon/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study : Eramet - ERM — Case study : Eramet - ERM ERM https://www.erm.com > eramet",
+    "url": "https://www.erm.com/projects/eramet/",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet | RamBase Customer Story — Eramet | RamBase Customer Story RamBase https://www.rambase.com > eramet",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories | Eramet - DataGalaxy — Customer Stories | Eramet - DataGalaxy DataGalaxy https://www.datagalaxy.com > eramet",
+    "url": "https://www.datagalaxy.com/en/customer-stories/eramet/",
+    "pass": 3
+   },
+   {
+    "quote": "Our commitments to Diversity & Inclusion - Eramet — Our commitments to Diversity & Inclusion - Eramet Eramet https://www.eramet.com > diversity-i...",
+    "url": "https://www.eramet.com/en/act-for-positive-mining/diversity-inclusion/",
+    "pass": 3
+   },
+   {
+    "quote": "EBITDA rebound in H1 2026; execution of the funding plan ... — EBITDA rebound in H1 2026; execution of the funding plan ... Eramet https://www.eramet.com > news > ebit...",
+    "url": "https://www.eramet.com/en/news/ebitda-rebound-in-h1-2026-execution-of-the-funding-plan-underway-essential-for-the-group-in-h2/",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Eramine 2026 Company Profile - PitchBook — Eramet Eramine 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/519014-35",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet : solid operational momentum in Q3 and progress ... - ml — Eramet : solid operational momentum in Q3 and progress ... - ml GlobeNewswire PDF https://ml-eu.globenewswire.com > Download",
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet SA Company Profile - GlobalData — Eramet SA Company Profile - GlobalData Global Data https://www.globaldata.com > eramet-sa",
+    "url": "https://www.globaldata.com/company-profile/eramet-sa/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEMs and manufacturers of industrial equipment",
+    "url": "https://www.rambase.com/customers/eramet",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Eramet (@GroupeEramet) / X Eramet (@GroupeEramet) / X X https://x.com > GroupeEramet",
+    "url": "https://x.com/GroupeEramet",
+    "pass": 3
+   },
+   {
+    "quote": "Scott North on X: \" Eramet ($ERA) closed a €500m rights issue ... Scott North on X: \" Eramet ($ERA) closed a €500m rights issue ... X https://x.com > @Kamoa_Capital",
+    "url": "https://x.com/Kamoa_Capital/status/2129351729733128592",
+    "pass": 3
+   },
+   {
+    "quote": "Mining Weekly on X: \" Eramet concludes €500m share capital ... Mining Weekly on X: \" Eramet concludes €500m share capital ... X https://x.com > @MiningWeekly",
+    "url": "https://x.com/MiningWeekly/status/2128074014501322818",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Eramet | LinkedIn Eramet | LinkedIn LinkedIn https://www.linkedin.com > eramet",
+    "url": "https://www.linkedin.com/company/eramet",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Marietta, Inc | LinkedIn Eramet Marietta, Inc | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/eramet-marietta-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Jobs in Worldwide (28000+ Open Roles) - LinkedIn Eramet Jobs in Worldwide (28000+ Open Roles) - LinkedIn LinkedIn https://www.linkedin.com > jobs > era...",
+    "url": "https://www.linkedin.com/jobs/eramet-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "ERAMET COMILOG MANGANÉSE | LinkedIn ERAMET COMILOG MANGANÉSE | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/eramet-comilog-mangan%C3%A9se",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Eramet Marietta Inc - Facebook Eramet Marietta Inc - Facebook Facebook https://www.facebook.com > ErametMarietta",
+    "url": "https://www.facebook.com/ErametMarietta/",
+    "pass": 3
+   },
+   {
+    "quote": "France plans to become Eramet's largest shareholder through ... France plans to become Eramet's largest shareholder through ... Facebook https://www.facebook.com > businessinsiderssa > posts > f...",
+    "url": "https://www.facebook.com/businessinsiderssa/posts/france-plans-to-become-eramets-largest-shareholder-through-the-mining-groups-pro/1137727522147524/",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet concludes €500m share capital increase - Facebook Eramet concludes €500m share capital increase - Facebook Facebook https://www.facebook.com > miningweekly > posts > era...",
+    "url": "https://www.facebook.com/miningweekly/posts/eramet-concludes-500m-share-capital-increase/1663277495818028/",
+    "pass": 3
+   },
+   {
+    "quote": "Eramet Marietta Inc (@ErametMarietta) - Photos - Facebook Eramet Marietta Inc (@ErametMarietta) - Photos - Facebook Facebook https://www.facebook.com > ErametMarietta > photos",
+    "url": "https://www.facebook.com/ErametMarietta/photos/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eramet.com:443/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.japanmetaldaily.com/articles/-/134761",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jrc.co.jp/news/2020/1020-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kankyo-business.jp/column/944d5728-142c-48dc-ab2d-685b5c84d745",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newscast.jp/smart/news/8767122",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10093689326/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/eramet-international",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.komatsu.jp/ja/newsroom/2022/20221021",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erm.com/projects/eramet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rambase.com/customers/eramet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datagalaxy.com/en/customer-stories/eramet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.embedmyreviews.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eramet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/519014-35",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://x.com/GroupeEramet",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Kamoa_Capital/status/2129351729733128592",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MiningWeekly/status/2128074014501322818",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/eramet",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/eramet-marietta-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/eramet-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/eramet-comilog-mangan%C3%A9se",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ErametMarietta/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/businessinsiderssa/posts/france-plans-to-become-eramets-largest-shareholder-through-the-mining-groups-pro/1137727522147524/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/miningweekly/posts/eramet-concludes-500m-share-capital-increase/1663277495818028/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ErametMarietta/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Eramet",
+   "results": [
+    "https://www.eramet.com/",
+    "https://en.wikipedia.org/wiki/Eramet",
+    "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "https://finance.yahoo.com/quote/ERA.PA/",
+    "https://www.weforum.org/organizations/eramet",
+    "https://www.bloomberg.com/profile/company/ERMAF:US",
+    "https://ja.wikipedia.org/wiki/ERATO",
+    "https://grokipedia.com/page/Eramet",
+    "https://www.eramet.com/en/",
+    "https://www.eramet.com/fr"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Eramet 日本 導入",
+   "results": [
+    "https://www.japanmetaldaily.com/articles/-/134761",
+    "https://www.jrc.co.jp/news/2020/1020-1",
+    "https://www.kankyo-business.jp/column/944d5728-142c-48dc-ab2d-685b5c84d745",
+    "https://newscast.jp/smart/news/8767122",
+    "https://www.japanmetal.com/news-h2018070982375.html",
+    "https://www.atpress.ne.jp/news/8767122",
+    "https://journal.jogmec.go.jp/oilgas/info-reports/info-reports_02058.html",
+    "https://www.indexbox.io/ja/blog/eramet-launches-500-million-rights-issue-to-strengthen-balance-sheet/",
+    "https://www.nikkei.com/article/DGXZQOUA171H20X10C26A3000000/",
+    "https://resource.ashigaru.jp/company/eramet.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Eramet 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://doda.jp/DodaFront/View/Company/j_id__10093689326/",
+    "https://jp.linkedin.com/company/eramet-international",
+    "https://www.komatsu.jp/ja/newsroom/2022/20221021",
+    "https://www.eramet.com/wp-content/uploads/2024/10/Eramet-Guide-de-conduite-anticorruption-Japonais-2020.pdf",
+    "https://www.yamato-net.co.jp/company/agency/",
+    "https://metoree.com/companies/80709/distributors/",
+    "https://smd.co.jp/dealers/",
+    "https://www.indexbox.io/ja/blog/eramet-launches-500-million-rights-issue-to-strengthen-balance-sheet/",
+    "https://daido-sangyo.co.jp/distributor.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Eramet Japan",
+   "results": [
+    "https://www.eramet.com/",
+    "https://en.wikipedia.org/wiki/Eramet",
+    "https://www.youtube.com/channel/UClYCNuDEwBjXD-njglf9UaQ",
+    "https://finance.yahoo.com/energy/articles/eramet-outlines-short-medium-term-063000722.html",
+    "https://jp.linkedin.com/company/eramet-marietta-inc",
+    "https://www.bloomberg.com/profile/company/7515316Z:FP",
+    "https://www.eramet.com/en/",
+    "https://www.eramet.com/en/news/eramet-groupe-shows-solidarity-with-japan/",
+    "https://resource.ashigaru.jp/company/eramet.html",
+    "https://jpn.bizdirlib.com/ja/node/16405"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Eramet manufacturing customer case study",
+   "results": [
+    "https://www.eramet.com/en/news/ai-for-biodiversity-a-groundbreaking-case-study-in-gabon/",
+    "https://www.erm.com/projects/eramet/",
+    "https://www.rambase.com/customers/eramet",
+    "https://www.datagalaxy.com/en/customer-stories/eramet/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://alteia.com/casestudies/eramet/",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960VjLh4KMpvNGHv3dqF-xXJo1r1bhPTGB6b3BEQjI8UzmmqtcwD",
+    "https://www.spendhq.com/case-studies/eramet-procurement-performance-management/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Eramet white label OR reseller OR partner program",
+   "results": [
+    "https://www.eramet.com/en/act-for-positive-mining/diversity-inclusion/",
+    "https://webinone.com/reseller-program",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.embedmyreviews.com/partners/",
+    "https://selerix.com/who-we-serve/resellers/",
+    "https://www.makeitapp.com/en/reseller",
+    "https://www.genetiqsoftware.com/en-us/partnership-program",
+    "https://www.remofirst.com/reseller",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Eramet founded funding employees revenue",
+   "results": [
+    "https://www.eramet.com/en/news/ebitda-rebound-in-h1-2026-execution-of-the-funding-plan-underway-essential-for-the-group-in-h2/",
+    "https://en.wikipedia.org/wiki/Eramet",
+    "https://pitchbook.com/profiles/company/519014-35",
+    "https://ml-eu.globenewswire.com/Resource/Download/03d7ab2d-56b6-416c-bf22-19d51617102d",
+    "https://www.globaldata.com/company-profile/eramet-sa/",
+    "https://www.google.com/finance/quote/ERA:EPA",
+    "https://www.ide.go.jp/English/Data/Africa_file/Company/gabon01.html",
+    "https://ca.finance.yahoo.com/quote/ERA.PA/profile/",
+    "https://www.eramet.com/en/investors/financial-figures/",
+    "https://compworth.com/company/eramet"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Eramet",
+   "results": [
+    "https://note.com/tasty_otter388/n/n557e55b06089?hl=en",
+    "https://note.com/plugmatics/n/n3093e289e8da?hl=en",
+    "https://note.com/dryuncoffeelab/n/ne12f20b45b89?hl=en",
+    "https://note.com/okiraku_diary/n/n6c25cd6a5b63?hl=en",
+    "https://note.com/better_equation/n/n9f304882ccdd",
+    "https://note.com/coreinsights_75/n/n0ca7e5ef3525",
+    "https://note.com/tabi_kensei/n/nbc0108b2209d?hl=en",
+    "https://note.com/osintechofficial/n/n9c47aa7cfb4f",
+    "https://note.com/aibusinesshunter/n/n5708c659cd5f",
+    "https://note.com/africanist/n/nec62b635500e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Eramet",
+   "results": [
+    "https://x.com/GroupeEramet",
+    "https://x.com/Kamoa_Capital/status/2129351729733128592",
+    "https://x.com/MiningWeekly/status/2128074014501322818",
+    "https://x.com/CGTNEurope/status/2128034441716986354",
+    "https://x.com/Tino_Bourse/status/2122281576285245475",
+    "https://x.com/GroupeEramet/status/2079267574445932931",
+    "https://x.com/OlivierRossiGP/status/2128061624875626605",
+    "https://x.com/finance_sika/status/2120075542472880141",
+    "https://x.com/GroupeEramet/status/1004649427922046977?lang=fi",
+    "https://x.com/ErametMarietta"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com Eramet",
+   "results": [
+    "https://www.linkedin.com/company/eramet",
+    "https://www.linkedin.com/company/eramet-marietta-inc",
+    "https://www.linkedin.com/jobs/eramet-jobs-worldwide",
+    "https://www.linkedin.com/company/eramet-comilog-mangan%C3%A9se",
+    "https://www.linkedin.com/company/eramet-project",
+    "https://sn.linkedin.com/jobs/view/financial-director-w-m-at-eramet-4495343544",
+    "https://id.linkedin.com/company/eramet-indonesia",
+    "https://nc.linkedin.com/jobs/view/stagiaire-performance-et-ia-iroc-f-h-at-eramet-4482048202?position=23&pageNum=0&refId=bf3UabdbvTNNwexqRP%2FJtA%3D%3D&trackingId=mEhyoEBY1EWf0Kvpaez9ag%3D%3D",
+    "https://www.linkedin.com/company/eramet/jobs",
+    "https://ar.linkedin.com/company/eramerine-sudamerica-s-a"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Eramet",
+   "results": [
+    "https://www.facebook.com/ErametMarietta/",
+    "https://www.facebook.com/businessinsiderssa/posts/france-plans-to-become-eramets-largest-shareholder-through-the-mining-groups-pro/1137727522147524/",
+    "https://www.facebook.com/miningweekly/posts/eramet-concludes-500m-share-capital-increase/1663277495818028/",
+    "https://www.facebook.com/ErametMarietta/photos/",
+    "https://www.facebook.com/Erametgroupe/videos/",
+    "https://www.facebook.com/Erametgroupe/",
+    "https://www.facebook.com/africaishome2/posts/gabons-major-manganese-operator-eramet-is-set-for-a-proposed-5585-million-fundra/1708382963982594/",
+    "https://www.facebook.com/Erameteramine/",
+    "https://www.facebook.com/ErametGrandeCote/",
+    "https://www.facebook.com/ErametComilog/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Eramet note 社長",
+   "results": [
+    "https://www.eramet.com/en/eramet-group/governance/",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://x.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Eramet X 投稿",
+   "results": [
+    "https://www.eramet.com/",
+    "https://www.eramet.com/en/news/eramet-confirms-its-2026-capital-increase-project-backed-by-the-support-of-its-reference-shareholders-and-a-strategic-investment-by-the-french-state/",
+    "http://x.com/RAEinforma/status/1641407400463810563",
+    "https://www.eramet.com/en/media/",
+    "https://www.rieti.go.jp/jp/tw_guideline.html",
+    "http://twitter.com/ramereth/statuses/1068179799",
+    "https://note.com/zango/n/n32d5d7bc16c5",
+    "https://x.com/i/trending/2038767604375203864",
+    "https://www.tiktok.com/@ilyass_mlali/video/7361138422360050949",
+    "https://en.wikipedia.org/wiki/Eramet"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索13回）"
+ }
+}

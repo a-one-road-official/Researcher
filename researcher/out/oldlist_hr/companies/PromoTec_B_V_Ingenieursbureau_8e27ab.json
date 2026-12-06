@@ -1,0 +1,445 @@
+{
+ "name": "PromoTec B.V. Ingenieursbureau",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T05:31:07.107867+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ingenieursbureau Promotec B.V. - Facebook Ingenieursbureau Promotec B.V.",
+    "url": "https://www.facebook.com/Ingenieursbureau-Promotec-BV-426800447431253/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.prominent.com/en/Company/Company/Locations/Locations.html?country=6318",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/ja/About/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genetec.com/ja/about-us",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.promotec_corporation.6c4e7c4796b5001695d02c1e4cbbfc83.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/promotec-b-v-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/promotec-b-v-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://promotec.nl/Contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kpmg.com/in/en/services/kpmg-case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://promotec.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ultimatetax.com/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/457312-33",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Ingenieursbureau-Promotec-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/promotec-bv-profile_b4027e2afc14123c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Ingenieursbureau-Promotec-BV-426800447431253/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PromoTec B.V. Ingenieursbureau",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://promotec.nl/Contact/",
+    "https://www.cylex.nl/bedrijf/promotec-b-v--12370257.html",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/ingenieursbureau-promotec-b-v-hilversum-32031746-000016582977",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://promotec.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社PromoTec B.V. Ingenieursbureau",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://rs.kompass.com/c/ingenieursbureau-promotec-b-v/nl138085/",
+    "https://www.europages.co.uk/INGENIEURSBUREAU-PROMOTEC-BV/NLD103566-00101.html",
+    "https://promotec.nl/",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://promotec.nl/Contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau 株式会社",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://promotec.co.jp/",
+    "https://promotec.nl/Contact/",
+    "https://www.europages.co.uk/INGENIEURSBUREAU-PROMOTEC-BV/NLD103566-00101.html",
+    "https://promotec.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＰｒｏｍｏＴｅｃ　Ｂ．Ｖ．　Ｉｎｇｅｎｉｅｕｒｓｂｕｒｅａｕ",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://promotec.nl/",
+    "https://promotec.nl/Contact/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/ingenieursbureau-promotec-b-v-hilversum-32031746-000016582977",
+    "https://www.cylex.nl/bedrijf/promotec-b-v--12370257.html",
+    "https://www.liza.nl/nl/32031746/ingenieursbureau-promotec"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTecB.V.Ingenieursbureau",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/ingenieursbureau-promotec-b-v-hilversum-32031746-000016582977",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://www.cylex.nl/bedrijf/promotec-b-v--12370257.html",
+    "https://www.liza.nl/nl/32031746/ingenieursbureau-promotec",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://promotec.nl/Contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://www.dnb.com/business-directory/company-profiles.promotec_corporation.6c4e7c4796b5001695d02c1e4cbbfc83.html",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://www.europages.co.uk/INGENIEURSBUREAU-PROMOTEC-BV/NLD103566-00101.html",
+    "https://promotec.nl/",
+    "https://promotec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau 日本",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://www.dnb.com/business-directory/company-profiles.promotec_corporation.6c4e7c4796b5001695d02c1e4cbbfc83.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://www.europages.co.uk/INGENIEURSBUREAU-PROMOTEC-BV/NLD103566-00101.html",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://promotec.nl/",
+    "https://promotec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau K.K.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://promotec.nl/Contact/",
+    "https://www.cylex.nl/bedrijf/promotec-b-v--12370257.html",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/ingenieursbureau-promotec-b-v-hilversum-32031746-000016582977",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://promotec.nl/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.prominent.com/en/Company/Company/Locations/Locations.html?country=6318",
+    "https://www.ptc.com/ja/",
+    "https://www.ptc.com/ja/About/",
+    "https://www.genetec.com/ja/about-us",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://vialtopartners.com/ja/home-page",
+    "https://www.imec-int.com/en/connect-with-us/imec-japan"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://www.dnb.com/business-directory/company-profiles.promotec_corporation.6c4e7c4796b5001695d02c1e4cbbfc83.html",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://www.europages.co.uk/INGENIEURSBUREAU-PROMOTEC-BV/NLD103566-00101.html",
+    "https://promotec.nl/",
+    "https://promotec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau manufacturing customer case study",
+   "results": [
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://promotec.nl/Contact/",
+    "https://kpmg.com/in/en/services/kpmg-case-studies.html",
+    "https://promotec.nl/",
+    "https://www.promotech.eu/",
+    "https://bmtcorp.com/wp-content/uploads/2026/03/CaseStudies_Manufacturing_2026.pdf",
+    "https://www.prometec.it/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau white label OR reseller OR partner program",
+   "results": [
+    "https://ultimatetax.com/reseller/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://partners.cloud.google.com/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau founded funding employees revenue",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://pitchbook.com/profiles/company/457312-33",
+    "https://www.datocapital.nl/companies/Ingenieursbureau-Promotec-Bv.html",
+    "https://rocketreach.co/promotec-bv-profile_b4027e2afc14123c",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/ingenieursbureau-promotec-b-v-hilversum-32031746-000016582977",
+    "https://prospeo.io/c/promotek-revenue",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PromoTec B.V. Ingenieursbureau",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PromoTec B.V. Ingenieursbureau",
+   "results": [
+    "https://x.com/promotecksa",
+    "https://x.com/Promotecinstala",
+    "https://x.com/apromotec",
+    "https://x.com/",
+    "https://x.com/VL_constructie",
+    "https://x.com/AtensusBV",
+    "https://x.com/NateAtkins_/status/2121320362768298030"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PromoTec B.V. Ingenieursbureau",
+   "results": [
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://www.linkedin.com/company/promotec-systems",
+    "https://nl.linkedin.com/in/eky-burggraaff-41846b6",
+    "https://nl.linkedin.com/in/promotech-bv-b6b871183",
+    "https://co.linkedin.com/company/promoteccol",
+    "https://bb.linkedin.com/company/promotechbusiness",
+    "https://it.linkedin.com/company/prometecsrl"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PromoTec B.V. Ingenieursbureau",
+   "results": [
+    "https://www.facebook.com/Ingenieursbureau-Promotec-BV-426800447431253/",
+    "https://www.facebook.com/promotec.nl/about/",
+    "https://www.facebook.com/promotecinc/",
+    "https://www.facebook.com/promotech.international/",
+    "https://www.facebook.com/promotec.nl/posts/goede-zaak-dat-onze-fabriek-wanner-engineering-usahaar-innovaties-en-patenten-be/591432756105535/",
+    "https://www.facebook.com/100057164482501/videos/398165265133552/",
+    "https://www.facebook.com/promotec.nl/posts/in-de-olie-en-gas-industrie-wordt-vooral-gelet-op-de-betrouwbaarheid-en-veilighe/240304551218359/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PromoTec B.V. Ingenieursbureau X 投稿",
+   "results": [
+    "https://x.com/apromotec",
+    "https://promotec.nl/Contact/",
+    "https://www.dnb.com/business-directory/company-profiles.ingenieursbureau_promotec_bv.00af617a1bfd9ae75053edded7ae46a7.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/ingenieursbureau-promotec-bv-nl01836516",
+    "https://www.linkedin.com/company/promotec-b-v-",
+    "https://promotec.nl/",
+    "https://x.com/promotec1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）"
+ }
+}

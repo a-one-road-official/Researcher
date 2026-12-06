@@ -1,0 +1,383 @@
+{
+ "name": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T05:31:31.305535+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. — SMCT manufactures solid carbide milling cutters, as well as milling cutters with interchangeable inserts and the corresponding carbide inserts. These milling cutters deliver superior results when machining all grades of steel, high-strength titanium and aluminum alloys, and heat-resistant nickel alloys.",
+    "url": "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. — Oct 2, 2026 · SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/smct-endustri-makineleri-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "GÜL ÖZKAN - SMCT ENDÜSTRİ MAKİNELERİ SAN.TİC.LTD.ŞTİ. | LinkedInHakan Özkan - SMCT Endüstri Makineleri San. Tic. Ltd. Şti ...SHN ENDÜSTRİ MAKİNE OTOMASYON SİS. İTH. İHR. SAN. TİC. LTD. ŞTİ.IŞIKLAR ENDÜSTRİ OTOMOTİV SAN. TİC . LTD. ŞTİ | LinkedInCheyenne Naidoo - Torn Veil Motion Pty (Ltd) | LinkedInSMCT ENDÜSTRİ MAKİNELERİ SANAYİ TİCARET LİMİTED ŞİRKETİKenan Kayacik - SMCT Endüstriyel | LinkedIn D",
+    "url": "https://tr.linkedin.com/in/gül-özkan-38452244",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.smct.com.tr/en/homepage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smct.com.tr/en/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smct.com.tr/en/homepage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smct.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smctgroup.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/gül-özkan-38452244",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.smct.com.tr/en/homepage",
+    "https://www.smct.com.tr/",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://kimuretir.com/en/company/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://tr.linkedin.com/in/gül-özkan-38452244",
+    "https://turkishmakers.com/en/manufacturer/smct-endustri-makineleri-istanbul-c43cc9fa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.smct.com.tr/",
+    "https://kimuretir.com/en/company/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://www.smct.com.tr/en/homepage",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://www.smtc.com/",
+    "https://turkishmakers.com/en/manufacturer/smct-endustri-makineleri-istanbul-c43cc9fa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.smct.com.tr/en/homepage",
+    "https://www.smct.com.tr/",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://kimuretir.com/en/company/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://smctgroup.com/",
+    "https://www.maktekfuari.com/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://turkishmakers.com/en/manufacturer/smct-endustri-makineleri-istanbul-c43cc9fa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＭＣＴ　ＥＮＤÜＳＴＲİ　ＭＡＫİＮＥＬＥＲİ　ＳＡＮ．　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.smct.com.tr/en/homepage",
+    "https://www.smct.com.tr/",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://kimuretir.com/en/company/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://www.smc.eu/tr-tr",
+    "https://tr.linkedin.com/in/gül-özkan-38452244"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMCTENDÜSTRİMAKİNELERİSAN.TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://www.smct.com.tr/en/homepage",
+    "https://www.smct.com.tr/",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://smctgroup.com/",
+    "https://kimuretir.com/en/company/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://turkishmakers.com/en/manufacturer/smct-endustri-makineleri-istanbul-c43cc9fa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://www.smct.com.tr/en/homepage",
+    "https://www.smct.com.tr/",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://kimuretir.com/en/company/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://turkishmakers.com/en/manufacturer/smct-endustri-makineleri-istanbul-c43cc9fa",
+    "https://www.maktekfuari.com/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://www.marketinsidedata.com/en/company/smct-endustri-makineleri/0d1c44a368174db2fbfcf6af0c35c57d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.smct.com.tr/en/homepage",
+    "https://www.smct.com.tr/en/contact-us",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://smicut.com/en/",
+    "https://www.netapp.com/ja/company/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.smct.com.tr/en/homepage",
+    "https://www.smct.com.tr/",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://smctgroup.com/",
+    "https://kimuretir.com/en/company/smct-endustri-makineleri-san-tic-ltd-sti",
+    "https://turkishmakers.com/en/manufacturer/smct-endustri-makineleri-istanbul-c43cc9fa",
+    "https://www.maktekfuari.com/brand/smct-endustri-makineleri-san-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://portal.reseller.flixbus.com/",
+    "https://www.maktekfuari.com/en/brand/smct-endustri-makineleri-san-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/seigo77",
+    "https://note.com/trend",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2126796956982706561",
+    "https://x.com/mekadmix",
+    "https://x.com/stendustridergi",
+    "https://x.com/NCKCETINKAYALAR",
+    "https://x.com/yontemteknoloji",
+    "https://x.com/GJoyce9/status/2120269927915700248",
+    "https://x.com/nos_mtshali/status/2119534952710631865"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/gül-özkan-38452244",
+    "https://tr.linkedin.com/in/hakan-özkan-3a878769",
+    "https://www.linkedin.com/company/shn-endüstri̇-maki̇ne-otomasyon-si̇s-i̇th-i̇hr-san-ti̇c-ltd-şti̇",
+    "https://www.linkedin.com/company/isiklarendustri-kurumsal",
+    "https://za.linkedin.com/in/cheyenne-naidoo",
+    "https://tr.linkedin.com/in/smct-endüstri-makineleri-sanayi-ticaret-limited-şirketi-777a983b1",
+    "https://tr.linkedin.com/in/kenan-kayacik-98b278163"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/p/Shn-Endüstri-Makine-Otomasyon-Sistemleri-İthalat-İhracat-San-ve-Tic-Ltd-Şti-100028835244867/",
+    "https://www.facebook.com/108995294363034/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/ileriendustri/",
+    "https://www.facebook.com/sigmaforklift/",
+    "https://www.facebook.com/martekcomtr/about/",
+    "https://www.facebook.com/p/Onur-Endüstri-Malzemeleri-San-ve-Tic-Ltd-Şti-100064182213365/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）"
+ }
+}

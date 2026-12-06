@@ -1,0 +1,388 @@
+{
+ "name": "Marel Germany",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T05:49:39.532759+00:00",
+ "official_url": "https://jbtmarel.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Innovative technology for food and beverage producers, ranging from high-performing standalone machines to fully integrated, end-to-end processing lines.",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose-built software for smarter food processing",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Software built for food processors who demand more. Optimize performance, ensure traceability compliance, make data-driven decisions, and boost profitability at every stage of your production.",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "JBT Marel’s 2025 Sustainability Report Highlights Progress in Transforming the Future of Food",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Work smarter, not harder, with food processing software",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your processing lines generate data. Our software turns that data into profit. Purpose-built food processing software that integrates machine, process, and business level data to give you the insights and control to stay ahead.",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "JBT Marel’s 2025 Sustainability Report Highlights Progress in",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "On 30 September, JBT Marel will bring together professionals from the food and animal protein industries for a full day of knowledge...",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "JBT Marel has added Flip & Wash bin washing technology to its Lakeland Customer Innovation Center, giving processors a hands-on way...",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In the U.S. meat industry, standards are not defined by claims, they are proven in daily operations.",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "4 ways a single technology provider improves uptime, yield, and",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One provider means faster troubleshooting, simpler training, and systems built to work together, so your team spends less time firefighting.",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A truly global presence",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "JBT Marel Corporation (NYSE and Nasdaq Iceland: JBTM), a global leader in food and beverage technology solutions, today released its...",
+    "url": "https://jbtmarel.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://jbtmarel.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Marel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nasco-japan.com/show_case/marel-catalog.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nasco-japan.com/show_case/cat_marel.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%83%AC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ir.jbtmarel.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Marel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Marel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merkle.com/en/work/case-studies/marel.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/flow-asia/case-study/marel-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/annata/case-study/marel-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Marel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/marel-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/marel/__bsnDsWOGUME9ZHaTfyYBwuQvQyU4mFsTwiKpl2OkSFo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://craft.co/marel",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Marel Germany 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Marel",
+    "https://jbtmarel.com/en/",
+    "https://www.nasco-japan.com/show_case/marel-catalog.html",
+    "https://www.nasco-japan.com/show_case/cat_marel.html",
+    "https://www.jp.mahle.com/ja/mahle-in-japan/mahle-behr/",
+    "https://www.gadelius.com/products/foodprocessing/01.html",
+    "https://www.jp.mahle.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marel Germany 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/マーレ",
+    "https://jbtmarel.com/en/treif/",
+    "https://ir.jbtmarel.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.marelli.com/jp/company.html",
+    "https://www.melchers.de/en/",
+    "https://www.jp.mahle.com/en/mahle-in-japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marel Germany Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Marel",
+    "https://de.wikipedia.org/wiki/Marel",
+    "https://jbtmarel.com/",
+    "https://jbtmarel.com/en/extru-tech-wenger/",
+    "https://jp.linkedin.com/company/marel",
+    "https://www.fooma.or.jp/eng/introduce/jbt-marel-japan-k-k/",
+    "https://www.gadelius.com/products/foodprocessing/01.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marel Germany manufacturing customer case study",
+   "results": [
+    "https://www.merkle.com/en/work/case-studies/marel.html",
+    "https://www.casestudies.com/company/flow-asia/case-study/marel-customer-case-study",
+    "https://jbtmarel.com/en/customer-stories/",
+    "https://www.casestudies.com/company/annata/case-study/marel-customer-case-study",
+    "https://kb.wisc.edu/images/group476/147387/marel_case_study.pdf",
+    "https://www.ptc.com/en/case-studies/marel-global-service-transformation",
+    "https://www.design-people.com/case-studies/marel"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marel Germany white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.manageengine.com/partner.html",
+    "https://www.cohesity.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marel Germany founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Marel",
+    "https://prospeo.io/c/marel-revenue",
+    "https://tracxn.com/d/companies/marel/__bsnDsWOGUME9ZHaTfyYBwuQvQyU4mFsTwiKpl2OkSFo",
+    "https://craft.co/marel",
+    "https://rocketreach.co/marel-hf-profile_b5c420cbf42e0de7",
+    "https://rocketreach.co/marel-profile_b5c6d4c4f42e0cfc",
+    "https://prospeo.io/c/marel-food-systems-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Marel Germany",
+   "results": [
+    "https://note.com/cyunnubo/n/nd000e533f425",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/topic/language_learning",
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sikakusiken/n/n5a35f88034a3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Marel Germany",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Marel Germany",
+   "results": [
+    "https://www.linkedin.com/company/marel",
+    "https://www.linkedin.com/company/jbtmarel",
+    "https://de.linkedin.com/company/jbtmarelcutting",
+    "https://nl.linkedin.com/company/marel",
+    "https://is.linkedin.com/company/jbtmarelmeat",
+    "https://ca.linkedin.com/in/marelalemany",
+    "https://de.linkedin.com/jobs/marel-poultry-processing-germany-stellen"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Marel Germany",
+   "results": [
+    "https://www.facebook.com/PharmaMedicalGermanyGmbH/",
+    "https://www.facebook.com/infomarl/",
+    "https://www.facebook.com/MarelGlobal/",
+    "https://www.facebook.com/MoparNationalsGermany/",
+    "https://www.facebook.com/angersystemtechnik/",
+    "https://www.facebook.com/DJKGermaniaLenkerbeckITFTKD/",
+    "https://www.facebook.com/kartellverband/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marel Germany note 社長",
+   "results": [
+    "https://de.wikipedia.org/wiki/Marel",
+    "https://www.potatopro.com/companies/marel-kehl-germany",
+    "https://www.northdata.com/Marel+Deutschland+GmbH,+Hannover/HRB+59065",
+    "https://jbtmarel.com/en/",
+    "https://craft.co/marel/executives",
+    "https://view.news.eu.nasdaq.com/view?id=b74f9b7c7ee359f1912f0fe8a0d1eb38d&lang=en&src=listed",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Marel Germany X 投稿",
+   "results": [
+    "https://x.com/marelmeyer",
+    "https://x.com/_marel_",
+    "https://www.potatopro.com/companies/marel-kehl-germany",
+    "https://jbtmarel.com/en/",
+    "https://www.erome.com/a/diKFekbz",
+    "https://platformx.mareldigital.com/",
+    "https://marl.fanbox.cc/posts"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

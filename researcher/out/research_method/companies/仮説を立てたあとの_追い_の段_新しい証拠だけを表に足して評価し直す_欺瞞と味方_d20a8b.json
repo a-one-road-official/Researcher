@@ -8,7 +8,7 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-03T07:36:37.752794+00:00",
+ "researched_at": "2026-12-06T05:20:29.077841+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
@@ -26,15 +26,10 @@
    {
     "url": "https://www.yomiuri.co.jp/column/japanesehistory/20180808-OYT8T50018/",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://www.wis-jma.go.jp/sataid/nw/WV20210705.Z1330",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://diamond.jp/articles/-/336739?page=2",
+    "url": "https://dot.asahi.com/books/articles/-/289360",
     "status": "ok",
     "method": "http"
    },
@@ -42,6 +37,41 @@
     "url": "https://gendai.media/articles/-/88218?page=1&imp=0",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://diamond.jp/articles/-/336739?page=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wis-jma.go.jp/sataid/ec/GS260712.Z00",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jbpress.ismedia.jp/articles/-/95565",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/natty_bear4083/n/necdadf2385d7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/i_partners/n/n2c85d514ef39",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soc.hit-u.ac.jp/~takujit/tebiki/tebiki2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcl.sci.yamaguchi-u.ac.jp/~jun/download/texts/argument.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://nikkeijin.densho.org/JA20/reference_ch2_04_false_reports.html",
@@ -54,22 +84,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://dunneandraby.co.uk/lifestyle/shinjuwankougekiangou-81595/",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
     "url": "https://diamond.jp/articles/-/336739",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nais.or.jp/wp-content/uploads/2023/06/Vol17_021-028.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://globe.asahi.com/article/14705620",
     "status": "ok",
     "method": "http"
    },
@@ -79,32 +94,22 @@
     "method": "http"
    },
    {
-    "url": "https://bizgate.nikkei.com/article/DGXMZO3397215008082018000000?page=3",
+    "url": "https://globe.asahi.com/article/14705620",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/natty_bear4083/n/necdadf2385d7",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bcl.sci.yamaguchi-u.ac.jp/~jun/download/texts/argument.pdf",
+    "url": "https://nais.or.jp/wp-content/uploads/2023/06/Vol17_021-028.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soc.hit-u.ac.jp/~takujit/tebiki/tebiki2.html",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.wis-jma.go.jp/sataid/nw/I420261102.Z1230",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://note.com/k_changg/n/nae7c926e7f4a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.editage.jp/insights/should-the-hypothesis-be-consistent-in-the-introduction-and-the-results",
+    "url": "https://prorehastudysalon.com/2022/03/08/hypothesis_and_verification/",
     "status": "ok",
     "method": "http"
    },
@@ -114,12 +119,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://note.com/tsubasatada/n/n50cb6abf5cda",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jrecin.jst.go.jp/html/compass/e-learning/46-900/lesson/lesson3-4.html",
+    "url": "https://therapist-x.jp/articles/shorei-houkoku-kakikata",
     "status": "ok",
     "method": "http"
    },
@@ -134,12 +134,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.ialeia.org/docs/Psychology_of_Intelligence_Analysis.pdf",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "url": "https://www.ialeia.org/docs/Psychology_of_Intelligence_Analysis.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -149,9 +149,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.acus.gov/sites/default/files/documents/PART%203%20Legal%20Analysis%20Final.pdf",
+    "url": "https://signin.lexisnexis.com/lnaccess/app/signin?back=https%3A%2F%2Fadvance.lexis.com%3A443%2Fgatekeeper%3Fecomp%3Dg27wk%26prid%3D011be7be-a637-4131-9174-fd449751a470%26crid%3D243e2ca9-8410-4f09-84ed-e51aa8f93b8c&aci=la",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
@@ -162,16 +162,16 @@
     "https://sites.mit.edu/fujisue/category/uncategorized/",
     "https://digital.kyodonews.jp/static/feature_daihonei/index.html",
     "https://www.yomiuri.co.jp/column/japanesehistory/20180808-OYT8T50018/",
-    "https://www.wis-jma.go.jp/sataid/nw/WV20210705.Z1330",
-    "https://diamond.jp/articles/-/336739?page=2",
-    "https://gendai.media/articles/-/88218?page=1&imp=0",
     "https://dot.asahi.com/books/articles/-/289360",
+    "https://gendai.media/articles/-/88218?page=1&imp=0",
+    "https://diamond.jp/articles/-/336739?page=2",
+    "https://www.wis-jma.go.jp/sataid/nw/I420261102.Z1230",
     "https://jbpress.ismedia.jp/articles/-/95565",
     "https://note.com/natty_bear4083/n/necdadf2385d7",
     "https://note.com/pt_reasoning/n/n8d27ef514ce3"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -179,39 +179,39 @@
   {
    "query": "仮説を立てたあとの「追い」の段（新しい証拠だけを表に足して評価し直す・欺瞞と味方の報告の誤りを疑う・旧日本海軍の情報判断と競合仮説分析の比較） note",
    "results": [
-    "https://nikkeijin.densho.org/JA20/reference_ch2_04_false_reports.html",
-    "https://www.youtube.com/watch?v=kZtSAz0xgAQ",
-    "https://www.nids.mod.go.jp/publication/kiyo/pdf/bulletin_j11_1_3.pdf",
-    "https://www.dunneandraby.co.uk/lifestyle/shinjuwankougekiangou-81595/",
-    "https://diamond.jp/articles/-/336739",
+    "https://sites.mit.edu/fujisue/category/uncategorized/",
     "https://digital.kyodonews.jp/static/feature_daihonei/index.html",
-    "https://nais.or.jp/wp-content/uploads/2023/06/Vol17_021-028.pdf",
     "https://www.yomiuri.co.jp/column/japanesehistory/20180808-OYT8T50018/",
-    "https://globe.asahi.com/article/14705620",
-    "https://note.com/tsubasatada/n/n50cb6abf5cda"
+    "https://dot.asahi.com/books/articles/-/289360",
+    "https://www.wis-jma.go.jp/sataid/ec/GS260712.Z00",
+    "https://gendai.media/articles/-/88218?page=1&imp=0",
+    "https://diamond.jp/articles/-/336739?page=2",
+    "https://jbpress.ismedia.jp/articles/-/95565",
+    "https://note.com/natty_bear4083/n/necdadf2385d7",
+    "https://note.com/i_partners/n/n2c85d514ef39"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "仮説を立てたあとの「追い」の段（新しい証拠だけを表に足して評価し直す・欺瞞と味方の報告の誤りを疑う・旧日本海軍の情報判断と競合仮説分析の比較） やり方",
    "results": [
     "https://nikkeijin.densho.org/JA20/reference_ch2_04_false_reports.html",
     "https://www.nids.mod.go.jp/publication/kiyo/pdf/bulletin_j11_1_3.pdf",
-    "https://www.dunneandraby.co.uk/lifestyle/shinjuwankougekiangou-81595/",
-    "https://crd.ndl.go.jp/reference/entry/index.php?id=1000320984&page=ref_view",
     "https://digital.kyodonews.jp/static/feature_daihonei/index.html",
     "https://diamond.jp/articles/-/336739",
+    "https://crd.ndl.go.jp/reference/entry/index.php?id=1000320984&page=ref_view",
     "https://www.yomiuri.co.jp/column/japanesehistory/20180808-OYT8T50018/",
     "https://globe.asahi.com/article/14705620",
-    "https://bizgate.nikkei.com/article/DGXMZO3397215008082018000000?page=3",
+    "https://nais.or.jp/wp-content/uploads/2023/06/Vol17_021-028.pdf",
+    "https://rekishikaido.php.co.jp/detail/8990?p=1",
     "https://note.com/natty_bear4083/n/necdadf2385d7"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -219,32 +219,32 @@
   {
    "query": "仮説を立てたあとの「追い」の段（新しい証拠だけを表に足して評価し直す・欺瞞と味方の報告の誤りを疑う・旧日本海軍の情報判断と競合仮説分析の比較） 事例",
    "results": [
-    "https://nikkeijin.densho.org/JA20/reference_ch2_04_false_reports.html",
-    "https://www.youtube.com/watch?v=kZtSAz0xgAQ",
-    "https://www.nids.mod.go.jp/publication/kiyo/pdf/bulletin_j11_1_3.pdf",
-    "https://www.dunneandraby.co.uk/lifestyle/shinjuwankougekiangou-81595/",
-    "https://diamond.jp/articles/-/336739",
+    "https://sites.mit.edu/fujisue/category/uncategorized/",
     "https://digital.kyodonews.jp/static/feature_daihonei/index.html",
-    "https://nais.or.jp/wp-content/uploads/2023/06/Vol17_021-028.pdf",
     "https://www.yomiuri.co.jp/column/japanesehistory/20180808-OYT8T50018/",
-    "https://globe.asahi.com/article/14705620",
-    "https://bcl.sci.yamaguchi-u.ac.jp/~jun/download/texts/argument.pdf"
+    "https://dot.asahi.com/books/articles/-/289360",
+    "https://www.wis-jma.go.jp/sataid/nw/I420261102.Z1230",
+    "https://gendai.media/articles/-/88218?page=1&imp=0",
+    "https://diamond.jp/articles/-/336739?page=2",
+    "https://jbpress.ismedia.jp/articles/-/95565",
+    "https://note.com/natty_bear4083/n/necdadf2385d7",
+    "https://www.soc.hit-u.ac.jp/~takujit/tebiki/tebiki2.html"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "follow-up stage competing hypotheses add new evidence re-evaluate deception own reporting errors",
    "results": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094959/",
     "https://www.sciencedirect.com/science/article/pii/S1355030625000929",
-    "https://www.ialeia.org/docs/Psychology_of_Intelligence_Analysis.pdf",
     "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "https://www.ialeia.org/docs/Psychology_of_Intelligence_Analysis.pdf",
     "https://royalsocietypublishing.org/rsos/article/10/2/220346/92017/Big-little-lies-a-compendium-and-simulation-of-p",
-    "https://www.acus.gov/sites/default/files/documents/PART%203%20Legal%20Analysis%20Final.pdf",
+    "https://advance.lexis.com/open/document?crid=727bcd55-dec9-4886-ab49-fce25ee29c27&pddocfullpath=%2Fshared%2Fdocument%2Fexpert-witness-analysis%2Furn%3AcontentItem%3A680K-C1M1-JS0R-21Y3-00000-00&pdsourcegroupingtype=&pdalertemail=False&pdcontentcomponentid=470778&pdmfid=1518492&pdisurlapi=true",
     "https://www.researchgate.net/publication/331942237_The_analysis_of_competing_hypotheses_in_intelligence_analysis",
     "https://columbialawreview.org/content/hindsight-evidence/",
     "https://onlinelibrary.wiley.com/doi/full/10.1111/1556-4029.15233",
@@ -259,19 +259,19 @@
   {
    "query": "site:note.com 仮説を立てたあとの「追い」の段（新しい証拠だけを表に足して評価し直す・欺瞞と味方の報告の誤りを疑う・旧日本海軍の情報判断と競合仮説分析の比較）",
    "results": [
-    "https://note.com/reading_monkey/n/n0cb75e5d4d1d",
+    "https://note.com/sato_ken/n/na70229b4dd40",
+    "https://note.com/yugo_info111/n/n0cff93d2a57a",
     "https://note.com/sohtanagasaka/n/n4e209489f0aa",
+    "https://note.com/mohi3/n/n06e0b9ad5164",
     "https://note.com/hys2go/n/n3f57058282d0",
-    "https://note.com/huge_kamaitachi/n/nd1cbddd62a3d",
-    "https://note.com/huge_kamaitachi/n/n46bb65cbcd50",
-    "https://note.com/huge_kamaitachi/n/n13730ae39c12",
-    "https://note.com/huge_kamaitachi/n/nfe1c8b4dee35",
-    "https://note.com/huge_kamaitachi/n/n9b1398008d9f",
-    "https://note.com/spider36/n/ndb0d5cc44b3f",
-    "https://note.com/huge_kamaitachi/n/n13b33e5dc981"
+    "https://note.com/kobachou/n/nc3e9e05227d5",
+    "https://note.com/reading_monkey/n/n0cb75e5d4d1d",
+    "https://note.com/baokcg69/n/n926fdbf9975e",
+    "https://note.com/hirokimiyano/n/n80db88842145",
+    "https://note.com/kiribu50mekki/n/nf81b8fb793d5"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -281,15 +281,15 @@
    "results": [
     "https://x.com/yuuto_uranai1",
     "https://x.com/tommy_love123/status/2086609364669120847",
+    "https://x.com/yuu_insight/status/2090174463518392643",
+    "https://x.com/kanawakakasuga/status/2127604152805322993",
+    "https://x.com/oshiho_dreaming/status/2124630823777562801",
     "https://x.com/64CIVIC_law_med/status/2126509645397373301",
-    "https://x.com/Hagoromo_EXP/status/2111894686201987096",
-    "https://x.com/d3eot/status/2100115119858741713",
-    "https://x.com/nashi_lifeback/status/2113103056615403866",
-    "https://x.com/etokiko/status/1452562575707676673",
-    "https://x.com/y__fixer/status/2109260272640909625"
+    "https://x.com/yoshikbiz/status/2084848250960724254",
+    "https://x.com/BABYLONBU5TER/status/2128099653900218738"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 8
@@ -298,12 +298,12 @@
    "query": "site:linkedin.com 仮説を立てたあとの「追い」の段（新しい証拠だけを表に足して評価し直す・欺瞞と味方の報告の誤りを疑う・旧日本海軍の情報判断と競合仮説分析の比較）",
    "results": [
     "https://jp.linkedin.com/learning/getting-your-ideas-approved-2/778819",
-    "https://jp.linkedin.com/pulse/学びの窓-64-仮説と想定-誠一郎-眞部-blw1c",
+    "https://jp.linkedin.com/learning/getting-your-ideas-approved-2/778805",
     "https://jp.linkedin.com/posts/takeshi-kiribuchi-ph-d-a08a73187_実験には仮説に取り込めていない事実がある-仮説は更新できない-仮説を立てる-activity-7449942110033678336-vvMG",
-    "https://www.linkedin.com/posts/tojodojo_結果を出し続ける人が-毎日ひそかに回している仮説の立て方-結論から-activity-7425808510002688001-O-ov",
-    "https://www.linkedin.com/pulse/仮説を当てた瞬間が最高に楽しいヤフー小澤隆生cooの問いを立てる原動力-satoshi-ebitani",
+    "https://www.linkedin.com/posts/周平-橋本-a13878217_新規開拓はチャネルの話になりがちだが新しいチャネルを試して次第に反応が鈍化してを-activity-7516369908495138816-6aL5",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7457548178049892352/",
     "https://jp.linkedin.com/learning/sharpening-your-thinking-skills-to-improve-work-quality-and-speed/8039041",
-    "https://jp.linkedin.com/posts/英順-今井-42b847417_新しいことにチャレンジするための勉強はやっぱり楽しい-知らない業界を知る-activity-7497966643478736897-IpT9"
+    "https://jp.linkedin.com/learning/sharpening-your-thinking-skills-to-improve-work-quality-and-speed/8039040"
    ],
    "engines": [
     "ddgs:google"
@@ -320,12 +320,12 @@
     "https://www.facebook.com/groups/1116759978354174/permalink/27409896541947159/",
     "https://www.facebook.com/Language.School.ANC/posts/二兎を追い失った証拠と容疑者-当局が隠した失態-朝日新聞デジタル-httpstcoviulgurxlu/4408947042451913/",
     "https://www.facebook.com/yoshikazu.kanadani/posts/主訴から指導仮説を立て根拠に基づいた療育を実践する療育において大切なのは子どものできないことに対してすぐに指導を始めるのではなくなぜ難しいのかを系統的に考えるこ/4289877211157018/",
-    "https://www.facebook.com/groups/241056665913891/posts/4966228730063304/",
-    "https://www.facebook.com/upsoclenigma.jp/videos/突然すべてが説明できないほど静かになった/1453439442399212/",
-    "https://www.facebook.com/susumu.hasegawa76/videos/20260805-todays-summary-evening-今日は答えを急がず根拠を積み重ねることの大切さを改めて感じました思いつきではなくデータを見て仮説/1958332378473632/"
+    "https://www.facebook.com/susumu.hasegawa76/videos/20260805-todays-summary-evening-今日は答えを急がず根拠を積み重ねることの大切さを改めて感じました思いつきではなくデータを見て仮説/1958332378473632/",
+    "https://www.facebook.com/masumi.yoshida.71/videos/仮説を立て練習わたし実はこう見えて物理数学を専攻してたんですが問題を解く時にと仮定するっていう前提で入ったりするんですよねででで️足の裏にはメカノレセプターと呼/4612716805639610/",
+    "https://www.facebook.com/musashinoacademy/photos/-仮説検証によって採るべき一手を決める-なにをどのように売ればよいか過去の当連載で私はお客様に訊いて決めろと述べましたいわくすべてのことはお客様がご存知なのだか/1638644279525832/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 11
@@ -336,16 +336,16 @@
     "https://sites.mit.edu/fujisue/category/uncategorized/",
     "https://digital.kyodonews.jp/static/feature_daihonei/index.html",
     "https://www.yomiuri.co.jp/column/japanesehistory/20180808-OYT8T50018/",
-    "https://www.wis-jma.go.jp/sataid/nw/WV20210705.Z1330",
-    "https://diamond.jp/articles/-/336739?page=2",
-    "https://gendai.media/articles/-/88218?page=1&imp=0",
     "https://dot.asahi.com/books/articles/-/289360",
+    "https://www.wis-jma.go.jp/sataid/nw/I420261102.Z1230",
+    "https://gendai.media/articles/-/88218?page=1&imp=0",
+    "https://diamond.jp/articles/-/336739?page=2",
     "https://jbpress.ismedia.jp/articles/-/95565",
-    "https://note.com/k_changg/n/nae7c926e7f4a",
-    "https://note.com/ai_thinkingwork/n/n86bb2272a963"
+    "https://note.com/natty_bear4083/n/necdadf2385d7",
+    "https://note.com/i_partners/n/n2c85d514ef39"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -353,39 +353,39 @@
   {
    "query": "仮説を立てたあとの「追い」の段（新しい証拠だけを表に足して評価し直す・欺瞞と味方の報告の誤りを疑う・旧日本海軍の情報判断と競合仮説分析の比較） X 投稿",
    "results": [
-    "https://nikkeijin.densho.org/JA20/reference_ch2_04_false_reports.html",
-    "https://www.youtube.com/watch?v=kZtSAz0xgAQ",
-    "https://www.nids.mod.go.jp/publication/kiyo/pdf/bulletin_j11_1_3.pdf",
-    "https://www.dunneandraby.co.uk/lifestyle/shinjuwankougekiangou-81595/",
-    "https://diamond.jp/articles/-/336739",
+    "https://sites.mit.edu/fujisue/category/uncategorized/",
     "https://digital.kyodonews.jp/static/feature_daihonei/index.html",
-    "https://nais.or.jp/wp-content/uploads/2023/06/Vol17_021-028.pdf",
     "https://www.yomiuri.co.jp/column/japanesehistory/20180808-OYT8T50018/",
-    "https://globe.asahi.com/article/14705620",
-    "https://note.com/natty_bear4083/n/necdadf2385d7"
+    "https://dot.asahi.com/books/articles/-/289360",
+    "https://www.wis-jma.go.jp/sataid/ec/GS260712.Z00",
+    "https://gendai.media/articles/-/88218?page=1&imp=0",
+    "https://diamond.jp/articles/-/336739?page=2",
+    "https://jbpress.ismedia.jp/articles/-/95565",
+    "https://note.com/natty_bear4083/n/necdadf2385d7",
+    "https://www.soc.hit-u.ac.jp/~takujit/tebiki/tebiki2.html"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "follow-up stage competing hypotheses add new evidence re-evaluate deception own reporting errors site:linkedin.com",
    "results": [
-    "https://ca.linkedin.com/in/john-pyrik-6a589062",
     "https://www.linkedin.com/posts/stephen-foley-8045ba248_whatever-you-do-dont-say-auditors-have-activity-7496635080669466625-b_-B",
-    "https://www.linkedin.com/posts/pkriaris_digital-banking-has-changed-a-lot-in-just-activity-7525845360850948096-Kfid",
-    "https://www.linkedin.com/top-content/career/building-career-expertise/critical-thinking-enhancement/",
-    "https://www.linkedin.com/posts/cpainter1_metr-has-been-in-the-news-a-lot-lately-so-activity-7506347542830546946-a0IS",
-    "https://www.linkedin.com/posts/chrisvnicholson_more-than-200-times-a-second-someone-asks-activity-7506822065027608576-kwIJ",
+    "https://www.linkedin.com/posts/nadiatuominen_intelligenceanalysis-crimeanalysis-lawenforcement-activity-7340641337148350465-CZ3t",
+    "https://www.linkedin.com/posts/linus-dahlander-05b510_a-few-weeks-back-i-had-a-discussion-with-activity-7408806924001005570-nbJq",
+    "https://www.linkedin.com/posts/csaba-szabo-b26b9664_%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%A3%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81-%F0%9D%97%9C%F0%9D%98%80-%F0%9D%97%A6%F0%9D%97%B6%F0%9D%97%B0%F0%9D%97%B8-%F0%9D%97%9F%F0%9D%97%B2-activity-7516428079662157825-9_u3",
+    "https://www.linkedin.com/posts/accorp-partners_it-has-recently-come-to-our-attention-that-activity-7440816892375838720-OEsM",
     "https://www.linkedin.com/pulse/procurement-integrity-conflict-interest-fraud-risks-bidder-rashid--cvivc",
-    "https://ca.linkedin.com/in/craigjsilverman",
-    "https://www.linkedin.com/posts/sytaylor_just-in-revolut-just-built-a-research-activity-7497924868802248704-WkYH",
-    "https://www.linkedin.com/in/neelima-verma-data-science"
+    "https://www.linkedin.com/posts/ethel-maimela_investigationtriage-corporateinvestigations-activity-7505916133888364544-b8N2",
+    "https://www.linkedin.com/top-content/finance/auditing-practices-overview/steps-to-manage-end-to-end-audit-assignments/",
+    "https://www.linkedin.com/top-content/career/building-career-expertise/critical-thinking-enhancement/",
+    "https://www.linkedin.com/posts/kubicki-draper_distinguishing-deliberate-deception-from-activity-7533893389570863104-BlDJ"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -399,6 +399,6 @@
   "実例": "記載なし（読んだ28頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 8,
+ "runs": 9,
  "first_researched_at": "2026-11-07T23:55:56.685424+00:00"
 }

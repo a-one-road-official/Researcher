@@ -8,7 +8,7 @@
  ],
  "context": "企業",
  "kind": "market",
- "researched_at": "2026-12-03T06:10:00.647634+00:00",
+ "researched_at": "2026-12-06T05:16:48.777457+00:00",
  "evidence": {
   "手順・やり方": [
    {
@@ -168,6 +168,20 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Hiring signals are underused because reading them well takes more thought than reading a funding announcement. This post covers what job postings actually reveal, the inference mistakes that make people distrust the signal, and how to pull the data programmatically.",
+    "url": "https://renidly.com/blog/hiring-signals-job-postings-data",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "The inference mistakes that ruin the signal",
+    "url": "https://renidly.com/blog/hiring-signals-job-postings-data",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   }
+  ],
   "実例": [
    {
     "quote": "If your stack is Node, the same call, and note the filter keys keep their camelCase form in both languages because they are Live API parameters:",
@@ -315,52 +329,23 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Hiring signals are underused because reading them well takes more thought than reading a funding announcement. This post covers what job postings actually reveal, the inference mistakes that make people distrust the signal, and how to pull the data programmatically.",
-    "url": "https://renidly.com/blog/hiring-signals-job-postings-data",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "The inference mistakes that ruin the signal",
-    "url": "https://renidly.com/blog/hiring-signals-job-postings-data",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/trex_ai/n/n464c7836d02b",
+    "url": "https://note.com/lucky_daphne262/n/n0aedd82619a8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/next_career_jp/n/n7886e2979384",
+    "url": "https://note.com/iwakami_takahiro/n/nd1e4f1ad0ad6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/imprecruitment/n/n82254ebe4955",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/takagi_career/n/n6e9f0013289b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/moto_chro_jinji/n/nb84e8ecd45aa",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nagashimakyo/n/nc034536d537c",
+    "url": "https://note.com/tag/%E6%8E%A1%E7%94%A8%E3%83%9A%E3%83%BC%E3%82%B8",
     "status": "ok",
     "method": "http"
    },
@@ -370,99 +355,134 @@
     "method": "http"
    },
    {
-    "url": "https://www.onecareer.jp/articles/3345",
+    "url": "https://note.com/yutaro_ishii/n/n657611c8a7c4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/n_kawasaki3/n/nf32e2c8bce66",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/otogi_saiyo_koho/n/n737dd943c1fe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.help-note.com/hc/ja/articles/33937437714969-note%E3%81%AB%E6%B1%82%E4%BA%BA%E6%83%85%E5%A0%B1%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B-%E9%80%A3%E6%90%BA%E3%81%A7%E3%81%8D%E3%82%8B%E6%8E%A1%E7%94%A8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%80%E8%A6%A7-ATS%E9%80%A3%E6%90%BA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.jp/n/na66380adc503?cdr=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://saiyo.migi-nanameue.co.jp/posts-1/note_recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.note.com/n/n99a97967b5f2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.querylift.co.jp/blog/qxetp5k-n",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baigie.me/recruit-blog/2024/10/09/midcareer-survey-2024/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://recpr.jp/blog/saiyo-koho-senryaku-3-kuhaku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kizuna-group.jp/nestlab/topic-recruit-jobsearch.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://connect-group.site/knowledge/ai-deck/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://grow-group.jp/archives/30374/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000280.000140336.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/11600000/001319267.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://baigie.me/recruit-blog/2025/03/12/newgrad-survey-2024/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nalevi.mynavi.jp/seeker-trends/21704/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en-gage.net/engage-contents/knowledge/article/?id=recruitment-website",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tracom.co.jp/tralog/job-idea/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creerplus.nobu-n.co.jp/column/recruitment-site-examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indeed.com/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://job.rikunabi.com/contents/company/21862/",
+    "url": "https://workplace.stackexchange.com/questions/74592/job-repeatedly-listed-what-can-i-infer-about-the-position-and-the-company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/infer/jobs",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.s-agent.jp/column/21673",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.reddit.com/r/linkedin/comments/u4a13e/is_there_a_way_to_hide_all_of_the_job_postings_of/",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://shinsotu.com/%E5%B0%B1%E6%B4%BB%E3%81%A7%E4%BC%81%E6%A5%AD%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E5%BE%B9%E5%BA%95%E5%88%86%E6%9E%90%EF%BC%81%E8%A6%8B%E3%82%8B%E3%81%B9%E3%81%8D/",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.facebook.com/WSJ/videos/lots-of-job-seekers-have-a-story-about-postings-that-linger-online-but-never-see/645383344832284/",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://jinzai-tenshokuroot.jp/column/362/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.indeed.com/career-advice/finding-a-job/the-complete-guide-to-researching-a-company",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://job.rikunabi.com/contents/company/2536/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://career-akashi.jp/media/tenshoku-12.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://doda.jp/guide/oubo/kenkyu/",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://doda.jp/guide/oubo/question/023.html",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://coosy.co.jp/blog/recruiting-site-data/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sunagawa-office.jp/2026/09/27/recruitment-strength-and-communication/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://noside-ltd.co.jp/blog/recruit-data/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://vurzel.com/tools/jd-analyzer",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://blog.theinterviewguys.com/ghost-jobs-exposed/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://wildandfreetools.com/blog/how-to-analyze-job-posting-step-by-step/",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.linkedin.com/posts/mpersuitte001_is-there-a-way-to-block-a-specific-company-activity-7370826252120641536-nGLZ",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -470,190 +490,248 @@
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 site:note.com",
    "results": [
-    "https://note.com/trex_ai/n/n464c7836d02b",
-    "https://note.com/next_career_jp/n/n7886e2979384",
-    "https://note.com/imprecruitment/n/n82254ebe4955",
-    "https://note.com/takagi_career/n/n6e9f0013289b",
-    "https://note.com/moto_chro_jinji/n/nb84e8ecd45aa",
-    "https://note.com/nagashimakyo/n/nc034536d537c",
-    "https://note.com/restart_notes25/n/n8c54a60e6f90"
+    "https://note.com/lucky_daphne262/n/n0aedd82619a8",
+    "https://note.com/iwakami_takahiro/n/nd1e4f1ad0ad6",
+    "https://note.com/tag/%E6%8E%A1%E7%94%A8%E3%83%9A%E3%83%BC%E3%82%B8",
+    "https://note.com/sota_career/n/n93ea578f39e8",
+    "https://note.com/yutaro_ishii/n/n657611c8a7c4",
+    "https://note.com/n_kawasaki3/n/nf32e2c8bce66",
+    "https://note.com/interspace/n/ne6931f7dbdb9",
+    "https://note.com/35masataka/n/na7c4ce36e2b1",
+    "https://note.com/tenshoku_pro/n/nf27132488254",
+    "https://note.com/work_with/n/nfa0d5a71309f"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 note",
    "results": [
     "https://note.com/sota_career/n/n93ea578f39e8",
-    "https://note.com/imprecruitment/n/n82254ebe4955",
-    "https://www.onecareer.jp/articles/3345",
-    "https://job.rikunabi.com/contents/company/21862/",
-    "https://www.s-agent.jp/column/21673",
-    "https://shinsotu.com/就活で企業のホームページを徹底分析！見るべき/",
-    "https://jinzai-tenshokuroot.jp/column/362/"
+    "https://note.com/otogi_saiyo_koho/n/n737dd943c1fe",
+    "https://www.help-note.com/hc/ja/articles/33937437714969-note%E3%81%AB%E6%B1%82%E4%BA%BA%E6%83%85%E5%A0%B1%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B-%E9%80%A3%E6%90%BA%E3%81%A7%E3%81%8D%E3%82%8B%E6%8E%A1%E7%94%A8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%80%E8%A6%A7-ATS%E9%80%A3%E6%90%BA",
+    "https://note.com/lucky_daphne262/n/n0aedd82619a8",
+    "https://note.jp/n/na66380adc503",
+    "https://saiyo.migi-nanameue.co.jp/posts-1/note_recruit/",
+    "https://biz.note.com/n/n99a97967b5f2",
+    "https://www.querylift.co.jp/blog/qxetp5k-n",
+    "https://www.mhlw.go.jp/content/11600000/001319267.pdf",
+    "https://note.com/imprecruitment/n/n82254ebe4955"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 やり方",
    "results": [
-    "https://job.rikunabi.com/contents/company/21862/",
-    "https://jp.indeed.com/career-advice/finding-a-job/the-complete-guide-to-researching-a-company",
-    "https://www.s-agent.jp/column/21673",
-    "https://job.rikunabi.com/contents/company/2536/",
-    "https://career-akashi.jp/media/tenshoku-12.html",
-    "https://doda.jp/guide/oubo/kenkyu/",
-    "https://doda.jp/guide/oubo/question/023.html"
+    "https://www.querylift.co.jp/blog/qxetp5k-n",
+    "https://baigie.me/recruit-blog/2024/10/09/midcareer-survey-2024/",
+    "https://recpr.jp/blog/saiyo-koho-senryaku-3-kuhaku",
+    "https://kizuna-group.jp/nestlab/topic-recruit-jobsearch.html",
+    "https://connect-group.site/knowledge/ai-deck/",
+    "https://grow-group.jp/archives/30374/",
+    "https://prtimes.jp/main/html/rd/p/000000280.000140336.html",
+    "https://ahr-lab.jp/recruiting-pr",
+    "https://nalevi.mynavi.jp/seeker-trends/21704/",
+    "https://job.rikunabi.com/contents/company/21862/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 事例",
    "results": [
-    "https://coosy.co.jp/blog/recruiting-site-data/",
-    "https://shinsotu.com/就活で企業のホームページを徹底分析！見るべき/",
-    "https://sunagawa-office.jp/2026/09/27/recruitment-strength-and-communication/",
-    "https://note.com/imprecruitment/n/n82254ebe4955",
+    "https://www.mhlw.go.jp/content/11600000/001319267.pdf",
+    "https://baigie.me/recruit-blog/2025/03/12/newgrad-survey-2024/",
+    "https://nalevi.mynavi.jp/seeker-trends/21704/",
+    "https://recpr.jp/blog/saiyo-koho-senryaku-3-kuhaku",
+    "https://en-gage.net/engage-contents/knowledge/article/?id=recruitment-website",
+    "https://www.tracom.co.jp/tralog/job-idea/",
+    "https://creerplus.nobu-n.co.jp/column/recruitment-site-examples/",
     "https://noside-ltd.co.jp/blog/recruit-data/",
-    "https://jinzai-tenshokuroot.jp/column/362/",
-    "https://www.onecareer.jp/articles/3345"
+    "https://jinjibu.jp/news/detl/24336/",
+    "https://jinzai-tenshokuroot.jp/column/362/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "infer company from job postings",
    "results": [
-    "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
-    "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "https://vurzel.com/tools/jd-analyzer",
-    "https://blog.theinterviewguys.com/ghost-jobs-exposed/",
-    "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "https://wildandfreetools.com/blog/how-to-analyze-job-posting-step-by-step/",
-    "https://www.wrk.com/blog/automate-extraction-company-info-job-postings"
+    "https://www.indeed.com/",
+    "https://workplace.stackexchange.com/questions/74592/job-repeatedly-listed-what-can-i-infer-about-the-position-and-the-company",
+    "https://www.ycombinator.com/companies/infer/jobs",
+    "https://www.reddit.com/r/linkedin/comments/u4a13e/is_there_a_way_to_hide_all_of_the_job_postings_of/",
+    "https://www.facebook.com/WSJ/videos/lots-of-job-seekers-have-a-story-about-postings-that-linger-online-but-never-see/645383344832284/",
+    "https://www.youtube.com/watch?v=t8fdi2Ggxbc&vl=ja",
+    "https://www.linkedin.com/posts/mpersuitte001_is-there-a-way-to-block-a-specific-company-activity-7370826252120641536-nGLZ",
+    "https://builtin.com/",
+    "https://www.careerhound.io/remote/jobs-not-on-indeed/",
+    "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 求人情報・採用ページから会社の実態を読む方法",
    "results": [
-    "https://note.com/trex_ai/n/n464c7836d02b",
-    "https://note.com/next_career_jp/n/n7886e2979384",
-    "https://note.com/imprecruitment/n/n82254ebe4955",
-    "https://note.com/restart_notes25/n/n8c54a60e6f90",
-    "https://note.com/moto_chro_jinji/n/nb84e8ecd45aa",
-    "https://note.com/takagi_career/n/n6e9f0013289b",
-    "https://note.com/nagashimakyo/n/nc034536d537c"
+    "https://note.com/lucky_daphne262/n/n0aedd82619a8",
+    "https://note.com/tag/%E6%8E%A1%E7%94%A8%E3%83%9A%E3%83%BC%E3%82%B8",
+    "https://note.com/sota_career/n/n93ea578f39e8",
+    "https://note.com/tenshoku_pro/n/nf27132488254",
+    "https://note.com/dac_kansai_saiyo/n/n56fb3d06719d",
+    "https://note.com/35masataka/n/na7c4ce36e2b1",
+    "https://note.com/robinson_0822/n/n57139c8a158f",
+    "https://note.com/kigyouannainin/n/n36664ff33901",
+    "https://note.com/otogi_saiyo_koho/n/nf88501f6dc74",
+    "https://note.com/glossy_boar4888/n/nb9f08239855b"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 求人情報・採用ページから会社の実態を読む方法",
    "results": [
-    "https://x.com/ses_yasuhara/status/2090357979472351612",
-    "https://x.com/taku_openagent/status/2108912778165833778",
-    "https://x.com/Barry_teizi55/status/2072425259228438835",
-    "https://x.com/career_bible_/status/2059406295648887292",
-    "https://x.com/yohaku0906/status/2101676546000117863",
-    "https://x.com/chikako_career/status/2112655848711561643",
-    "https://x.com/haru_haru1h/status/2086987440791937293"
+    "https://x.com/HRFreaksYamane",
+    "https://x.com/_moto___/status/2128249097828421917",
+    "https://x.com/arupoki/article/2030972041349005786",
+    "https://x.com/rik_kaki",
+    "https://x.com/shacho_meshi/status/2122956495822217240",
+    "https://x.com/and_shin",
+    "https://x.com/ai_jitan/article/2090194196737171862",
+    "https://x.com/dossun_jack",
+    "https://x.com/nocompany_jp",
+    "https://x.com/chanpinchuman"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 求人情報・採用ページから会社の実態を読む方法",
    "results": [
-    "https://jp.linkedin.com/pulse/企業のlinkedin運用のやり方と事例解説採用営業ブランディングに活かす方法-嘉一-中島-618uc",
-    "https://business.linkedin.com/ja-jp/talent-solutions",
-    "https://www.linkedin.com/help/recruiter/answer/a540857?lang=ja-JP",
-    "https://business.linkedin.com/ja-jp/talent-solutions/post-jobs",
-    "https://jp.linkedin.com/learning/linkedin-premium-quick-tips-23337616/4230412",
-    "https://opportunity.linkedin.com/ja-jp/jobs",
-    "https://www.linkedin.com/pulse/aiで書いた応募書類をaiが読む時代採用のやり方を変える前に会社が決めておく4つのこと-駿介-原-rkigc/"
+    "https://www.linkedin.com/help/linkedin/answer/a513309?lang=ja-JP",
+    "https://www.linkedin.com/help/learning/answer/a507694?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a507508?lang=ja",
+    "https://www.linkedin.com/help/recruiter/answer/a507694?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a1645357?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a512329?lang=ja",
+    "https://www.linkedin.com/help/linkedin/topic/a153003?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a506425?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a1424445?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a508716?lang=ja"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 求人情報・採用ページから会社の実態を読む方法",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://business-auth.facebook.com/business/news/take-the-work-out-of-hiring?locale=ja_JP",
+    "https://ja-jp.facebook.com/business/pages/post-job",
+    "https://developers.facebook.com/products/jobs-on-facebook?locale=ja_JP",
+    "https://www.facebook.com/hr.recruit.jp/",
+    "https://www.facebook.com/help/283774507577507?locale=ja_JP",
+    "https://www.facebook.com/CareerGuideJP/posts/here-is-your-ultimate-guide-to-researching-a-company-%E4%BC%81%E6%A5%AD%E7%A0%94%E7%A9%B6-we-have-put-together-s/4592753737432120/",
+    "https://www.facebook.com/Etypemag/",
+    "https://www.facebook.com/ren59.ogasawara/posts/%E4%B8%89%E4%BA%95%E6%83%85%E5%A0%B1%E3%81%AF%E4%B8%89%E4%BA%95%E7%89%A9%E7%94%A3%E3%81%8C100%E6%8C%81%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AA%E3%81%AE%E3%81%AB%E6%8E%A1%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E3%82%88%E3%82%8B%E3%81%A8%E5%A3%B2%E4%B8%8A%E3%81%AE8%E5%89%B2%E3%81%AF%E4%B8%89%E4%BA%95%E7%89%A9%E7%94%A3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E5%A4%96%E3%81%AE%E3%81%8A%E5%AE%A2%E3%81%95%E3%82%93%E3%81%A7%E3%81%9928%E5%8D%92%E3%81%B8%E6%9C%AC%E7%B7%A8%E3%81%AF%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%81%AEyoutube%E3%81%8B%E3%82%89/1509427077768833/",
+    "https://www.facebook.com/HidetoshiTakano/posts/ai%E3%81%A7%E4%BB%95%E4%BA%8B%E3%81%AF%E7%84%A1%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%8B-%E3%81%93%E3%81%AE%E5%95%8F%E3%81%84%E3%81%AB%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E3%81%AEir%E8%B3%87%E6%96%99%E3%81%A7%E6%AD%A3%E9%9D%A2%E3%81%8B%E3%82%89%E7%AD%94%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%82%82%E3%81%AE%E3%82%92%E7%A7%81%E3%81%AF%E5%88%9D%E3%82%81%E3%81%A6%E8%A6%8B%E3%81%9Fshift2026%E5%B9%B48%E6%9C%88%E6%9C%9F-%E7%AC%AC2%E5%9B%9B%E5%8D%8A%E6%9C%9F%E6%B1%BA%E7%AE%97%E8%B3%87%E6%96%99-6%E3%83%9A%E3%83%BC%E3%82%B8%E7%9B%AE%E3%82%92%E9%96%8B%E3%81%84%E3%81%9F/10164393305092459/",
+    "https://www.facebook.com/groups/1144414008237115/posts/1288512663827248/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 note 社長",
    "results": [
-    "https://note.com/yoshi1456/n/ne0b285061612",
-    "https://note.com/trex_ai/n/n464c7836d02b",
-    "https://www.onecareer.jp/articles/3345",
-    "https://job.rikunabi.com/contents/company/21862/",
-    "https://shinsotu.com/就活で企業のホームページを徹底分析！見るべき/",
-    "https://jinzai-tenshokuroot.jp/column/362/",
-    "https://next.rikunabi.com/tenshokuknowhow/checking-company-reality/"
+    "https://note.com/sota_career/n/n93ea578f39e8",
+    "https://biz.note.com/n/n99a97967b5f2",
+    "https://www.help-note.com/hc/ja/articles/35517346279833-%E6%8E%A1%E7%94%A8%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%84%E3%83%BC%E3%83%AB-%E6%8E%A1%E7%94%A8%E4%BF%82%E9%95%B7-%E3%81%AE%E6%B1%82%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%AE%E4%B8%80%E8%A6%A7%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "https://note.jp/n/na66380adc503",
+    "https://biz.note.com/n/n1169ea18b8be",
+    "https://mytalent.jp/lab/s_recruitment_seo/",
+    "https://saas-job.com/note-career/",
+    "https://jinji.ejinzai.jp/jinji/note-recruit/",
+    "https://saiyo.migi-nanameue.co.jp/posts-1/note_recruit/",
+    "https://jinzai-tenshokuroot.jp/column/362/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 X 投稿",
    "results": [
-    "https://note.com/stoneweb_sns/n/ne38914068f4d",
-    "https://media.boosttech.jp/sns/x-corporate-operation-guide/",
-    "https://www.xserver.ne.jp/bizhp/how-to-make-recruitment-site/",
-    "https://sharefull.com/content/business/20188/",
-    "https://jinzai-tenshokuroot.jp/column/362/",
-    "https://jp.indeed.com/career-advice/finding-a-job/the-complete-guide-to-researching-a-company",
-    "https://jp.indeed.com/求人広告/c/info/what-contents-should-be-on-the-hiring-page"
+    "https://ha-lu.jp/column/x-recruitment",
+    "https://fixit.co.jp/insights/recruitment-sns-case-studies/",
+    "https://whom-hr.co.jp/uncategorized/recruitment-sns/",
+    "https://rikuruba.jp/media/shukatsu-sns-mirareru-x-instagram-chuui/",
+    "https://ats.atcompany.jp/recruiting/2589/",
+    "https://www.works-i.com/research/labour/column/roundup/detail033.html",
+    "https://www.sansokan.jp/mng/keiei-column/060/",
+    "https://kyusyokusyasokyaku-no-madoguchi.com/column/recruitment-sns-marketing/",
+    "https://senojimu.net/news/3359.html",
+    "https://jinzai-tenshokuroot.jp/column/362/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "infer company from job postings site:linkedin.com",
    "results": [
-    "https://uk.linkedin.com/company/infer-app",
+    "https://www.linkedin.com/posts/peter-a-44b095181_how-can-i-block-companies-and-job-adverts-activity-7285353445836947458-GLoQ",
+    "https://www.linkedin.com/posts/mpersuitte001_is-there-a-way-to-block-a-specific-company-activity-7370826252120641536-nGLZ",
+    "https://www.linkedin.com/company/infer-solutions",
+    "https://www.linkedin.com/posts/lincolnrussian_jobsearchtips-linkedinhacks-careeradvice-activity-7386825950522564608-ojVs",
+    "https://www.linkedin.com/posts/jordanmazer_most-jobs-arent-posted-on-linkedin-heres-activity-7381330182722408448-FfLp",
     "https://www.linkedin.com/company/infer-so",
-    "https://www.linkedin.com/company/inferifi",
-    "https://in.linkedin.com/company/infer-solutions",
-    "https://in.linkedin.com/company/inferindia",
-    "https://sg.linkedin.com/jobs/jogs-infer-jobs",
-    "https://business.linkedin.com/hire/resources/talent-acquisition/how-to-use-linkedin-recruiter"
+    "https://www.linkedin.com/company/infer-inc-",
+    "https://www.linkedin.com/pulse/you-applying-job-doesnt-exist-what-seekers-need-know-growing-4nnnc",
+    "https://www.linkedin.com/top-content/career/job-search-strategies/how-to-find-tech-jobs-on-linkedin/",
+    "https://www.linkedin.com/posts/jordancarver_most-people-filter-linkedin-jobs-to-past-activity-7457430699713929216-pKmv"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ26頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 27,
+ "runs": 28,
  "first_researched_at": "2026-11-05T04:38:24.140781+00:00"
 }

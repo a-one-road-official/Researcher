@@ -334,7 +334,7 @@
   - 「Real‑World Example: Turning a Vague Posting into a Winning Application」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
   - 「Insert concrete examples—e.g., “Led a cross‑functional team of 5 to deliver project X two weeks ahead of schedule.”」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
   - 「Add at least one quantified soft‑skill example.」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
-- 突き合わせ・推定：記載なし（読んだ26頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
 
 ## 統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方（how to use Japanese government statistics time series）
 - 文脈：統計
@@ -3530,7 +3530,7 @@
   - 「. One account reaches 100+ third-party data sources, OneScan runs your input across the sources you choose and keeps attribution on every result so you can grade each provider properly, Cases in Forensic Mode keep the search history behind every grade, shared team Cases make calibration easy, and SargeBot can draft a PDF report that you verify, grade and sign.」（https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/）
   - 「OSINT investigation guides, case studies and tooling deep-dives from the UserSearch team.」（https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/）
   - 「Here are some examples of Admiralty Code ratings and subsequent actions to be taken:」（https://kravensecurity.com/source-reliability-and-information-credibility/）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
 
 ## e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ）（e-Stat practical search techniques statistical code metadata notes）
 - 文脈：探し先・書き手
@@ -8801,6 +8801,7 @@
   - 「A fiscal period-end is not the date investors learned the result. The release or filing timestamp is the important boundary. Prices, analyst estimates, ownership filings and sector classifications also need their own availability treatment.」（https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead）
   - 「Only roughly, and not reliably. Applying a fixed two or three month lag to period-end dates is the common quant workaround, but S&P Capital IQ found static lags cannot replicate true point-in-time results because filing timelines vary by region, company size, and period. The lag trades one set of errors for another.」（https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions）
 - 失敗・落とし穴：
+  - 「Survivorship Bias: Definition, WWII Plane Example — CASRAI」（https://casrai.org/guides/survivorship-bias）
   - 「バックテストの過剰適合：代償を払う前に罠を見抜く | Obside」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
   - 「本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
   - 「古典的なバイアス：生存者バイアスとルックアヘッド」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
@@ -8815,8 +8816,8 @@
   - 「Survivorship bias can also be attributed to a fundamental misunderstanding of cause and effect, specifically concerning the concept of」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Being aware of survivorship bias and understanding how it can impact your judgment and decision-making is critical to ensure you're practicing critical thinking and making the best possible decisions for yourself.」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「As we’ve explored, survivorship bias can impact individuals across several domains; thus, awareness can ensure better product decisions, financial investments, or scientific conclusions. Developing biases is an unavoidable human trait, but taking our time to challenge them is necessary to ensure that we make the best decision we possibly can.」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「Once they are aware of survivorship bias, individuals can practice avoiding it in several ways.」（https://thedecisionlab.com/biases/survivorship-bias）
 - 実例：
+  - 「Survivorship Bias: Definition, WWII Plane Example — CASRAI」（https://casrai.org/guides/survivorship-bias）
   - 「本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
   - 「その力は、結果に恋をする前に適用することにあります」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
   - 「そして、いかなる結果も見る前に、その好みを抱いておいてください」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
@@ -8831,7 +8832,6 @@
   - 「Example 1 – Financial Systems」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Survivorship bias can be examined more specifically in the case of mutual funds. A mutual fund is a financial vehicle that pools money collected from investors and is managed by a professional fund manager. Fund managers take that money and invest in things like stocks, bonds, and other assets.」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Example 2 – Medical Research」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「Example 1 - Financial systems」（https://thedecisionlab.com/biases/survivorship-bias）
 
 ## AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ）（auditing AI chat output fabricated statistics verification）
 - 文脈：検証
@@ -9789,6 +9789,14 @@
   - 「登記独特の用語で、日本語的に美しくないように感じるかもしれませんが、法務局に確認したところ、“公告する方法”なので、“○○に掲載する”という表現になるそうです」（http://www.aceconsulting.co.jp/article/15109782.html）
   - 「かつて、「官報に公告する」という書き方だと登記が通らず、補正になった事があります」（http://www.aceconsulting.co.jp/article/15109782.html）
 - 失敗・落とし穴：
+  - 「決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「移行計画を立てる際には次の点に注意してください」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「ホームページで決算公告を行いたいのですが、注意点があったら教えてください」（https://j-net21.smrj.go.jp/solution/qa/accounting/Q0536.html）
+  - 「第30話 賄賂はダメ!!」（https://j-net21.smrj.go.jp/solution/qa/accounting/Q0536.html）
+  - 「決算公告の方法を費用のかからないホームページにしようと考えているのですが、何か注意すべき点や、デメリットはあるのでしょうか？」（https://j-net21.smrj.go.jp/solution/qa/accounting/Q0536.html）
+  - 「決算公告以外を行わないのであれば問題ありませんが、合併など決算公告以外の公告を行う必要が出てきた場合は、注意が必要です」（https://j-net21.smrj.go.jp/solution/qa/accounting/Q0536.html）
+  - 「公告の範囲によって定款の変更の有無が異なっていきますので、注意してください」（https://j-net21.smrj.go.jp/solution/qa/accounting/Q0536.html）
   - 「会社が株主から自己株式を取得する方法と注意点」（https://www.fioluna-office.jp/2022/02/22/densikoukoku/）
   - 「官報に掲載する方法を選択する場合、定款の記載に注意が必要です」（http://www.aceconsulting.co.jp/article/15109782.html）
   - 「最後になりますが、公告に限らずインターネットに情報を掲載する際は、セキュリティーに細心の注意を払いましょう」（http://www.aceconsulting.co.jp/article/15109782.html）
@@ -9796,30 +9804,22 @@
   - 「Movable Type移行の5ステップ｜記事の移し方と注意点」（https://lassic.co.jp/media/column/electronic-public-notice/）
   - 「Q2-6.決算を電子公告（電磁的計算書類の開示を含む）でする際の注意点はなんですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
   - 「なお法令により、巡回調査は取得に１回失敗しても３つの異なるプロバイダを切り替えながらシステムによる自動調査と人間による手動調査で計６回アクセスして確認するようになっています」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「ただし、決算公告は他の公告と違い、5年間の掲載が求められていますので注意が必要です」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「この際、管理者パスワードが原因で結合できない場合には管理者パスワードを教えていただく必要がございますので、ご注意ください」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「調査結果通知書作成の際、暗号化を解除するために管理者パスワードを教えていただく必要がございますので、ご注意ください」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「調査終了日にご注意いただき、もしも公告ファイルを掲載しているｗｅｂサーバを自社で管理しているのであれば、調査期間中にメンテナンスが入らないようにサーバ管理者にご相談いただくだけで、中断の可能性はかなり低くなります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/denshi-koukoku-touki/）
-  - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/denshi-koukoku-touki/）
-  - 「官報公告を利用する際の注意点は、後述する電子公告に比べて費用がかかることです」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
-  - 「新聞公告を利用する際の注意点は、他の公告方法に比べて費用が高額になることです」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
 - 実例：
-  - 「例えば株式会社であれば、事業年度終了後に決められた期間内に決算報告書を公告しなければいけません」（https://www.fioluna-office.jp/2022/02/22/densikoukoku/）
-  - 「公告をする方法として以下の３つの方法があります（株式会社のケース）」（https://www.fioluna-office.jp/2022/02/22/densikoukoku/）
-  - 「しかし、決算公告などは、公告をしなくても実際に罰則が科せられたことはないと言われているので、実務上弊害がなければ、公告をしないケースが圧倒的に多いのが現実です」（http://www.aceconsulting.co.jp/article/15109782.html）
-  - 「会社が公告をする場面はいくつかあり、例えば」（https://www.fukuoka-shihousyoshi.jp/column/9093）
-  - 「例えば、会社の合併や分割をしたい場合に、債権者保の護を目的として公告をします」（https://www.fukuoka-shihousyoshi.jp/column/9093）
-  - 「例えば公告方法を官報公告にしている会社が合併をする場合、」（https://www.fukuoka-shihousyoshi.jp/column/9093）
-  - 「*2 Japan External Trade Organization (JETRO) website, "Setting Up Business in Japan (Model Case Commentary)." (」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「(in case with property contributed in kind)」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「(i) in cases where the total value specified in the articles of incorporation with respect to the property except for money and promising to be transferred after the formation of stock companies (hereinafter referred to as “Property Contributed in Kind, etc.”) does not exceed 5,000,000 yen;」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「(ii) in cases where the value specified in the articles of incorporation with a market price does not exceed the value as the market price; and」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「In cases where a Stock Company to be incorporated is a Company with Board of Directors, there must be three or more Directors at Incorporation (Article 39, paragraph (1) of Companies Act).」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「In case without a board of directors, the following methods are deemed to be acceptable:」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「In case where any of the methods above is not used, all the directors at incorporation is to be the representative directors at incorporation (Article 349, paragraph (1) of Companies Act).」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「The Directors at Incorporation (referring to the Directors at Incorporation and Company Auditor at Incorporation in cases where the Stock Company to be incorporated is a Company with Company Auditor(s)) must investigate the following matters without delay after their election (Article 46, paragraph (1) of Companies Act):」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「(i) that, with respect to the Property Contributed in Kind, etc. in the cases listed in Article 33, paragraph (10), item (i) or item (ii) (if listed in item (ii), limited to the securities under such item), the value specified in the articles of incorporation is reasonable;」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「本記事では、URLが変わる主なケース・変更登記の手順と費用・5年保存義務との関係・よくある誤解を実務目線で整理します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「ケース1：ドメイン変更（社名変更・ブランドリニューアル）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「ケース2：ページパスの変更（サイトリニューアル）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「ケース3：HTTPからHTTPSへのSSL化」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「ケース4：サーバー移行・クラウド移行」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「ケース5：M&A・グループ再編による吸収合併」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「例：`https://example.co.jp/koukoku/`」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「例：`https://example.co.jp/`」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「実務上、決算公告に使用しているURLが変わるケースはさまざまです」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「社名変更やグループ再編に伴い、ドメインを変更するケースです」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「例：`https://example.co.jp/ir/koukoku.html` → `https://example.co.jp/disclosure/announcement/`」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「一方、トップページ（`https://example.co.jp/`）を登記していれば、ページパスが変わっても変更登記は不要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「ただし、サーバー側で自動的に `http://` から `https://` へリダイレクトが設定されている場合、実務上すぐに問題が顕在化するケースは多くありません」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「ただし、自動リダイレクトが設定されていて実際のアクセスに支障がない場合、実務上すぐに問題となるケースは多くありません」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
+  - 「グループ会社を統括する法務担当者が一括で代行するケースもありますが、各法人の申請は独立して行う必要があります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-url-henko/）
 
 ## 統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針）（statistical revision policy guidelines error correction magnitude routine methodological revisions ESS handbook）
 - 文脈：推定

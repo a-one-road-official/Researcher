@@ -8,36 +8,8 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-03T06:11:01.486482+00:00",
+ "researched_at": "2026-12-06T04:58:31.173333+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "Notorious mistakes that investigative reporters make with numbers include trying to calculate percentages by adding or subtracting from other percentage values. (A drop in successful prosecutions from 12% to 7%, for example, is",
-    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Experts note that numbers in the billions are used so commonly in the media that both reporters and readers can lose the sense of how vast these figures are. Some perspective: one million seconds represent just 11 days, but one billion seconds equals almost 32 years. It is also surprisingly easy to confuse millions and billions in financial statements. Dowdell cited a recent case in which",
-    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In a fun case from 2021, National Public Radio",
-    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism — Lessons Learned: 10 Common Mistakes in Data Journalism Global Investigative Journalism Network (GIJN) https://gijn.org > stories > 10-commo...",
-    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": ", who teaches data visualization and research methods at the University of California, Berkeley’s Graduate School of Journalism, and",
@@ -80,14 +52,6 @@
     "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "pass": 3,
     "first_seen": "2026-11-06"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": ", plus the New Year’s Day suicide bombing incident in Las Vegas, and also underestimated the number of controversial vehicles sold.)",
-    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
    }
   ],
   "失敗・落とし穴": [
@@ -199,159 +163,195 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": ", plus the New Year’s Day suicide bombing incident in Las Vegas, and also underestimated the number of controversial vehicles sold.)",
+    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism — Lessons Learned: 10 Common Mistakes in Data Journalism Global Investigative Journalism Network (GIJN) https://gijn.org > stories > 10-commo...",
+    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Notorious mistakes that investigative reporters make with numbers include trying to calculate percentages by adding or subtracting from other percentage values. (A drop in successful prosecutions from 12% to 7%, for example, is",
+    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Experts note that numbers in the billions are used so commonly in the media that both reporters and readers can lose the sense of how vast these figures are. Some perspective: one million seconds represent just 11 days, but one billion seconds equals almost 32 years. It is also surprisingly easy to confuse millions and billions in financial statements. Dowdell cited a recent case in which",
+    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In a fun case from 2021, National Public Radio",
+    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.bop.gov/",
+    "url": "https://note.com/honnou_switch/n/n578afd63005c",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/ikeppasan/n/ne59dda95052e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.fdc.myflorida.com/OffenderSearch/InmateInfoMenu.aspx",
+    "url": "https://note.com/grayrat/n/nf64adffb9ba0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rapid_pika6189/n/nbfcd6ee70987",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/moritomokyan/n/n8549d50bb719",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tachibanaichiro/n/n83efdb8f118f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shiny_oxalis335/n/n9e02ee8daecc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yukiyanai.github.io/jp/classes/stat2/contents/slides/stat2_slides_topic10_pub.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/tag/%E7%B5%B1%E8%A8%88%E5%AD%A6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2018/wp18j06.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/blogs/blog_entries/view/397812/af04da7a8e73b12a68ab0000ce9eb27d?frame_id=859130",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/12/14926",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.bop.gov/inmateloc/?os=vb.&ref=app",
+    "url": "https://bellcurve.jp/statistics/course/9427.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.justice.gov/action-center/locate-prison-inmate-or-sex-offender",
+    "url": "https://www.jmp.com/ja/statistics-knowledge-portal/t-test/two-sample-t-test",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.fdc.myflorida.com/",
+    "url": "https://smart-analytics.jp/learning/analysis-guide/t-test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heisei-u.ac.jp/ba/fukui/pdf/apstattext05.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://yoshi-mjm.github.io/stat_jamovi/ch03-ttest.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/statistical-significance-tests-way-compare-data-populations?tl=ja",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.usa.gov/prisoner-records",
+    "url": "https://www.statweb.jp/method",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/techsupport/comments/c3c0lb/twitter_and_phub_sites_wont_properly_load_on_my/",
+    "url": "https://researchmap.jp/blogs/blog_entries/view/81030/15be77e4ecc721f14106ea4466a8222c?page_id=180291",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://seijo-e.city-iwata.ed.jp/json/blogs/saveLikeJson/2/7/4114",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.reddit.com/r/SummertimeSaga/",
+    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/13chousakekkahoukoku/data/research-report/chart_j.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94483/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://crd.ndl.go.jp/reference/entry/reference/show?id=1000244019&page=ref_view&type=reference&ldtl=1&pg=43&fi=3_%E6%96%87%E7%8C%AE%E7%B4%B9%E4%BB%8B%206_0%202_3%205_%E7%A4%BE%E4%BC%9A%E4%BA%BA%208_23&mcmd=25",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prsa.org/article/how-data-can-misinform---even-when-accurate-FEB26",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/how-do-you-edit-a-story-built-on-data-when-youre-not-a-data-specialist-yourself/1533646665471096/",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.reddit.com/r/nsfwasmr/comments/14onlwl/mamamoldova_yunya_removed_phub_videos/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://forums.digitalpoint.com/forums/services.60/",
+    "url": "https://baekdal.com/article/how-accurate-data-was-turned-into-misleading-articles-by-the-government-and-the-press",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/CharliDamelio654/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.reddit.com/r/BaddieWithAFatty/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://fightingillini.com/sports/football",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fightingillini.com/sports/mens-basketball",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fightingillini.com/sports/womens-volleyball/stats/2026",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fightingillini.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fightingillini.com/sports/2015/7/18/football_alltimerosters",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fightingillini.com/sports/cheerleading",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scrabblewordfinder.org/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scrabblewordfinder.org/scrabble-words-with/j/and/z",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scrabblewordfinder.org/scrabble-words-with/x/and/z",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scrabblewordfinder.org/2-letter-words-with/z",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scrabblewordfinder.org/3-letter-words-with/x",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scrabblewordfinder.org/words-that-end-in/xi",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bleacherreport.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bleacherreport.com/nfl",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bleacherreport.com/uva-basketball",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bleacherreport.com/tennessee-volunteers-football",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bleacherreport.com/articles/25513341-wwe-raw-winners-live-grades-reaction-and-highlights-october-19",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bleacherreport.com/articles/25521018-2026-week-9-college-football-predictions-every-game",
-    "status": "ok",
+    "url": "https://gijn.org/stories/telling-human-stories-behind-data/",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -360,238 +360,226 @@
   {
    "query": "データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手） site:note.com",
    "results": [
-    "https://www.bop.gov/",
-    "https://www.fdc.myflorida.com/OffenderSearch/InmateInfoMenu.aspx",
-    "https://www.bop.gov/inmateloc/?os=vb.&ref=app",
-    "https://www.justice.gov/action-center/locate-prison-inmate-or-sex-offender",
-    "https://www.fdc.myflorida.com/",
-    "https://www.usa.gov/prisoner-records",
-    "https://www.miamidade.gov/global/service.page?Mduid_service=ser1491494549439906",
-    "https://www.inmateaid.com/prisons/florida/federal-detention-center-fdc-miami-ice",
-    "https://departmentofcorrections.org/inmate-search/",
-    "https://www.jailexchange.com/federal-prisons/florida/fdc-miami/inmatesearch"
+    "https://note.com/honnou_switch/n/n578afd63005c",
+    "https://note.com/ikeppasan/n/ne59dda95052e",
+    "https://note.com/grayrat/n/nf64adffb9ba0",
+    "https://note.com/rapid_pika6189/n/nbfcd6ee70987",
+    "https://note.com/moritomokyan/n/n8549d50bb719",
+    "https://note.com/tachibanaichiro/n/n83efdb8f118f",
+    "https://note.com/alert_hyssop1862/n/nfc3f8b223a0e"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
-   "n_hits": 20
+   "n_hits": 7
   },
   {
    "query": "データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手） note",
    "results": [
-    "https://www.reddit.com/r/techsupport/comments/c3c0lb/twitter_and_phub_sites_wont_properly_load_on_my/",
-    "https://www.reddit.com/r/SummertimeSaga/",
-    "https://www.reddit.com/r/nsfwasmr/comments/14onlwl/mamamoldova_yunya_removed_phub_videos/",
-    "https://forums.digitalpoint.com/forums/services.60/",
-    "https://www.reddit.com/r/CharliDamelio654/",
-    "https://www.reddit.com/r/BaddieWithAFatty/",
-    "https://www.microsoft.com/en-us/",
-    "https://www.microsoft.com/",
-    "https://account.microsoft.com/account",
-    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365"
+    "https://note.com/shiny_oxalis335/n/n9e02ee8daecc",
+    "https://yukiyanai.github.io/jp/classes/stat2/contents/slides/stat2_slides_topic10_pub.pdf",
+    "https://note.com/tag/%E7%B5%B1%E8%A8%88%E5%AD%A6",
+    "https://www.boj.or.jp/research/wps_rev/wps_2018/wp18j06.htm",
+    "https://researchmap.jp/blogs/blog_entries/view/397812/af04da7a8e73b12a68ab0000ce9eb27d?frame_id=859130",
+    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/12/14926",
+    "https://ehm-yuge-h.esnet.ed.jp/json/blogs/saveLikeJson/1/108/7212",
+    "https://www.lifescience.co.jp/yk/ronbun.pdf",
+    "https://www.jschild.or.jp/wp-content/uploads/2023/12/%E9%88%B4%E6%9C%A8%E7%BE%8E%E6%9E%9D%E5%AD%90%E5%85%88%E7%94%9F-%E3%80%8E%E5%B0%8F%E5%85%90%E4%BF%9D%E5%81%A5%E7%A0%94%E7%A9%B6%E3%80%8F%E8%AC%9B%E6%BC%94%E6%8A%84%E9%8C%B2%EF%BC%88%E7%AC%AC82%E5%B7%BB1%E5%8F%B7%EF%BC%890016-0023.pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手） やり方",
    "results": [
-    "https://fightingillini.com/sports/football",
-    "https://fightingillini.com/sports/mens-basketball",
-    "https://fightingillini.com/sports/womens-volleyball/stats/2026",
-    "https://fightingillini.com/",
-    "https://fightingillini.com/sports/2015/7/18/football_alltimerosters",
-    "https://fightingillini.com/sports/cheerleading",
-    "https://store.fightingillini.com/collections/womens",
-    "https://fightingillini.com/sports/football/roster/kaden-feagin/15774",
-    "https://store.fightingillini.com/collections/nike",
-    "https://fightingillini.com/sports/football/stats/2025/"
+    "https://www.youtube.com/watch?v=jh4dyBfl17k",
+    "https://bellcurve.jp/statistics/course/9427.html",
+    "https://www.jmp.com/ja/statistics-knowledge-portal/t-test/two-sample-t-test",
+    "https://smart-analytics.jp/learning/analysis-guide/t-test/",
+    "https://www.heisei-u.ac.jp/ba/fukui/pdf/apstattext05.pdf",
+    "https://yoshi-mjm.github.io/stat_jamovi/ch03-ttest.html",
+    "https://jp.linkedin.com/pulse/statistical-significance-tests-way-compare-data-populations?tl=ja",
+    "https://qiita.com/JMP_Japan/items/ad242c996c468865c5a0",
+    "https://katosei.jsbba.or.jp/view_html.php?aid=1196",
+    "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/"
    ],
    "engines": [
     "ddgs:google",
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 16
   },
   {
    "query": "データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手） 事例",
    "results": [
-    "https://scrabblewordfinder.org/",
-    "https://scrabblewordfinder.org/scrabble-words-with/j/and/z",
-    "https://scrabblewordfinder.org/scrabble-words-with/x/and/z",
-    "https://scrabblewordfinder.org/2-letter-words-with/z",
-    "https://scrabblewordfinder.org/3-letter-words-with/x",
-    "https://scrabblewordfinder.org/words-that-end-in/xi",
-    "https://scrabblewordfinder.org/words-that-starts-and-ends-with-the-same-letter",
-    "https://scrabblewordfinder.org/two-letter-scrabble-words",
-    "https://scrabblewordfinder.org/words-with-friends-cheat",
-    "https://scrabblewordfinder.org/scrabble-words-with/q/and-no/u"
+    "https://www.statweb.jp/method",
+    "https://yukiyanai.github.io/jp/classes/stat2/contents/slides/stat2_slides_topic10_pub.pdf",
+    "https://www.boj.or.jp/research/wps_rev/wps_2018/wp18j06.htm",
+    "https://note.com/shiny_oxalis335/n/n9e02ee8daecc",
+    "https://researchmap.jp/blogs/blog_entries/view/81030/15be77e4ecc721f14106ea4466a8222c?page_id=180291",
+    "https://seijo-e.city-iwata.ed.jp/json/blogs/saveLikeJson/2/7/4114",
+    "https://www.nier.go.jp/13chousakekkahoukoku/data/research-report/chart_j.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94483",
+    "https://crd.ndl.go.jp/reference/entry/reference/show?id=1000244019&page=ref_view&type=reference&ldtl=1&pg=43&fi=3_%E6%96%87%E7%8C%AE%E7%B4%B9%E4%BB%8B%206_0%202_3%205_%E7%A4%BE%E4%BC%9A%E4%BA%BA%208_23&mcmd=25",
+    "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 16
   },
   {
    "query": "GIJN data reporting don'ts misleading numbers",
    "results": [
-    "http://bleacherreport.com/",
-    "https://bleacherreport.com/nfl",
-    "https://bleacherreport.com/uva-basketball",
-    "https://bleacherreport.com/tennessee-volunteers-football",
-    "https://bleacherreport.com/articles/25513341-wwe-raw-winners-live-grades-reaction-and-highlights-october-19",
-    "https://bleacherreport.com/articles/25521018-2026-week-9-college-football-predictions-every-game",
-    "https://bleacherreport.com/articles/25521342-bleacher-reports-expert-week-8-2026-nfl-picks",
-    "https://bleacherreport.com/college-football",
-    "https://bleacherreport.com/articles/25535834-new-daniel-jones-rumors-uncover-buzz-surrounding-qbs-surprising-colts-release-during-nfl-season",
-    "https://bleacherreport.com/articles/25510124-bleacher-reports-expert-week-6-2026-nfl-picks"
+    "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
+    "https://www.prsa.org/article/how-data-can-misinform---even-when-accurate-FEB26",
+    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/how-do-you-edit-a-story-built-on-data-when-youre-not-a-data-specialist-yourself/1533646665471096/",
+    "https://baekdal.com/article/how-accurate-data-was-turned-into-misleading-articles-by-the-government-and-the-press",
+    "https://gijn.org/stories/telling-human-stories-behind-data/",
+    "https://americanpressinstitute.org/challenges-data-journalism/",
+    "https://onlinejournalismblog.com/2025/09/30/how-to-not-write-about-numbers/",
+    "https://www.reportingwithnumbers.com/",
+    "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/"
    ],
    "engines": [
     "ddgs:bing",
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 14
   },
   {
    "query": "site:note.com データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手）",
    "results": [
-    "https://x.com/Tommyutah_/status/2045165192267616341",
-    "https://x.com/kathy_Condon",
-    "https://x.com/billpalmsprings",
-    "https://x.com/hashtag/palmspringsrealtors",
-    "https://x.com/TheKimberJames/status/2085871473823301874",
-    "https://x.com/feedmeyourseed/status/1685144360646852608",
-    "https://x.com/TrixieUpdates/status/2127753630056849658"
+    "https://note.com/honnou_switch/n/n578afd63005c",
+    "https://note.com/grayrat/n/nf64adffb9ba0",
+    "https://note.com/ikeppasan/n/ne59dda95052e",
+    "https://note.com/miiichii/n/n4e791a2fa254",
+    "https://note.com/alert_hyssop1862/n/nfc3f8b223a0e",
+    "https://note.com/tachibanaichiro/n/n83efdb8f118f",
+    "https://note.com/kamokita/n/n46705dccb70b"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手）",
    "results": [
-    "https://www.psychforums.com/compulsion-to-perform-oral-sex-warning-might-offend/topic10339.html",
-    "https://www.psychforums.com/sexuality-forum-f234/",
-    "https://www.psychforums.com/sexual-addiction/",
-    "https://www.psychforums.com/sexual-abuse-incest/topic61137.html",
-    "https://www.psychforums.com/sexual-addiction-forum-f170/",
-    "https://www.psychforums.com/enjoying-my-uncle-touching-my-inappropriately/topic61137.html",
-    "https://www.psychforums.com/sexual-dysfunctions/topic143146.html",
-    "https://www.psychforums.com/sexual-abuse-incest/topic65252.html",
-    "https://www.psychforums.com/i-used-my-brother-s-sleeping-hand-to-touch-myself-help/topic65252.html",
-    "https://www.psychforums.com/addicted-to-gay-masturbation-sexually-confused/topic83900.html"
+    "https://x.com/ysdkz",
+    "https://x.com/hanimaru_draix/status/2120834015968338423",
+    "https://x.com/nkinvestigation",
+    "https://x.com/morihiroaki/status/2004172039477989594",
+    "https://x.com/antonio_bomb3/status/2105805295998075280",
+    "https://x.com/shiroibousi/status/2087141305759707364",
+    "https://x.com/y__fixer/status/2109260260624175612",
+    "https://x.com/saito_kentaro_/status/2120151733682749780"
    ],
    "engines": [
     "ddgs:google",
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 8
   },
   {
    "query": "site:linkedin.com データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手）",
    "results": [
-    "https://www.indeed.com/q-Facility-Security-Officer-l-Marshville,-NC-jobs.html",
-    "https://www.privatesecurity.reviews/state/north-carolina/marshville",
-    "https://www.indeed.com/q-firearm-range-safety-officer-l-marshville,-nc-jobs.html",
-    "http://www.partypop.com/Security-Services/Union/NC/local-city-listings/179/3209",
-    "https://www.glassdoor.com/Job/marshville-armed-security-guard-jobs-SRCH_IL.0,10_IC1138659_KO11,31.htm",
-    "https://www.bizapedia.com/nc/union-county-crime-stoppers-inc.html",
-    "https://www.marshville.org/1242/Police-Department",
-    "https://officer.app/law-enforcement-agencies/north-carolina/marshville-police-department",
-    "https://www.salary.com/research/salary/listing/armed-security-officer-salary/marshville-nc",
-    "https://jooble.org/jdp/7455491659399844568"
+    "https://jp.linkedin.com/posts/chika-muramatsu-904590b1_using-news-and-social-media-to-predict-stock-activity-6965324465836539904-OTAu",
+    "https://www.linkedin.com/company/global-investigative-journalism-network",
+    "https://de.linkedin.com/showcase/gijn-deutsch/",
+    "https://id.linkedin.com/pulse/gijns-substack-how-investigated-global-investigative-journalism-ne-hinae?tl=id",
+    "https://jp.linkedin.com/pulse/data-storytelling-how-turn-numbers-insights-drive-action-ajuruchi-pybxf?tl=ja",
+    "https://jp.linkedin.com/pulse/data-storytelling-making-numbers-come-life-rabea-sultana-3li1e?tl=ja",
+    "https://www.linkedin.com/posts/hiroaki-mori-05406940_平均年収4000万円-平均値の落とし穴花巻東高校卒業生の平均年収から学ぶデータ-activity-7314409032130170880-X0UB",
+    "https://jp.linkedin.com/pulse/data-storytelling-how-turn-numbers-narratives-drive-adebola-a--weynf?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手）",
    "results": [
-    "https://en.wikipedia.org/wiki/2026_Georgia_Tech_Yellow_Jackets_football_team",
-    "https://en.wikipedia.org/wiki/Georgia_Tech_Yellow_Jackets",
-    "https://cfbstats.com/2026/team/255/roster.html",
-    "https://ramblinwreck.com/sports/m-footbl",
-    "https://ramblinwreck.com/",
-    "https://www.si.com/college/georgiatech",
-    "https://www.sports-reference.com/cfb/schools/georgia-tech/2026-roster.html"
+    "https://www.facebook.com/imakarasuugaku/videos/この動画では代表値①-平均と中央値統計学をやさしく解説の内容を-notebooklm-を使ってわかりやすくダイジェストでご紹介しますaiはたまに日本語を間違える/1391052656003206/",
+    "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/-in-our-era-of-data-driven-journalism-connecting-the-dots-can-lead-to-groundbrea/719850316850739/",
+    "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/gijns-10-must-read-stories-of-2025from-groundbreaking-investigations-to-innovati/1272587214910377/",
+    "https://www.facebook.com/groups/945178319379030/",
+    "https://www.facebook.com/sratohokuinc/videos/いまさら聞けない数字の見える化番外編ダイジェスト版/539061076252108/",
+    "https://www.facebook.com/analyticsjapan/posts/nhkのクローズアップ現代のまとめ記事が出てましたので紹介数字のカラクリデータの真実-統計学ブームのヒミツ基本的な統計学の考え方を分かりやすく説明しようとしてい/484057858347844/",
+    "https://www.facebook.com/TBLAdvisory/videos/決算結果の数字ただ表面的に見ていませんか今回はaiを活用して決算の数字の質をプロの視点で客観的に分析する方法を特別公開ヘッドラインの数字だけでなくフォワードガイ/1031083743060065/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手） note 社長",
    "results": [
-    "https://stackoverflow.com/questions/24271225/how-do-you-view-a-different-branch-of-your-github-pages",
-    "https://stackoverflow.com/questions/61899112/github-pages-and-react-app-not-working-regardless-of-methods",
-    "https://es.stackoverflow.com/questions/493907/subir-una-pagina-php-a-github-pages",
-    "https://es.stackoverflow.com/questions/580509/github-pages-no-me-permite-abrir-mi-pagina-web",
-    "https://stackoverflow.com/questions/74518887/blank-page-when-deploying-a-react-app-to-github-pages-and-vite",
-    "https://stackoverflow.com/questions/13446435/is-there-an-alternative-to-htaccess-for-github-pages",
-    "https://stackoverflow.com/questions/71275365/after-setting-up-my-own-domain-on-github-pages-i-get-an-invaliddnserror",
-    "https://stackoverflow.com/questions/26416727/cross-origin-resource-sharing-on-github-pages",
-    "https://stackoverflow.com/questions/20422279/github-pages-are-not-updating",
-    "https://stackoverflow.com/questions/48919200/github-pages-only-showing-readme-file"
+    "https://note.com/shiny_oxalis335/n/n9e02ee8daecc",
+    "https://note.com/tag/%E7%B5%B1%E8%A8%88%E5%AD%A6",
+    "https://www.boj.or.jp/research/wps_rev/wps_2018/wp18j06.htm",
+    "https://note.com/econ101_/n/nf07c3edd71f2",
+    "https://researchmap.jp/blogs/blog_entries/view/96798/b6bbcdada9b5f64af3b670fc4c496f03?frame_id=685447",
+    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/12/14926",
+    "https://note.com/jyaga0716/n/n0aa7362ae7b7",
+    "https://seijo-e.city-iwata.ed.jp/json/blogs/saveLikeJson/2/7/4114",
+    "http://benesse.jp/news/kosodate/join/20121202080027.html"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 9
   },
   {
    "query": "データ報道で数字を誤らない手順（GIJN：分母・平均と中央値・物価・小さい標本・比べる相手） X 投稿",
    "results": [
-    "https://careers.walmart.com/us/en/sams-home",
-    "https://www.indeed.com/q-sam's-club-l-san-antonio,-tx-jobs.html",
-    "https://careers.walmart.com/stores-clubs/sams-club-jobs",
-    "https://www.samsclub.com/content/careers",
-    "https://www.indeed.com/cmp/Sam's-Club/jobs",
-    "https://help.samsclub.com/app/answers/detail/a_id/260/~/employment-@-sams-club",
-    "https://www.simplyhired.com/search?q=sams+club&l=san+antonio,+tx",
-    "https://www.thisoldhouse.com/lighting/how-to-rewire-and-hang-an-old-light-fixture",
-    "https://remains.com/pages/restoration",
-    "https://diy.stackexchange.com/questions/291044/how-to-attach-my-vintage-sconce-safely-to-the-wall"
+    "https://www.amed.go.jp/content/000034153.pdf",
+    "https://www.jmp.com/ja/statistics-knowledge-portal/measures-of-central-tendency-and-variability/mean-median-and-mode",
+    "https://bellcurve.jp/statistics/course/19014.html",
+    "https://lit.fpark.tmu.ac.jp/lit/contents/office2019/statistics/01/index.html",
+    "https://www.jsac.or.jp/bunseki/pdf/bunseki2010/201002nyuumon.pdf",
+    "https://note.com/cograph_data/n/n5b916d8fd6d1",
+    "https://www.boj.or.jp/research/wps_rev/wps_2018/wp18j06.htm",
+    "https://researchmap.jp/blogs/blog_entries/view/76494/4037491d0fe276d541b5042b4def9892?frame_id=706711",
+    "https://data.wingarc.com/statistical-terms-31007"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 9
   },
   {
    "query": "GIJN data reporting don'ts misleading numbers site:linkedin.com",
    "results": [
-    "https://en.wikipedia.org/wiki/Chlorhexidine",
-    "https://www.drugs.com/pro/peridex.html",
-    "https://www.empr.com/generic-drug/chlorhexidine/",
-    "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3fcd41c4-875a-4e54-b533-261f198011af",
-    "https://www.empr.com/drug/peridex-oral-rinse/",
-    "https://www.drugs.com/pro/chlorhexidine.html",
-    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1aaad8d7-b6be-43a2-b3a2-12501a2fcdca",
-    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/019028s022lbl.pdf",
-    "https://www.empr.com/drug/hibiclens/",
-    "https://www.drugs.com/mtm/chlorhexidine-gluconate-oral-rinse.html"
+    "https://www.linkedin.com/company/global-investigative-journalism-network",
+    "https://www.linkedin.com/pulse/gijn-academy-launches-new-courses-smarter-yulie",
+    "https://www.linkedin.com/posts/global-investigative-journalism-network_how-do-you-edit-a-story-built-on-data-activity-7526223107687403521-oFST",
+    "https://www.linkedin.com/posts/evaconstantaras_as-hui-yee-tan-shared-with-gijn-collaborative-activity-7456271220963979264-TpYo",
+    "https://www.linkedin.com/posts/gabriel-geiger-a1700b196_ai-accountability-reporting-guide-activity-7477335012829249536-zJJf",
+    "https://www.linkedin.com/posts/global-investigative-journalism-network_using-geospatial-data-for-investigations-activity-7502995266061451264-aWE6",
+    "https://www.linkedin.com/posts/global-investigative-journalism-network_fiquem-sabendo-an-engine-for-brazilian-activity-7516462376146341889-SIRq",
+    "https://www.linkedin.com/pulse/investigating-cryptocurrency-4-other-4aw2f",
+    "https://www.linkedin.com/in/rowan-philp-36325020",
+    "https://www.linkedin.com/posts/global-investigative-journalism-network_second-course-data-collection-for-journalists-activity-7533470156212277248-9WOl"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   }
  ],
  "missing": {
   "一次情報の探し方": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 17,
+ "runs": 18,
  "first_researched_at": "2026-11-06T02:57:06.153225+00:00"
 }

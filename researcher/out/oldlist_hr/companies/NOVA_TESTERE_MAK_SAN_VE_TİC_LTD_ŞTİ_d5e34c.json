@@ -1,0 +1,410 @@
+{
+ "name": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T05:43:37.245973+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. | Machineer — NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. - Auxiliary Equipment and Machinery - Başakşehir, İstanbul. A B2B supplier platform for Türkiye's metalworking and s...",
+    "url": "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.novatestere.com/tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.novatestere.com/tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.novatestere.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/novatestere",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.novatestere.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.novatestere.com/tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/novatestere",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/nova-9d5f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/novatestere",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.novatestere.com/tr",
+    "https://www.novatestere.com/en/contact",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.maktekfuari.com/en/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.novamakine.com/",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.facebook.com/novatestere/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.novatestere.com/en",
+    "https://www.novatestere.com/tr",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.maktekfuari.com/en/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.novatestere.com/tr",
+    "https://www.novatestere.com/en",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.maktekfuari.com/en/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.novamakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＮＯＶＡ　ＴＥＳＴＥＲＥ　ＭＡＫ．　ＳＡＮ．　ＶＥ　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.novatestere.com/tr",
+    "https://www.novatestere.com/tr/iletisim",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.maktekfuari.com/en/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.facebook.com/novatestere/",
+    "https://www.linkedin.com/company/novatestere"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVATESTEREMAK.SAN.VETİC.LTD.ŞTİ.",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/nova-testere-mak",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180",
+    "https://www.bulurum.com/details/3k3gb72haa076b4ea340_c3f333426dc",
+    "https://www.novatestere.com/tr",
+    "https://www.novatestere.com/tr/urunler"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.novatestere.com/tr",
+    "https://www.novatestere.com/en",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.maktekfuari.com/en/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.novamakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://www.novatestere.com/tr",
+    "https://www.novatestere.com/en",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.maktekfuari.com/en/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.novamakine.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://www.novatestere.com/tr",
+    "https://www.novatestere.com/en",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.novamakine.com/",
+    "https://www.maktekfuari.com/en/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180",
+    "https://www.novatestere.com/tr",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.novatestere.com/tr",
+    "https://www.novatestere.com/en",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.maktekfuari.com/en/brand/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.novamakine.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.novatestere.com/en",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.novatestere.com/tr",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.tendata.com/en/buyer/nova-testere-makina-sanayi-ve-ticaret-limited-sirketi-TURI63dd9190e762a3efa8131c6711d7296d.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180",
+    "https://www.crunchbase.com/organization/nova-9d5f",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.signalhire.com/companies/nova-testere-mak-san-ve-tic-ltd-sti",
+    "https://www.crunchbase.com/organization/nova-9d5f/growth_outlook",
+    "https://www.cbinsights.com/company/nova/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tamaru_karin80/n/na5c51819d251",
+    "https://note.com/wealthinc_fp/n/n3f7577780a93",
+    "https://note.com/dreamy_fowl9992/n/n7f30c732d3cb",
+    "https://note.com/kumiko_shiraki/n/n71a4935ed2dc",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/novatestere",
+    "https://tr.linkedin.com/in/burak-güngör-b73586196",
+    "https://tr.linkedin.com/in/yaziici",
+    "https://www.linkedin.com/company/nova-yedek-parça-sanayi̇-ve-ti̇caret-li̇mi̇ted-şi̇rketi̇",
+    "https://it.linkedin.com/company/novatest-srl",
+    "https://tr.linkedin.com/company/novatest-cevre",
+    "https://tr.linkedin.com/company/nova-fabrication"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/novatestere/",
+    "https://www.facebook.com/novatestere/posts/nova-testere-makinabusatec-markamade-in-italyhss-daire-testerelerihtiyacınıza-gö/4459525810788520/",
+    "https://www.facebook.com/novatestere/posts/her-türlü-sanayi-makinesi-ihtiyaçlarınız-için-sizlere-yardımcı-olmaktan-mutluluk/765253517880291/",
+    "https://www.facebook.com/reel/1141376054102387/",
+    "https://www.facebook.com/novatestere/posts/4429857697088665/",
+    "https://www.facebook.com/novatestere/posts/nova-testere-makinasıfır-garantili-daire-testere-makinalarıihtiyacınıza-göre-çeş/4389317131142722/",
+    "https://www.facebook.com/novatestere/photos/nova-testere-makinabusatec-markamade-in-italyhss-daire-testerelerihtiyacınıza-gö/4459525747455193/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://tr.linkedin.com/in/burak-güngör-b73586196",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.novatestere.com/tr/kurumsal",
+    "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180",
+    "https://www.novatestere.com/tr",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti",
+    "https://tr.linkedin.com/in/yaziici"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NOVA TESTERE MAK. SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.novatestere.com/tr",
+    "https://www.linkedin.com/company/novatestere",
+    "https://www.novatestere.com/en",
+    "https://machineer.com.tr/en/firmalar/nova-testere-mak",
+    "https://www.zoominfo.com/c/nova-testere-maksan-ve-ticltdti/564391180",
+    "https://www.facebook.com/novatestere/",
+    "https://www.cbinsights.com/company/nova-testere-maksan-ve-ticsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}
