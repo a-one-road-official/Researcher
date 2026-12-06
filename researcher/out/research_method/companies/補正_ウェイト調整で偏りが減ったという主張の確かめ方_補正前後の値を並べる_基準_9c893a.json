@@ -8,120 +8,120 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-03T15:55:49.339963+00:00",
+ "researched_at": "2026-12-06T13:30:11.723382+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.issoh.co.jp/column/details/5568/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.widexpro.com/-/media/widex/ja-jp/document-library/article/widex_press_jp/widexpress-47-further-improvements-to-widex-moment_jp.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://bellcurve.jp/statistics/course/5929.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
+    "url": "https://learn.microsoft.com/ja-jp/answers/questions/30889ddf-e4d1-44c7-96de-5f83910f9be1/%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%9A%C3%82%C2%A0%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%BE%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%B9%C3%83%C6%92%C3%A2%E2%82%AC%C2%A6%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%E2%80%9C%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%A6%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%BD%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%A6%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%B3%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%9A%C3%82%C2%A0%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%BE%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%B3%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A5%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%BE%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A6?forum=windows-all&referrer=answers",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.justsystems.com/jp/marketing-research/article/swot/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nan.ac/solutions/23743",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/komeyaukon/n/n9cbceb3d088c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://gmo-research.ai/research-column/weighted-sampling",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://metricgate.com/blogs/ja/weighting-survey-data/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/qiqumo/n/n58ff2115ede0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK621605/",
+    "url": "https://learn.microsoft.com/ja-jp/answers/questions/63d82597-a57c-4ced-a95d-16464a599639%E3%81%93%E3%81%86%E3%81%84%E3%81%86%E8%B3%AA%E7%96%91%E4%BE%8B%E3%81%8CMicrosoft%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E3%81%82%E3%81%A3%E3%81%A6%E3%80%81%E5%8E%B3%E5%AF%86%E3%81%AB%E3%81%AF%E3%82%A2%E3%82%A6%E3%83%88%E3%81%A8%E3%81%84%E3%81%86%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82DSP%E7%89%88%E3%81%AF%E3%80%81%E3%82%82%E3%81%A8%E3%82%82%E3%81%A8%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E4%BB%98%E5%B1%9E%E5%93%81%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%81%9D%E3%81%AE%E3%83%91%E3%83%BC%E3%83%84%E3%82%92%E7%A8%BC%E5%83%8D%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E4%BB%98%E5%B1%9E%E5%93%81%E3%81%A8%E3%81%84%E3%81%86%E4%BD%8D%E7%BD%AE%E3%81%A5%E3%81%91%E3%81%A7%E7%89%B9%E5%88%A5%E3%81%AB%E4%BD%8E%E4%BE%A1%E6%A0%BC%E3%81%A7%E6%8F%90%E4%BE%9B%E3%81%95%E3%82%8C%E3%81%9F%E3%82%82%E3%81%AE%E3%81%A7%E3%81%99%E3%80%82%E3%81%9D%E3%81%AE%E3%83%91%E3%83%BC%E3%83%84%E3%81%AA%E3%81%8F%E3%81%97%E3%81%A6%E3%80%81%E3%81%9D%E3%81%AE%E4%BB%98%E5%B1%9E%E5%93%81%E3%81%A0%E3%81%91%E3%81%8C%E4%BD%BF%E3%81%84%E7%B6%9A%E3%81%91%E3%82%89%E3%82%8C%E3%82%8B%E3%81%AE%E3%81%AF%E4%B8%8D%E8%87%AA%E7%84%B6%E3%81%8D%E3%82%8F%E3%81%BE%E3%82%8A%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%80%82%E3%81%9D%E3%82%8C%E3%82%92%E3%80%81Windows%E3%81%AB%E4%BE%9D%E5%AD%98%E3%81%97%E3%81%AA%E3%81%8C%E3%82%89Windows%E3%82%92%E9%80%9A%E5%B8%B8%E4%BE%A1%E6%A0%BC%E3%81%AB%E8%A6%8B%E5%90%88%E3%81%86%E4%BE%A1%E5%80%A4%E3%81%8C%E7%84%A1%E3%81%84%E3%81%A8%E8%80%83%E3%81%88%E3%82%8B%E4%BA%BA%E3%81%8C%E2%80%A6%E5%88%B6%E9%99%90%E4%BB%98%E3%81%8D%E3%81%A7%E5%AE%89%E3%81%8F%E8%B2%B7%E3%81%A3%E3%81%9F%E3%82%82%E3%81%AE%E3%82%92%E3%80%81%E3%83%91%E3%83%BC%E3%83%84%E3%81%8C%E3%81%A0%E3%82%81%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%82%82%E4%BD%BF%E3%81%84%E7%B6%9A%E3%81%91%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E3%83%91%E3%83%BC%E3%83%84%E3%81%8C%E7%A8%BC%E5%83%8D%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E3%80%81%E8%B2%BC%E3%82%8A%E4%BB%98%E3%81%91%E3%81%A6%E3%81%8A%E3%81%91%E3%81%B0%E3%81%84%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E4%B8%BB%E5%BC%B5%E3%82%92%E5%BA%83%E3%82%81%E3%81%A6%E3%81%8D%E3%81%9F%E3%82%88%E3%81%86%E3%81%A7%E3%81%99%E3%80%82%E3%82%82%E3%81%A8%E3%82%82%E3%81%A8%E3%80%81DSP%E7%89%88%E3%81%AB%E3%81%AF%E8%B2%A9%E5%A3%B2%E3%81%99%E3%82%8B%E6%A5%AD%E8%80%85%E3%81%8C%E9%81%8B%E7%94%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%82%92%E6%B1%BA%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E5%81%B4%E9%9D%A2%E3%81%8C%E3%81%82%E3%82%8A%E3%80%8C%E3%83%86%E3%83%BC%E3%83%97%E3%81%A7%E8%B2%BC%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%84%E3%81%A6%E3%82%82%E3%83%80%E3%83%A1%E3%81%A7%E3%81%99%E3%80%8D%E3%81%A8%E3%81%84%E3%81%A3%E3%81%9F%E8%AD%A6%E5%91%8A%E3%81%8C%E5%87%BA%E3%81%95%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AF%E7%84%A1%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%88%E3%81%86%E3%81%A7%E3%81%99%E3%80%82%E3%81%A8%E3%81%93%E3%82%8D%E3%81%8C%E3%80%812011%E5%B9%B4%E3%81%AEWindows/windows7%E3%81%AEdsp%E7%89%88%E3%82%92fdd%E3%81%A8?forum=windows-windows_7-windows_install&referrer=answers",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://casrai.org/guides/non-response-bias",
+    "url": "https://learn.microsoft.com/ja-jp/answers/questions/4850be98-e651-4d92-8a05-d1489edbf168/teams%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A7%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%A6%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%BE%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A6%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%A2%E2%82%AC%C2%A6%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%E2%80%9C%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%A2%E2%82%AC%C2%A6%C3%83%E2%80%9A%C3%82%C2%BE%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A7%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%B0%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%9A%C3%82%C2%B9%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A0%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%A6%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%AF%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%9A%C3%82%C2%A0%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%BE%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A9?forum=msteams-all&referrer=answers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/answers/questions/2703634/lost-admin-password-on-windows-8-1-pc-with-fake-e?forum=windows-all&referrer=answers",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mtab.com/blog/nonresponse-bias",
+    "url": "https://learn.microsoft.com/zh-hans/answers/questions/d8c51abf-b863-4da3-9596-797deace59f7/%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A5%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A6%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%A2%E2%82%AC%C2%A6%C3%83%E2%80%9A%C3%82%C2%A1%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A4%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%BD%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A4%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%BB%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%A6%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%BDwin8%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A6%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%BA%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%B4%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A6%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%E2%80%A6%C3%A2%E2%82%AC%C5%93%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%B0?forum=windows-all&referrer=answers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/answers/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://manuelgarcia.info/guides/research/guide/nonresponse-bias",
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.bls.gov/osmr/research-papers/2018/st180130.htm",
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/contactus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/windows/hardware/bluetooth/pair-a-bluetooth-device-in-windows",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/verifying",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/verifying",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iciba.com/word?w=verifying",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.bing.com/dict/search?q=verifying&FORM=BDVSP6&cc=cn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/verifying",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/thesaurus/verifying",
     "status": "http_403",
     "method": "http"
-   },
-   {
-    "url": "https://assets-eu.researchsquare.com/files/rs-10555816/v1_covered_aa9a91c7-b5ac-4411-a25e-081e7d500ffb.pdf?c=1790145568",
-    "status": "ok",
-    "method": "pdf"
    }
   ]
  },
@@ -129,240 +129,211 @@
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） site:note.com",
    "results": [
-    "https://www.issoh.co.jp/column/details/5568/",
-    "https://www.widexpro.com/-/media/widex/ja-jp/document-library/article/widex_press_jp/widexpress-47-further-improvements-to-widex-moment_jp.pdf",
-    "https://bellcurve.jp/statistics/course/5929.html",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
-    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://nan.ac/solutions/23743",
-    "https://note.com/deta_passion/n/n33ccf31252f8"
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¹Ãƒâ€¦Ã¢â‚¬Å“ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â½ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â³ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â³ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¥ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¾ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦/30889ddf-e4d1-44c7-96de-5f83910f9be1",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/windows_7-windows_install/windows7のdsp版をfddと/63d82597-a57c-4ced-a95d-16464a599639こういう質疑例がMicrosoftのサイトにあって、厳密にはアウトということになります。DSP版は、もともとパソコンを作るための付属品ではなくそのパーツを稼働させるための付属品という位置づけで特別に低価格で提供されたものです。そのパーツなくして、その付属品だけが使い続けられるのは不自然きわまりありません。それを、Windowsに依存しながらWindowsを通常価格に見合う価値が無いと考える人が…制限付きで安く買ったものを、パーツがだめになっても使い続けるためにパーツが稼働できなくても、貼り付けておけばいいという主張を広めてきたようです。もともと、DSP版には販売する業者が運用についての条件を決められる側面があり「テープで貼っておいてもダメです」といった警告が出されることは無かったようです。ところが、2011年のWindows",
+    "https://www.answers.microsoft.com/ja-jp/msteams/forum/all/teamsÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¾ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã¢â‚¬Å“ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â°ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¯ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©/4850be98-e651-4d92-8a05-d1489edbf168",
+    "https://answers.microsoft.com/en-us/windows/forum/all/lost-admin-password-on-windows-81-pc-with-fake-e/8ddde7f0-f9b6-41d1-aa82-461a6e24f00b",
+    "https://www.answers.microsoft.com/zh-hans/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â½ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â»ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â½win8ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚ÂºÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â´ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â°/d8c51abf-b863-4da3-9596-797deace59f7",
+    "https://www.answers.microsoft.com/en-us/msoffice/forum/all/after-upgrade-to-windows-10-excel-print-output/",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/windows_7-files/既定のプロ/0b2d98f3-1ffb-4ca0-a860-f31290684271ここが役立つでしょう。レジストリいじらないといけないので文章を読んで内容理解するのも含めるとちょっと時間かかりますね。まあ書いてあるとおりするだけなんですけど・・・。種類をISOファイルというデフォに戻すだけの見た目のためにする作業としてはちょっとめんどいですねｗ私は基本WinRARを既定プログラムにしてWinRAR書庫としています。既定プログラムの変更だけならISOファイルを右クリックしてプログラムの選択から設定できます。デーモンツールをを既定プログラムにしたら種類がISOファイルになったような気もします（それだと簡単ですぐですけど）。まあデーモンツールをインストールされてなければ参考になりませんが。ではがんばってください。",
+    "https://www.answers.microsoft.com/ja-jp/outlook_com/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â«ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â°/71071326-adbf-4efa-a60c-f28cb74ff3b3",
+    "https://www.answers.microsoft.com/ja-jp/microsoftedge/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¨ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¸ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¨ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚ÂµÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â·ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢/c7160e61-48fd-4dbd-bb0b-9249abf32647",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â³ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â°ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦/971be008-168a-46a2-b013-bb789dc688d7"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 20
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） note",
    "results": [
-    "https://www.issoh.co.jp/column/details/5568/",
-    "https://bellcurve.jp/statistics/course/5929.html",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
-    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
-    "https://www.justsystems.com/jp/marketing-research/article/swot/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://nan.ac/solutions/23743",
-    "https://note.com/komeyaukon/n/n9cbceb3d088c"
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-gb/windows/hardware/bluetooth/pair-a-bluetooth-device-in-windows"
    ],
    "engines": [
     "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 15
+   "n_hits": 27
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） やり方",
    "results": [
-    "https://www.issoh.co.jp/column/details/5568/",
-    "https://www.widexpro.com/-/media/widex/ja-jp/document-library/article/widex_press_jp/widexpress-47-further-improvements-to-widex-moment_jp.pdf",
-    "https://bellcurve.jp/statistics/course/5929.html",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
-    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://nan.ac/solutions/23743",
-    "https://gmo-research.ai/research-column/weighted-sampling"
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-gb/windows/hardware/bluetooth/pair-a-bluetooth-device-in-windows"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） 事例",
-   "results": [
-    "https://www.issoh.co.jp/column/details/5568/",
-    "https://bellcurve.jp/statistics/course/5929.html",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
-    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
-    "https://www.justsystems.com/jp/marketing-research/article/swot/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://nan.ac/solutions/23743",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "verifying claims that weighting reduced nonresponse bias benchmark comparison desk research guide",
-   "results": [
-    "https://www.ncbi.nlm.nih.gov/books/NBK621605/",
-    "https://casrai.org/guides/non-response-bias",
-    "https://mtab.com/blog/nonresponse-bias",
-    "https://manuelgarcia.info/guides/research/guide/nonresponse-bias",
-    "https://www.bls.gov/osmr/research-papers/2018/st180130.htm",
-    "https://www.researchsquare.com/article/rs-10555816/latest.pdf",
-    "https://www.qualtrics.com/articles/strategy-research/survey-errors/",
-    "https://www.sogolytics.com/learning-center/consumer-research/non-response-bias/",
-    "https://pubrica.com/academy/data-collection/managing-bias-in-data-collection/",
-    "https://acf.gov/sites/default/files/documents/opre/opre_digging_deeper_aug2024.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:note.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
-   "results": [
-    "https://note.com/yukidanna/n/nc1c08a301357",
-    "https://note.com/kagawatomo/n/n440587280f3f",
-    "https://note.com/epolicy_actvst/n/n4fb34ca1fddc",
-    "https://note.com/mminamig/n/n9f6bbd8e709b",
-    "https://note.com/to_maechan/n/n3cb03bceec2e",
-    "https://note.com/doipoline/n/n4f00ebb1be4a",
-    "https://note.com/k_mokkan/n/nd47fba7e371d",
-    "https://note.com/bodyworklab/n/nc44581874d39",
-    "https://note.com/satoruhiguchi/n/n3c9284227d45",
-    "https://note.com/epolicy_actvst/n/nca89858e3caf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
-   "results": [
-    "https://x.com/fujikawa/status/2109777613304799610",
-    "https://x.com/KagawaTomo/article/2069711549241930193",
-    "https://x.com/KagawaTomo/status/2122501829812777216",
-    "https://x.com/Ryoikebe_Nurse",
-    "https://x.com/fujikawa/status/2111593143984586773",
-    "https://x.com/i/status/2097808992601014755",
-    "https://x.com/KagawaTomo/status/2126945832121360759",
-    "https://x.com/kuroyasu99",
-    "https://x.com/KagawaTomo/status/2126611188414869961",
-    "https://x.com/MLB_Connection/status/2123813159941419421"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:linkedin.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
-   "results": [
-    "https://jp.linkedin.com/pulse/reinforcement-learning-large-language-models-walid-negm-hk6qc?tl=ja",
-    "https://jp.linkedin.com/pulse/constant-temperature-humidity-test-chambers-key-reliable-product-ukegc?tl=ja",
-    "https://jp.linkedin.com/in/yokoyamadaiki",
-    "https://www.linkedin.com/posts/kazu098_iq-wais-activity-7199695266491375616-12jP",
-    "https://jp.linkedin.com/pulse/difference-between-outlier-skewness-how-control-them-model-hounmenou-mksre?tl=ja",
-    "https://jp.linkedin.com/learning/data-science-foundations-fundamentals-22851503/4518082",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7516650975860781056/",
-    "https://jp.linkedin.com/pulse/crucial-role-data-cleansing-balanced-training-building-pareek-6cvbc?tl=ja",
-    "https://jp.linkedin.com/pulse/hidden-bias-ai-how-flawed-data-statistics-reinforce-ghafor-hassan-ctfve?tl=ja",
-    "https://jp.linkedin.com/pulse/determining-central-tendency-case-skewed-distribution-sachdev?tl=ja"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
    "n_hits": 10
   },
   {
-   "query": "site:facebook.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
+   "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） 事例",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "verifying claims that weighting reduced nonresponse bias benchmark comparison desk research guide",
    "results": [
-    "https://www.facebook.com/groups/agribusnavi/posts/3208909909326366/",
-    "https://www.facebook.com/porsche.autoengineering/",
-    "https://www.facebook.com/tofukeitai/posts/sharp-aquos-sense-10-%E6%97%A5%E6%9C%AC%E5%88%B0%E8%B2%A8%E5%B7%B2%E8%A8%82%E5%AE%A2%E6%88%B8%E6%9C%80%E5%BF%AB%E6%9C%AC%E6%9C%8817%E5%8F%B7%E5%8F%96%E8%B2%A8%E5%A6%8215%E5%8F%B7%E6%97%A9%E5%88%B0%E4%BC%9A%E5%8F%A6%E8%A1%8C%E9%80%9A%E7%9F%A56128gb8256gb-%E8%BF%8E%E6%8E%A5%E5%8F%97%E9%A0%90%E8%A8%82%E6%9C%80%E5%BE%8C%E4%BB%8A%E6%97%A5%E4%BA%866%E8%89%B2%E5%90%8C%E4%BE%A1%E6%9C%AC%E5%BA%97%E8%B3%BC%E8%B2%B7/1287273200106388/",
-    "https://www.facebook.com/groups/548266103946448/",
-    "https://www.facebook.com/fujitaltd/",
-    "https://www.facebook.com/groups/233899196696841/posts/26226078423718896/",
-    "https://www.facebook.com/groups/233899196696841/posts/26724750007185066/",
-    "https://www.facebook.com/groups/233899196696841/",
-    "https://www.facebook.com/100063918820643/posts/%E9%A3%BC%E3%81%84%E4%B8%BB%E3%81%8C%E3%82%88%E3%81%8F%E8%AA%A4%E8%A7%A3%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E9%B3%A5%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%83%85%E5%A0%B1%E3%81%AB%E6%8E%92%E5%8D%B5%E3%81%8B%E3%82%89%E7%94%A3%E5%8D%B5%E3%81%BE%E3%81%A7%E3%81%AE%E6%99%82%E9%96%93%E7%B5%8C%E9%81%8E%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E4%BD%95%E6%97%A5%E9%96%93%E3%82%82%E7%BD%B9%E3%81%A3%E3%81%A6%E3%81%8A%E8%85%B9%E3%81%AE%E4%B8%AD%E3%81%A7%E5%8D%B5%E3%81%8C%E9%80%A0%E3%82%89%E3%82%8C%E3%82%8B%E3%82%8F%E3%81%91%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E5%8D%B5%E3%81%AE%E5%AE%B9%E7%A9%8D%E3%81%AF%E8%85%B9%E5%AE%B9%E7%A9%8D%E3%81%AB%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E3%81%82%E3%81%BE/4865336313533706/",
-    "https://www.facebook.com/groups/974399833046924/posts/2234006430419585/"
+    "https://dictionary.cambridge.org/dictionary/english/verifying",
+    "https://ejje.weblio.jp/content/verifying",
+    "https://www.iciba.com/word?w=verifying",
+    "https://global.bing.com/dict/search?q=verifying&FORM=BDVSP6&cc=cn",
+    "https://dictionary.cambridge.org/us/dictionary/english/verifying",
+    "https://www.merriam-webster.com/thesaurus/verifying",
+    "https://www.thefreedictionary.com/verifying",
+    "https://www.merriam-webster.com/dictionary/verifying",
+    "https://ejje.weblio.jp/content/Verify",
+    "https://global.bing.com/dict/search?q=Verify&FORM=BDVSP6&cc=cn"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
+   "results": [
+    "https://stateofwatourism.com/washington-state-events/",
+    "https://www.eventbrite.com/d/wa--seattle/events/",
+    "https://seattle-wa.events/",
+    "https://www.greaterseattleonthecheap.com/events/",
+    "https://www.seattlemet.com/arts-and-culture/things-to-do-in-seattle-events/",
+    "https://www.events12.com/seattle/",
+    "https://www.seattle.gov/event-calendar",
+    "https://visitseattle.org/things-to-do/events/",
+    "https://www.eventbrite.com/d/wa--seattle/events--this-weekend/",
+    "https://seatgeek.com/cities/seattle"
    ],
    "engines": [
     "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
+   "results": [
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-gb/windows/hardware/bluetooth/pair-a-bluetooth-device-in-windows"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
+   "results": [
+    "https://en.wikipedia.org/wiki/Devin_Vassell",
+    "https://www.flashscore.com/player/vassell-devin/hIJfdJJJ/",
+    "https://www.nba.com/player/1630170/devin-vassell",
+    "https://www.sports-reference.com/cbb/players/devin-vassell-1.html",
+    "https://www.espn.com/nba/player/stats/_/id/4395630/devin-vassell",
+    "https://www.basketball-reference.com/players/v/vassede01.html",
+    "https://www.espn.com/nba/player/_/id/4395630/devin-vassell",
+    "https://www.statmuse.com/nba/ask/devin-vassell-stats",
+    "https://sports.yahoo.com/nba/players/6403/?fr=sycsrp_catchall",
+    "https://www.statmuse.com/nba/ask/devin-vassell-career-stats"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
+   "results": [
+    "https://techcommunity.microsoft.com/category/microsoft365",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
    "n_hits": 17
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） note 社長",
-   "results": [
-    "https://www.issoh.co.jp/column/details/5568/",
-    "https://bellcurve.jp/statistics/course/5929.html",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
-    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
-    "https://www.justsystems.com/jp/marketing-research/article/swot/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
-    "https://www.stat.go.jp/data/cpi/4-1.htm",
-    "https://nan.ac/solutions/23743"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） X 投稿",
    "results": [
-    "https://www.youtube.com/watch?v=dLCmC26lriU",
-    "https://www.asmarq.co.jp/column/column-cat/glossary/analysis2/word0077/",
-    "https://www.cross-m.co.jp/column/marketing/util70",
-    "https://www.reddit.com/r/AskStatistics/comments/rj3j40/in_a_dunntest_should_i_look_at_unadjusted_or/?tl=ja",
-    "https://www.med.osaka-u.ac.jp/pub/kid/clinicaljournalclub1.html",
-    "https://www.jpma.or.jp/information/evaluation/results/allotment/jtrngf0000001cuh-att/KT1_V1.1.pdf",
-    "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
-    "https://www.maff.go.jp/j/syouan/seisaku/data_reliance/pdf/validation_2025.pdf",
-    "https://metricgate.com/blogs/ja/weighting-survey-data/"
+    "https://www.amazon.com/amazonprime",
+    "https://www.amazon.com/amazonprime?path=/amazonprime",
+    "https://www.amazon.com/businessprime",
+    "https://www.amazon.com/gp/help/customer/display.html?nodeId=GG7C9HA2KSYPUACV",
+    "https://www.amazon.com/gp/video/channel/ec2deb26-0439-615e-dd7f-b728e04d1afa",
+    "https://www.amazon.com/sign/s?k=sign+in",
+    "https://www.amazon.com/gp/video/store/deals",
+    "https://www.amazon.com/log/s?k=log+in",
+    "https://www.amazon.com/gp/video/genre/anime",
+    "https://www.amazon.com/gp/help/customer/display.html"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 10
   },
   {
    "query": "verifying claims that weighting reduced nonresponse bias benchmark comparison desk research guide site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/jennifer-kali",
-    "https://www.linkedin.com/in/jihyeonkwon",
-    "https://www.linkedin.com/in/jaime-shaw-8809889",
-    "https://www.linkedin.com/in/ismail-nooraddini-379a9729",
-    "https://www.linkedin.com/in/jacklee838",
-    "https://www.linkedin.com/in/zhiyuan-jin-82205a173",
-    "https://ng.linkedin.com/in/kayodesamson1984",
-    "https://kz.linkedin.com/in/nurimanov/en",
-    "https://pk.linkedin.com/in/bilal-khan-5204a221",
-    "https://www.linkedin.com/in/cemarg"
+    "https://dictionary.cambridge.org/dictionary/english/verifying",
+    "https://ejje.weblio.jp/content/verifying",
+    "https://www.iciba.com/word?w=verifying",
+    "https://global.bing.com/dict/search?q=verifying&FORM=BDVSP6&cc=cn",
+    "https://dictionary.cambridge.org/us/dictionary/english/verifying",
+    "https://www.merriam-webster.com/thesaurus/verifying",
+    "https://www.thefreedictionary.com/verifying",
+    "https://www.merriam-webster.com/dictionary/verifying",
+    "https://ejje.weblio.jp/content/Verify",
+    "https://global.bing.com/dict/search?q=Verify&FORM=BDVSP6&cc=cn"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {
@@ -373,6 +344,6 @@
   "実例": "記載なし（読んだ22頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-08T07:53:08.957834+00:00"
 }

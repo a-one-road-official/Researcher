@@ -1,0 +1,413 @@
+{
+ "name": "Koel- en Vriestechniek De Beer V.O.F.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T14:15:49.591670+00:00",
+ "official_url": "https://www.debeer-koeltechniek.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Wij voeren jaarlijks diverse projecten uit. Hiernaast vind u een overzicht van de meest recente.",
+    "url": "https://www.debeer-koeltechniek.nl/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.debeer-koeltechniek.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.debeer-koeltechniek.nl/wp-content/uploads/2014/02/SS850039.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.debeer-koeltechniek.nl/wp-content/uploads/2014/02/IMG_0328.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.debeer-koeltechniek.nl/wp-content/uploads/2014/02/SS850480.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.debeer-koeltechniek.nl/wp-content/uploads/2014/02/SS850487.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Asian_koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.shoes/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.dev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Asian_koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.shoes/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.dev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Asian_koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.shoes/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.dev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Asian_koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.shoes/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.dev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Asian_koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.shoes/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.dev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Asian_koel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.shoes/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koel.dev/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Koel- en Vriestechniek De Beer V.O.F. 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Koel- en Vriestechniek De Beer V.O.F. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Koel- en Vriestechniek De Beer V.O.F. Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Koel- en Vriestechniek De Beer V.O.F. manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Koel- en Vriestechniek De Beer V.O.F. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Koel- en Vriestechniek De Beer V.O.F. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Koel- en Vriestechniek De Beer V.O.F.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Koel- en Vriestechniek De Beer V.O.F.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Koel- en Vriestechniek De Beer V.O.F.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Koel- en Vriestechniek De Beer V.O.F.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Koel- en Vriestechniek De Beer V.O.F. note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Koel- en Vriestechniek De Beer V.O.F. X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Koel",
+    "https://en.wikipedia.org/wiki/Asian_koel",
+    "https://koel.shoes/",
+    "https://koel.dev/",
+    "https://onkoel.com/",
+    "https://koel.com/",
+    "https://shop.koel.com.pk/",
+    "https://github.com/koel/koel",
+    "https://koel.com.tr/en/home/",
+    "https://koel.shoes/en-us/collections/all"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,556 @@
+{
+ "name": "STRAUSAK AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T14:20:46.284568+00:00",
+ "official_url": "https://strausak-ag.ch/",
+ "identified_by": "search:ddgs:google:STRAUSAK AG",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Unseren aktuellen Produkte-Flyer finden Sie",
+    "url": "https://strausak-ag.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir verstehen uns aber nicht nur als Verkäufer, sondern erarbeiten zusammen mit Ihnen individuelle und bestmögliche Produktionslösungen. Unsere Erfahrung und das partnerschaftliche Verhältnis zu unseren Kunden machen es möglich.",
+    "url": "https://strausak-ag.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Die «Holz» ist die älteste Fachmesse der Schweiz. Sie findet im Dreijahres-Rhythmus in Basel statt und unterstreicht damit die Tradition und die Leidenschaft für das Naturmaterial unter den Berufsfachleuten der Holzbearbeitungsbranche. Das Fachpublikum kann sich nicht nur auf Neuheiten und Innovationen freuen, sondern auch auf spannende Fachforen sowie ein buntes Begleitprogramm.",
+    "url": "https://strausak-ag.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "PASSION ENGENDERS PRECISION",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1996, we have dedicated ourselves to the manufacture of high-precision machines.",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Strausak AG was founded in 1923 in Lohn Ammansegg (Switzerland), specialising in the manufacture of high-precision machinery and equipment that is mainly used in the watchmaking and apparatus manufacturing industries. In the 1970s, with up to 180 members of staff, the company was one of the most important employers in the region.",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "With just a small team, the new owners, Rolf and Rita Brunner, started the production of gear-cutting, rolling and special machines on 20 December 1996 in the Swiss town of Grenchen. They achieved the turnaround in a short time, thanks to newly increased capacity and the continual improvement of its machines.",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "The steady growth of the company meant that space in the existing building was gradually becoming barely adequate. As a result of this, in the summer of 2001 the decision was taken to commission a new building. It was already in use in 2002. In subsequent years, it proved possible to steadily acquire new customers and a greater share of the market.",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "2015 - present",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to our strong dealership network, we can service practically everywhere on the planet.",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "WORK WITH US TOWARDS A PRECISION FUTURE",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "PRECISION - EFFICIENCY - STRAUSAK",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "STRAUSAK & CIEモデル、販売、オークション、募集、販売店、販売代理... — ブランド STRAUSAK & CIE 会社 Strausak AG 位置 Alte Bernstrasse 53 Lohn-Ammannsegg 4573 スイス 現地時間 この場所の地図を見る",
+    "url": "https://www.machinetools.com/ja/brands/strausak-and-cie",
+    "pass": 3
+   },
+   {
+    "quote": "H. Strausak AG - Holzbearbeitungsmaschinen ... — Die Strausak AG vertreibt Maschinen und Produktionsanlagen für die Alu- und Holzbearbeitung von namhaften europäischen Herstellern. Neben dem Verkauf zählt der eigene Service- und Reparaturbereich mit geschultem Personal zu unseren Kernkompetenzen der Firma.",
+    "url": "https://strausak-ag.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "About us | Strausak — The company Strausak AG was founded in Lohn Ammansegg in 1923 and specialised in the manufacture of high-precision machines.",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "H. Strausak AG - Holzbearbeitungsmaschinen ... — Wenn Sie Maschinen und Anlagen für die Holzbearbeitung in den Bereichen Holzbau, Schreinerei und Fensterbau suchen, sind Sie bei der Strausak AG richtig. Wir vertreten namhafte Maschinenhersteller, die europaweit tätig und vernetzt sind.",
+    "url": "https://strausak-ag.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "Strausak - RollomaticStrausak ONE - RollomaticStrausak AG - MachineTools.com — Strausak was acquired by Rollomatic in 2011 to address the “job shop tool grinding” industry. With the latest generation, Strausak ONE linear, we address the high mix / low volume, and resharpening needs of our customers. Designed to exceed the demands of modern industry, the Strausak ONE combines innovation and versati",
+    "url": "https://rollomaticusa.com/product/strausak/",
+    "pass": 3
+   },
+   {
+    "quote": "Strausak - RollomaticH. Strausak AG - Holzbearbeitungsmaschinen ...Case Studies - StratasysStrausak ONE - RollomaticStrausak - Rollomatic — Strausak was acquired by Rollomatic in 2011 to address the “job shop tool grinding” industry. With the latest generation, Strausak ONE linear, we address the high mix / low volume, and resharpening needs of our customers. Die Strausak AG vertreibt Maschinen un",
+    "url": "https://rollomaticusa.com/product/strausak/",
+    "pass": 3
+   },
+   {
+    "quote": "STRAUSAK AG Information - RocketReachStrausak - Crunchbase Company Profile & FundingStrausak - Overview, News & Similar companies | ZoomInfo.comAbout us | StrausakStrausak AG:Company Profile & Technical Research,Competitor ...Strausak Ag - National Company | 全球公司数据集开放平台STRAUSAK AG (922999339) : Chiffre d'affaires, statuts ... — STRAUSAK AG is an Industrial Machinery Manufacturing, Industrial Machi",
+    "url": "https://rocketreach.co/strausak-ag-profile_b40028bbfc02bb02",
+    "pass": 3
+   },
+   {
+    "quote": "Strausak - Crunchbase Company Profile & FundingStrausak - Overview, News & Similar companies | ZoomInfo.comAbout us | StrausakStrausak AG:Company Profile & Technical Research,Competitor ...Strausak Ag - National Company | 全球公司数据集开放平台STRAUSAK AG (922999339) : Chiffre d'affaires, statuts ... — IT Spend $45.2KThis year, Strausak is projected to spend $45.2K on IT, according to Aberdeen. STRAUSAK was ",
+    "url": "https://www.crunchbase.com/organization/strausak",
+    "pass": 3
+   },
+   {
+    "quote": "About us | Strausak — Strausak AG was founded in 1923 in Lohn Ammansegg (Switzerland), specialising in the manufacture of high-precision machinery and equipment that is mainly used in the watchmaking and apparatus manufacturing industries.",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Strausak AG:Company Profile & Technical Research,Competitor ... — How many employees does Strausak AG have globally? Strausak AG has 11 employees worldwide.",
+    "url": "https://discovery.patsnap.com/company/strausak/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Strausak AG was founded in 1923 in Lohn Ammansegg (Switzerland), specialising in the manufacture of high-precision machinery and equipment that is mainly used in the watchmaking and apparatus manufacturing industries. In the 1970s, with up to 180 members of staff, the company was one of the most important employers in the region.",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Shibuya-ku TOKYO 151-0063 Japan",
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Strausak Mikroverzahnungen AG - LinkedIn Systemanbieter von hochpräzisen Verzahnungs-, Rollier- und Sondermaschinen! | Die Strausak mikroverzahnungen AG ist ein Familienbetrieb welcher Maschinen im Bereich Mikrotechnik anbietet.",
+    "url": "https://www.linkedin.com/company/strausak-mikroverzahnungen-ag",
+    "pass": 3
+   },
+   {
+    "quote": "STRAUSAK AG on LinkedIn: 100th anniversary STRAUSAK Today STRAUSAK celebrates its 100th anniversary !! 🎉🍾🥳 During these many years, our company has accumulated an enormous amount of experience in the creation of high-performance industrial ...",
+    "url": "https://www.linkedin.com/posts/strausak-swiss_100th-anniversary-strausak-activity-7029712777950711808-bsoF",
+    "pass": 3
+   },
+   {
+    "quote": "Orlando Diotalevi - head of operations at Strausak AG | LinkedInStefan Brunner – Co-Owner Strausak mikroverzahnungen AG ...Strausak Mikroverzahnungen AG sucht Polymechaniker mit ...strausak associés - LinkedInStrausak Ag Jobs in Worldwide (19,000+ Open Roles) | LinkedIn head of operations at Strausak AG · 工作經歷：STRAUSAK AG · 教育背景：STAUFEN INTERNATIONAL LEAN MANAGEMENT CONSULTANCY · 地點：台灣 · 500+ 位 Li",
+    "url": "https://tw.linkedin.com/in/orlando-diotalevi-115056b5",
+    "pass": 3
+   },
+   {
+    "quote": "Stefan Brunner – Co-Owner Strausak mikroverzahnungen AG ...Strausak Mikroverzahnungen AG sucht Polymechaniker mit ...strausak associés - LinkedInStrausak Ag Jobs in Worldwide (19,000+ Open Roles) | LinkedIn Co-Owner Strausak mikroverzahnungen AG & OSGM Composants SA · Berufserfahrung: OSGM Composants SA · Standort: Grenchen · 349 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Stefan... Die S",
+    "url": "https://ch.linkedin.com/in/stefan-brunner-61164415a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Strausak AG | Biel/Bienne - FacebookStrausak AGFacebookStrausak Inc - FacebookStrausak AG - Strausak AG updated their cover photo. - FacebookStrausak AG - Less than 2 weeks until the official... - FacebookTwo weeks ago we revealed two new machine models on the ...Strausak AG - Vous aimez les Achats et êtes ouvert à une ... Jul 27, 2022 · La nuova Strausak One è in scena a Bologna Fiere dal 23 al 2",
+    "url": "https://www.facebook.com/StrausakAG/",
+    "pass": 3
+   },
+   {
+    "quote": "Strausak AGFacebook Like Comment Share 11 · 154 views Strausak AG epdsorntSoa,3gr5h200ily1gc43gf3fh22atugJa8ig8u19f0t8n7im0g ·",
+    "url": "https://www.facebook.com/StrausakAG/videos/1917798741699788/",
+    "pass": 3
+   },
+   {
+    "quote": "Strausak AG - Strausak AG updated their cover photo. - Facebook Shared with Public 2aewLCIna.com Strausak AG's cover photo QAqjkTyO6GKyHNZufmHJ9oftGRs8mF tesdnoprSoie9a2305afLi00o7lm481rat51ntig09uMc47fa99ii7ear54 All reactions: 19 1 comment 2 shares Like Comment Most relevant Gints Eglītis nice design 1y Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Fac",
+    "url": "https://www.facebook.com/StrausakAG/posts/976249056318748/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://strausak-ag.ch/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.strausak-mikro.ch/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/strausak-and-cie",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://machineryline.jp/-/cylindrical-grinding-machines/Strausak--c5190tm17063",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strausak-mikro.ch/en/maschines/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strausak-mikro.ch/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rollomaticusa.com/product/strausak/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strausak-mikro.ch/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rollomatic.ch/tools/strausak/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strausak-mikro.ch/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strausak-mikro.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rollomaticusa.com/product/strausak/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/strausak-ag-profile_b40028bbfc02bb02",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/strausak",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/strausak-inc/458356650",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strausak-mikro.ch/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/strausak-mikroverzahnungen-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/strausak-swiss_100th-anniversary-strausak-activity-7029712777950711808-bsoF",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/orlando-diotalevi-115056b5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/stefan-brunner-61164415a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/StrausakAG/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/StrausakAG/videos/1917798741699788/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/StrausakAG/posts/976249056318748/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "STRAUSAK AG",
+   "results": [
+    "https://www.strausak-mikro.ch/en/",
+    "https://strausak-ag.ch/",
+    "https://www.strausak-mikro.ch/en/about-us/",
+    "https://strausak-ag.ch/fr/",
+    "https://www.rollomatic.ch/product/strausak-one/",
+    "https://www.machinetools.com/en/companies/275975-strausak-ag",
+    "https://www.strausak-bau.ch/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STRAUSAK AG 日本 導入",
+   "results": [
+    "https://www.strausak-mikro.ch/en/",
+    "https://www.machinetools.com/ja/brands/strausak-and-cie",
+    "https://machineryline.jp/-/cylindrical-grinding-machines/Strausak--c5190tm17063",
+    "https://www.strausak-mikro.ch/en/maschines/",
+    "https://strausak-ag.ch/",
+    "https://www.rollomatic.ch/ja/product/ストラウサックone/",
+    "https://www.sartorius.co.jp/jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STRAUSAK AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/スターバックスコーヒージャパン",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.strausak-mikro.ch/en/",
+    "https://rollomaticusa.com/product/strausak/",
+    "https://www.rollomatic.ch/product/strausak-one/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STRAUSAK AG Japan",
+   "results": [
+    "https://www.strausak-mikro.ch/en/about-us/",
+    "https://www.strausak-mikro.ch/en/",
+    "https://strausak-ag.ch/",
+    "https://www.rollomatic.ch/tools/strausak/",
+    "https://rollomaticusa.com/product/strausak/",
+    "https://www.rollomatic.ch/product/strausak-one/",
+    "https://www.machinetools.com/en/companies/275975-strausak-ag"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STRAUSAK AG manufacturing customer case study",
+   "results": [
+    "https://www.strausak-mikro.ch/en/",
+    "https://www.strausak-mikro.ch/",
+    "https://rollomaticusa.com/product/strausak/",
+    "https://strausak-ag.ch/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.rollomatic.ch/product/strausak-one/",
+    "https://www.rollomatic.ch/tools/strausak/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STRAUSAK AG white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://perfectdealz.co.za/blogs/news/how-to-become-a-reseller-in-south-africa-2026-guide",
+    "https://www.seoreseller.com/",
+    "https://www.arista.com/en/partner/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STRAUSAK AG founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/strausak-ag-profile_b40028bbfc02bb02",
+    "https://www.crunchbase.com/organization/strausak",
+    "https://www.zoominfo.com/c/strausak-inc/458356650",
+    "https://www.strausak-mikro.ch/en/about-us/",
+    "https://discovery.patsnap.com/company/strausak/",
+    "https://databasesets.com/national-company/id/171076241",
+    "https://www.pappers.fr/entreprise/strausak-ag-922999339"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com STRAUSAK AG",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com STRAUSAK AG",
+   "results": [
+    "https://x.com/strausakusa",
+    "https://x.com/rollomaticusa",
+    "https://x.com/egschwarzenbach",
+    "https://x.com/X",
+    "https://x.com/HenkKrol/status/2117605061371310308",
+    "https://x.com/ChrisCotillo/status/2127945178929643538",
+    "https://x.com/AbdulElSayed/status/2119810003364385227"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com STRAUSAK AG",
+   "results": [
+    "https://www.linkedin.com/company/strausak-mikroverzahnungen-ag",
+    "https://www.linkedin.com/posts/strausak-swiss_100th-anniversary-strausak-activity-7029712777950711808-bsoF",
+    "https://tw.linkedin.com/in/orlando-diotalevi-115056b5",
+    "https://ch.linkedin.com/in/stefan-brunner-61164415a",
+    "https://ch.linkedin.com/jobs/view/polymechaniker-mit-fachrichtung-montage-at-strausak-mikroverzahnungen-ag-4298156968",
+    "https://www.linkedin.com/company/strausak-associés-sa",
+    "https://www.linkedin.com/jobs/strausak-ag-jobs-worldwide"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com STRAUSAK AG",
+   "results": [
+    "https://www.facebook.com/StrausakAG/",
+    "https://www.facebook.com/StrausakAG/videos/1917798741699788/",
+    "https://www.facebook.com/strausakusa/about/",
+    "https://www.facebook.com/StrausakAG/posts/976249056318748/",
+    "https://www.facebook.com/StrausakAG/posts/875395289737459/",
+    "https://www.facebook.com/StrausakAG/posts/1076305212979798/",
+    "https://www.facebook.com/StrausakAG/videos/two-weeks-ago-we-revealed-two-new-machine-models-on-the-digital-rollo-worldthe-p/595344968375228/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STRAUSAK AG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.strausak-mikro.ch/en/about-us/",
+    "https://rocketreach.co/strausak-ag-profile_b40028bbfc02bb02",
+    "https://www.strausak-mikro.ch/en/",
+    "https://rocketreach.co/strausak-ag-management_b40028bbfc02bb02",
+    "https://iconnect007.com/article/152554/note-announces-management-changes/152551/aep",
+    "https://rollomaticusa.com/product/strausak/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STRAUSAK AG X 投稿",
+   "results": [
+    "https://x.com/strausakusa",
+    "https://www.strausak-mikro.ch/en/",
+    "https://rollomaticusa.com/product/strausak/",
+    "https://www.strausak-mikro.ch/en/maschines/",
+    "https://www.num.com/references/strausak/",
+    "https://www.youtube.com/channel/UCXDTqzhw-iI9WwY5euIwNAA",
+    "https://x.com/amagaerumidori/status/2127770112912683053"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）"
+ }
+}

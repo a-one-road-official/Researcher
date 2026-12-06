@@ -1,0 +1,493 @@
+{
+ "name": "Condoor Group B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T14:35:39.144475+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Condoor Group BV - Company Profile and News - Bloomberg MarketsConoHa WING【公式】月額968円〜のレンタルサーバーCondoor Group B.V. | CreditsafeConDoor Group BV:Patent,Patent Application,Portfolio Analysis ... — Mar 29, 1999 · Company profile page for Condoor Group BV including stock price, company news, executives, board members, and contact information レンタルサーバーはConoHa WING。稼働率99.99%以上、国内最速処理速度、独自ドメイン無料2個つきの圧倒的コスパ。",
+    "url": "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "pass": 3
+   },
+   {
+    "quote": "Condoor Group B.V. | Creditsafe — It was incorporated in 1999. Its headquarters are located at Handelsweg 31, 3899 AA, Zeewolde. The company number for Condoor Group B.V. is 32073824, with a safe number NL01853320. Condoor Group B.V.の完全な企業情報レポートを今すぐ無料で確認してみましょう。",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   },
+   {
+    "quote": "Condoor Group BV - Company Profile and News - Bloomberg MarketsCondoor Group B.V. Company Profile | Zeewolde, Flevoland ...Homepage - ConDoor - Door SolutionsCondoor Group B.V. | CreditsafeCondor Group | About usCondoor Group B.V., Zeewolde, Netherlands - North DataCondoor Industrial Doors BV - Company Profile and News — Mar 29, 1999 · Company profile page for Condoor Group BV including stock pric",
+    "url": "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "pass": 3
+   },
+   {
+    "quote": "Condoor Group B.V. Company Profile | Zeewolde, Flevoland ...Homepage - ConDoor - Door SolutionsCondoor Group B.V. | CreditsafeCondor Group | About usCondoor Group B.V., Zeewolde, Netherlands - North DataCondoor Industrial Doors BV - Company Profile and News — Find company research, competitor information, contact details & financial data for Condoor Group B.V. of Zeewolde, Flevoland. Get the lates",
+    "url": "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "pass": 3
+   },
+   {
+    "quote": "Condoor Group B.V. | Creditsafe — Find up to date company insights for \"Condoor Group B.V.\". Get Contact details, financial insights, industry benchmarks, competitors from creditsafe.com",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   },
+   {
+    "quote": "Assa Abloy Entrance Systems Production Netherlands B.V.",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   },
+   {
+    "quote": "Tecsol Handels- Und Produktions GmbH",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   },
+   {
+    "quote": "De Leeuw Protection Systems B.V.",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Condoor Industrial Doors B.V.",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Are you visiting us from outside Japan?",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   },
+   {
+    "quote": "Continue visiting Japan site",
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.condoor.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.condor-group.eu/en/group/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.condoor.com/en/about-us/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.condoor.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.condor-group.uk/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyota-forklifts.eu/case-studies/condoor-door-components-uses-swarm-automation-to-achieve-growth-ambition/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://synadia.nl/case-studies/condoor-mes-industry-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://synadia.nl/case-studies/condoor-quality-control/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.comodogroup.in/reseller.php",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exagrid.com/reseller-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comodosslstore.com/resellersignup.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/condoor-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/ConDoor_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/condoor-door-components-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/condoor/54972481",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Condoor Group B.V.",
+   "results": [
+    "https://www.condoor.com/en/",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "https://www.condoor.com/en/about-us/",
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://www.condor-group.eu/en/group",
+    "https://condoorgroup.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Condoor Group B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "https://overit.nl/en/company/condoor-group-b-v-32073824/",
+    "https://discovery.patsnap.com/company/condoor-group/",
+    "https://www.condoor.com/en/",
+    "https://www.condoor.com/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Ｃｏｎｄｏｏｒ　Ｇｒｏｕｐ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.condoor.com/en/about-us/",
+    "https://www.condoor.com/",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://condoorgroup.com/",
+    "https://webshop.condoor.com/en/about-us",
+    "https://www.creditsafe.com/business-index/en-gb/company/condoor-group-bv-nl01853320",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CondoorGroupB.V.",
+   "results": [
+    "https://www.condor-group.eu/en/group",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://thecondorgroup.com/",
+    "https://thecondorgroup.com/condor/",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "https://condorgrp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "https://www.condoor.com/en/",
+    "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://www.northdata.com/Condoor+Group+B·V·,+Zeewolde/KVK+32073824",
+    "https://www.bloomberg.com/profile/company/1206785D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. 日本",
+   "results": [
+    "https://www.condoor.com/en/",
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "https://jp.linkedin.com/company/condorgroup",
+    "http://www.y-condor.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Condoor Group B.V. 日本 導入",
+   "results": [
+    "https://www.condoor.com/en/",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://www.condoor.com/en/about-us/",
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "https://discovery.patsnap.com/company/condoor-group/patent/",
+    "https://www.conoha.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.oliverwyman.com/jp.html",
+    "https://www.corning.com/jp/jp/about-us/company-profile/corning-in-japan.html",
+    "https://www.convatec.com/ja-jp/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "https://www.condoor.com/en/",
+    "https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://www.northdata.com/Condoor+Group+B·V·,+Zeewolde/KVK+32073824",
+    "https://www.bloomberg.com/profile/company/1206785D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. manufacturing customer case study",
+   "results": [
+    "https://www.condor-group.uk/case-studies",
+    "https://toyota-forklifts.eu/case-studies/condoor-door-components-uses-swarm-automation-to-achieve-growth-ambition/",
+    "https://synadia.nl/case-studies/condoor-mes-industry-4-0/",
+    "https://synadia.nl/case-studies/condoor-quality-control/",
+    "https://www.casestudies.com/company/corporate-planning/case-study/condor-group-customer-case-study",
+    "https://www.condoor.com/en/",
+    "https://www.casestudies.com/company/narita-design/case-study/condor-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.comodogroup.in/reseller.php",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://www.exagrid.com/reseller-partner-program/",
+    "https://comodosslstore.com/resellersignup.aspx",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://comodosslstore.com/join-reseller.aspx",
+    "https://www.mycompanyworks.com/reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/condoor-group",
+    "https://growjo.com/company/ConDoor_Group",
+    "https://prospeo.io/c/condoor-door-components-revenue",
+    "https://www.zoominfo.com/c/condoor/54972481",
+    "https://www.privco.com/company/condoor-bv_private_stock_annual_report_financials",
+    "https://rocketreach.co/condoor-group-b-v-management_b442d0bbfa1e4e14",
+    "https://compworth.com/company/condor-group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Condoor Group B.V.",
+   "results": [
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/akih/n/n6cc428c21d80",
+    "https://note.com/shin_yoshimura/n/n2e2873a61087",
+    "https://note.com/nosuke0607/n/n09d02c47e173",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a",
+    "https://note.com/bold_python7608/n/na72dfe2e1491"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Condoor Group B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Condoor Group B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Condoor Group B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Condoor Group B.V. note 社長",
+   "results": [
+    "https://www.condoor.com/en/about-us/",
+    "https://www.condoor.com/en/",
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html",
+    "https://overit.nl/en/company/condoor-group-b-v-32073824/",
+    "https://www.marketscreener.com/insider/JAAP-KWANT-A2C359/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Condoor Group B.V. X 投稿",
+   "results": [
+    "https://www.condoor.com/en/",
+    "https://www.condor-group.eu/en/group/about-us",
+    "https://discovery.patsnap.com/company/condoor-group/patent/",
+    "https://condoorgroup.com/",
+    "https://www.bloomberg.com/profile/company/1078668D:NA",
+    "https://www.condoor.com/en/about-us/",
+    "https://www.dnb.com/business-directory/company-profiles.condoor_group_bv.5d2b73b3e28180dae2d6742cc5592944.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

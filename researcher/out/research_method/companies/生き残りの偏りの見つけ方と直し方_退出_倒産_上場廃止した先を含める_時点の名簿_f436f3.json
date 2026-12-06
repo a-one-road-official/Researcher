@@ -8,8 +8,22 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-03T15:36:39.075919+00:00",
+ "researched_at": "2026-12-06T13:42:11.473208+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "A comparative analysis of survivorship bias against other critical data and methodological flaws that distort backtesting performance metrics.",
+    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "and tests them on a subsequent out-of-sample period to simulate live deployment. This method helps detect survivorship bias by forcing the strategy to adapt to changing market compositions. The process creates multiple",
+    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "Survivorship Bias in Backtesting: Definition & Mitigation | Inference Systems",
@@ -101,42 +115,18 @@
     "pass": 3,
     "first_seen": "2026-12-01"
    }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "A comparative analysis of survivorship bias against other critical data and methodological flaws that distort backtesting performance metrics.",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "and tests them on a subsequent out-of-sample period to simulate live deployment. This method helps detect survivorship bias by forcing the strategy to adapt to changing market compositions. The process creates multiple",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/tatsuya_sabato/n/n1f22cca6103c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/kabutabi2000/n/n3e72bd5992c5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/misawatakanori/n/nbbb9119c55bb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/umaki11/n/na6f864945da7",
+    "url": "https://note.com/pure_ixia8274/n/ned296dccf5bc",
     "status": "ok",
     "method": "http"
    },
@@ -146,97 +136,107 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/aoba_warashi/n/nf8b4877cca0d",
+    "url": "https://note.com/misawatakanori/n/nbbb9119c55bb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/nakashimay/presentations/55368050",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://nan.ac/solutions/24072",
+    "url": "https://note.com/invest_papa57/n/nda488ddf29c8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
+    "url": "https://note.com/umaki11/n/n396ba6667e28",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kenchiku-bosai.or.jp/publication/book_qa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hosei.ecats-library.jp/da/repository/00003820/55.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://moshi.sawakenweb.com/user/lectures/1766/detail",
+    "url": "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94038/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/leal_daphne926/n/ne58026bc7d0c",
+    "url": "https://note.basicinc.jp/archive/2020-03?gs=74a17ac40e5b784a998ce37193ff77b2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.intage.co.jp/gallery/statistical-dataunderstanding/",
-    "status": "ok",
+    "url": "https://www.tisi.jp/documents/jp/news/2017/tis_news/20180109_1.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://warp.ndl.go.jp/web/20210703201216/www.data.jma.go.jp/suishin/oshirase/pdf/20190107.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94571/",
+    "status": "http_404",
     "method": "http"
    },
    {
-    "url": "https://www.esri.cao.go.jp/jp/stat/report/report_2_1.pdf",
+    "url": "https://www.tojitsu-kenpo.or.jp/UploadedFiles/jyuhen_4.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dl1.www.ipros.com/public%2Fnews%2Ffile%2Fac9%2F24145%2FIPROS4588543201517128424.pdf?response-content-disposition=attachment%3B+filename*%3DUTF-8%27%27IPROS4588543201517128424.pdf&Expires=1796564589&Signature=AoSSGI3t~x1j15pDjSqFaHp9CEavf9Z6iYo8hby8nbTz~rcm9C4Xz2W0w3EJ6dAX3NBjKOV8-6XM7DQIimWgPgtHnPzVh5SwWrXOGgg2qKFEE5xczZTot8KOCsd~jW3zGuWrwcK-nFgSo9d1vJ0Waf5bntHcxC~o3v69HwunQgcbpukwTEEzJrWN6uNN3E5E8dqtas76ugpOWEUYSsBDxksrpZDv4AmjEdc3FJg07qj4Cy5kiSYAgY4szFG11eziAWpzLwLLotDT~FyTBuVR7yo7Zimb3M1ZR5vuBHyTpGxTj6jYRqH9rt8gS-eASitli21LR-vFBveNhkbCDHT~vw__&Key-Pair-Id=K15SEJ7KJS1RLU",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://surveroid.jp/mr-journal/statistics/50Nq8",
-    "status": "ok",
-    "method": "browser"
+    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/4a984e9a-a5f3-4dee-b803-fc3b4e0c6d57/",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://www1.doshisha.ac.jp/~bukka/lecture/computer/resume/chap14.pdf",
+    "url": "https://drucker-ws.org/dw-cms/wp-content/uploads/2023/12/annualreport_vol16.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieb.kobe-u.ac.jp/research/publication/kanematsu_japan-australia/file/historical.bekkan.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sinology-initiative.com/wp-content/uploads/2023/10/2020_20.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taisei.co.jp/corp/ayumi/pdf/150th_hight.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://core.ac.uk/download/234727868.pdf",
     "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://www.sbj.or.jp/wp-content/uploads/file/sbj/9502/9502_tokei_kaiseki.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.ier.hit-u.ac.jp/~kitamura/lecture/Hit/04Statsys2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.taikou-reform.com/content/1789",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.exgrowthjp.com/knowledge/management-kpi",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jmag-international.com/jp/images/loss_analysis/worksheet_01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ngc.nikkei.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fsa.go.jp/singi/impact/gijiroku/20230222.html",
+    "url": "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt",
     "status": "ok",
     "method": "http"
    },
@@ -246,23 +246,23 @@
     "method": "http"
    },
    {
-    "url": "https://developer.stockfit.io/blog/survivorship-bias-backtesting",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://eodhd.com/financial-academy/financial-faq/survivorship-bias-free-financial-analysis",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://hikmahtechnologies.com/blog/survivorship-bias-in-backtesting/",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://valuein.biz/guides/survivorship-bias-in-backtesting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eodhd.com/financial-academy/financial-faq/survivorship-bias-free-financial-analysis",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -276,13 +276,13 @@
   {
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） site:note.com",
    "results": [
-    "https://note.com/tatsuya_sabato/n/n1f22cca6103c",
     "https://note.com/kabutabi2000/n/n3e72bd5992c5",
-    "https://note.com/misawatakanori/n/nbbb9119c55bb",
-    "https://note.com/umaki11/n/na6f864945da7",
+    "https://note.com/pure_ixia8274/n/ned296dccf5bc",
     "https://note.com/shunsuke_taka/n/n3e00a01bb5df",
-    "https://note.com/aoba_warashi/n/nf8b4877cca0d",
-    "https://note.com/tatsuya_sabato/n/nbf30b29f665f"
+    "https://note.com/misawatakanori/n/nbbb9119c55bb",
+    "https://note.com/invest_papa57/n/nda488ddf29c8",
+    "https://note.com/umaki11/n/n396ba6667e28",
+    "https://note.com/umaki11/n/na6f864945da7"
    ],
    "engines": [
     "ddgs:google"
@@ -292,19 +292,19 @@
   {
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） note",
    "results": [
-    "https://researchmap.jp/nakashimay/presentations/55368050",
-    "https://nan.ac/solutions/24072",
-    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
-    "https://moshi.sawakenweb.com/user/lectures/1766/detail",
-    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
-    "https://note.com/leal_daphne926/n/ne58026bc7d0c",
-    "https://note.com/son_jon/n/n4f2b91d7f582",
-    "https://nisimino.exblog.jp/36652685/",
-    "https://itokumi.com/html/07.html",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94038"
+    "https://www.kenchiku-bosai.or.jp/publication/book_qa/",
+    "https://hosei.ecats-library.jp/da/repository/00003820/55.pdf",
+    "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94038",
+    "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
+    "https://note.basicinc.jp/archive/2020-03",
+    "https://web.hh-online.jp/upload/2004171.webm",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/fe3f509f-aa60-4066-ac2f-5fa0f78b6820/",
+    "https://www.mql5.com/ja/publish/1/1/43417772",
+    "https://note.com/famous_camel433/n/n9fc97446e2c9"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -312,16 +312,16 @@
   {
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） やり方",
    "results": [
-    "https://www.intage.co.jp/gallery/statistical-dataunderstanding/",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_2_1.pdf",
-    "https://surveroid.jp/mr-journal/statistics/50Nq8",
-    "https://www1.doshisha.ac.jp/~bukka/lecture/computer/resume/chap14.pdf",
-    "https://www.sbj.or.jp/wp-content/uploads/file/sbj/9502/9502_tokei_kaiseki.pdf",
-    "https://www.ier.hit-u.ac.jp/~kitamura/lecture/Hit/04Statsys2.pdf",
-    "https://nan.ac/solutions/23743",
-    "https://bellcurve.jp/statistics/course/12929.html",
-    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
-    "https://metricgate.com/blogs/ja/outlier-removal-when-is-it-ok/"
+    "https://hosei.ecats-library.jp/da/repository/00003820/55.pdf",
+    "https://www.kenchiku-bosai.or.jp/publication/book_qa/",
+    "https://www.tisi.jp/documents/jp/news/2017/tis_news/20180109_1.pdf",
+    "https://warp.ndl.go.jp/web/20210703201216/www.data.jma.go.jp/suishin/oshirase/pdf/20190107.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94571",
+    "https://www.tojitsu-kenpo.or.jp/UploadedFiles/jyuhen_4.pdf",
+    "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
+    "https://kensetsu.ipros.jp/news/detail/24145/attachFile/",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/4a984e9a-a5f3-4dee-b803-fc3b4e0c6d57/",
+    "https://www.yakinkenpo.or.jp/UploadedFiles/sukoyaka_Vol_930.pdf"
    ],
    "engines": [
     "ddgs:google",
@@ -332,36 +332,35 @@
   {
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） 事例",
    "results": [
-    "https://www.taikou-reform.com/content/1789",
-    "https://nan.ac/solutions/24072",
-    "https://www.exgrowthjp.com/knowledge/management-kpi",
-    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
-    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
-    "https://www.jmag-international.com/jp/images/loss_analysis/worksheet_01.pdf",
-    "https://ngc.nikkei.com/",
-    "https://www.fsa.go.jp/singi/impact/gijiroku/20230222.html",
-    "https://www.tdb.co.jp/newsroom/seminar/xrdkwkkqq8/",
-    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000"
+    "https://drucker-ws.org/dw-cms/wp-content/uploads/2023/12/annualreport_vol16.pdf",
+    "https://www.rieb.kobe-u.ac.jp/research/publication/kanematsu_japan-australia/file/historical.bekkan.pdf",
+    "https://sinology-initiative.com/wp-content/uploads/2023/10/2020_20.pdf",
+    "https://www.taisei.co.jp/corp/ayumi/pdf/150th_hight.pdf",
+    "https://core.ac.uk/download/234727868.pdf",
+    "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt",
+    "https://booklive.jp/product/index/title_id/20000254/vol_no/736",
+    "https://www.scribd.com/document/829017470/NLT1-40-Freq-List",
+    "https://github.com/mistval/edict-index/blob/master/frequency.json",
+    "http://www.nakata-jp.org/badguys/jiji/2020.html"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "survivorship bias detection correction point-in-time universe delisted firms",
    "results": [
     "https://algoseek.com/blog/data-guides/survivorship-bias-in-backtesting-what-to-ask-a-data-vendor/",
-    "https://developer.stockfit.io/blog/survivorship-bias-backtesting",
     "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "https://eodhd.com/financial-academy/financial-faq/survivorship-bias-free-financial-analysis",
     "https://hikmahtechnologies.com/blog/survivorship-bias-in-backtesting/",
+    "https://valuein.biz/guides/survivorship-bias-in-backtesting",
+    "https://eodhd.com/financial-academy/financial-faq/survivorship-bias-free-financial-analysis",
     "https://www.quantrocket.com/blog/survivorship-bias/",
     "https://medium.com/data-science-collective/survivorship-bias-for-humans-how-to-spot-the-data-that-isnt-there-973dff1a8a00",
-    "https://investviable.com/blog/survivorship-bias-stock-screens",
-    "https://www.reddit.com/r/algotrading/comments/1x2frbt/survivorship_bias_can_really_wreck_a_backtest/",
-    "https://powakadata.com/survivorship-bias-backtesting.html"
+    "https://portfolioboss.com/backtesting/survivorship-bias/",
+    "https://community.portfolio123.com/t/survivorship-bias/59497",
+    "https://python.financial/concepts/survivorship-bias/"
    ],
    "engines": [
     "ddgs:google",
@@ -372,12 +371,12 @@
   {
    "query": "site:note.com 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）",
    "results": [
-    "https://note.com/tatsuya_sabato/n/n1f22cca6103c",
-    "https://note.com/misawatakanori/n/nbbb9119c55bb",
-    "https://note.com/umaki11/n/na6f864945da7",
-    "https://note.com/toreru_r/n/n49f6c616ad7e",
     "https://note.com/kabutabi2000/n/n3e72bd5992c5",
-    "https://note.com/tatsuya_sabato/n/n42f60e63871f",
+    "https://note.com/misawatakanori/n/nbbb9119c55bb",
+    "https://note.com/pure_ixia8274/n/ned296dccf5bc",
+    "https://note.com/tatsuya_sabato/n/n1f22cca6103c",
+    "https://note.com/invest_papa57/n/nda488ddf29c8",
+    "https://note.com/umaki11/n/na6f864945da7",
     "https://note.com/shunsuke_taka/n/n3e00a01bb5df"
    ],
    "engines": [
@@ -389,15 +388,15 @@
    "query": "site:x.com 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）",
    "results": [
     "https://x.com/sarytan_Gourme/status/2121054265280192781",
-    "https://x.com/shitoshi7/status/2110836197534917049",
-    "https://x.com/asakura_yusuke/article/2077527980344267185",
-    "https://x.com/ekplabz/status/2126205701391601790",
     "https://x.com/yell_holdings/status/2031834184336208368",
-    "https://x.com/itaku_labo_ceo/status/2036209962763076064",
-    "https://x.com/wsyfqfT4lD53719/status/2085982183211327650"
+    "https://x.com/shitoshi7/status/2110836197534917049",
+    "https://x.com/i/trending/2096533575781015859",
+    "https://x.com/nomurasyo/status/2099620671970259228",
+    "https://x.com/asakura_yusuke/article/2077527980344267185",
+    "https://x.com/ekplabz/status/2126205701391601790"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -405,15 +404,15 @@
    "query": "site:linkedin.com 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）",
    "results": [
     "https://news.linkedin.com/2026/linkedin-research-gen-z-professionals-are-becoming-key-business-decision-makers-yet-72-lack-confidence-to-turn-contacts-into-career-opportunities",
-    "https://jp.linkedin.com/pulse/unveiling-bias-signs-youre-making-biased-decisions-outme?tl=ja",
-    "https://jp.linkedin.com/in/明仁-竹内-コンサル",
+    "https://jp.linkedin.com/pulse/what-leadership-reveals-point-exit-dr-jenny-vazquez-newsum-gk4ec?tl=ja",
+    "https://jp.linkedin.com/pulse/dark-side-hr-how-bias-favoritism-can-destroy-trust-vanya-goel-ggclc?tl=ja",
     "https://www.linkedin.com/posts/日出夫-中川-724339289_私は昨年2022年8月に60余年続いた会社を法的整理をしました併せて個人破産-activity-7098464159406673920-HY72",
     "https://www.linkedin.com/posts/masatominei_ファミマ足立cmoに聞く上場ベンチャーが成長の踊り場から脱し再成長するための-activity-7094126543555231744-IeVh",
-    "https://jp.linkedin.com/pulse/dark-side-hr-how-bias-favoritism-can-destroy-trust-vanya-goel-ggclc?tl=ja",
-    "https://jp.linkedin.com/posts/york-date_ベテランも陥る客観性の錯覚納得感のある採用評価を実現する-セミナーベテラン-activity-7467920800164114432-cVVN"
+    "https://jp.linkedin.com/in/明仁-竹内-コンサル",
+    "https://jp.linkedin.com/pulse/unveiling-bias-signs-youre-making-biased-decisions-outme?tl=ja"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -422,14 +421,14 @@
    "results": [
     "https://www.facebook.com/yasuhito.morimoto/posts/大倒産時代の航路の探し方前編がついに公開されましたよ先日ここで書いていた村上-茂久さんの最新本最高の教訓-倒産について私が疑問に思ったことをあれこれ聞かせてもら/28652846634349717/",
     "https://www.facebook.com/yasuhito.morimoto/posts/大倒産時代の航路の探し方昨日の夜の話この6月に最高の教訓-倒産を新たに出版された-村上-茂久-さんと先日一緒にhrbpのイベントに顔を出してきた実際に今hrbp/28298396643128053/",
-    "https://www.facebook.com/matsuo.akihito/posts/少子化なのに教育費は増えているそれでも塾の倒産が止まらないma上場廃止aiで始まった教育業界の大再編昨日youtube動画のpivotで塾業界の大再編について取/28014152888204879/",
     "https://www.facebook.com/keigo.sasa/videos/赤字でも会社はすぐに倒産するわけではありません経営危機から立て直すために経営者が取るべき行動や生還した会社に共通する考え方を解説しました/1012462814993207/",
+    "https://www.facebook.com/matsuo.akihito/posts/少子化なのに教育費は増えているそれでも塾の倒産が止まらないma上場廃止aiで始まった教育業界の大再編昨日youtube動画のpivotで塾業界の大再編について取/28014152888204879/",
+    "https://www.facebook.com/chiyoshi.nakahora/videos/黒字なのに倒産する経営者にとってこれほど怖いことはありません実際倒産する企業の約半数は黒字の状態だと言われています利益が出ているのになぜ資金が尽きてしまうのかそ/1676426023396489/",
     "https://www.facebook.com/groups/yaoki/posts/1907176619886952/",
-    "https://www.facebook.com/doshinweb/videos/解説動画上場か非上場か北海道企業の新たな生存戦略-動画本編はこちらhttpswwwhokkaido-npcojparticle1345884-北海道内の企業で上/2858023651226533/",
-    "https://www.facebook.com/chiyoshi.nakahora/videos/黒字なのに倒産する経営者にとってこれほど怖いことはありません実際倒産する企業の約半数は黒字の状態だと言われています利益が出ているのになぜ資金が尽きてしまうのかそ/1676426023396489/"
+    "https://www.facebook.com/doshinweb/videos/解説動画上場か非上場か北海道企業の新たな生存戦略-動画本編はこちらhttpswwwhokkaido-npcojparticle1345884-北海道内の企業で上/2858023651226533/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -437,15 +436,15 @@
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） note 社長",
    "results": [
     "https://note.com/trex_ai/n/na37bd8abcbab",
-    "https://note.com/cozy_pansy3855/n/nc450641539c5",
+    "https://researchmap.jp/blogs/blog_entries/view/85833/9befa5f73680ae5dc6cb8729dd83c89e?frame_id=597789",
     "https://standard.or.jp/column/listed-company-bankruptcy-case-study/",
-    "https://hosei.ecats-library.jp/da/repository/00003820/55.pdf",
-    "https://researchmap.jp/kyoshimi/presentations/41068100",
-    "https://k5.net-research.jp/e/1346034/index.php",
     "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "https://hosei.ecats-library.jp/da/repository/00003820/55.pdf",
     "https://note.com/emkey/n/n857a10d97e5c",
+    "https://www.youtube.com/watch?v=nVUx82wJF8A",
     "https://www.murc.jp/wp-json/wp/v2/column_reports/94038/revisions",
-    "https://www.mql5.com/ja/publish/1/1/43152409"
+    "https://note.com/narukin/n/n2907e169dcfb",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/fe3f509f-aa60-4066-ac2f-5fa0f78b6820/"
    ],
    "engines": [
     "ddgs:google",
@@ -456,42 +455,41 @@
   {
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） X 投稿",
    "results": [
-    "https://jp.weforum.org/stories/leadership/people-who-think-further-into-the-future-less-likely-to-take-risks",
-    "https://nan.ac/solutions/24072",
-    "https://www.taikou-reform.com/content/1789",
-    "https://db-event.jpn.org/deim2019/post/papers/10.pdf",
-    "https://www.erca.go.jp/suishinhi/seika/db/pdf/end_presentation/3-2103.pdf",
-    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
-    "https://note.com/reading_monkey/n/ncf0dd10190ca",
-    "https://www.stat.go.jp/training/2kenkyu/research/pdf/resear40.pdf",
-    "https://www.reddit.com/r/analytics/comments/zqm5uw/how_to_handle_lots_of_missingnull_values_in_data/?tl=ja",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/65-1-all.pdf"
+    "https://app.exroad.jp/research/archived-data?id=748",
+    "https://researchmap.jp/blogs/blog_entries/view/107257/50a39549c7a3d8f681e78404153b28dd?page_id=100159&lang=ja",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/92934",
+    "https://bb.lekumo.jp/t/app/weblog/post?blog_id=416477",
+    "https://help.extlink.co.jp/books/1/page/4/revisions/89",
+    "https://web.hh-online.jp/upload/2004171.webm",
+    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN10425830-20260331-0059.pdf?file_id=195827",
+    "https://www.jfc.go.jp/n/findings/pdf/tyousa_gttupou_2108.pdf",
+    "https://www.soumu.go.jp/main_content/000422928.pdf",
+    "https://meiji.repo.nii.ac.jp/record/14935/files/torii_2012_keiei.pdf"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "survivorship bias detection correction point-in-time universe delisted firms site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/quantdev_estimating-on-the-names-that-survived-to-activity-7495404683440619520-JL2r",
+    "https://www.linkedin.com/pulse/survivorship-bias-look-ahead-corporate-action-index-one-sri-rangan-jjgde",
+    "https://www.linkedin.com/posts/powakadata_us-stocks-historical-data-powakadata-activity-7514728892939759616-N1-d",
+    "https://www.linkedin.com/posts/carlozarattini_we-recently-published-a-detailed-guide-on-activity-7415331592673406976-_j35",
     "https://www.linkedin.com/advice/3/how-can-you-avoid-survivorship-bias-when-backtesting-f7hxc",
+    "https://www.linkedin.com/posts/dion-kurczek-a361091_backtesting-algorithmictrading-quanttrading-activity-7513208789249015808-6eiP",
+    "https://www.linkedin.com/pulse/survivorship-bias-starts-data-problem-raymond-mullaney-1cx3e",
     "https://www.linkedin.com/pulse/backtesting-101-how-know-strategy-actually-works-sharpely-in-jukcf",
-    "https://www.linkedin.com/posts/rmp99_how-to-build-a-markov-chain-regime-switching-activity-7409669219690180608-ksqo",
-    "https://bg.linkedin.com/in/hristo-sv-hristov",
-    "https://in.linkedin.com/company/mintingm",
-    "https://www.linkedin.com/in/dominikzhang",
-    "https://ca.linkedin.com/in/3moheb",
-    "https://www.linkedin.com/company/vaquerohq",
-    "https://uk.linkedin.com/in/siyuan-zou-51a371221",
-    "https://www.linkedin.com/in/andyreimann"
+    "https://www.linkedin.com/posts/linfik-liang-4a2b46a3_survivorship-bias-an-industry-building-on-activity-7385921800255434752-Vnby",
+    "https://www.linkedin.com/pulse/overcoming-survivorship-bias-key-insights-marketers-job-thomassen"
    ],
    "engines": [
     "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   }
  ],
  "missing": {
@@ -500,6 +498,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-09T08:39:19.999426+00:00"
 }

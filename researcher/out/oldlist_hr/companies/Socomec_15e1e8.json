@@ -1,0 +1,918 @@
+{
+ "name": "Socomec",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T13:58:04.009337+00:00",
+ "official_url": "https://eishin.intl.co.jp/",
+ "identified_by": "search:ddgs:google:Socomec 株式会社",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "「IPF Japan 2026（国際プラスチックフェア）」始まりました！",
+    "url": "https://eishin.intl.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイシンインターナショナルは、配電制御分野における資材調達と物流のエキスパート企業です",
+    "url": "https://eishin.intl.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「IPF Japan 2026（国際プラスチックフェア）」始まりました！|株式会社エイシンインターナショナル",
+    "url": "https://eishin.intl.co.jp/news/968/",
+    "pass": 1
+   },
+   {
+    "quote": "「IPF Japan 2026（国際プラスチックフェア）」始まりました！",
+    "url": "https://eishin.intl.co.jp/news/968/",
+    "pass": 1
+   },
+   {
+    "quote": "本日より、IPF Japan 2026（国際プラスチックフェア）が開催されております",
+    "url": "https://eishin.intl.co.jp/news/968/",
+    "pass": 1
+   },
+   {
+    "quote": "「IPF Japan 2o26」（エイシンインターナショナル）",
+    "url": "https://eishin.intl.co.jp/news/968/",
+    "pass": 1
+   },
+   {
+    "quote": "◆「IPF Japan 2026（国際プラスチックフェア）」",
+    "url": "https://eishin.intl.co.jp/news/968/",
+    "pass": 1
+   },
+   {
+    "quote": "IPF Japan 国際プラスチックフェア｜Official Site",
+    "url": "https://eishin.intl.co.jp/news/968/",
+    "pass": 1
+   },
+   {
+    "quote": "IPF Japan 2026",
+    "url": "https://eishin.intl.co.jp/wp/wp-content/uploads/2026/10/IPF-Japan-2026_%E3%82%A8%E3%82%A4%E3%82%B7%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ダイトロン株式会社 経営管理部 広報・IR 課",
+    "url": "https://www.daitron.co.jp/assets/e79e3392ea38016e7b4ad8f4c561583a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "この度ダイトロン㈱は、SOCOMEC社と代理店契約を締結し、2026年4月より、SOCOMEC社のスタテ",
+    "url": "https://www.daitron.co.jp/assets/e79e3392ea38016e7b4ad8f4c561583a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "で対応しており、日本国内におけるデータセンター市場への導入実績を有しております",
+    "url": "https://www.daitron.co.jp/assets/e79e3392ea38016e7b4ad8f4c561583a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今後も日本で大きな成長が期待されるデータセンター市場に対し、幅広いサービス体制を確立",
+    "url": "https://www.daitron.co.jp/assets/e79e3392ea38016e7b4ad8f4c561583a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン、仏SOCOMEC社と代理店契約を締結",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "データセンター向け電源切替システム「STS」を販売開始 | ダイトロン株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "この度ダイトロン株式会社（本社：大阪市淀川区宮原4-6-11、代表取締役：土屋伸介）は、SOCOMEC社（本社：フランス・ベンフェルド）と代理店契約を締結し、SOCOMEC社のスタティック・トランスファー・システム（以下、「STS」という",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、ダイトロン株式会社グリーン・ファシリティー事業部は、UPS（無停電電源装置）の販売にとどまらず、設計・施工・保守までを一貫して手掛け、日本国内のデータセンター市場において確かな実績を有しております",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "今後も日本国内で大きな成長が期待されるデータセンター市場に対し、電源設備の高度化・多重化ニーズに応えるため、このたびSOCOMEC社のSTS製品を販売する運びとなりました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "SOCOMEC社の高度な技術力と、ダイトロン株式会社が培ってきた国内市場での実績を融合させることで、電源ソリューションのラインナップを拡充し、多様化・高度化するお客様ニーズへの対応力を一層強化してまいります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン株式会社 M&Sカンパニー グリーン・ファシリティー事業部 営業部 営業一課",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン株式会社は1952年、大阪市において電気製品の商社として創業し、創業者 髙本善四郎 の『技術力がなければ企業としての成長ならびに継続は難しい』との考えのもと、1970年よりメーカー機能の本格化に取り組みました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン、SOCOMEC社と代理店契約締結および STS製品販売開始 | Data Center Café",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "日本に進出する外資系データセンターまとめ記事202...",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン、SOCOMEC社と代理店契約締結および STS製品販売開始",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン㈱は、SOCOMEC社と代理店契約を締結し、2026年4月より、SOCOMEC社のスタテ",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "（無停電電源装置）の販売だけでなく、設計・施工・保守まで対応しており、日本国内におけるデータセンター市場への導入実績を有しております",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "今後も日本で大きな成長が期待されるデータセンター市場に対し、同社は幅広いサービス体制を確立するため、SOCOMEC社のSTS製品を販売する運びとなりました",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "みちびき株式会社と株式会社DC ASIA、モジュール型デー...",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "日本に進出する外資系データセンターまとめ記事2024~2025【特集】",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "Socomecとダイトロン、高まる日本の電力需要に対応するために提携",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京、2026年5月29日 /PRNewswire/ --ミッションクリティカルなエネルギーに特化した100年の歴史を持つ電気グループである",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "と、日本の電子部品",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "は、日本全国に電力変換ソリューションを提供し、バックアップ電源および電気開閉システムのサービスを提供するパートナーシップを締結しました",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "この契約により、Socomecの機器と、日本市場で74年以上の経験を持つダイトロンの現場エンジニアリングチームが連携することになります",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "は日本での設置、サービス、日々の顧客サポートを担当します",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "「日本のデータセンター、半導体工場、工業プラントはすべて、信頼できる電源システムを必要としています」と、",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "この提携は、日本が電力需要の急激な変化に直面しているなかで実現しました",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の送電網運営会社によると、電力消費量はデータセンターや半導体工場に牽引され、今後10年間で",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "両社によれば、プロジェクトの計画と入札はすでに進行中で、需要の拡大に伴い、日本全国へと提携の範囲を広げていくことを長期的な目標としています",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン株式会社は、1952年に設立され、大阪に本社を置く日本のエンジニアリング・商社です",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所に上場している（TYO：7609）ダイトロンは、電子部品、半導体処理装置、電源システムの販売・製造を行っています",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "同社は70年以上にわたり、日本のエレクトロニクス産業や製造業にサービスを提供してきました",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail ：gfd-cpssales@daitron.co.jp",
+    "url": "https://www.daitron.co.jp/assets/e79e3392ea38016e7b4ad8f4c561583a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail ：gfd-cpssales@daitron.co.jp",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "https://www.daitron.co.jp/products/solution/data_center/",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロソフト、Project Natick水中データセンターの終了を明らかに",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "東京、2026年5月29日 /PRNewswire/ --ミッションクリティカルなエネルギーに特化した100年の歴史を持つ電気グループである",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "Looking for SOCOMEC products?",
+    "url": "https://jp.raptorsupplies.com/b/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "To suit your procurement budget, we offer multiple shipment options such as express courier, air freight and sea freight.",
+    "url": "https://jp.raptorsupplies.com/b/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "Find products, send an RFQ or purchase online.",
+    "url": "https://jp.raptorsupplies.com/b/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "With new macroeconomic headwinds and geopolitical disruptions, keeping low-voltage systems secure, efficient and ready to scale has become more important than ever. To face these challenges, SOCOMEC took a radical new approach to integration and automation. Looking for an end-to-end solution that could be utilized by all members of their team, they decided to implement the",
+    "url": "https://www.ibm.com/case-studies/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "The platform’s built-in analytics capabilities provide deep visibility into system performance, allowing SOCOMEC to refine operations continuously. Enhanced security features help protect sensitive data across every touchpoint, reinforcing trust and reliability. Together, these capabilities have positioned SOCOMEC to innovate faster while maintaining a stable, secured IT foundation.",
+    "url": "https://www.ibm.com/case-studies/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "Examples presented as illustrative only. Actual results will vary based on client configurations and conditions and, therefore, generally expected results cannot be provided.",
+    "url": "https://www.ibm.com/case-studies/socomec",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "東京証券取引所に上場している（TYO：7609）ダイトロンは、電子部品、半導体処理装置、電源システムの販売・製造を行っています",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "1922年に設立されたSOCOMECは、30の子会社を擁し、世界中に4,800人以上の専門家を擁する独立系産業グループです",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SOCOMEC社と代理店契約締結 および STS製品販売開始 — SOCOMEC社の技術力と国内データセンター市場における実績の融合により、電源ソリューションのラインナップを拡充し、多様化・高度化するお客様ニーズへの対応力を一層強化してまいります。",
+    "url": "https://www.daitron.co.jp/assets/e79e3392ea38016e7b4ad8f4c561583a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン、仏SOCOMEC社と代理店契約を締結。データセンター向け電源... — May 12, 2026 · 今後も日本国内で大きな成長が期待されるデータセンター市場に対し、電源設備の高度化・多重化ニーズに応えるため、このたびSOCOMEC社のSTS製品 ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "pass": 3
+   },
+   {
+    "quote": "ダイトロン、SOCOMEC社と代理店契約締結および STS製品販売開始 — Apr 28, 2026 · 今後も日本で大きな成長が期待されるデータセンター市場に対し、同社は幅広いサービス体制を確立するため、SOCOMEC社のSTS製品を販売する運びとなりました。 同社は次のようにコメントしています。",
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "Socomecとダイトロン、高まる日本の電力需要に対応するために提携 — May 29, 2026 · Socomecのシステムは、信頼性を犠牲にすることなく消費電力を削減するように設計されており、事業者がコストと環境負荷の両方を管理しようと ...",
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "pass": 3
+   },
+   {
+    "quote": "SOCOMEC DC|株式会社エイシンインターナショナル — Socomecはフランスに所在する負荷開閉器（LBS）の 専門メーカーです。 太陽光接続箱向けでは先進する欧米を中心に実績多数があり、日本国内でも採用いただいております。",
+    "url": "https://eishin.intl.co.jp/product/socomec-dc/",
+    "pass": 3
+   },
+   {
+    "quote": "Où nous trouver ? Japan | Socomec — Your contacts - Japan we are present on all 5 continents. Find your contact quickly",
+    "url": "https://apac.socomec.com/en/where-to-buy/country/japan-239",
+    "pass": 3
+   },
+   {
+    "quote": "ソコメック | Japan — SOCOMEC Looking for SOCOMEC products? We can source part numbers even beyond our online catalogue. Our offering also includes sourcing of obsolete or discontinued part numbers. To suit your procurement budget, we offer multiple shipment options such as express courier, air freight and sea freight.",
+    "url": "https://jp.raptorsupplies.com/b/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "Où nous trouver ? Japan | Socomec Middle East, Africa ... — Your contacts - Japan we are present on all 5 continents. Find your contact quickly",
+    "url": "https://emea.socomec.com/en/where-to-buy/country/japan-408",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec, Daitron team up to meet Japan's growing power demands — May 18, 2026 · Socomec, a century-old electrical group specialising in mission-critical energy, and Japan's Daitron, an electronics components distributor, have signed a partnership to deliver power conversion solutions and service backup power and electrical-switching systems across Japan.",
+    "url": "https://apac.socomec.com/en/news/socomec-daitron-team-meet-japans-growing-power-demands",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Socomec achieves rapid IoT deployment and reduced ... — Socomec, a 100‑year‑old, family‑owned French power solutions company with over 3,600 employees, faced the challenge of creating added value for customers by implementing increasingly sophisticated, secure IoT‑enabled power setups.",
+    "url": "https://www.casestudies.com/company/altair/case-study/socomec-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "SOCOMEC | IBM — SOCOMEC is a leading electrical manufacturing and services company, specializing in low-voltage power distribution. With over a century of innovation, their worldwide team of experts helps keep data centers, healthcare facilities and critical infrastructure operating around the clock.",
+    "url": "https://www.ibm.com/case-studies/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Socomec streamlines scheduling, speeds data entry ... — Socomec (Electrical/Electronic Manufacturing) partnered with Visual Planning (Information Technology and Services) to solve key challenges. \"Socomec - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/visual-planning/case-study/socomec-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case study - Measurement and monitoring system — Jan 21, 2026 · Timothy Arnold, Technology Director at Six Degrees, identified Socomec’s Digiware range for a number of critical applications. Modular Digiware solutions - including the I-30 and U-30 - have also been deployed by Six Degrees to monitor a larger number of circuits in one location.",
+    "url": "https://emea.socomec.com/en/case-studies/six-degrees",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec - Minitab — A project team at Socomec used Minitab Statistical Software to analyze data that would customize its customer relationship management software and initiate a global effort to improve its sales operation.",
+    "url": "https://www.minitab.com/en-us/resources-services/resources/case-studies/socomec/",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec - 2026 Company Profile, Team, Funding, Competitors ...Socomec Group – Market Position & Workforce Comparison – 2026Socomec - $841.9 M Revenue, Employees & Growth | Kona EquitySocomec Group Information - RocketReachSocomec Innovative Power Solutions 2026 Company Profile ...Socomec Group: Revenue, Competitors, Alternatives - GrowjoSocomec’s Competitors, Revenue, Number of Employees, Funding ",
+    "url": "https://tracxn.com/d/companies/socomec/__lJOvi5XoUZZ9S9bit9NKf3tV8_nnzVzfeEpwsTG9dII",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec Group – Market Position & Workforce Comparison – 2026 — Revenue, valuation, and funding figures for Socomec Group are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/socomec-group",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec - $841.9 M Revenue, Employees & Growth | Kona Equity — Dec 19, 2024 · Socomec has an estimated annual revenue of $841.9 M, 3,100 employees, headquartered in Benfeld, Grand-Est, founded in 1922. Explore Socomec revenue history, growth rate, competitors, and more in the Corporate office industry.",
+    "url": "https://www.konaequity.com/company/socomec-10402417800/",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec Group Information - RocketReachSocomec Innovative Power Solutions 2026 Company Profile ...Socomec Group: Revenue, Competitors, Alternatives - GrowjoSocomec’s Competitors, Revenue, Number of Employees, Funding ... — Founded in 1922, SOCOMEC is an independent industrial group with a workforce of 4800 experts spread over 30 subsidiaries in the world. Our core business: the availability, contr",
+    "url": "https://rocketreach.co/socomec-group-profile_b5c4915ff42e0dcb",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec Innovative Power Solutions 2026 Company Profile ...Socomec Group: Revenue, Competitors, Alternatives - GrowjoSocomec’s Competitors, Revenue, Number of Employees, Funding ... — Apr 8, 2025 · Information on valuation, funding, cap tables, investors, and executives for Socomec Innovative Power Solutions. Use the PitchBook Platform to explore the full profile. Socomec Group top competitors are",
+    "url": "https://pitchbook.com/profiles/company/167857-30",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "- Conversational Commerce for Industrial Parts",
+    "url": "https://jp.raptorsupplies.com/b/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "Looking ahead, SOCOMEC aims to roll out similar tools and workflows to support more than 400 skilled technicians. They also plan to adopt microservices and DevOps—two moves made easier by the foundation built with IBM webMethods Hybrid Integration.",
+    "url": "https://www.ibm.com/case-studies/socomec",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Socomec, Inc. (@Socomec_USA) / X Socomec specializes in low-voltage installations' safety, control, availability, continuity, quality, and efficiency. socomec.us",
+    "url": "https://x.com/socomec_usa",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec France (@socomec_FR) / Posts / X We wanted to highlight this beautiful region of France, Socomec’s headquarter for over a century.💯 And we are proud ambassadors, as Socomec is awarded Alsace Excellence label! 🥨",
+    "url": "https://x.com/socomec_FR",
+    "pass": 3
+   },
+   {
+    "quote": "SOCOMEC UK (@socomec_UK) / Posts / X After an incredible 15-year journey with Socomec, Brian Smith is set to embark on a well-deserved retirement. Brian, your dedication and contributions have left an indelible mark on our company.",
+    "url": "https://x.com/socomec_UK",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec, Inc. (@Socomec_USA) / X We are thrilled to announce that in just one week, on August 31st, we will launch Socomec's newly designed North American website, socomec.us. Stay up to date on all things Socomec by subscribing to our newsletter! ow.ly/z6L150PCWNy",
+    "url": "https://x.com/socomec_usa",
+    "pass": 3
+   },
+   {
+    "quote": "@socomec_IN | X The latest posts from @socomec_IN",
+    "url": "https://x.com/socomec_IN",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Socomec Group - LinkedIn When energy matters | Founded in 1922, SOCOMEC is an independent industrial group with a workforce of 4800 experts spread over 30 subsidiaries in the world.",
+    "url": "https://www.linkedin.com/company/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec Group | LinkedIn Founded in 1922, SOCOMEC is an independent industrial group with a workforce of 4800 experts spread over 30 subsidiaries in the world. Our core business: the availability, control and safety of...",
+    "url": "https://in.linkedin.com/company/socomec",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec Group: Jobs | LinkedIn When energy matters | Founded in 1922, SOCOMEC is an independent industrial group with a workforce of 4800 experts spread over 30 subsidiaries in the world.",
+    "url": "https://www.linkedin.com/company/socomec/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec Group: Jobs | LinkedIn Socomec Group | 222,821 followers on LinkedIn. When energy matters | Founded in 1922, SOCOMEC is an independent industrial group with a workforce of 4800 experts spread over 30 subsidiaries...",
+    "url": "https://in.linkedin.com/company/socomec/jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Socomec Group | Benfeld - FacebookSocomec Spa | Medesano - FacebookConstruction Socomec Inc | Sorel QC - FacebookSocomec Distributor Cambodia | Phnom Penh - FacebookSocomec UPS Distributor Bangladesh | Dhaka - FacebookSocomec Italy - FacebookOur Canadian site Powersmiths has inaugurated its new factory ... Nov 20, 2026 · And the adventure is already being shared on land. ⛵ On Tuesday, our employee",
+    "url": "https://www.facebook.com/SocomecGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec Spa | Medesano - FacebookConstruction Socomec Inc | Sorel QC - FacebookSocomec Distributor Cambodia | Phnom Penh - FacebookSocomec UPS Distributor Bangladesh | Dhaka - FacebookSocomec Italy - FacebookOur Canadian site Powersmiths has inaugurated its new factory ... Jun 2, 2026 · Founded in Parma in 1972, Socomec was the first company in Italy to manufacture Hydraulic Demolition Breakers, w",
+    "url": "https://www.facebook.com/socomecspa/",
+    "pass": 3
+   },
+   {
+    "quote": "Construction Socomec Inc | Sorel QC - Facebook Jan 22, 2026 · Après 29 ans chez Construction Socomec Inc et 40 ans au total comme monteur d acier, Mario a décidé d’accrocher sa ceinture pour une retraite bien méritée. Merci pour ta bonne humeur, ton entrain et ta loyauté au fil des années. Ce fut un plaisir de travailler avec toi!",
+    "url": "https://www.facebook.com/p/Construction-Socomec-Inc-100063437664719/",
+    "pass": 3
+   },
+   {
+    "quote": "Socomec Distributor Cambodia | Phnom Penh - FacebookSocomec UPS Distributor Bangladesh | Dhaka - FacebookSocomec Italy - FacebookOur Canadian site Powersmiths has inaugurated its new factory ... Apr 30, 2026 · Socomec Distributor Cambodia is at AWS Cambodia LTD. Networking equipment plays a crucial role in building infrastructure. We are excited to introduce you to our Netys RT engineered with onl",
+    "url": "https://www.facebook.com/upssocomecdistributor/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eishin.intl.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.intl.co.jp/news/968/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://eishin.intl.co.jp/wp/wp-content/uploads/2026/10/IPF-Japan-2026_%E3%82%A8%E3%82%A4%E3%82%B7%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.daitron.co.jp/assets/e79e3392ea38016e7b4ad8f4c561583a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ServiceNow",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.n-denkei.co.jp/search/results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.socomec.com/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://apac.socomec.com/en/where-to-buy/country/japan-239",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.raptorsupplies.com/b/socomec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://emea.socomec.com/en/where-to-buy/country/japan-408",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/altair/case-study/socomec-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ibm.com/case-studies/socomec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/visual-planning/case-study/socomec-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://emea.socomec.com/en/case-studies/six-degrees",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mimecast.com/partners/reseller-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/socomec/__lJOvi5XoUZZ9S9bit9NKf3tV8_nnzVzfeEpwsTG9dII",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/socomec-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/socomec-10402417800/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/socomec-group-profile_b5c4915ff42e0dcb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/socomec_usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/socomec_FR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/socomec_UK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/socomec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/socomec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/socomec/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/socomec/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SocomecGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/socomecspa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Construction-Socomec-Inc-100063437664719/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/upssocomecdistributor/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/socomec_usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/socomec_IN",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Socomec",
+   "results": [
+    "https://ja.wikipedia.org/wiki/SOCOM:_U.S._Navy_SEALs_Portable",
+    "https://www.socomec.us/en-us",
+    "https://www.socomec.us/en-us/corporate/socomec-group/north-american-presence",
+    "https://www.socomec.fr/fr",
+    "https://emea.socomec.com/en/get-know-us",
+    "https://apac.socomec.com/en/catalogue-pages-socomec",
+    "https://apac.socomec.com/en/c/uninterruptible-power-supply-ups-devices",
+    "https://www.socomec.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社Socomec",
+   "results": [
+    "https://www.socomec.us/en-us",
+    "https://www.socomec.com/",
+    "https://apac.socomec.com/en/corporate/socomec-group/independent-manufacturer",
+    "https://emea.socomec.com/en/get-know-us",
+    "https://www.socomec.cn/",
+    "https://www.socomec.us/en-us/corporate/socomec-group/north-american-presence",
+    "https://apac.socomec.com/en/corporate/socomec-group/our-expertise"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Socomec 株式会社",
+   "results": [
+    "https://www.socomec.us/en-us",
+    "https://www.somec.jp/",
+    "https://emea.socomec.com/en/get-know-us",
+    "https://jp.linkedin.com/company/socomec",
+    "https://eishin.intl.co.jp/product/socomec-dc/",
+    "https://www.socomec.com/",
+    "https://www.socomec.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Socomec 日本 導入",
+   "results": [
+    "https://www.daitron.co.jp/assets/e79e3392ea38016e7b4ad8f4c561583a.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000002.000165928.html",
+    "https://cafe-dc.com/sponsored/daitron_socomec/",
+    "https://www.prnewswire.com/jp/news-releases/socomec-302785295.html",
+    "https://eishin.intl.co.jp/product/socomec-dc/",
+    "https://www.ibm.com/jp-ja/case-studies/socomec",
+    "https://www.daitron.co.jp/news/01465.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Socomec 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ServiceNow",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.n-denkei.co.jp/search/results/",
+    "https://www.socomec.com/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://jpmktg.winbond.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Socomec Japan",
+   "results": [
+    "https://apac.socomec.com/en/where-to-buy/country/japan-239",
+    "https://jp.raptorsupplies.com/b/socomec",
+    "https://eishin.intl.co.jp/product/socomec-dc/",
+    "https://emea.socomec.com/en/where-to-buy/country/japan-408",
+    "https://apac.socomec.com/en/news/socomec-daitron-team-meet-japans-growing-power-demands",
+    "https://emea.socomec.com/en/where-to-buy/taxonomy/term/262/taxonomy/term/408",
+    "https://www.socomec.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Socomec manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/altair/case-study/socomec-customer-case-study",
+    "https://www.ibm.com/case-studies/socomec",
+    "https://www.casestudies.com/company/visual-planning/case-study/socomec-customer-case-study",
+    "https://emea.socomec.com/en/case-studies/six-degrees",
+    "https://www.minitab.com/en-us/resources-services/resources/case-studies/socomec/",
+    "https://emea.socomec.com/en/case-studies",
+    "https://www.socomec.co.uk/en-gb/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Socomec white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.autodesk.com/support/partners",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.mimecast.com/partners/reseller-partners/",
+    "https://www.nutanix.com/partners/resellers",
+    "https://upcloud.com/partner-program/",
+    "https://www.merriam-webster.com/dictionary/reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Socomec founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/socomec/__lJOvi5XoUZZ9S9bit9NKf3tV8_nnzVzfeEpwsTG9dII",
+    "https://compworth.com/company/socomec-group",
+    "https://www.konaequity.com/company/socomec-10402417800/",
+    "https://rocketreach.co/socomec-group-profile_b5c4915ff42e0dcb",
+    "https://pitchbook.com/profiles/company/167857-30",
+    "https://growjo.com/company/Socomec_Group",
+    "https://www.owler.com/company/socomec"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Socomec",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/tbola/n/nfb0cb0948651",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:x.com Socomec",
+   "results": [
+    "https://x.com/socomec_usa",
+    "https://x.com/socomec_FR",
+    "https://x.com/socomec_UK",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2124899033802305921",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Socomec",
+   "results": [
+    "https://www.linkedin.com/company/socomec",
+    "https://in.linkedin.com/company/socomec",
+    "https://www.linkedin.com/company/socomec/jobs",
+    "https://in.linkedin.com/company/socomec/jobs",
+    "https://sg.linkedin.com/company/socomec/jobs",
+    "https://sg.linkedin.com/in/o-niel-dissanayake-78a7783a",
+    "https://ca.linkedin.com/company/construction-socomec-inc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Socomec",
+   "results": [
+    "https://www.facebook.com/SocomecGroup/",
+    "https://www.facebook.com/socomecspa/",
+    "https://www.facebook.com/p/Construction-Socomec-Inc-100063437664719/",
+    "https://www.facebook.com/upssocomecdistributor/",
+    "https://www.facebook.com/100076190407585/",
+    "https://www.facebook.com/SocomecItaly/",
+    "https://www.facebook.com/SocomecGroup/videos/our-canadian-site-powersmiths-has-inaugurated-its-new-factory-this-is-its-third/1523384335052671/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Socomec note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Socomec X 投稿",
+   "results": [
+    "https://x.com/socomec_usa",
+    "https://x.com/socomec_IN",
+    "https://www.socomec.us/en-us",
+    "https://mona.socomec.com/",
+    "https://www.socomec.us/en-us/p/sirco-m",
+    "https://www.socomec.cn/",
+    "https://www.socomec.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部36頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部36頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部36頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部36頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部36頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部36頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部36頁・検索15回）"
+ }
+}

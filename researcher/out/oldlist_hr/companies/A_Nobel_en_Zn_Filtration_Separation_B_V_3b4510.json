@@ -1,0 +1,350 @@
+{
+ "name": "A. Nobel en Zn. Filtration/Separation B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T13:51:54.145693+00:00",
+ "official_url": "https://anobel.com/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "As a European market leader, Nobel operates a 4,500 m² filtration warehouse containing the most comprehensive range of filtration systems and accessories.",
+    "url": "https://anobel.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Shop your Nobel products online.",
+    "url": "https://anobel.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Netherlands Company Registry : Registration number, adress, legal representatives and executives, filings ans records, proceedings and suits,...",
+    "url": "https://www.info-clipper.com/en/company/netherlands/a-nobel-en-zn-filtrationseparation-bv.nld6vo9te.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "As a European market leader, Nobel operates a 4,500 m² filtration warehouse containing the most comprehensive range of filtration systems and accessories.",
+    "url": "https://anobel.com/en",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "A. Nobel en Zn. Filtration/Separation B.V., Zwijndrecht ... — Find company information, contact details, financial data & company linkages for A. Nobel en Zn. Filtration/Separation B.V. of Zwijndrecht, Netherlands.",
+    "url": "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0527108729",
+    "pass": 3
+   },
+   {
+    "quote": "A. Nobel en Zn. - Filtration & Separation B.V. (Headquarters) — We are A. Nobel & Zn. A trading Company in filters and filter elements, but also specialist in solving filtration issues.",
+    "url": "https://www.shipserv.com/supplier/profile/s/a-nobel-en-zn-filtration-separation-bv-headquarters-55339",
+    "pass": 3
+   },
+   {
+    "quote": "A. Nobel en Zn. Filtration/Separation B.V. Netherlands ... — Obtain information about A. Nobel en Zn. Filtration/Separation B.V. : Get Dutch Registry information, check legal status, identify shareholders and directors, assess financial performance.",
+    "url": "https://www.info-clipper.com/en/company/netherlands/a-nobel-en-zn-filtrationseparation-bv.nld6vo9te.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://anobel.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.anobel.nl/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anobel.nl/en-us/assortment/filtration-separation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%BE%A4%E9%AB%98%E6%98%8E",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akzonobel.com/en/countries/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anobel.nl/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anobel.nl/en-us/assortment/filtration-separation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anobel.nl/en-us/assortment/filtration-separation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anobel.nl/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keysight.com/us/en/partners.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.valmet.com/automation/partner-network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mytimezero.com/find-a-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/a-nobel-zn",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/a-nobel-zn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.info-clipper.com/en/company/netherlands/a-nobel-en-zn-filtrationseparation-bv.nld6vo9te.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anobel.nl/en-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "A. Nobel en Zn. Filtration/Separation B.V. 日本 導入",
+   "results": [
+    "https://www.anobel.nl/en-us",
+    "https://anobel.com/en/filtration",
+    "https://www.anobel.nl/en-us/assortment/filtration-separation",
+    "https://anobel.com/en",
+    "https://www.cummins.com/en-apac/locations/netherlands/zwijndrecht/nobel-en-zn-filtr-separ-b-v",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0527108729",
+    "https://kr.kompass.com/c/a-nobel-en-zn-filtration-separation-b-v/nl221539/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A. Nobel en Zn. Filtration/Separation B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/梅澤高明",
+    "https://www.akzonobel.com/en/countries/japan",
+    "https://www.msh-systems.com/partners/",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.xylem.com/ja-jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A. Nobel en Zn. Filtration/Separation B.V. Japan",
+   "results": [
+    "https://www.anobel.nl/en-us",
+    "https://www.anobel.nl/en-us/assortment/filtration-separation",
+    "https://anobel.com/en/filtration",
+    "https://anobel.com/en",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0527108729",
+    "https://www.cummins.com/en-na/locations/netherlands/zwijndrecht/nobel-en-zn-filtr-separ-b-v",
+    "https://www.info-clipper.com/en/company/netherlands/a-nobel-en-zn-filtrationseparation-bv.nld6vo9te.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A. Nobel en Zn. Filtration/Separation B.V. manufacturing customer case study",
+   "results": [
+    "https://www.anobel.nl/en-us/assortment/filtration-separation",
+    "https://www.anobel.nl/en-us",
+    "https://anobel.com/en/filtration",
+    "https://anobel.com/en",
+    "https://www.shipserv.com/supplier/profile/s/a-nobel-en-zn-filtration-separation-bv-headquarters-55339",
+    "https://www.linkedin.com/company/anobel-zn",
+    "https://www.fme.nl/onze-leden/nobel-en-zn-filtrationseparation-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A. Nobel en Zn. Filtration/Separation B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.keysight.com/us/en/partners.html",
+    "https://www.valmet.com/automation/partner-network/",
+    "https://mytimezero.com/find-a-reseller/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.sentinelone.com/partners/partner-locator/",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.hp.com/h41268/live/index.aspx?qid=33344"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A. Nobel en Zn. Filtration/Separation B.V. founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/a-nobel-zn",
+    "https://www.cbinsights.com/company/a-nobel-zn",
+    "https://www.info-clipper.com/en/company/netherlands/a-nobel-en-zn-filtrationseparation-bv.nld6vo9te.html",
+    "https://www.anobel.nl/en-us",
+    "https://www.northdata.com/A·+Nobel+en+Zn·+Employees+B·V·,+Zwijndrecht/KVK+87796635",
+    "https://www.linkedin.com/company/anobel-zn",
+    "https://www.datocapital.nl/companies/A.-Nobel-En-Zn.-Filtration/Separation-Bv.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com A. Nobel en Zn. Filtration/Separation B.V.",
+   "results": [
+    "https://note.com/asset_alive/n/n60a450b32e2a?hl=en",
+    "https://note.com/tatsuya_sabato/n/ne701823cfc5c?hl=en",
+    "https://note.com/uq0820",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/teriburi/n/n5d9e89ab312b",
+    "https://note.com/kurodonut/n/nb1adee7455e2",
+    "https://note.com/d4g/n/n956a352ad604"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com A. Nobel en Zn. Filtration/Separation B.V.",
+   "results": [
+    "https://x.com/FiltSepOnline",
+    "https://x.com/znoilfiltration",
+    "https://jf.x.com/images/media-preview/2102788525649477793",
+    "https://jf.x.com/images/media-preview/2100057084985573582",
+    "https://x.com/jkultra23/status/2124660502005772364",
+    "https://x.com/NobelPrize/status/2107770081308446908",
+    "https://x.com/sarahdiaryz"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com A. Nobel en Zn. Filtration/Separation B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com A. Nobel en Zn. Filtration/Separation B.V.",
+   "results": [
+    "https://www.facebook.com/FiltrationAndSeparation/",
+    "https://www.facebook.com/nobelsbv/",
+    "https://www.facebook.com/pages/Dolphin-Metal-Separation-BV/584068778313562/",
+    "https://www.facebook.com/pages/CA-nobel-en-zn/1412422228973479/",
+    "https://www.facebook.com/pages/category/Company/P-Knobel-Zn-BV-Metaalrecycling-1772829752964458/",
+    "https://www.facebook.com/abokzn/",
+    "https://www.facebook.com/Blomtrans/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A. Nobel en Zn. Filtration/Separation B.V. note 社長",
+   "results": [
+    "https://www.anobel.nl/en-us",
+    "https://www.anobel.nl/en-us/assortment/filtration-separation",
+    "https://anobel.com/en/filtration",
+    "https://anobel.com/en",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0527108729",
+    "https://www.cummins.com/en-eu/locations/netherlands/zwijndrecht/nobel-en-zn-filtr-separ-b-v",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-scheepsbenodigdheden-en-visserij-artikelen/a-nobel-en-zn-filtration-separation-b-v-zwijndrecht-23069525-000018834310"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A. Nobel en Zn. Filtration/Separation B.V. X 投稿",
+   "results": [
+    "https://www.anobel.nl/en-us",
+    "https://www.anobel.nl/en-us/assortment/filtration-separation",
+    "https://anobel.com/en/filtration",
+    "https://anobel.com/en",
+    "https://www.filtsep.com/",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0527108729",
+    "https://www.shipserv.com/supplier/profile/s/a-nobel-en-zn-filtration-separation-bv-headquarters-55339"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

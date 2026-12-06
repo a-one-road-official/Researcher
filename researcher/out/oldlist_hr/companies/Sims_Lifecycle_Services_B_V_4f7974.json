@@ -1,0 +1,566 @@
+{
+ "name": "Sims Lifecycle Services B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T13:42:40.603463+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Founded in Australia in 1917, Sims Limited is a global leader in metal recycling and the circularity of digital infrastructure. Employing approximately 4,200 employees globally, the company operates more than 300 facilities across 13 countries.",
+    "url": "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "pass": 3
+   },
+   {
+    "quote": "The Company’s purpose, create a world without waste to preserve our planet, is what drives its constant innovation and leadership in the circular economy. For more information, visit",
+    "url": "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "pass": 3
+   },
+   {
+    "quote": "Sims Limited Appoints Tiffany Osias as President of Sims Lifecycle Services",
+    "url": "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "pass": 3
+   },
+   {
+    "quote": "Create A World Without Waste to Preserve Our Planet",
+    "url": "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Founded in Australia in 1917, Sims Limited is a global leader in metal recycling and the circularity of digital infrastructure. Employing approximately 4,200 employees globally, the company operates more than 300 facilities across 13 countries.",
+    "url": "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Sims Lifecycle Services B.V. — Sims Lifecycle Services B.V. Sims Limited https://www.simsltd.com > sims_entity",
+    "url": "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.simslifecycle.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/5010401177407",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.businessresearchinsights.com/jp/market-reports/electronic-waste-recycling-market-101423?srsltid=AY6E963WMYH6q7SHD6Q9iBZfahscObovAfDNWHVE5C0AiDTmNKBC9Mgz",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/%E5%AE%B6%E9%9B%BB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%B8%82%E5%A0%B4%E3%81%AE%E6%88%90%E9%95%B7%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E6%8E%A2%E3%82%8B2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%82%B7%E3%82%A7%E3%82%A2ca-7520239536308748289-mo93e",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.simslifecycle.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/simslifecycleservices",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.germandatacenters.com/en/partner/sims-lifecycle-services-sls",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careers.simsltd.com/go/Sims_Lifecycle_Services-UK/9646500/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simslifecycle.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/simslifecycleservices",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.simslifecycle.com/locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simslifecycle.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newswire.ca/news-releases/sims-recycling-solutions-announces-sims-lifecycle-services-837295143.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/simslifecycleservices",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.simslifecycle.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dutchdatacenters.nl/en/nieuws/sims-lifecycle-announces-partnership-with-dutch-data-center-association/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://careers.simsltd.com/go/Sims_Lifecycle_Services-UK/9646500/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/simslifecycleservices",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.simslifecycle.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simsltd.com/news/2026/sims-limited-announces-fiscal-2026-full-year-results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/sims-lifecycle-services/352176815",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/simslifecycleservices",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sims Lifecycle Services B.V.",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://iaitam.org/directory/sims-lifecycle-services/",
+    "https://www.dutchdatacenters.nl/en/partners/sims-lifecycle-services/",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://www.simslifecycle.com/locations/eindhoven-nl/",
+    "https://careers.simsltd.com/go/Sims_Lifecycle_Services_New/9646400/",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/sims-lifecycle-services-b-v-son-en-breugel-34104969-000016975847",
+    "https://careers.simsltd.com/go/Sims-Lifecycle-Services-NL/9645700/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "株式会社Sims Lifecycle Services B.V.",
+   "results": [
+    "https://www.simslifecycle.com/ja/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.recyclingtoday.com/news/sims-new-circular-electronics-partnership/",
+    "https://www.simslifecycle.com/locations/",
+    "https://aws.amazon.com/marketplace/seller-profile?id=seller-ieulat4v7ls3g",
+    "https://www.cioreview.com/sims-lifecycle-services-2025",
+    "https://www.waste360.com/waste-management-business/sims-recycling-solutions-announces-sims-lifecycle-services",
+    "https://www.datacenterdynamics.com/en/company/sims-lifecycle-services/",
+    "https://www.simslifecycle.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. 株式会社",
+   "results": [
+    "https://www.simslifecycle.com/ja/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://compalyze.co.jp/company/5010401177407",
+    "https://www.simslifecycle.com/locations/",
+    "https://www.simslifecycle.com/about-us/",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://iaitam.org/directory/sims-lifecycle-services/",
+    "https://en.wikipedia.org/wiki/Sims_Recycling_Solutions"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Ｓｉｍｓ　Ｌｉｆｅｃｙｃｌｅ　Ｓｅｒｖｉｃｅｓ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.recyclingproductnews.com/company/3978/sims-lifecycle-services",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://www.repvue.com/companies/SimsLifecycleServices",
+    "https://www.simslifecycle.com/locations/eindhoven-nl/",
+    "https://www.creditsafe.com/business-index/en-gb/company/sims-lifecycle-services-bv-nl02031864",
+    "https://www.simsltd.com/",
+    "https://event.sims-it-shop.de/pages/uber-uns"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "SimsLifecycleServicesB.V.",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://en.wikipedia.org/wiki/Sims_Recycling_Solutions",
+    "https://www.germandatacenters.com/en/partner/sims-lifecycle-services-sls/",
+    "https://careers.simsltd.com/go/Sims_Lifecycle_Services_New/9646400/",
+    "https://www.simslifecycle.com/locations/eindhoven-nl/",
+    "https://www.simsltd.com/",
+    "https://portal.simslifecycle.com/login",
+    "https://www.creditsafe.com/business-index/en-ie/company/sims-lifecycle-services-bv-nl02031864"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. Japan",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.simslifecycle.com/locations/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.recyclingproductnews.com/article/33099/sims-recycling-solutions-to-change-name-to-sims-lifecycle-services",
+    "https://www.germandatacenters.com/en/partner/sims-lifecycle-services-sls/",
+    "https://www.newswire.ca/news-releases/sims-recycling-solutions-announces-sims-lifecycle-services-837295143.html",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://www.repvue.com/companies/SimsLifecycleServices"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. 日本",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.simslifecycle.com/ja/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.germandatacenters.com/en/partner/sims-lifecycle-services-sls/",
+    "https://www.recyclingproductnews.com/article/33099/sims-recycling-solutions-to-change-name-to-sims-lifecycle-services",
+    "https://compalyze.co.jp/company/5010401177407",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://finance.yahoo.com/news/sims-lifecycle-services-back-market-150800478.html",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-japan-kk/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. K.K.",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.simslifecycle.com/locations/",
+    "https://iaitam.org/directory/sims-lifecycle-services/",
+    "https://en.wikipedia.org/wiki/Sims_Recycling_Solutions",
+    "https://aws.amazon.com/marketplace/seller-profile?id=seller-ieulat4v7ls3g",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://www.simslifecycle.com/business/logistics/",
+    "https://www.simslifecycle.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. 日本 導入",
+   "results": [
+    "https://www.simslifecycle.com/ja/",
+    "https://compalyze.co.jp/company/5010401177407",
+    "https://www.businessresearchinsights.com/jp/market-reports/electronic-waste-recycling-market-101423?srsltid=AY6E963WMYH6q7SHD6Q9iBZfahscObovAfDNWHVE5C0AiDTmNKBC9Mgz",
+    "https://jp.linkedin.com/pulse/%E5%AE%B6%E9%9B%BB%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%B8%82%E5%A0%B4%E3%81%AE%E6%88%90%E9%95%B7%E5%8F%AF%E8%83%BD%E6%80%A7%E3%82%92%E6%8E%A2%E3%82%8B2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%82%B7%E3%82%A7%E3%82%A2ca-7520239536308748289-mo93e",
+    "https://www.fortunebusinessinsights.com/jp/%E9%9B%BB%E5%AD%90%E6%A9%9F%E5%99%A8%E5%BB%83%E6%A3%84%E7%89%A9%E7%AE%A1%E7%90%86%E5%B8%82%E5%A0%B4-102896",
+    "https://www.simslifecycle.com/",
+    "https://jp.linkedin.com/pulse/%E9%9B%BB%E5%AD%90%E5%BB%83%E6%A3%84%E7%89%A9%E3%81%AE%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%8A%E3%82%88%E3%81%B3%E5%86%8D%E5%88%A9%E7%94%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%9B%BD%E5%86%85%E3%82%B7%E3%82%A7%E3%82%A2%E3%81%A8%E5%8F%82%E5%85%A5%E4%BC%81%E6%A5%AD-phoneticflowx-ocnwe",
+    "https://strongbox80.inkrich.com/posts/e-waste-397561-mwzh9d7a",
+    "https://www.skymark.co.jp/ja/company/press/press100106.html",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-japan-kk/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.germandatacenters.com/en/partner/sims-lifecycle-services-sls/",
+    "https://careers.simsltd.com/go/Sims_Lifecycle_Services-UK/9646500/",
+    "https://www.businesswire.com/news/home/20241121451696/en/Sims-Lifecycle-Services-Listed-as-a-Representative-Vendor-in-the-2024-Gartner-Market-Guide-for-IT-Asset-Disposition",
+    "https://en.wikipedia.org/wiki/Sims_Recycling_Solutions",
+    "https://www.tamtam.ai/c/sims-lifecycle-services",
+    "https://recyclinginternational.com/gallery/virtual-trade-show-sims-lifecycle-services/30326/",
+    "https://www.simslifecycle.com/ja/",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. Japan",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.simslifecycle.com/locations/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.recyclingproductnews.com/company/3978/sims-lifecycle-services",
+    "https://www.prnewswire.com/news-releases/sims-lifecycle-services-announces-partnership-with-dutch-data-center-association-301176320.html",
+    "https://www.germandatacenters.com/en/partner/sims-lifecycle-services-sls/",
+    "https://finance.yahoo.com/news/sims-lifecycle-services-back-market-150800478.html",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-japan-kk/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. manufacturing customer case study",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.newswire.ca/news-releases/sims-recycling-solutions-announces-sims-lifecycle-services-837295143.html",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.recycledmaterials.org/sims-lifecycle-services-achieves-gold-status-in-annual-ecovadis-sustainability-assessment/",
+    "https://www.digitalinfrastructure.ie/post/work-for-sims-lifecycle-services",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://www.repvue.com/companies/SimsLifecycleServices",
+    "https://imasons.org/wp-content/uploads/2026/02/iM-Member-Story-Sims-Lifecycle.pdf",
+    "https://www.linkedin.com/posts/simslifecycleservices_case-study-activity-6965357031314649088-sou2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.dutchdatacenters.nl/en/nieuws/sims-lifecycle-announces-partnership-with-dutch-data-center-association/",
+    "https://careers.simsltd.com/go/Sims_Lifecycle_Services-UK/9646500/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.germandatacenters.com/en/partner/sims-lifecycle-services-sls/",
+    "https://aws.amazon.com/marketplace/seller-profile?id=seller-ieulat4v7ls3g",
+    "https://www.recyclingtoday.com/news/sims-new-circular-electronics-partnership/",
+    "https://www.digitalinfrastructure.ie/post/work-for-sims-lifecycle-services",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. founded funding employees revenue",
+   "results": [
+    "https://www.simslifecycle.com/",
+    "https://www.simsltd.com/news/2026/sims-limited-announces-fiscal-2026-full-year-results/",
+    "https://www.zoominfo.com/c/sims-lifecycle-services/352176815",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.ibisworld.com/australia/company/sims-limited/5982/",
+    "https://resource-recycling.com/e-scrap/2025/03/06/data-centers-and-ai-combine-to-create-itad-growth-engine/",
+    "https://www.repvue.com/companies/SimsLifecycleServices",
+    "https://www.recycledmaterials.org/sims-lifecycle-services-achieves-gold-status-in-annual-ecovadis-sustainability-assessment/",
+    "https://www.digitalinfrastructure.ie/post/work-for-sims-lifecycle-services",
+    "https://en.wikipedia.org/wiki/Sims_Recycling_Solutions"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Sims Lifecycle Services B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Sims Lifecycle Services B.V.",
+   "results": [
+    "https://x.com/SimsLifecycle",
+    "https://x.com/SimsLifecycleUK",
+    "https://x.com/SimsLifecycle/status/1500896566353313792",
+    "https://x.com/SimsLifecycle/status/1255474579000229895",
+    "https://x.com/SimsLifecycle/status/1644384603652620301",
+    "https://x.com/SimsLifecycle/status/1433452239977426945",
+    "https://x.com/mcelifecycle",
+    "https://x.com/SimsLifeStory/status/1645756953698639874"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Sims Lifecycle Services B.V.",
+   "results": [
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://mx.linkedin.com/company/simslifecycleservices?trk=public_profile_experience-item_profile-section-card_subtitle-click",
+    "https://www.linkedin.com/in/robin-cruzen-53b6725",
+    "https://nl.linkedin.com/in/jelleslenters",
+    "https://www.linkedin.com/posts/simslifecycleservices_at-sims-lifecycle-services-sls-our-sustainability-activity-7396900161332985856-m5Vx",
+    "https://au.linkedin.com/company/simslimited",
+    "https://www.linkedin.com/posts/simslifecycleservices_sims-lifecycle-services-sls-and-molg-are-activity-7155590022375591936-HO4T",
+    "https://nl.linkedin.com/in/bob-dejong",
+    "https://www.linkedin.com/jobs/sims-lifecycle-services-jobs-worldwide",
+    "https://sg.linkedin.com/company/simslifecycleservices"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Sims Lifecycle Services B.V.",
+   "results": [
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://www.facebook.com/SimsLifecycleServices/photos/",
+    "https://www.facebook.com/SimsLifecycleServices/videos/here-at-sims-lifecycle-services-we-are-committed-to-investing-in-our-planet-were/716211486188386/?locale=ms_MY",
+    "https://www.facebook.com/SimsLifecycleServices/videos/3425856817544995/",
+    "https://www.facebook.com/SimsLifecycleServices/about/",
+    "https://www.facebook.com/SimsLifecycleServices/videos/sims-lifecycle-services-provides-clients-with-transparent-sustainability-reporti/1167848737392790/?locale=ms_MY",
+    "https://www.facebook.com/SimsLifecycleServices/photos/2007784399236515/",
+    "https://www.facebook.com/SimsLifecycleServices/videos/from-east-to-west-sls-has-processing-facilities-throughout-the-world-we-are-prou/573525453967080/",
+    "https://www.facebook.com/SimsLifecycleServices/videos/our-capabilities-enable-us-to-meet-specific-program-requirements-today-and-new-i/829000188915699/",
+    "https://www.facebook.com/simsrecyclingsolutions/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. note 社長",
+   "results": [
+    "https://www.simslifecycle.com/ja/",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.recyclingtoday.com/news/sims-metal-electronics-recycling-executives-retirement-promotion-australia-usa/",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://imasons.org/wp-content/uploads/2026/02/iM-Member-Story-Sims-Lifecycle.pdf",
+    "https://resource-recycling.com/e-scrap/2026/07/17/passing-the-baton-sims-shakeup-marks-generational-turn-for-itad/",
+    "https://find-and-update.company-information.service.gov.uk/company/13508835/officers",
+    "https://www.simslifecycle.com/about-us/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Sims Lifecycle Services B.V. X 投稿",
+   "results": [
+    "https://www.simslifecycle.com/ja/",
+    "https://www.linkedin.com/company/simslifecycleservices",
+    "https://www.simsltd.com/sims_entity/sims-lifecycle-services-bv/",
+    "https://www.facebook.com/SimsLifecycleServices/",
+    "https://finance.yahoo.com/news/sims-lifecycle-services-back-market-150800478.html",
+    "https://www.germandatacenters.com/en/partner/sims-lifecycle-services-sls/",
+    "https://www.repvue.com/companies/SimsLifecycleServices",
+    "https://www.recyclingtoday.com/news/sims-metal-electronics-recycling-executives-retirement-promotion-australia-usa/",
+    "https://www.digitalinfrastructure.ie/post/work-for-sims-lifecycle-services",
+    "https://x.com/SimsLifecycleUK"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

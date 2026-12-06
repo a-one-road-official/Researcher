@@ -1,0 +1,522 @@
+{
+ "name": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T13:36:30.097020+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/tr-TR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motultech.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://motultechasia.com/about-us-motul",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/tr-TR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/motultr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.motultech.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/tr-TR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/motultr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/tr-TR/information/contact_us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/tr-TR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mixdigital.agency/works/motul-media-performance-double-online-sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motultech.com/en/company/research-development",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://motultechasia.com/about-us-motul",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/tr-TR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/motultr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://p1performance.com/motul/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/motul/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/tr-TR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dev-mtcms-media.s3.eu-north-1.amazonaws.com/00_GROUPE_MOTUL_Declaration_des_Performances_Extra_Financieres_DPEF_2022_ENG_59af5a5c19.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.konaequity.com/company/motul-10401139478/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş.",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://shoptr.motul.com/",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.maktekfuari.com/product-detail/brand/motul-tr-ileri-teknoloji-otomotiv-ve-endustri-yaglari-ticaret-as",
+    "https://www.instagram.com/motultr/",
+    "https://www.motultech.com/en/company",
+    "https://www.kariyer.net/is-ilani/motul-tr-ileri-teknoloji-otomotiv-ve-endustri-yagl-satis-saha-temsilcisi-4480582",
+    "https://en.wikipedia.org/wiki/Motul_(company)",
+    "https://www.motul.com/tr-TR/information/contact_us",
+    "https://www.emis.com/php/company-profile/TR/Motul_Tr_Ileri_Teknoloji_Otomotiv_Ve_Endustri_Yaglari_Ticaret_AS_en_9459713.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş.",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://www.instagram.com/motultr/",
+    "https://www.motul.com/tr-TR/information/contact_us",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.cnnturk.com/otomobil/motul-turkiyede-sirketlesti-641981",
+    "https://oilmarkt.com/motul?srsltid=AY6E960dddsuK8aprLdh7deVtdh5FjVIS_vZWb5zQw05IItE5UM1xPva",
+    "https://shoptr.motul.com/",
+    "https://www.hepsiburada.com/motul-yag-motor-katkilari-xc-26005-b46883",
+    "https://www.akakce.com/motor-yagi/motul.html",
+    "https://www.emis.com/php/company-profile/TR/Motul_Tr_Ileri_Teknoloji_Otomotiv_Ve_Endustri_Yaglari_Ticaret_AS_en_9459713.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. 株式会社",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/motul-tr-ileri-teknoloji-otomotiv-ve-endustri-yaglari-ticaret-as",
+    "https://www.motul.com/tr-TR",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.instagram.com/motultr/",
+    "https://www.motultech.com/",
+    "https://motultechasia.com/about-us-motul",
+    "https://www.youtube.com/watch?v=7ZKXlhKy3Cw",
+    "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB",
+    "https://www.eximpedia.app/companies/motul-tr-high-tech-automotive-and-industrial-oils-trading-joint-stock-company/71034119"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ＭＯＴＵＬ　ＴＲ　İＬＥＲİ　ＴＥＫＮＯＬＯＪİ　ＯＴＯＭＯＴİＶ　ＶＥ　ＥＮＤÜＳＴＲİ　ＹＡĞＬＡＲＩ　ＴİＣＡＲＥＴ　Ａ．Ş．",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://shoptr.motul.com/",
+    "https://www.instagram.com/motultr/",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.maktekfuari.com/product-detail/brand/motul-tr-ileri-teknoloji-otomotiv-ve-endustri-yaglari-ticaret-as",
+    "https://www.emis.com/php/company-profile/TR/Motul_Tr_Ileri_Teknoloji_Otomotiv_Ve_Endustri_Yaglari_Ticaret_AS_en_9459713.html",
+    "https://x.com/motultr",
+    "https://lastsis.com/companies/motul-tr-ileri",
+    "https://www.motul.com/tr-TR/information/contact_us",
+    "https://www.maktekfuari.com/en/brand/motul-tr-ileri-teknoloji-otomotiv-ve-endustri-yaglari-ticaret-as"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "MOTULTRİLERİTEKNOLOJİOTOMOTİVVEENDÜSTRİYAĞLARITİCARETA.Ş.",
+   "results": [
+    "https://www.mturk.com/mturk/welcomeid=k3la",
+    "https://www.j-eng.co.jp/en/afterservice/ara/turkey.html",
+    "https://een.ec.europa.eu/partnering-opportunities/turkish-automotive-manufacturer-based-balikesir-offering-advanced-engine",
+    "https://lectura.press/en/article/tuerktraktoer-awarded-first-prize-in-automotive-r-d-centres-by-turkey-s-ministry-of-science-industry-and-technology/9906",
+    "https://www.tamtam.ai/l/motor-vehicle-manufacturing-companies-turkey",
+    "https://mete.metu.edu.tr/en/research-laboratories/foundry-metal-processing-and-automotive-materials-laboratory",
+    "https://www.motechmakina.com/en/",
+    "https://motelift.com/en/about-us",
+    "https://mst-tr.com/eu-en/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. Japan",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://www.motul.com/",
+    "https://motultechasia.com/ja-jp/about-us-motul",
+    "https://www.motultech.com/",
+    "https://www.facebook.com/MotulJapan/?locale=ja_JP",
+    "https://www.motul.com/en-US",
+    "https://www.instagram.com/motultr/",
+    "https://x.com/MOTULJapan",
+    "https://motultechasia.com/about-us-motul"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. 日本",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.instagram.com/motultr/",
+    "https://www.motultech.com/",
+    "https://motultechasia.com/about-us-motul",
+    "https://www.youtube.com/watch?v=BJP09Ja8m5s",
+    "https://www.facebook.com/MotulJapan/?locale=ja_JP",
+    "https://300v.jp/",
+    "https://x.com/MOTULJapan"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. K.K.",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://www.instagram.com/motultr/",
+    "https://www.motul.com/tr-TR/information/contact_us",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.cnnturk.com/otomobil/motul-turkiyede-sirketlesti-641981",
+    "https://oilmarkt.com/motul?srsltid=AY6E961V9TlYuiMhkCOJjcQm5vkHnQOV4Et0Qm6YJtvGsPczke41kSeg",
+    "https://shoptr.motul.com/",
+    "https://www.hepsiburada.com/motul-yag-motor-katkilari-xc-26005-b46883",
+    "https://www.facebook.com/motul.tr/",
+    "https://www.emis.com/php/company-profile/TR/Motul_Tr_Ileri_Teknoloji_Otomotiv_Ve_Endustri_Yaglari_Ticaret_AS_en_9459713.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. 日本 導入",
+   "results": [
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.motul.com/tr-TR",
+    "https://www.motultech.com/",
+    "https://motultechasia.com/about-us-motul",
+    "https://www.nirin.co.jp/_ct/17537351",
+    "https://prtimes.jp/main/html/searchrlp/company_id/162565",
+    "https://www.motul.com/tr-TR/information/contact_us",
+    "https://www.gaijin-garage.com/products_MOTUL.html",
+    "https://www.instagram.com/p/B7qE8ivhKV-/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.motul.com/tr-TR",
+    "https://www.instagram.com/motultr/",
+    "https://www.motultech.com/",
+    "https://motultechasia.com/about-us-motul",
+    "https://www.facebook.com/MotulJapan/?locale=ja_JP",
+    "https://www.yolo-japan.com/ja/work/company/5428",
+    "https://www.moresco.co.jp/company/overseas_distributor.php",
+    "https://moty.co.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. Japan",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://www.instagram.com/motultr/",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.motul.com/tr-TR/information/contact_us",
+    "https://oilmarkt.com/motul?srsltid=AY6E962IvhGMZO3vqTp7QFK3ZW3USeZ9IjZZIj__n7UYpgbtowajF2I2",
+    "https://www.hepsiburada.com/motul",
+    "https://tr.linkedin.com/jobs/view/motul-b%C3%B6lge-sat%C4%B1%C5%9F-temsilcisi-at-limit-otomobil-motosiklet-ve-petrol-%C3%BCr%C3%BCnleri-tic-ltd-%C5%9Fti-2742133375",
+    "https://www.akakce.com/motor-yagi/motul.html",
+    "https://shoptr.motul.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://mixdigital.agency/works/motul-media-performance-double-online-sales/",
+    "https://www.motultech.com/en/company/research-development",
+    "https://motultechasia.com/about-us-motul",
+    "https://www.instagram.com/motultr/",
+    "https://www.promodo.com/case-studies/motul",
+    "https://www.tamtam.ai/l/motor-vehicle-manufacturing-companies-turkey",
+    "https://www.scribd.com/presentation/834115000/20OIL110-MOTUL",
+    "https://www.youtube.com/watch?v=PuMQNgDrp_8"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://www.instagram.com/motultr/",
+    "https://p1performance.com/motul/",
+    "https://www.cnnturk.com/otomobil/motul-turkiyede-sirketlesti-641981",
+    "https://www.facebook.com/motulphilippines/posts/interested-to-be-a-reseller-weve-made-it-easy-to-find-a-motul-distributor-near-y/955485183456121/",
+    "https://motulportal.com/",
+    "https://www.kariyer.net/firma-profil/motul-turkiye-205031-235722",
+    "https://www.motul.com/tr-TR/information/kvkk",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.reveliolabs.com/companies/motul/employees",
+    "https://www.motul.com/tr-TR",
+    "https://dev-mtcms-media.s3.eu-north-1.amazonaws.com/00_GROUPE_MOTUL_Declaration_des_Performances_Extra_Financieres_DPEF_2022_ENG_59af5a5c19.pdf",
+    "https://www.konaequity.com/company/motul-10401139478/",
+    "https://leadiq.com/c/motul/5a1d8eee540000520074f89c",
+    "https://en.wikipedia.org/wiki/Motul_(company)",
+    "https://www.tamtam.ai/l/motor-vehicle-manufacturing-companies-turkey",
+    "https://fr.linkedin.com/company/motul",
+    "https://www.zoominfo.com/c/motul-sa/25690387"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş.",
+   "results": [
+    "https://note.com/mobileprince/n/n0cfda029a334",
+    "https://note.com/news_knowledge/n/n2edf7c95a9cc",
+    "https://note.com/shun_maruoka/n/n88ddf6a747ac",
+    "https://note.com/hacklog_stealth/n/nb9eb8768cabf",
+    "https://note.com/osakana_55/n/n21ffec808746",
+    "https://note.com/nakaikeya/n/n87fa9e7ed9e7",
+    "https://note.com/yamac_/n/n198bdc344c64"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş.",
+   "results": [
+    "https://x.com/motultr",
+    "https://x.com/motultr/status/1281862236395507713",
+    "https://x.com/motul",
+    "https://jf.x.com/images/media-preview/2095207232149307588",
+    "https://x.com/motoroilcomtr",
+    "https://x.com/NelitIleri",
+    "https://x.com/ilerigroup"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/jobs/view/motul-b%C3%B6lge-sat%C4%B1%C5%9F-temsilcisi-at-limit-otomobil-motosiklet-ve-petrol-%C3%BCr%C3%BCnleri-tic-ltd-%C5%9Fti-2742133375",
+    "https://fr.linkedin.com/company/motul",
+    "https://tr.linkedin.com/posts/mutlukurumlar_motul-t%C3%BCrkiye-pazarlama-m%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC-g%C3%B6revine-activity-7384964375003971584-PyQg",
+    "https://fr.linkedin.com/company/motul/life",
+    "https://www.linkedin.com/company/motul/jobs/",
+    "https://www.linkedin.com/company/motultech/",
+    "https://in.linkedin.com/company/motultech?trk=public_profile_experience-item_profile-section-card_image-click",
+    "https://www.linkedin.com/company/motultech/?viewAsMember=true",
+    "https://www.linkedin.com/company/motulusa",
+    "https://in.linkedin.com/company/motul-india"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş.",
+   "results": [
+    "https://www.facebook.com/motul.tr/",
+    "https://www.facebook.com/motulusa/",
+    "https://www.facebook.com/motul.tr/videos/motul-%C3%BCr%C3%BCnleri-sana-do%C4%9Fru-geliyor-%EF%B8%8F%C5%9Fimdi-e-ticarette-tek-t%C4%B1k-uza%C4%9F%C4%B1nda-hemen-ke%C5%9Ff/2967403456776896/",
+    "https://www.facebook.com/motul/",
+    "https://www.facebook.com/MotulMalaysiaOfficial/",
+    "https://www.facebook.com/motulphilippines/",
+    "https://www.facebook.com/motul.tr/videos/",
+    "https://www.facebook.com/MotulIndia/",
+    "https://www.facebook.com/motul.tr/about/",
+    "https://www.facebook.com/motul.tr/photos/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. note 社長",
+   "results": [
+    "https://www.motul.com/tr-TR",
+    "https://tr.motulevo.com/tr/iletisim?language_content_entity=tr",
+    "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB",
+    "https://www.cnnturk.com/otomobil/motul-turkiyede-sirketlesti-641981",
+    "https://www.youtube.com/watch?v=PuMQNgDrp_8",
+    "https://motultechasia.com/about-us-motul",
+    "https://www.motultech.com/en/company",
+    "https://fr.linkedin.com/company/motul",
+    "https://www.instagram.com/motultr/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MOTUL TR İLERİ TEKNOLOJİ OTOMOTİV VE ENDÜSTRİ YAĞLARI TİCARET A.Ş. X 投稿",
+   "results": [
+    "https://www.motul.com/en-US",
+    "https://www.motultech.com/en/company/motultech",
+    "https://www.motul.com/",
+    "https://x.com/MOTULJapan",
+    "https://www.motultech.com/",
+    "https://www.youtube.com/watch?v=BJP09Ja8m5s",
+    "https://news.webike.net/parts-gears/604187/",
+    "https://www.motul.com/en-US/products?range=AUTO011",
+    "https://www.motultech.com/en/applications"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

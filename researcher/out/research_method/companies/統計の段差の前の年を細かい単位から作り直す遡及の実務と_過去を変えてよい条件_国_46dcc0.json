@@ -8,23 +8,175 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-03T15:42:34.498584+00:00",
+ "researched_at": "2026-12-06T13:48:23.268646+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": "effects the trend or level of GDP, and could be the result of a predictable bias. In this literature",
+    "quote": "to estimate and project the dynamics of the economy . It is important that the database cover",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "the use of the analysis was to build “bias” estimat es into the modelling process used in policy",
+    "quote": "economic performance, and that the key users for fi scal and monetary policy employ estimated",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "revisions in with the regular revision practices when looking at issues of bias. It could lead to a false",
+    "quote": "years” relates to the production of current quarter ly estimates or the “live” period when at least",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "need for at least that length of consistent time se ries to establish reliable estimates for seasonal",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "variable or a set of accounts are documented and pu blished so that the old and new estimates are",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "case there is no sure way to know how earlier estimates would have changed if, for instance, new",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "further back in history, the more difficult it may be to find direct estimates of any specific issue.",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "estimates, the availability of data available to re concile the estimates to produce reasonable",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "estimates and the results of the validation process.",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "on an ongoing basis, and, a backcasting project to extend the new estimates and structure backward",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "completed transforming an existing set of SNA estimates and accounts to a new version",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "“benchmark” to base future estimates on but also is used as the link for the backward",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "estimates; and,",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "series as is “reasonably possible” in line with the “new” SNA estimates.",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "old estimates. Set some",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "EN.PDF/3544793c-0bde-4381-a7ad-a5cfe5d8c8d0",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "7B56804562AC/0/1999091p30pub.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "33 https://www.bis.org/ifc/publ/ifcb33a.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(STD`NA(99)39 https://www.oecd.org/std/na/2681263.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Leo and S. Pisani, ISTAT 1999,https://www.oecd.org/std/na/2681239.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Business June 2008, https://www.bea.gov/scb/pdf/2008/06 June/0608_flexible.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "https://bea.gov/scb/pdf/2008/05 May/0508_nipa_pce.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "bmdi/document/1401_D13_T9_V1-eng.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Leo and S. Pisani, ISTAT 1999 https://www.oecd.org/std/na/2681239.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www.bea.gov/scb/pdf/2013/11%20November/1113_finance_services.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "May 2008 https://apps.bea.gov/scb/pdf/2008/05%20May/0508_methods.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "WS/Lao WS-Country practices on rebasing and linking NA.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "https://onlinelibrary.wiley.com/doi/10.1111/j.1475-4991.2009.00342.x/pdf",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -122,81 +274,21 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "EN.PDF/3544793c-0bde-4381-a7ad-a5cfe5d8c8d0",
+    "quote": "effects the trend or level of GDP, and could be the result of a predictable bias. In this literature",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "7B56804562AC/0/1999091p30pub.pdf",
+    "quote": "the use of the analysis was to build “bias” estimat es into the modelling process used in policy",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "33 https://www.bis.org/ifc/publ/ifcb33a.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(STD`NA(99)39 https://www.oecd.org/std/na/2681263.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Leo and S. Pisani, ISTAT 1999,https://www.oecd.org/std/na/2681239.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Business June 2008, https://www.bea.gov/scb/pdf/2008/06 June/0608_flexible.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "https://bea.gov/scb/pdf/2008/05 May/0508_nipa_pce.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "bmdi/document/1401_D13_T9_V1-eng.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Leo and S. Pisani, ISTAT 1999 https://www.oecd.org/std/na/2681239.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www.bea.gov/scb/pdf/2013/11%20November/1113_finance_services.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "May 2008 https://apps.bea.gov/scb/pdf/2008/05%20May/0508_methods.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "WS/Lao WS-Country practices on rebasing and linking NA.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "https://onlinelibrary.wiley.com/doi/10.1111/j.1475-4991.2009.00342.x/pdf",
+    "quote": "revisions in with the regular revision practices when looking at issues of bias. It could lead to a false",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -293,137 +385,40 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "to estimate and project the dynamics of the economy . It is important that the database cover",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "economic performance, and that the key users for fi scal and monetary policy employ estimated",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "years” relates to the production of current quarter ly estimates or the “live” period when at least",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "need for at least that length of consistent time se ries to establish reliable estimates for seasonal",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "variable or a set of accounts are documented and pu blished so that the old and new estimates are",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "case there is no sure way to know how earlier estimates would have changed if, for instance, new",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "further back in history, the more difficult it may be to find direct estimates of any specific issue.",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "estimates, the availability of data available to re concile the estimates to produce reasonable",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "estimates and the results of the validation process.",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "on an ongoing basis, and, a backcasting project to extend the new estimates and structure backward",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "completed transforming an existing set of SNA estimates and accounts to a new version",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "“benchmark” to base future estimates on but also is used as the link for the backward",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "estimates; and,",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "series as is “reasonably possible” in line with the “new” SNA estimates.",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "old estimates. Set some",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://lab.ndl.go.jp/dl/book/833114?page=4",
+    "url": "https://note.com/kamokita/n/n9c6a763ce31e",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/library/opac/Newly_arrived?tmtl=1&idx=3&vw=1",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/todobuono/n/n5a514ba6467a",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://vufind-caval.au.folio.indexdata.com/Record/c000416092/Description?lng=ja",
+    "url": "https://note.com/kounotori17/n/ndc15bb83654d",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://repository.dl.itc.u-tokyo.ac.jp/records/50718",
+    "url": "https://note.com/todobuono/n/nea823d9a8ab4",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://jpcoar.repo.nii.ac.jp/records/2000489",
+    "url": "https://note.com/todobuono/n/n4500b9df68d9",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://www.ja-hida.or.jp/magazine/pdf/magazine_2105.pdf",
+    "url": "https://note.com/mu0283/n/n13ed937ca717",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.recog.works/ja/news/detail/306",
-    "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://www.soumu.go.jp/main_content/000438604.pdf",
@@ -446,37 +441,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001355147.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://lab.ndl.go.jp/dl/book/798973",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://vufind-caval.au.folio.indexdata.com/Record/c000172919/Description?lng=ja",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.researchgate.net/publication/343356012_gaidingzengbubantongjijiandingwolijiesezunishitteirurennotameni_I",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://ir.ide.go.jp/records/49093",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00234698-20100800-0013",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000441893.pdf",
+    "url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481532.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -491,13 +456,8 @@
     "method": "pdf"
    },
    {
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://nso.gov.mt/events/projecting-the-past-micro-based-backcasting-methods-in-business-statistics-through-micro-decomposition-analysis/",
-    "status": "http_403",
     "method": "http"
    },
    {
@@ -506,17 +466,27 @@
     "method": "http"
    },
    {
-    "url": "https://erc.undp.org/methods-center/methods/evaluation-techniques/backcasting",
+    "url": "https://unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.20/2018/mtg1/3a_Item_7_Backcasting_UNSD_23_May_2018.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0040162524000817",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Backcasting",
-    "status": "ok",
+    "url": "https://www.researchgate.net/publication/249060842_Backcasting_-_A_framework_for_for_strategic_planning",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://jfsdigital.org/transition-scenarios-via-backcasting/",
+    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-01-25-030",
     "status": "ok",
     "method": "http"
    }
@@ -526,111 +496,93 @@
   {
    "query": "統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い） site:note.com",
    "results": [
-    "https://lab.ndl.go.jp/dl/book/833114?page=4",
-    "https://www.stat.go.jp/library/opac/Newly_arrived?tmtl=1&idx=3&vw=1",
-    "https://vufind-caval.au.folio.indexdata.com/Record/c000416092/Description?lng=ja",
-    "https://dx.doi.org/10.15083/00075839",
-    "https://jpcoar.repo.nii.ac.jp/records/2000489",
-    "https://www.ja-hida.or.jp/magazine/pdf/magazine_2105.pdf",
-    "https://www.researchgate.net/publication/343356012_gaidingzengbubantongjijiandingwolijiesezunishitteirurennotameni_I",
-    "https://ir.ide.go.jp/records/49093",
-    "https://researchmap.jp/asukatakeuchi/books_etc/54579728",
-    "https://note.com/kamokita/n/n9c6a763ce31e"
+    "https://note.com/kamokita/n/n9c6a763ce31e",
+    "https://note.com/todobuono/n/n5a514ba6467a",
+    "https://note.com/kounotori17/n/ndc15bb83654d",
+    "https://note.com/todobuono/n/nea823d9a8ab4",
+    "https://note.com/todobuono/n/n4500b9df68d9",
+    "https://note.com/mu0283/n/n13ed937ca717",
+    "https://note.com/us_research_lab/n/nfa56566cb362"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い） note",
    "results": [
-    "https://www.recog.works/ja/news/detail/306",
     "https://www.soumu.go.jp/main_content/000438604.pdf",
     "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/about_old_kaku/about_old_kaku.html",
     "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/sokyuukaitei_021018.html",
     "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481535.pdf",
-    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001355147.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481532.pdf",
     "https://www.soumu.go.jp/main_content/000576512.pdf",
-    "https://www.mhlw.go.jp/content/10700000/000688449.pdf"
+    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 8
+   "n_hits": 7
   },
   {
    "query": "統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い） やり方",
    "results": [
-    "https://lab.ndl.go.jp/dl/book/798973",
-    "https://www.stat.go.jp/library/opac/Newly_arrived?tmtl=1&idx=3&vw=1",
-    "https://vufind-caval.au.folio.indexdata.com/Record/c000172919/Description?lng=ja",
-    "https://dx.doi.org/10.15083/00075839",
-    "https://jpcoar.repo.nii.ac.jp/records/2000489",
-    "https://www.ja-hida.or.jp/magazine/pdf/magazine_2105.pdf",
-    "https://www.researchgate.net/publication/343356012_gaidingzengbubantongjijiandingwolijiesezunishitteirurennotameni_I",
-    "https://ir.ide.go.jp/records/49093",
-    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00234698-20100800-0013",
-    "https://www.soumu.go.jp/main_content/000438604.pdf"
+    "https://www.soumu.go.jp/main_content/000438604.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/about_old_kaku/about_old_kaku.html",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481535.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/sokyuukaitei_021018.html",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481532.pdf",
+    "https://www.soumu.go.jp/main_content/000576512.pdf",
+    "https://www.mhlw.go.jp/content/10700000/000688449.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い） 事例",
    "results": [
-    "https://lab.ndl.go.jp/dl/book/798973",
-    "https://www.stat.go.jp/library/opac/Newly_arrived?tmtl=1&idx=3&vw=1",
-    "https://vufind-caval.au.folio.indexdata.com/Record/c000172919/Description?lng=ja",
-    "https://dx.doi.org/10.15083/00075839",
-    "https://jpcoar.repo.nii.ac.jp/records/2000489",
-    "https://www.ja-hida.or.jp/magazine/pdf/magazine_2105.pdf",
-    "https://www.researchgate.net/publication/343356012_gaidingzengbubantongjijiandingwolijiesezunishitteirurennotameni_I",
-    "https://ir.ide.go.jp/records/49093",
-    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00234698-20100800-0013",
-    "https://www.soumu.go.jp/main_content/000438604.pdf"
+    "https://www.soumu.go.jp/main_content/000438604.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/about_old_kaku/about_old_kaku.html",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/sokyuukaitei_021018.html",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481535.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481532.pdf",
+    "https://www.soumu.go.jp/main_content/000576512.pdf",
+    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "backcasting statistical break bottom-up reconstruction overlap year linking conditions",
    "results": [
-    "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "https://nso.gov.mt/events/projecting-the-past-micro-based-backcasting-methods-in-business-statistics-through-micro-decomposition-analysis/",
     "https://en.wikipedia.org/wiki/Backcasting",
-    "https://erc.undp.org/methods-center/methods/evaluation-techniques/backcasting",
-    "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Backcasting",
-    "https://jfsdigital.org/transition-scenarios-via-backcasting/",
-    "https://robjhyndman.com/hyndsight/backcasting/",
-    "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=6597399",
-    "https://e2g.stanford.edu/study/GCST90102116",
-    "https://unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.20/2018/mtg1/3a_Item_7_Backcasting_UNSD_23_May_2018.pdf"
+    "https://unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.20/2018/mtg1/3a_Item_7_Backcasting_UNSD_23_May_2018.pdf",
+    "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S0040162524000817",
+    "https://www.researchgate.net/publication/249060842_Backcasting_-_A_framework_for_for_strategic_planning",
+    "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-01-25-030",
+    "https://circabc.europa.eu/sd/a/be4014a9-0764-422c-a700-0b2a46e5929c/Handbook+part+4+-+Back+casting+-+EN.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "site:note.com 統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い）",
    "results": [
-    "https://note.com/kounotori17/n/ndc15bb83654d",
     "https://note.com/kamokita/n/n9c6a763ce31e",
+    "https://note.com/kounotori17/n/ndc15bb83654d",
     "https://note.com/todobuono/n/n5a514ba6467a",
     "https://note.com/todobuono/n/n4500b9df68d9",
     "https://note.com/todobuono/n/nea823d9a8ab4",
-    "https://note.com/genial_moraea172/n/nded518ea002c",
-    "https://note.com/mu0283/n/n13ed937ca717"
+    "https://note.com/mu0283/n/n13ed937ca717",
+    "https://note.com/kaiken_ob/n/nbcc84e0a69b2"
    ],
    "engines": [
     "ddgs:google"
@@ -640,13 +592,13 @@
   {
    "query": "site:x.com 統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い）",
    "results": [
-    "https://x.com/8ZST8pbjosB5804/status/2127279463222165524",
     "https://x.com/bot_kanazawa/status/2114190213756957097",
-    "https://x.com/taka_peace369/status/2099689206889222277",
-    "https://x.com/nananairu7/status/2081619782462501025",
-    "https://x.com/smo_yutohisano/status/2121385422584730064",
+    "https://x.com/8ZST8pbjosB5804/status/2127279463222165524",
     "https://x.com/sugakubunka/status/2099755941763965420",
-    "https://x.com/oyakodako/status/2121519254881329173"
+    "https://x.com/nananairu7/status/2081619782462501025",
+    "https://x.com/terurun_nikki/status/2124339804879905141",
+    "https://x.com/taka_peace369/status/2099689206889222277",
+    "https://x.com/umekichkun/status/1108751174235111424"
    ],
    "engines": [
     "ddgs:google"
@@ -657,15 +609,15 @@
    "query": "site:linkedin.com 統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い）",
    "results": [
     "https://jp.linkedin.com/posts/敏勝-鎌仲-5b54852b1_linkedinなどのビジネスsns利用者が過去の職歴を遡って修正する遡及的改訂-activity-7503779353629978624-MaIJ",
-    "https://www.linkedin.com/posts/satoshi-kamei-1648b335_docomo-business-forum22-activity-6988138681140228096--QIL",
+    "https://brand.linkedin.com/downloads",
+    "https://jp.linkedin.com/pulse/retrospective-assessment-why-matters-offshore-mtcs-limited-uptre?tl=ja",
     "https://www.linkedin.com/pulse/データの正規性確認不良データのバラつきを科学的に評価する実験計画法を実践する前に知っておくべき統計的思考-鈴木-xjnbc/",
     "https://jp.linkedin.com/posts/wa-arai_面談前の15分でその日の細かい用事が全部片付いた-昨日は出版プロジェクト-activity-7509552951615680512-BM7g",
-    "https://jp.linkedin.com/pulse/comprehensive-roadmap-learning-statistics-from-basics-abd-ur-rahman-dalff?tl=ja",
-    "https://jp.linkedin.com/pulse/rebuild-from-scratch-why-leaders-should-hit-reset-more-leann-case-bpotc?tl=ja",
-    "https://jp.linkedin.com/pulse/i-had-rebuild-gtm-from-scratch-heres-what-id-do-tim-busschops-fc6de?tl=ja"
+    "https://www.linkedin.com/posts/thebestjapancountrymanager_外国人顧問では自社で開発した貿易統計使い日本と海外の貿易の細かいところまで確認しながら-activity-7008271774127689729-aG-q",
+    "https://jp.linkedin.com/pulse/comprehensive-roadmap-learning-statistics-from-basics-abd-ur-rahman-dalff?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -675,10 +627,26 @@
     "https://www.facebook.com/stat.japan/",
     "https://www.facebook.com/seishi.takamura/",
     "https://www.facebook.com/imakarasuugaku/",
-    "https://www.facebook.com/Ichiran0308/posts/使用spss合併前後測資料初戀是不是永遠最美還是現任才是天命所歸如果我們想要研究這件事必須找來一群人分別得到他們的初戀和現任資料然後進行比較才行更重要的是在分析/1270295055111307/",
     "https://www.facebook.com/EYJapanOfficial/photos/動画公開いまさら聞けない過年度遡及会計方針開示の基礎-過年度遡及-と-会計方針-開示について解説動画を公開しました会計方針表示方法会計上の見積りの定義や会計方針/1105713301566656/",
     "https://www.facebook.com/taxpolicy/photos/前期損益修正の処理過年度遡及会計基準の導入によって過年度の経理処理のミスを訂正する際に前期損益修正を行わず修正再表示の処理を行うこととなっている-前期損益修正は/591797317513001/",
-    "https://www.facebook.com/masato.suzuki.564/videos/衝撃映像中国高市総理がタラップを降りる直前にわざわざ高さを下げて約40cmの段差トラップを完成させていた-カメラが完全に記録した陰湿すぎる冷遇工作-地上波テレビ/2217323665510766/"
+    "https://www.facebook.com/stat.japan/posts/総務省統計局からのお知らせ明日への統計2025を統計局ホームページに掲載しました統計調査の結果をグラフや図を用いてわかりやすく説明しています日本の社会経済の今の/1111615271002500/",
+    "https://www.facebook.com/prerti.rajput.3/videos/静かに編集を続けているだけなのに少しずつ昨日の自分を超えていく感覚があるから今日もまた時間をかけて一つ一つ細かいところまで納得できるように作り続ける結果なんて今/2246465339436243/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い） note 社長",
+   "results": [
+    "https://www.soumu.go.jp/main_content/000438604.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/about_old_kaku/about_old_kaku.html",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481535.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/sokyuukaitei_021018.html",
+    "https://www.soumu.go.jp/main_content/000539801.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001355147.pdf",
+    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm"
    ],
    "engines": [
     "ddgs:google"
@@ -686,66 +654,40 @@
    "n_hits": 7
   },
   {
-   "query": "統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い） note 社長",
-   "results": [
-    "https://lab.ndl.go.jp/dl/book/833114?page=4",
-    "https://www.stat.go.jp/library/opac/Newly_arrived?tmtl=1&idx=3&vw=1",
-    "https://vufind-caval.au.folio.indexdata.com/Record/c000416092/Description?lng=ja",
-    "https://dx.doi.org/10.15083/00075839",
-    "https://jpcoar.repo.nii.ac.jp/records/2000489",
-    "https://www.ja-hida.or.jp/magazine/pdf/magazine_2105.pdf",
-    "https://www.researchgate.net/publication/343356012_gaidingzengbubantongjijiandingwolijiesezunishitteirurennotameni_I",
-    "https://ir.ide.go.jp/records/49093",
-    "https://researchmap.jp/asukatakeuchi/books_etc/54579728",
-    "https://www.soumu.go.jp/main_content/000438604.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
    "query": "統計の段差の前の年を細かい単位から作り直す遡及の実務と、過去を変えてよい条件（国連・OECD・各国統計局の backcasting の手引き・重なる年が無いときの扱い） X 投稿",
    "results": [
-    "https://lab.ndl.go.jp/dl/book/833114?page=4",
-    "https://www.stat.go.jp/library/opac/Newly_arrived?tmtl=1&idx=3&vw=1",
-    "https://vufind-caval.au.folio.indexdata.com/Record/c000416092/Description?lng=ja",
-    "https://dx.doi.org/10.15083/00075839",
-    "https://jpcoar.repo.nii.ac.jp/records/2000489",
-    "https://www.ja-hida.or.jp/magazine/pdf/magazine_2105.pdf",
-    "https://www.researchgate.net/publication/343356012_gaidingzengbubantongjijiandingwolijiesezunishitteirurennotameni_I",
-    "https://ir.ide.go.jp/records/49093",
-    "https://researchmap.jp/asukatakeuchi/books_etc/54579728",
-    "https://www.soumu.go.jp/main_content/000438604.pdf"
+    "https://www.soumu.go.jp/main_content/000438604.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/about_old_kaku/about_old_kaku.html",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/sokyuukaitei_021018.html",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481535.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001481532.pdf",
+    "https://www.soumu.go.jp/main_content/000539801.pdf",
+    "https://www.boj.or.jp/statistics/outline/notice_2026/not260917a.htm"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "backcasting statistical break bottom-up reconstruction overlap year linking conditions site:linkedin.com",
    "results": [
-    "https://uk.linkedin.com/in/nasdag",
     "https://www.linkedin.com/pulse/backtesting-backcasting-validation-approaches-stronger-analytics-oe0ee",
     "https://www.linkedin.com/posts/zemaglobal_backtesting-and-backcasting-validation-approaches-activity-7501605843931693057-Qpkk",
     "https://kr.linkedin.com/posts/martin-karlberg-phd-5ab07410_backcasting-statisticalbusinessregisters-activity-7354522013601787904-XsBF?tl=ko",
+    "https://pe.linkedin.com/pulse/how-build-breakthrough-secret-backcasting-shane-kramps",
     "https://uk.linkedin.com/posts/knoca_knoca-backcasting-climate-activity-6992772915364569088-IgPe",
     "https://es.linkedin.com/pulse/backcasting-moviéndose-del-futuro-al-presente-cárcamo-losada-iml4e",
-    "https://pe.linkedin.com/pulse/how-build-breakthrough-secret-backcasting-shane-kramps",
     "https://et.linkedin.com/posts/international-association-of-survey-statisticians-iass_dataintegration-timeseries-activity-7039142358830985216-P2bm"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 8
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 16,
+ "runs": 17,
  "first_researched_at": "2026-11-06T08:04:59.950178+00:00"
 }

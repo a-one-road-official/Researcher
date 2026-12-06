@@ -1,0 +1,490 @@
+{
+ "name": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T14:45:24.809485+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "This product is provided by the company YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "Developed to meet increasing customer demands and boasting a maximum capacity of 2340 lockable compartments, the YILDIZ O Storage System is an ideal solution for the secure, organized, and controlled storage of small and medium-sized products. Its compact design offers maximum storage capacity in a minimum space, significantly saving businesses space.",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "With its size, number of compartments, and modular structure, YILDIZ O stands out in its class; offering customized solutions for every business's needs thanks to different compartment sizes and configuration options. User-based authorization, a lockable compartment structure, and a software-supported control mechanism maximize product security.",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "Completely domestically produced, the YILDIZ O Storage System caters to a wide range of sectors for storing products requiring controlled access, such as cutting tools, safety equipment, pharmaceuticals and medical products, spare parts, and valuable materials. The system records product entries and exits, facilitating inventory tracking and minimizing loss rates.",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to its ergonomic design, YILDIZ O reduces user errors, accelerates operational processes, and increases workforce efficiency. Thanks to the time savings, inventory control, and security advantages it provides, it offers a quick return on investment (ROI), making it a sustainable solution for businesses.",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "Other Products of the Company",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "YILDIZ ADS Smart Cabinet System",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "YILDIZ ADS AKS Weight Controlled Cabinet System",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "pass": 3
+   },
+   {
+    "quote": "Our young team, which adds new and innovative items to its product and service range every day, shares its dynamism with its solution partners and customers with a ’win-win’ mentality and grows together with its business partners",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. | Maktek Eurasia Fair — YILDIZ ODS Machine Industry and Trade Limited Company was founded by Osman Vural YILDIZ as a result of over 20 years of engineering, manufacturing and R&D experience.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://yildizods.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildizmakina.com.tr/iletisim",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://yildizods.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildizods.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildiz-makina.com/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yildizsan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://beta.yildizods.com/hakkimizda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://beta.yildizods.com/revolutionizing-warehousing-with-yildiz-ods/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://beta.yildizods.com/automated-warehouse-solutions-by-yildiz-ods/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Yildiz_Makine_San_Ve_Tic_Ltd_Sti_en_4134671.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildizods.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/yildizods",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/yildiz-ods-makina/8dc2c164a80977ae089366291d743d70",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://yildizods.com/",
+    "https://yildizods.com/en/",
+    "https://www.yildizsan.com/",
+    "https://www.emis.com/php/company-profile/TR/Yildiz_Makine_San_Ve_Tic_Ltd_Sti_en_4134671.html",
+    "https://www.oztermal.com.tr/",
+    "https://yildiz-makina.com/",
+    "https://www.yildizendustri.com.tr/?page_id=9080&lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://yildizods.com/en/about-us/",
+    "https://yildizods.com/en/",
+    "https://www.yildizsan.com/",
+    "https://beta.yildizods.com/hakkimizda/",
+    "https://www.oztermal.com.tr/",
+    "https://yildiz-makina.com/",
+    "https://www.yildizendustri.com.tr/?page_id=9080&lang=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://yildizods.com/en/about-us/",
+    "https://beta.yildizods.com/hakkimizda/",
+    "https://www.yildizsan.com/",
+    "https://yildizods.com/",
+    "https://www.oztermal.com.tr/",
+    "https://yildiz-makina.com/",
+    "https://www.yildizendustri.com.tr/?page_id=9080&lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＹＩＬＤＩＺ　ＯＤＳ　ＭＡＫİＮＥ　ＳＡＮ．　ＶＥ　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YILDIZODSMAKİNESAN.VETİC.LTD.ŞTİ.",
+   "results": [
+    "https://rocketreach.co/yildirimlar-kazan-ve-makina-san-ltd-sti-profile_b78a7353c24bfc72",
+    "https://yildiz-makina.com/",
+    "https://www.yildizsan.com/",
+    "http://www.yildizmakinaservis.com/",
+    "https://www.yildizendustri.com.tr/?page_id=9080&lang=en",
+    "https://www.yilmazmachine.com.tr/",
+    "https://setmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://yildizods.com/en/about-us/",
+    "https://yildiz-makina.com/",
+    "https://www.yildizsan.com/",
+    "https://beta.yildizods.com/hakkimizda/",
+    "https://yildizods.com/",
+    "https://www.oztermal.com.tr/",
+    "https://www.yildizendustri.com.tr/?page_id=9080&lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://yildizods.com/en/about-us/",
+    "https://www.yildizsan.com/",
+    "https://beta.yildizods.com/hakkimizda/",
+    "https://yildizods.com/",
+    "https://www.oztermal.com.tr/",
+    "https://yildiz-makina.com/",
+    "https://www.yildizendustri.com.tr/?page_id=9080&lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://yildizods.com/en/",
+    "https://yildizmakina.com.tr/iletisim",
+    "https://yildizods.com/iletisim/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/product-detail/brand/yildiz-ods-makine-san-ve-tic-ltd-sti",
+    "https://www.turkiye.gov.tr/gtb-ticari-isletme-ve-sirket-sorgulama",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://yildizods.com/en/about-us/",
+    "https://yildiz-makina.com/",
+    "https://www.yildizsan.com/",
+    "https://beta.yildizods.com/hakkimizda/",
+    "https://yildizods.com/",
+    "https://www.oztermal.com.tr/",
+    "https://www.yildizendustri.com.tr/?page_id=9080&lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/yildiz-o-automatic-storage-system",
+    "https://www.maktekfuari.com/en/exhibitor-list/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162",
+    "https://beta.yildizods.com/revolutionizing-warehousing-with-yildiz-ods/",
+    "https://beta.yildizods.com/automated-warehouse-solutions-by-yildiz-ods/",
+    "https://tr.linkedin.com/company/yildizods",
+    "https://yildizods.com/",
+    "https://yildizods.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Yildiz_Makine_San_Ve_Tic_Ltd_Sti_en_4134671.html",
+    "https://yildizods.com/en/about-us/",
+    "https://tr.linkedin.com/company/yildizods",
+    "https://www.marketinsidedata.com/en/company/yildiz-ods-makina/8dc2c164a80977ae089366291d743d70",
+    "https://www.signalhire.com/companies/yildiz-ods",
+    "https://www.maktekfuari.com/en/katilimci-listesi/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162",
+    "https://www.maktekfuari.com/en/exhibitor-list/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/tag/モチタン",
+    "https://note.com/province/n/n10a52e4c3189",
+    "https://note.com/chokuzen_note/n/ne81f133b368a",
+    "https://note.com/potofu_2/n/nb6eb831966a4",
+    "https://note.com/nagi_cpa_tax/n/n2da5d7bf2698",
+    "https://note.com/eager_abelia8101/n/nf3b065820af6",
+    "https://note.com/aiebichan/n/n77c38e2d538d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/yildizasfalt",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2104750766326153447",
+    "https://x.com/CelikDokum",
+    "https://x.com/yildizvisa",
+    "https://x.com/KulezMakine",
+    "https://x.com/AtronmacMakine"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/yildiz-ods-ba7a51260",
+    "https://www.linkedin.com/company/oztermal",
+    "https://www.linkedin.com/company/i̇des-maki̇na-teksti̇l-san-ve-ti̇c-ltd-şti̇",
+    "https://hk.linkedin.com/company/aymak-makine-mühendislik-hizmetleri-san--ve-tic--ltd--şti-",
+    "https://tr.linkedin.com/company/yildiz-çeli̇k-döküm-ve-maki̇na-yedek-parça-san-ve-ti̇c-ltd-şti̇",
+    "https://tr.linkedin.com/company/yildizendustriyel",
+    "https://tr.linkedin.com/company/yildizods"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/yildizmachinery/",
+    "https://www.facebook.com/yildizkardeslertarimsivas/",
+    "https://www.facebook.com/sfyildizmakina/",
+    "https://www.facebook.com/Yildizsutsagim/",
+    "https://www.facebook.com/groups/667757683585438/",
+    "https://www.facebook.com/p/Yildiz-Endüstriyel-Makina-Imalati-LtdŞti-100068829310387/",
+    "https://www.facebook.com/yildizendustri.recycling/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://rocketreach.co/osman-yildiz-email_794862631",
+    "https://rocketreach.co/osman-yildiz-email_124289064",
+    "https://yildizods.com/hakkimizda/",
+    "https://tr.linkedin.com/company/yildizods",
+    "https://yildizods.com/en/about-us/",
+    "https://tr.linkedin.com/in/yildiz-ods-ba7a51260",
+    "https://beta.yildizods.com/hakkimizda/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://yildizods.com/iletisim/",
+    "https://www.maktekfuari.com/en/exhibitor-list/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162",
+    "https://www.maktekfuari.com/en/katilimci-listesi/yildiz-ods-makine-san-ve-tic-ltd-sti-147799-3162",
+    "https://kimuretir.com/en/company/yildiz-ods-makine-san-ve-tic-ltd-sti",
+    "https://tr.linkedin.com/in/yildiz-ods-ba7a51260",
+    "https://yildizods.com/",
+    "https://tr.linkedin.com/company/yildizods",
+    "https://yildizods.com/en/",
+    "https://yildizods.com/en/contact/",
+    "https://yildizods.com/hakkimizda/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "name": "VitalFluid B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜返信あり",
+ "researched_at": "2026-12-06T15:04:07.173021+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "VitalFluid B.V. – Financial Footprint & Growth Factors – 2026 — Discover VitalFluid B.V.'s estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/vitalfluid-b-v",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Polo van Ooij - Founder and CTO at VitalFluid | LinkedInVitalFluid B.V. on LinkedIn: We are VitalFluidAlice Leclercq - Business support manager VitalFluid | LinkedInVitalFluid B.V. on LinkedIn: #brabantisbright #uknl # ...VitalFluid B.V. on LinkedIn: #sustainablefarming #agriculture ...Mark van der Heijden - VitalFluid B.V. | LinkedIn VitalFluid B.V. is a young innovative company specialized in Pl",
+    "url": "https://nl.linkedin.com/in/pvanooij/nl",
+    "pass": 3
+   },
+   {
+    "quote": "VitalFluid B.V. on LinkedIn: We are VitalFluid Vitalfluid, een voorloper in Plasma Activated Water (PAW), zoekt exclusief een Lead Projects and Continuous Improvement Engineer voor hun vooruitstrevende team.",
+    "url": "https://www.linkedin.com/posts/vitalfluid_we-are-vitalfluid-activity-6988153459019505664-Sfpw",
+    "pass": 3
+   },
+   {
+    "quote": "Alice Leclercq - Business support manager VitalFluid | LinkedInVitalFluid B.V. on LinkedIn: #brabantisbright #uknl # ...VitalFluid B.V. on LinkedIn: #sustainablefarming #agriculture ...Mark van der Heijden - VitalFluid B.V. | LinkedIn Business support manager VitalFluid · Ervaring: VitalFluid B.V. · Opleiding: Avans Hogeschool Den Bosch · Locatie: 's-Hertogenbosch · 500+ connecties op LinkedIn. Be",
+    "url": "https://nl.linkedin.com/in/aliceleclercq",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.vitalfluid.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vitalfluid.com/vital-facts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.webull.co.jp/news-detail/15462420149453824",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/vitalfluid",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vialtopartners.com/ja/home-page",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/vitalfluid/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.vitalfluid.com/faq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2292771D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vitalfluid.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vitalfluid.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eu-startups.com/2026/08/eindhovens-vitalfluid-raises-e17-2-million-to-protect-crops-with-lightning-in-a-box-technology/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ioplus.nl/en/posts/vitalfluid-brings-plasma-activated-water-technology-to-the-uk-",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hortidaily.com/article/9805146/vitalfluid-delivers-first-plasma-activated-water-systems-to-uk-strawberry-growers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.liquidfiles.com/reseller/signup.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/vitalfluid-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/vitalfluid-b-v",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/185165-65",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/vitalfluid/__pWSOsMexWbgTGjEiofl2woi0kHNGyallKdRHdZ1GzKI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/pvanooij/nl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/vitalfluid_we-are-vitalfluid-activity-6988153459019505664-Sfpw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/aliceleclercq",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VitalFluid B.V.",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://companyinfo.nl/organisatieprofiel/natuurwetenschappelijk-onderzoek-en-experimentele-ontwikkeling/vitalfluid-b-v-eindhoven-61141208-000030266378",
+    "https://www.bloomberg.com/profile/company/2292771D:NA",
+    "https://rocketreach.co/vitalfluid-bv-profile_b47b0d8cfc3adc56",
+    "https://www.creditsafe.com/business-index/en-gb/company/vitalfluid-bv-nl03755460",
+    "https://www.vitalfluid.com/vital-facts"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社VitalFluid B.V.",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://www.bloomberg.com/profile/company/2292771D:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/vitalfluid-bv-nl03755460",
+    "https://rocketreach.co/vitalfluid-bv-profile_b47b0d8cfc3adc56",
+    "https://discovery.patsnap.com/company/vitalfluid/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. 株式会社",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://www.creditsafe.com/business-index/en-gb/company/vitalfluid-bv-nl03755460",
+    "https://discovery.patsnap.com/company/vitalfluid/",
+    "https://rocketreach.co/vitalfluid-bv-profile_b47b0d8cfc3adc56",
+    "https://vitalfluid.me/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＶｉｔａｌＦｌｕｉｄ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://www.bloomberg.com/profile/company/2292771D:NA",
+    "https://rocketreach.co/vitalfluid-bv-profile_b47b0d8cfc3adc56",
+    "https://www.crunchbase.com/organization/vitalfluid-b-v",
+    "https://www.creditsafe.com/business-index/en-gb/company/vitalfluid-bv-nl03755460"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluidB.V.",
+   "results": [
+    "https://github.com/VitalFluidB-V",
+    "https://github.com/orgs/VitalFluidB-V/repositories",
+    "https://www.vitalfluid.com/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://rocketreach.co/vitalfluid-bv-profile_b47b0d8cfc3adc56",
+    "https://www.bloomberg.com/profile/company/2292771D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. Japan",
+   "results": [
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://www.vitalfluid.com/faq",
+    "https://www.bloomberg.com/profile/company/2292771D:NA",
+    "https://www.vitalfluid.com/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.vitalfluid.com/news",
+    "https://www.bureauveritas.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. 日本",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://www.webull.co.jp/news-detail/15462420149453824",
+    "https://www.firstcvc.jp/global/vitalfluid.nl",
+    "https://www.creditsafe.com/business-index/ja-jp/company/vitalfluid-bv-nl03755460",
+    "https://www.bureauveritas.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. K.K.",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://www.bloomberg.com/profile/company/2292771D:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/vitalfluid-bv-nl03755460",
+    "https://discovery.patsnap.com/company/vitalfluid/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://vitalfluid.me/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. 日本 導入",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.webull.co.jp/news-detail/15462420149453824",
+    "https://jp.linkedin.com/company/vitalfluid",
+    "https://www.firstcvc.jp/global/vitalfluid.nl",
+    "https://www.b910.cn/N/3845.html",
+    "https://www.eu-startups.com/2026/08/eindhovens-vitalfluid-raises-e17-2-million-to-protect-crops-with-lightning-in-a-box-technology/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://vialtopartners.com/ja/home-page",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.grifols.com/en/japan",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://vialtopartners.com/ja/会社情報"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. Japan",
+   "results": [
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://www.vitalfluid.com/faq",
+    "https://www.bloomberg.com/profile/company/2292771D:NA",
+    "https://www.vitalfluid.com/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.vitalfluid.com/news",
+    "https://www.bureauveritas.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. manufacturing customer case study",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.eu-startups.com/2026/08/eindhovens-vitalfluid-raises-e17-2-million-to-protect-crops-with-lightning-in-a-box-technology/",
+    "https://ioplus.nl/en/posts/vitalfluid-brings-plasma-activated-water-technology-to-the-uk-",
+    "https://www.hortidaily.com/article/9805146/vitalfluid-delivers-first-plasma-activated-water-systems-to-uk-strawberry-growers/",
+    "https://enablemi.com/en/portfolio/vitalfluid/",
+    "https://www.vitalfluid.com/vital-facts",
+    "https://www.hortidaily.com/article/9874143/from-trial-to-32-hectares/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://suitedash.com/reseller-program/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://docs.liquidfiles.com/reseller/signup.html",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.liquidweb.com/partner-programs/reseller-hosting/",
+    "https://www.infoblox.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/vitalfluid-revenue",
+    "https://compworth.com/company/vitalfluid-b-v",
+    "https://pitchbook.com/profiles/company/185165-65",
+    "https://tracxn.com/d/companies/vitalfluid/__pWSOsMexWbgTGjEiofl2woi0kHNGyallKdRHdZ1GzKI",
+    "https://www.thecompanycheck.com/company/b/vitalfluid/7xcvhvir87rfcq98b",
+    "https://www.cbinsights.com/company/vitalfluid/financials",
+    "https://www.tipranks.com/private-companies/vitalfluid"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com VitalFluid B.V.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/100sai_yutaka/n/n09978365baf6?hl=en",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VitalFluid B.V.",
+   "results": [
+    "https://x.com/",
+    "https://x.com/JantinekeHof/status/708023721668255745",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2123794682958524850",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VitalFluid B.V.",
+   "results": [
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://nl.linkedin.com/in/pvanooij/nl",
+    "https://www.linkedin.com/posts/vitalfluid_we-are-vitalfluid-activity-6988153459019505664-Sfpw",
+    "https://nl.linkedin.com/in/aliceleclercq",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7155497291317985281/",
+    "https://www.linkedin.com/posts/vitalfluid_sustainablefarming-agriculture-activity-7214603248622538753-cZPl",
+    "https://nl.linkedin.com/in/mark-van-der-heijden-7128a61a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com VitalFluid B.V.",
+   "results": [
+    "https://www.facebook.com/p/VitalFluid-100063561609612/",
+    "https://www.facebook.com/VitalFluid-BV-107077767784859/",
+    "https://www.facebook.com/people/VitalFluid/100064002701380/",
+    "https://www.facebook.com/100063561609612/posts/were-hiring-️company-descriptionwe-are-a-general-trading-company-with-product-li/1101422135319830/",
+    "https://www.facebook.com/StimulusPm/posts/spin-off-vitalfluid-bv-van-de-tu-eindhoven-heeft-al-eens-eerder-europese-subsidi/747598274027020/",
+    "https://www.facebook.com/InBrabant.nl/videos/bliksem/511290127004679/",
+    "https://www.facebook.com/p/Corporativo-Fluido-Vital-100089582778917/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. note 社長",
+   "results": [
+    "https://www.vitalfluid.com/",
+    "https://www.fundedstartupsdaily.com/company/vitalfluid/",
+    "https://www.vitalfluid.com/news/newseniorleaders",
+    "https://www.bloomberg.com/profile/person/25713571",
+    "https://rocketreach.co/vitalfluid-bv-management_b47b0d8cfc3adc56",
+    "https://www.linkedin.com/company/vitalfluid/",
+    "https://www.owler.com/company/vitalfluid"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VitalFluid B.V. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）"
+ }
+}

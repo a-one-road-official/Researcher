@@ -1,0 +1,969 @@
+{
+ "name": "Single Quantum B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-06T14:19:29.971370+00:00",
+ "official_url": "https://www.singlequantum.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Operation principle of SNSPDs",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our latest developments and projects",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advancing Quantum Information Processing with High-Dimensional Entanglement",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A comparative analysis of InGaAs SPADs and SNSPDs in entanglement-based Quantum communications",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Toshiba Europe and Single Quantum partner to provide extended long-distance QKD deployment capability",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Steven Rogers / Prof. Qiang Lin, University of Rochester",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Working with Single Quantum systems has a big advantage: not only you operate with a state-of-the-art device, very much user friendly, but you can count on the persistent support of a team of highly trained professionals.",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Single Quantum devices are a fine product, simple to install, and reliable, we are very pleased with their performance. One of my favourite aspects of the units is that they can maintain high efficiencies even at considerably high detected rates. Before using them, I had never seen ~100 MHz detected rates! That’s quite impressive..\"",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum has been supported by the European Union’s Horizon Europe Research and Innovation program under the following grant agreements",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum Eos provides a comprehensive measurement solution, including:",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Three compressor options: Attocube IGLU, Sumitomo F-20L and Sumitomo CNA-11.",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Maintenance of the cold head and compressor is important! The cold head requires maintenance after 10,000 – 15,000 hours of operation and the compressor requires maintenance after every 30,000 hours of operation.",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Furthermore, the whole system including the driver and the compressor can be as compact as 11U, making it ideal for industrial applications such as quantum communication and cryptography.",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "delivers powerful new features in a compact, industrial-grade design without compromising on performance. Key features include:",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "One of the most promising approach to ensure a secure communication is Quantum Key Distribution (QKD), a quantum cryptography method to produce and share encryption keys. Moreover, quantum internet can enable sending and receiving quantum bits (qubits) over a large network, paving the way to cloud quantum computing. Here, single photon detection is the key enabling technology.",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Photonics Quantum Computing relies on manipulating photons to perform quantum operations, offering scalability and room-temperature operation advantages. Photon-number-resolving (PNR) SNSPDs are crucial in this field, enabling precise measurement of photon states, which is essential for error correction and complex quantum algorithms.",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "LiDAR Measurements use laser pulses to map environments with high precision, critical for applications like autonomous navigation and environmental monitoring. Superconducting nanowire single-photon detectors enhance LiDAR performance with their high sensitivity and fast recovery times, enabling detection of faint reflections and operation over long distances.",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "A comparative analysis of InGaAs SPADs and SNSPDs in entanglement-based Quantum communications",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum provides a free-space coupling solution, Iris X. It comprises a cryostat with an optical window, which can host an SNSPD array perfect for free-space QKD as well as deep-space laser communication, as demonstrated in",
+    "url": "https://www.singlequantum.com/solutions/teleqkd-line/",
+    "pass": 1
+   },
+   {
+    "quote": "A comparative analysis of InGaAs SPADs and SNSPDs in entanglement-based Quantum communications",
+    "url": "https://www.singlequantum.com/solutions/teleqkd-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision imaging with SNSPD multipixel systems.",
+    "url": "https://www.singlequantum.com/solutions/imaging-line/",
+    "pass": 1
+   },
+   {
+    "quote": "‘s confocal imaging system is specifically designed for NIR/SWIR FLIM, delivering exceptional lifetime precision through the ultra-high timing resolution of 15 ps and a high dynamic range. This makes it an ideal solution for FLIM in the NIR and SWIR regions, where lifetimes are often short, allowing you to extract more information from your samples.",
+    "url": "https://www.singlequantum.com/solutions/imaging-line/",
+    "pass": 1
+   },
+   {
+    "quote": "SNSPDs enhance confocal microscopy by providing high sensitivity, broad wavelength coverage, and excellent temporal resolution. These capabilities improve signal detection and depth resolution, supporting detailed imaging for applications in life sciences and materials research.",
+    "url": "https://www.singlequantum.com/solutions/imaging-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum Iris X can improve laser communication systems with high sensitivity, fast response times, and low noise multipixel detection systems. These features enable reliable detection of weak optical signals over long distances, making them ideal for applications in deep-space communication and secure optical networks.",
+    "url": "https://www.singlequantum.com/solutions/imaging-line/",
+    "pass": 1
+   },
+   {
+    "quote": "LiDAR Measurements use laser pulses to map environments with high precision, critical for applications like autonomous navigation and environmental monitoring. Superconducting nanowire single-photon detectors enhance LiDAR performance with their high sensitivity and fast recovery times, enabling detection of faint reflections and operation over long distances.",
+    "url": "https://www.singlequantum.com/solutions/imaging-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Operation principle of SNSPDs",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Our latest developments and projects",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Iris X delivers precision, reliability, quantum efficiency and time resolution for bioimaging applications, space QKD, laser satellite communication and deep space optical communication.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum Iris X is the first commercial SNSPD camera on the market. Its large detection area, free-space optical coupling, high efficiency, low noise and excellent timing jitter make it a powerful tool to enable demanding applications that were not possible before. It comprises of a cryostat with an optical window and can host an SNSPD array up to 100 pixels.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "On-going Projects and Highlights",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum provided a key instrument to Europe’s first deep-space optical communication link, receiving laser signals returning from NASA’s Psyche spacecraft at a distance of 265 million kilometers.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum has been supported by the European Union’s Horizon Europe Research and Innovation program under the following grant agreements",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Operation principle of SNSPDs",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Our latest developments and projects",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Three product lines of SNSPDs for a comprehensive range: from Single Pixels to Multimode, compact rack-mountable systems, PNR, Ultra-high count rate detectors and more",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Steven Rogers / Prof. Qiang Lin, University of Rochester",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Working with Single Quantum systems has a big advantage: not only you operate with a state-of-the-art device, very much user friendly, but you can count on the persistent support of a team of highly trained professionals.",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Single Quantum devices are a fine product, simple to install, and reliable, we are very pleased with their performance. One of my favourite aspects of the units is that they can maintain high efficiencies even at considerably high detected rates. Before using them, I had never seen ~100 MHz detected rates! That’s quite impressive..\"",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "EU Selects SUPREME Consortium to Develop the Union's Superconducting Technology for Wider Industrialization",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum has been supported by the European Union’s Horizon Europe Research and Innovation program under the following grant agreements",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Operation principle of SNSPDs",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "Our latest developments and projects",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to explore how our cutting-edge solutions can propel your projects forward and open doors to limitless possibilities.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum has been supported by the European Union’s Horizon Europe Research and Innovation program under the following grant agreements",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "We trust each other in being committed to our responsibilities. We live up to the trust and autonomy given to us by holding ourselves accountable to deliver our promises.",
+    "url": "https://www.singlequantum.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We are proactive in continuously improving the company towards excellence.​ We encourage forward-looking, intrapreneurial initiatives that align with the company’s mission and vision.",
+    "url": "https://www.singlequantum.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We strive to be the world leader in light sensing, delivering profitable and impactful solutions for a bright future.",
+    "url": "https://www.singlequantum.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to delivering the highest quality products and innovations.​ We continuously improve our products and processes towards the highest standards",
+    "url": "https://www.singlequantum.com/about/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Single photon detectors for industrial Quantum Key Distribution (QKD) systems.",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Furthermore, the whole system including the driver and the compressor can be as compact as 11U, making it ideal for industrial applications such as quantum communication and cryptography.",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "delivers powerful new features in a compact, industrial-grade design without compromising on performance. Key features include:",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Single photon detectors for industrial Quantum Key Distribution (QKD) systems.",
+    "url": "https://www.singlequantum.com/solutions/teleqkd-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Single photon detectors for industrial Quantum Key Distribution (QKD) systems.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Single photon detectors for industrial Quantum Key Distribution (QKD) systems.",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "EU Selects SUPREME Consortium to Develop the Union's Superconducting Technology for Wider Industrialization",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Single photon detectors for industrial Quantum Key Distribution (QKD) systems.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "Production and Industrialisation Manager",
+    "url": "https://www.singlequantum.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Single photon detectors for industrial Quantum Key Distribution (QKD) systems.",
+    "url": "https://www.singlequantum.com/we-are-hiring/",
+    "pass": 1
+   },
+   {
+    "quote": "Single photon detectors for industrial Quantum Key Distribution (QKD) systems.",
+    "url": "https://www.singlequantum.com/toshiba-singlequantum-press-release/",
+    "pass": 1
+   },
+   {
+    "quote": "Single photon detectors for industrial Quantum Key Distribution (QKD) systems.",
+    "url": "https://www.singlequantum.com/solutions/space-tech-line/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "SNSPD arrays for space-based quantum communication and deep-space exploration.",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deep Mouse Brain Two-Photon Near-Infrared Fluorescence Imaging Using a Superconducting Nanowire Single-Photon Detector Array",
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum provides a free-space coupling solution, Iris X. It comprises a cryostat with an optical window, which can host an SNSPD array perfect for free-space QKD as well as deep-space laser communication, as demonstrated in",
+    "url": "https://www.singlequantum.com/solutions/teleqkd-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Capability to host an SNSPD array of up to 48 pixels",
+    "url": "https://www.singlequantum.com/solutions/teleqkd-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Deep Mouse Brain Two-Photon Near-Infrared Fluorescence Imaging Using a Superconducting Nanowire Single-Photon Detector Array",
+    "url": "https://www.singlequantum.com/solutions/imaging-line/",
+    "pass": 1
+   },
+   {
+    "quote": "SNSPD arrays for space-based quantum communication and deep-space exploration.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Iris X: free-space coupled SNSPD array",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Single Quantum Iris X is the first commercial SNSPD camera on the market. Its large detection area, free-space optical coupling, high efficiency, low noise and excellent timing jitter make it a powerful tool to enable demanding applications that were not possible before. It comprises of a cryostat with an optical window and can host an SNSPD array up to 100 pixels.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "the capability to host an SNSPD array of up to 48 pixels",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "Using an SNSPD array opens up possibilities for advanced imaging techniques such as 2-photon microscopy or Image scanning microscopy. By shifting both the excitation and emission to the NIR, the imaging dept can be greatly extended. In collaboration with EMBL, we demonstrated two-photon excitation at 1700 nm and collect at 1100 nm, enabling mage to a depth of up to 1.15 mm!",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   },
+   {
+    "quote": "SNSPD arrays for space-based quantum communication and deep-space exploration.",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Brain Imaging with Arrays of Quantum Sensors",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling Up SNSPDs Arrays for Advanced Imaging",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "SNSPD arrays for space-based quantum communication and deep-space exploration.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   },
+   {
+    "quote": "SNSPD arrays for space-based quantum communication and deep-space exploration.",
+    "url": "https://www.singlequantum.com/we-are-hiring/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.singlequantum.com/we-are-hiring/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/we-are-hiring/",
+    "pass": 1
+   },
+   {
+    "quote": "SNSPD arrays for space-based quantum communication and deep-space exploration.",
+    "url": "https://www.singlequantum.com/toshiba-singlequantum-press-release/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.singlequantum.com/toshiba-singlequantum-press-release/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/toshiba-singlequantum-press-release/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you part of a critical infrastructure organisation, or a business ready to take the next step? Then get in touch with one of the QUEST partners:",
+    "url": "https://www.singlequantum.com/case/quest/",
+    "pass": 1
+   },
+   {
+    "quote": "SNSPD arrays for space-based quantum communication and deep-space exploration.",
+    "url": "https://www.singlequantum.com/solutions/space-tech-line/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.singlequantum.com/solutions/space-tech-line/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.singlequantum.com/solutions/space-tech-line/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "At Single Quantum, we view collaborations as essential to groundbreaking innovations. Through partnerships with research institutions, industry leaders and space agencies, we combine cutting-edge technologies to tackle the unique challenges in bio-medical imaging and space exploration.",
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to explore how our cutting-edge solutions can propel your projects forward and open doors to limitless possibilities.",
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.singlequantum.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/solutions/excellence-line/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/solutions/teleqkd-line/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/solutions/imaging-line/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/solutions/snspd-camera/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/technology/optical-coupling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/we-are-hiring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/single-quantum-and-qunnect-partner-with-cern-qti-on-quantum-networking-experiments-at-newly-inaugurated-quantum-lab/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/toshiba-singlequantum-press-release/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/case/quest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singlequantum.com/solutions/space-tech-line/",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_(film)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_person",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/single",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/single",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_(film)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_person",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/single",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/single",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_(film)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_person",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/single",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/single",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_(film)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_person",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/single",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/single",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_(film)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_person",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/single",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/single",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_(film)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Single_person",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/single",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/single",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Single Quantum B.V. 日本 導入",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Single Quantum B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Single Quantum B.V. Japan",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Single Quantum B.V. manufacturing customer case study",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Single Quantum B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Single Quantum B.V. founded funding employees revenue",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Single Quantum B.V.",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Single Quantum B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Single Quantum B.V.",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Single Quantum B.V.",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Single Quantum B.V. note 社長",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Single Quantum B.V. X 投稿",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Single_(film)",
+    "https://en.m.wikipedia.org/wiki/Single_person",
+    "https://www.merriam-webster.com/dictionary/single",
+    "https://dictionary.cambridge.org/dictionary/english/single",
+    "https://www.singlecare.com/",
+    "https://www.dictionary.com/browse/single",
+    "https://www.merriam-webster.com/thesaurus/single",
+    "https://m.imdb.com/title/tt35694565/",
+    "https://www.thefreedictionary.com/single",
+    "https://dictionary.cambridge.org/us/dictionary/english/single"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

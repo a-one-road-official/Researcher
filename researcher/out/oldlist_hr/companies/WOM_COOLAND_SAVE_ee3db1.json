@@ -1,0 +1,450 @@
+{
+ "name": "WOM COOLAND SAVE",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T14:30:54.549268+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "WOM COOLAND SAVER — WOM COOLANT SAVER cutting fluid and boron oil recovery equipment used in chip conveyors and similar applications achieves up to 90% recovery. With WOM COOLANT SAVER, there is no need to continuously add oil to the system.",
+    "url": "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver-1",
+    "pass": 3
+   },
+   {
+    "quote": "WOM COOLAND SAVE Representative Company — Maktek Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "pass": 3
+   },
+   {
+    "quote": "WOM COOLAND SAVER — WOM COOLANT SAVER cutting fluid and boron oil recovery equipment used in chip conveyors and similar applications achieves up to 90% recovery. With WOM COOLANT SAVER, there is no need to continuously add oil to the system.",
+    "url": "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://coolsaver.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://t-style-coat.jp/%E7%AA%93%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E6%96%B0%E3%83%BB%E7%9C%81%E3%82%A8%E3%83%8D%E7%BF%92%E6%85%A3%E3%80%82%E3%82%AC%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asucurin.co.jp/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.plando-group.co.jp/architecture_coolsave.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eastlandcorp.com/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver-1",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://coolnsave.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rarehistoricalphotos.com/comfort-women/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.travel/en/us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rittal.com/us-en_US/Solutions/Case-studies/Saving-Six-Figures-in-Automotive-Manufacturing-with-Cooling-Efficiency",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sellersmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/founded-by-women-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/wom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/wom-branding-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inc.com/heather-asiyanbi/what-it-really-takes-to-make-the-inc-female-founders-500-list/91349691",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WOM COOLAND SAVE",
+   "results": [
+    "https://coolnsave.com/",
+    "https://coolnsave.com/collections/frontpage",
+    "https://us.shein.com/",
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver",
+    "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "https://www.amazon.com/cool-n-save-ac-misting-kit/s?k=cool-n-save+ac+misting+kit",
+    "https://www.garageclothing.com/ca/g/sale/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社WOM COOLAND SAVE",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver-1",
+    "https://coolnsave.com/",
+    "https://www.save-jp.com/",
+    "https://data-link-plus.com/jp/corporation/7011001168562",
+    "https://coolnsave.com/pages/savings",
+    "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "https://world-o-m.jp/hyouki/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE 株式会社",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver",
+    "https://www.save-jp.com/corporate/company/",
+    "https://saveinc.jp/",
+    "https://www.save-jp.com/",
+    "https://world-o-m.jp/company/",
+    "https://coolsaver.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＷＯＭ　ＣＯＯＬＡＮＤ　ＳＡＶＥ",
+   "results": [
+    "https://coolnsave.com/",
+    "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "https://coolnsave.com/collections/frontpage",
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver",
+    "https://www.youtube.com/watch?v=85czQLUIIBU",
+    "https://www.amazon.com/cool-n-save-ac-misting-kit/s?k=cool-n-save+ac+misting+kit",
+    "https://www.amazon.com/s?k=cool+n+save+air+conditioner+mister+kit"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOMCOOLANDSAVE",
+   "results": [
+    "https://coolnsave.com/",
+    "https://www.nordstrom.com/browse/sale/women",
+    "https://coolnsave.com/collections/frontpage",
+    "https://oldnavy.gap.com/",
+    "https://www.amazon.com/cool-n-save-ac-misting-kit/s?k=cool-n-save+ac+misting+kit",
+    "https://morningsave.com/",
+    "https://us.shein.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver-1",
+    "https://coolnsave.com/",
+    "https://rarehistoricalphotos.com/comfort-women/",
+    "https://www.japan.travel/en/",
+    "https://www.imf.org/en/publications/wp/issues/2016/12/31/can-women-save-japan-40048",
+    "https://www.amazon.com/japanese-cooling-wipes/s?k=japanese+cooling+wipes",
+    "https://www.amazon.com/s?k=cool+n+save+air+conditioner+mister+kit"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE 日本",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver-1",
+    "https://ldw135.cooland.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000010.000058262.html",
+    "https://shop.cooland-ldw.jp/",
+    "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "https://lipscosme.com/products/697016",
+    "https://www.youtube.com/watch?v=ctyw0GcCA6k"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "WOM COOLAND SAVE 日本 導入",
+   "results": [
+    "https://coolsaver.jp/",
+    "https://t-style-coat.jp/窓から始める新・省エネ習慣。ガラスコーティン/",
+    "https://www.asucurin.co.jp/service.html",
+    "http://www.plando-group.co.jp/architecture_coolsave.html",
+    "https://www.asucurin.co.jp/coolsave.html",
+    "http://www.plando-group.co.jp/architecture_coolsave02.html",
+    "http://mk-gaina.com/coolsave.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.toshin-dental.com/",
+    "https://eastlandcorp.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver-1",
+    "https://westarpos.com/",
+    "https://corp.world.co.jp/english/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver-1",
+    "https://coolnsave.com/",
+    "https://rarehistoricalphotos.com/comfort-women/",
+    "https://www.japan.travel/en/",
+    "https://www.imf.org/en/publications/wp/issues/2016/12/31/can-women-save-japan-40048",
+    "https://www.amazon.com/japanese-cooling-wipes/s?k=japanese+cooling+wipes",
+    "https://www.amazon.com/s?k=cool+n+save+air+conditioner+mister+kit"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE manufacturing customer case study",
+   "results": [
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies/Saving-Six-Figures-in-Automotive-Manufacturing-with-Cooling-Efficiency",
+    "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://sellersmfg.com/case-studies/",
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver",
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://www.alvarezandmarsal.com/insights/case-study-delivering-cost-savings-across-manufacturing-process-and-purchasing-functions"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "WOM COOLAND SAVE founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/founded-by-women-revenue",
+    "https://compworth.com/company/wom",
+    "https://prospeo.io/c/wom-branding-revenue",
+    "https://www.inc.com/heather-asiyanbi/what-it-really-takes-to-make-the-inc-female-founders-500-list/91349691",
+    "https://www.owler.com/company/wom1",
+    "https://pitchbook.com/profiles/company/490898-89",
+    "https://www.crunchbase.com/organization/wom"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com WOM COOLAND SAVE",
+   "results": [
+    "https://note.com/pleast/n/n9040f8b4d839?hl=en",
+    "https://note.com/pleast/n/n9040f8b4d839",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/cool_worm4245/n/nfb61d0f27d16?hl=en",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/uruxgym/n/na8c96073f9db?hl=en",
+    "https://note.com/mounting_p/n/n729c50630c3b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WOM COOLAND SAVE",
+   "results": [
+    "https://x.com/cool2save",
+    "https://x.com/IsmalajAlbert/status/1720541400595415250",
+    "https://x.com/coolchangenc",
+    "https://about.x.com/assets/en/tfg/download/campaigning-on-twitter-handbook-2019.pdf",
+    "https://x.com/DrDeeMichell/status/2129367030881243322",
+    "https://x.com/DealDewott",
+    "https://x.com/atomicrops"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com WOM COOLAND SAVE",
+   "results": [
+    "https://www.linkedin.com/company/womensave",
+    "https://tm.linkedin.com/company/worldwideoilfieldmachine/",
+    "https://be.linkedin.com/in/rubenlieten",
+    "https://ma.linkedin.com/in/houssam-essaki",
+    "https://lt.linkedin.com/in/ramutevarnelyte",
+    "https://es.linkedin.com/in/maría-inés-gougy",
+    "https://www.linkedin.com/company/warm-cool"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com WOM COOLAND SAVE",
+   "results": [
+    "https://www.facebook.com/CoolnSave/",
+    "https://www.facebook.com/KolSaveMarket/",
+    "https://www.facebook.com/CoolSavings/",
+    "https://www.facebook.com/CoolnSave/videos/cool-n-save-gives-you-an-easy-diy-installation-just-about-anyone-can-install-it-/2092427820885712/",
+    "https://www.facebook.com/CoolnSave/posts/is-your-ac-having-a-hard-time-keeping-the-house-cool-but-you-arent-quite-ready-t/1608393487952766/",
+    "https://www.facebook.com/groups/1684853855956989/permalink/1803068227468884/",
+    "https://www.facebook.com/SouthWilliamsonSaveALot/photos/keep-cool-and-save/1391614782988064/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://coolnsave.com/",
+    "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.maktekfuari.com/en/product-detail/wom-cooland-saver-1",
+    "https://note.com/supernashacho",
+    "https://note.com/supernashacho/portal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM COOLAND SAVE X 投稿",
+   "results": [
+    "https://coolnsave.com/",
+    "https://www.maktekfuari.com/en/brand/wom-cooland-save",
+    "https://xpink-video.com/save/x/",
+    "https://x.com/",
+    "https://x.com/ymd__spl/status/2125227947540013125",
+    "https://xdrank.com/save",
+    "https://tatap.jp/knowledge/x-twitter-save-guide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

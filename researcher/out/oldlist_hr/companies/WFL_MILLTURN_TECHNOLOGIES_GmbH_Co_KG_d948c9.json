@@ -1,0 +1,911 @@
+{
+ "name": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-06T14:24:33.733122+00:00",
+ "official_url": "https://www.wfl.at/",
+ "identified_by": "search:ddgs:google:WFL MILLTURN TECHNOLOGIES GmbH & Co.KG",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Ansprechpartner*innen weltweit:",
+    "url": "https://www.wfl.at/",
+    "pass": 1
+   },
+   {
+    "quote": "CrashGuard Studio, die Offline-Simulationssoftware, stellt das ideale Werkzeug zum Testen, Simulieren und Optimieren von CNC-Programmen dar.",
+    "url": "https://www.wfl.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bewegen uns Nahe an unseren Kund*innen. Namhafte Hersteller vertrauen dem Erfahrungsvorsprung von WFL. Einem Vorsprung der auch im Bereich der Services zu finden ist. Finden Sie hier unser Angebot.",
+    "url": "https://www.wfl.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Erfahren Sie alles über die Welt der WFL Komplettbearbeitung. Lassen Sie sich von den innovativen Technologien, Erfolgsstories und Produktneuheiten inspirieren!",
+    "url": "https://www.wfl.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Programmierer*innen,",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Permanente Schulung garantiert zum Einen maximale Produktivität Ihrer Fertigung, zum Anderen erhöht sie die Motivation Ihrer Mitarbeiter*innen und erleichtert das Reagieren auf neue Fertigungsaufgaben. Wir vermitteln Ihnen bestmöglich unser Wissen in verschiedensten Schulungen, direkt bei WFL oder auf Wunsch auch bei Ihnen im Werk.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Schulungsinhalt entsprechend Ihrer Maschinenkonfiguration",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Praxisorientiertes Fachwissen",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Produktivität steigern",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "MillturnPRO und dessen Anwendungen",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Geometrie Health Check: Überprüfung der Position der Dreh-Bohr-Fräseinheit zur Drehmitte",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Lünettenposition prüfen",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Profile scannen und korrigieren",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "die Prozesssicherheit",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "und Produktivität erhöhen",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Sie besprechen Ihren Sonderanwendungsfall mit einem erfahrenen Trainer. Sie erarbeiten ein mögliches Bearbeitungskonzept mit den WFL-Sonderzyklen.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Die Sicherheit für Werkstück, Werkzeug und Maschine ist bei jedem Fertigungsprozess ein zentrales Anliegen.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Durch die getrennte Erfassung sämtlicher Schnittkraftkomponenten der Prozessüberwachung wird z.B. ein Werkzeugbruch zuverlässig erkannt.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "iControl. Prozesssicherheit von",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Bei WFL GearCAM handelt es sich um eine CAD/CAM Software zur Programmierung verschiedenster Verzahnungsarten, wie Stirn- und Kegelräder. Die unterschiedlichen Funktionalitäten, wie die Definition von Bearbeitungsstrategien und Werkzeugen aus der integrierten Werkzeugdatenbank, Schruppstrategien, das Entgraten und die abschließende Simulation werden behandelt.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Sehr präzise, mit guter grafischer Darstellung",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Verwendung der stabilen und hochpräzisen B-Achse",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Verfügbare Sprachen: Deutsch & English jetzt",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Bei der CNC-Programmierschulung bieten wir, je nach Vorwissen der Teilnehmer*innen, drei verschiedene Stufen der Schulung an.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Der Kurs wendet sich vorzugsweise an NC-Programmierer*innen und Facharbeiter*innen mit fundierten Programmierkenntnissen (Grundlagen der CNC-Technik).",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Manuelle Erstellung von NC-Programmen, basierend auf WFL-Standardzyklen, Werkzeugverwaltung und WFL-Bearbeitungszyklen. Grundlagen von Optionen und Sonderzyklen lt. Vertrag (Messen, Exzenterbearbeitung, …) werden dabei behandelt.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Nach dem Kurs können die Teilnehmer*innen NC-Programme einfacher bis mittlerer Anwendungsanforderung für die MILLTURN erstellen.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Der Kurs wendet sich an Absolvent*innen der Programmierschulung – Basislehrgang für Siemens Sinumerik 840D sl.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Manuelle Erstellung von NC-Programmen, basierend auf WFL-Standardzyklen, Werkzeugverwaltung und Sonderzyklen (Messen, CrashGuard, Nockenfräsen, usw.). Der Inhalt wird nach Bedarf festgelegt.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "pass": 1
+   },
+   {
+    "quote": "Produktions- & Technologieunterstützung",
+    "url": "https://www.wfl.at/services/manufacturing-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Programmieren & Simulieren",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/software-upgrades",
+    "pass": 1
+   },
+   {
+    "quote": "WFL Programmierlösungen",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/software-upgrades",
+    "pass": 1
+   },
+   {
+    "quote": "Produktions- und Technologieunterstützung",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/software-upgrades",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner weltweit",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/software-upgrades",
+    "pass": 1
+   },
+   {
+    "quote": "Produktions- und Technologieunterstützung - WFL",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/produktions-und-technologieunterstuetzung",
+    "pass": 1
+   },
+   {
+    "quote": "Als Besitzer*in einer MILLTURN-Komplettbearbeitungsmaschine möchten Sie Ihr Produktionsteilespektrum erweitern und haben jedoch noch offene Fragen bezüglich der Machbarkeit? Wenden Sie sich bei Fragen hinsichtlich Umsetzbarkeit eines neuen Werkstücks und eventuell notwendiger Maschinenmodifikationen an unsere erfahrenen Techniker*innen. Unsere jahrzehntelange Erfahrung sichert Ihnen Zeit und Geld.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/produktions-und-technologieunterstuetzung",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsunterstützung",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/produktions-und-technologieunterstuetzung",
+    "pass": 1
+   },
+   {
+    "quote": "Sie sind mit dem Ergebnis Ihrer laufenden Produktion nicht zufrieden? Ein/e Technolog*in stellt vor Ort sicher, dass optimale Bearbeitungszeiten, Fertigungsabläufe (Durchlaufzeiten) und optimale Werkstückqualitäten erzielt werden. Das Ziel ist eine perfekte Fertigungslösung.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/produktions-und-technologieunterstuetzung",
+    "pass": 1
+   },
+   {
+    "quote": "Ohne einen laufenden Servicevertrag ist eine spezifische Maschineninspektion eine sinnvolle, präventive Wartungsmaßnahme. Nach einer fachgerechten Inspektion liegt Ihnen eine ausführliche Auswertung über den Zustand Ihrer MILLTURN vor. Basierend auf der Inspektion können weitere Wartungsmaßnahmen effizient geplant werden.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Fixpreis für jede spezifische Maschineninspektion",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Überprüfung der Antriebsriemen sämtlicher Achsen und Spindeln auf Verschleiß und Verschmutzung.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Überprüfung sämtlicher Führungsbahnabstreifer auf Verschleiß und passgenaue Abstreifpositionen.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Überprüfung aller Teleskopabdeckungen auf Verschleiß, Dichtheit, Leichtgängigkeit und mechanische Deformationen.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Überprüfung aller Führungsbahnen und Linearführungen auf Beschädigungen und Verschleiß.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Überprüfung sämtlicher Achsen auf Umkehrspiel.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Überprüfung des gesamten Werkzeugwechselablaufes hinsichtlich exakter Übergabepositionen.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Überprüfung der kompletten Maschinengeometrie auf Genauigkeit.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Überprüfung sämtlicher Achsen mittels Laservermessung und des Rundlaufs der Frässpindel mittels Kreisformtest.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Ganz egal in welcher Hinsicht Sie Ihre MILLTURN nachrüsten bzw. erweitern wollen – mit unseren Möglichkeiten zur Maschinenmodifikation können wir Ihre Maschine entsprechend Ihren Wünschen anpassen.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschinenmodifikation",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsmöglichkeiten erweitern",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschinenmodifikation",
+    "pass": 1
+   },
+   {
+    "quote": "Optimierung von Produktionsabläufen",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschinenmodifikation",
+    "pass": 1
+   },
+   {
+    "quote": "Produktivität weiter steigern",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschinenmodifikation",
+    "pass": 1
+   },
+   {
+    "quote": "Durch maßgeschneiderte Automationsmaßnahmen hinsichtlich Zu- und Abfuhrsysteme für Ihre Werkstücke lässt sich die Produktivität Ihrer MILLTURN weiter erhöhen. Wir bieten Ihnen eine entsprechende Maschinenmodifikation hinsichtlich Ihres Automationsvorhabens an.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschinenmodifikation",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner weltweit - WFL",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "pass": 1
+   },
+   {
+    "quote": "Programmieren & Simulieren",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "pass": 1
+   },
+   {
+    "quote": "WFL Programmierlösungen",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "pass": 1
+   },
+   {
+    "quote": "Produktions- und Technologieunterstützung",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner weltweit",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "pass": 1
+   },
+   {
+    "quote": "ANSPRECHPARTNER*INNEN WELTWEIT",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "pass": 1
+   },
+   {
+    "quote": "Programmieren & Simulieren",
+    "url": "https://www.wfl.at/services/tooling-solutions",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing Solutions - WFL",
+    "url": "https://www.wfl.at/services/manufacturing-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturingsolutions(at)wfl.at",
+    "url": "https://www.wfl.at/services/manufacturing-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/software-upgrades",
+    "pass": 1
+   },
+   {
+    "quote": "Ohne einen laufenden Servicevertrag ist eine spezifische Maschineninspektion eine sinnvolle, präventive Wartungsmaßnahme. Nach einer fachgerechten Inspektion liegt Ihnen eine ausführliche Auswertung über den Zustand Ihrer MILLTURN vor. Basierend auf der Inspektion können weitere Wartungsmaßnahmen effizient geplant werden.",
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.wfl.at/services/tooling-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.wfl.at/services/retro-fit-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/argentinien",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/australien",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/belgien",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturingsolutions(at)wfl.at",
+    "url": "https://www.wfl.at/jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E8%A3%BD%E9%80%A0%E3%81%AE%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://bizexpo.jp/companies/wfl",
+    "pass": 3
+   },
+   {
+    "quote": "Zhengzhou Diamond Precision Manufacturing Co., Ltd.",
+    "url": "https://bizexpo.jp/companies/wfl",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "105-7134 Tokyo",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "pass": 1
+   },
+   {
+    "quote": "JIMTOF2026 第33回日本国際工作機械見本市",
+    "url": "https://bizexpo.jp/companies/wfl",
+    "pass": 3
+   },
+   {
+    "quote": "2026年10月26日（月）〜10月31日（土）・東京ビッグサイト",
+    "url": "https://bizexpo.jp/companies/wfl",
+    "pass": 3
+   },
+   {
+    "quote": "JIMTOF2026 第33回日本国際工作機械見本市に出展した企業",
+    "url": "https://bizexpo.jp/companies/wfl",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "31700 Cornebarrieu",
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/belgien",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "WFL Millturn Technologies GmbH & Co.KGの企業情報・製品｜BizExpo.j... — Oct 26, 2026 · 会社情報 WFL Millturn Technologies GmbH & Co.KG は、旋削・穴あけ・フライス加工を1台で行う複合加工機「MILLTURN」の製造に特化した工作機械メーカー。 加工と測定の工程を1台にまとめる複合加工を提案し、歯車のホブ切りや歯切りなどの技術にも対応する。",
+    "url": "https://bizexpo.jp/companies/wfl",
+    "pass": 3
+   },
+   {
+    "quote": "Tooling Solutions｜WFL Millturn Technologies GmbH & Co.KGの製品情... — Oct 26, 2026 · Tooling Solutions（WFL Millturn Technologies GmbH & Co.KG）の製品情報。 MILLTURN向けに開発・改良された切削工具。 加工が難しい領域の切削に合わせて作られ、効率的な生産性の向上を図…",
+    "url": "https://bizexpo.jp/companies/wfl/products/tooling-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "WFL Millturn Technologies GmbH & Co.KG - Die Zerspanungs ... — Als weltweit einziger Hersteller konzentriert sich WFL ausschließlich auf die Herstellung multifunktionaler Dreh-Bohr-Fräszentren.",
+    "url": "https://www.wfl.at/",
+    "pass": 3
+   },
+   {
+    "quote": "WFL Millturn Technologies GmbH & Co KG - Bloomberg.comWFL MILLTURN Machines : High-Precision Milling TechnologyAbout us - WFL Millturn Technologies - IndustryArena — Company profile page for WFL Millturn Technologies GmbH & Co KG including stock price, company news, executives, board members, and contact information WFL Millturn Technologies GmbH & Co. KG leads in complete machining, specializing ",
+    "url": "https://www.bloomberg.com/profile/company/6007810Z:AV",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: WFL Millturn Technologies boosts storage capacity ... — WFL Millturn Technologies GmbH & Co. KG - Customer Case Study WFL Millturn Technologies GmbH & Co. KG, a manufacturer of multifunctional millturn machines, faced a significant space constraint and declining picking performance in its warehouse, which stored approximately 30,000 active items.",
+    "url": "https://www.casestudies.com/company/ssi-schaefer/case-study/wfl-millturn-technologies-gmbh-co-kg-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring WFL Millturn Technologies GmbH ... — Explore case studies featuring WFL Millturn Technologies GmbH & Co. KG as the customer — learn how vendors and partners helped WFL Millturn Technologies GmbH & Co. KG solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/wfl-millturn-technologies-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "WFL Millturn Technologies GmbH & Co. KG InformationWFL Millturn Technologies GmbH and Co. KG – Revenue Estimate &…WFL Millturn Technologies - Overview, News & Similar ...ABOUT US - WFLWFL Millturn Technologies GmbH and Co. KG: Revenue ...WFL Millturn Technologies - Crunchbase Company Profile & FundingWfl Millturn Technologies Gmbh & Co. Kg Company Profile ... — WFL Millturn Technologies GmbH & Co.",
+    "url": "https://rocketreach.co/wfl-millturn-technologies-gmbh-co-kg-profile_b5fe27f2f9bb119f",
+    "pass": 3
+   },
+   {
+    "quote": "WFL Millturn Technologies GmbH and Co. KG: Revenue ... — WFL Millturn Technologies GmbH&Co.KG is the leading supplier in the field of complete machining. WFL is the only manufacturer worldwide that focuses exclusively on the production of multifunctional turning-boring-milling centers.",
+    "url": "https://growjo.com/company/WFL_Millturn_Technologies_GmbH_and_Co._KG",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "WFL Millturn Technologies GmbH & Co. KG | Linz - FacebookWFL Millturn Technologies - FacebookThe... - WFL Millturn Technologies GmbH & Co. KG | FacebookWFL Millturn Technologies GmbH & Co. KG - FacebookRotor... - WFL Millturn Technologies GmbH & Co. KG | FacebookWFL Millturn Technologies GmbH & Co. KG - FacebookTechnology... - WFL Millturn Technologies GmbH & Co. KG ... Nov 16, 2026 · ‼️Wir suchen",
+    "url": "https://www.facebook.com/WFLMillturn/",
+    "pass": 3
+   },
+   {
+    "quote": "The... - WFL Millturn Technologies GmbH & Co. KG | Facebook Mar 10, 2026 · WFL Millturn Technologies GmbH & Co. KG 4h· ⚡ Performance in every move. ⚡ Watch the M50 MILLTURN transform complex machining challenges into efficient, high-precision manufacturing. From turning to boring and milling – complete machining starts here. #WFL #M50 #MILLTURN #technology #completemachining ⚡ Performance in every",
+    "url": "https://www.facebook.com/WFLMillturn/posts/the-manufacturing-of-key-components-for-high-tech-engineering-is-in-a-class-of-i/1518208200305225/",
+    "pass": 3
+   },
+   {
+    "quote": "WFL Millturn Technologies GmbH & Co. KG - Facebook May 22, 2024 · 🚀ArianeGroup would undoubtedly opt for a WFL machine again and again. You can read the reasons for this in our success story....",
+    "url": "https://www.facebook.com/WFLMillturn/posts/963334902459227/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wfl.at/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/services/manufacturing-solutions/schulung",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/services/manufacturing-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/services/manufacturing-solutions/software-upgrades",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/services/manufacturing-solutions/produktions-und-technologieunterstuetzung",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschineninspektion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/services/manufacturing-solutions/maschinenmodifikation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/services/tooling-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/services/retro-fit-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/argentinien",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/australien",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/unternehmen/ansprechpartner-weltweit/agent/belgien",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E8%A3%BD%E9%80%A0%E3%81%AE%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E8%A3%BD%E9%80%A0%E3%81%AE%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E8%A3%BD%E9%80%A0%E3%81%AE%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfl.at/jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E8%A3%BD%E9%80%A0%E3%81%AE%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/%E7%94%9F%E7%94%A3%E3%81%A8%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.wfl.at/fileadmin/user_upload/Logos_Icons/Icon_Service/schulung_1.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfl.at/fileadmin/_processed_/0/4/csm_manufacturing_8c03122881.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfl.at/fileadmin/user_upload/Logos_Icons/Icon_Service/modifikation.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfl.at/fileadmin/user_upload/Logos_Icons/Icon_Service/unterstuetzung.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mmknet.com/business/wfl.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizexpo.jp/companies/wfl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/ja/membership/member-directory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mmknet.com/business/wfl.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizexpo.jp/companies/wfl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ssi-schaefer/case-study/wfl-millturn-technologies-gmbh-co-kg-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://headland.au/elevating-aerospace-manufacturing-precision-and-innovation-with-wfl-millturn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/wfl-millturn-technologies-gmbh-co-kg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://headland.au/wfl-milling-machines-for-manufacturing-high-precison-aerospace-components/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelsim.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.personizely.net/blog/white-label-saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/wfl-millturn-technologies-gmbh-co-kg-profile_b5fe27f2f9bb119f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/wfl-millturn-technologies-gmbh-and-co-kg",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/wfl-millturn-technologies-inc/412004602",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/WFLMillturn/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WFLMillturn/posts/the-manufacturing-of-key-components-for-high-tech-engineering-is-in-a-class-of-i/1518208200305225/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WFLMillturn/posts/963334902459227/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG",
+   "results": [
+    "https://de.wikipedia.org/wiki/WFL_Millturn_Technologies",
+    "https://www.wfl.at/en",
+    "https://www.wfl.at/",
+    "https://en.industryarena.com/wfl",
+    "https://www.linkedin.com/company/wfl-millturn-technologies-gmbh-&-co-kg",
+    "https://www.bloomberg.com/profile/company/6007810Z:AV",
+    "https://www.phillipscorp.com/middle-east/wfl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG 日本 導入",
+   "results": [
+    "https://www.wfl.at/jp",
+    "https://mmknet.com/business/wfl.html",
+    "https://www.wfl.at/jp/ソリューション/millturn",
+    "https://bizexpo.jp/companies/wfl",
+    "https://bizexpo.jp/companies/wfl/products/tooling-solutions",
+    "https://www.phillipscorp.com/middle-east/wfl/",
+    "https://jp.linkedin.com/company/wfl-millturn-technologies-gmbh-&-co-kg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://japan.ahk.de/jp/mitgliedschaft/mitgliederverzeichnis",
+    "https://www.opentext.com/jp/about/office-locations",
+    "https://www.supermicro.com/ja-jp/about",
+    "https://www.bms.com/jp/about-us/key-facts.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG Japan",
+   "results": [
+    "https://www.wfl.at/jp",
+    "https://www.wfl.at/",
+    "https://mmknet.com/business/wfl.html",
+    "https://bizexpo.jp/companies/wfl",
+    "https://www.bloomberg.com/profile/company/6007810Z:AV",
+    "https://www.phillipscorp.com/middle-east/wfl/",
+    "https://en.industryarena.com/wfl/aboutus"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/ssi-schaefer/case-study/wfl-millturn-technologies-gmbh-co-kg-customer-case-study",
+    "https://headland.au/elevating-aerospace-manufacturing-precision-and-innovation-with-wfl-millturn/",
+    "https://www.casestudies.com/customer/wfl-millturn-technologies-gmbh-co-kg",
+    "https://headland.au/wfl-milling-machines-for-manufacturing-high-precison-aerospace-components/",
+    "https://www.wfl.at/en",
+    "https://www.ssi-schaefer.com/en-us/trends-insights/case-studies/vertical-lift-module-for-wfl",
+    "https://www.wfl.at/en/machines/millturn"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://whitelabelsim.com/",
+    "https://www.personizely.net/blog/white-label-saas",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.ekahau.com/partners/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/wfl-millturn-technologies-gmbh-co-kg-profile_b5fe27f2f9bb119f",
+    "https://compworth.com/company/wfl-millturn-technologies-gmbh-and-co-kg",
+    "https://www.zoominfo.com/c/wfl-millturn-technologies-inc/412004602",
+    "https://www.wfl.at/en/company/about-us",
+    "https://growjo.com/company/WFL_Millturn_Technologies_GmbH_and_Co._KG",
+    "https://www.crunchbase.com/organization/wfl-millturn-technologies",
+    "https://www.privco.com/company/wfl-millturn-technologies-kg_private_stock_annual_report_financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com WFL MILLTURN TECHNOLOGIES GmbH & Co.KG",
+   "results": [
+    "https://note.com/kskngm39/n/ne3236061d671",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/soundwitches/n/n821bd67bfcc1",
+    "https://note.com/osirius3150/n/nb6c4118c1bb2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WFL MILLTURN TECHNOLOGIES GmbH & Co.KG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com WFL MILLTURN TECHNOLOGIES GmbH & Co.KG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com WFL MILLTURN TECHNOLOGIES GmbH & Co.KG",
+   "results": [
+    "https://www.facebook.com/WFLMillturn/",
+    "https://www.facebook.com/pages/WFL-Millturn-Technologies/128185843925159/",
+    "https://www.facebook.com/WFLMillturn/posts/the-manufacturing-of-key-components-for-high-tech-engineering-is-in-a-class-of-i/1518208200305225/",
+    "https://www.facebook.com/WFLMillturn/posts/963334902459227/",
+    "https://www.facebook.com/WFLMillturn/posts/-rotor-machining-solutions-wfl-millturnwfl-is-the-global-market-leader-in-comple/1513949400731105/",
+    "https://www.facebook.com/WFLMillturn/posts/847535427372509/",
+    "https://www.facebook.com/WFLMillturn/posts/-technology-meeting-already-registeredfrom-may-57-wfl-opens-its-doors-for-the-te/1493369242789121/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG note 社長",
+   "results": [
+    "https://de.wikipedia.org/wiki/WFL_Millturn_Technologies",
+    "https://www.wfl.at/en/newsroom/news/detail/neue-fuehrungsstruktur-bei-wfl-millturn-technologies",
+    "https://www.wfl.at/en",
+    "https://baike.baidu.com/en/item/Stefan+Hackl/7387999",
+    "https://at.linkedin.com/in/stefan-hackl-9a767a31",
+    "https://www.linkedin.com/company/wfl-millturn-technologies-gmbh-&-co-kg",
+    "https://at.linkedin.com/in/martin-w-11b429101"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFL MILLTURN TECHNOLOGIES GmbH & Co.KG X 投稿",
+   "results": [
+    "https://x.com/WFLMillturn",
+    "https://www.wfl.at/en",
+    "https://www.wfl.at/jp",
+    "https://x.com/wfl_france",
+    "https://mmknet.com/business/wfl.html",
+    "https://omic.us/success-stories/membership/current-members/wfl/",
+    "https://robottoday.com/suppliers-discovery/wfl-millturn-technologies-gmbh-co-kg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索13回）"
+ }
+}

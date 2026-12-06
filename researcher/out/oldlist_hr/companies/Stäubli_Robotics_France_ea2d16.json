@@ -1,0 +1,549 @@
+{
+ "name": "Stäubli Robotics France",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AUMS不適合",
+ "researched_at": "2026-12-06T13:43:20.825338+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.robot-digest.com/contents/?id=1710735817-652576",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000687.000032317.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.staubli.com/jp/ja/about-us/our-business-units/staubli-france.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://go.orixrentec.jp/rentecinsight/robot/article-25",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.staubli.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.staubli.com/jp/ja/contacts.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://underautomation.com/ja/contact?message=Angebotsanfrage%20f%C3%BCr%20UnderAutomation.Robotics%2C%20Lizenzen%3A%20Fanuc%2C%20Yaskawa%20(Pro).",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/staubli/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.staubli.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/staubli",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.staubli.com/us/en/about-us/our-business-units/staubli-japan.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.staubli.com/us/en/robotics/success-story.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spatial.com/case-studies/staubli",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/@RoboticsStaubli",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.automate.org/robotics/news/st-ubli-robotics-is-changing-the-way-work-works-discover-how-at-automate-2024-staubli",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.staubli.com/us/en/robotics/staubli-strategic-partner.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.staubli.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/partner-network/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.staubli.com/cz/en/about-us/our-business-units/staubli-france.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/staubli",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.staubli.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/staubli",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Stäubli Robotics France",
+   "results": [
+    "https://www.staubli.com/",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://fr.linkedin.com/company/staubli",
+    "https://www.youtube.com/user/roboticsStaubli",
+    "https://www.robotics-place.com/entreprises/staubli-robotics/",
+    "https://www.plantautomation-technology.com/products/stubli-faverges",
+    "https://fr.m.wikipedia.org/wiki/Stäubli_International_AG",
+    "https://www.robot-magazine.fr/directory/staubli-robotics-france/",
+    "https://www.robotics-place.com/en/companies/staubli-robotics/",
+    "https://www.directindustry.com/soc/staeubli-robotics-17645.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社Stäubli Robotics France",
+   "results": [
+    "https://www.staubli.com/",
+    "https://www.youtube.com/user/RoboticsStaubli",
+    "https://ch.linkedin.com/showcase/staubli-robotics/",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://blog.spatial.com/news/st%C3%A4ubli-robotics-suite-2022-pr",
+    "https://www.staubli.com/us/en/robotics/products.html",
+    "https://www.youtube.com/watch?v=RCYcDUQ4HuM",
+    "https://www.manufacturingtechnologyinsights.com/staubli-robotics",
+    "https://www.youtube.com/watch?v=eyTLVlEBgrQ",
+    "https://fr.m.wikipedia.org/wiki/Stäubli_International_AG"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Stäubli Robotics France 株式会社",
+   "results": [
+    "https://www.staubli.com/",
+    "https://howtorobot.com/robot-suppliers/staubli-faverges",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://www.medicalexpo.com/soc/staeubli-robotics-113377.html",
+    "https://www.staubli.com/us/en/robotics/products.html",
+    "https://jp.linkedin.com/company/staubli",
+    "https://www.plantautomation-technology.com/products/stubli-faverges",
+    "https://www.youtube.com/watch?v=6H0rEr_41Fw",
+    "https://www.luxrobotic.com/copie-de-universal-robots?lang=en",
+    "https://en.wikipedia.org/wiki/Stäubli"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ｓｔäｕｂｌｉ　Ｒｏｂｏｔｉｃｓ　Ｆｒａｎｃｅ",
+   "results": [
+    "https://www.staubli.com/",
+    "https://www.linkedin.com/company/staubli",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://howtorobot.com/robot-suppliers/staubli-faverges",
+    "https://www.youtube.com/user/roboticsStaubli",
+    "https://www.robotics-place.com/entreprises/staubli-robotics/",
+    "https://fr.m.wikipedia.org/wiki/Stäubli_International_AG",
+    "https://www.staubli.com/fr/fr/robotics/produits.html",
+    "https://www.staubli.com/fr/fr/robotics/produits/robots-industriels.html",
+    "https://www.robot-magazine.fr/directory/staubli-robotics-france/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "StäubliRoboticsFrance",
+   "results": [
+    "https://www.staubli.com/us/en/robotics/products.html",
+    "https://ch.linkedin.com/showcase/staubli-robotics/",
+    "https://www.youtube.com/user/roboticsStaubli",
+    "https://www.youtube.com/watch?v=eEsT7I_kV8k",
+    "https://www.automateshow.com/exhibitors/staubli",
+    "https://hal-robotics.com/staubli-robot-programming-simulation-and-control-staubli-robotics-software/",
+    "https://www.stanley-robotics.com/",
+    "https://www.staubli.com/us/en/robotics/products/robot-software/staubli-robotics-suite.html",
+    "https://www.facebook.com/StaubliGroup/videos/welcome-to-your-factory-of-the-future-st%C3%A4ubli-robotics-will-be-showcasing-our-co/318995562759527/",
+    "https://www.staubli.com/fr/fr/robotics/produits.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Stäubli Robotics France Japan",
+   "results": [
+    "https://www.staubli.com/",
+    "https://www.linkedin.com/company/staubli",
+    "https://www.staubli.com/us/en/about-us/our-business-units/staubli-japan.html",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://mono.ipros.com/en/company/detail/2030045/",
+    "https://www.youtube.com/user/roboticsStaubli",
+    "https://www.staubli.com/us/en/about-us/our-business-units.html",
+    "https://www.prnewswire.com/news-releases/staubli-robotics-at-automate-2025-revealing-the-methods-behind-the-machines-302424682.html",
+    "https://en.m.wikipedia.org/wiki/Stäubli",
+    "https://fr.m.wikipedia.org/wiki/Stäubli_International_AG"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Stäubli Robotics France 日本",
+   "results": [
+    "https://www.staubli.com/jp/ja/about-us/our-business-units/staubli-france.html",
+    "https://www.staubli.com/jp/ja/robotics/products.html",
+    "https://www.staubli.com/jp/ja/home.html",
+    "https://www.robot-digest.com/contents/?id=1710735817-652576",
+    "https://www.robots-ai.com/staubli",
+    "https://pr.mono.ipros.com/staubli/",
+    "https://go.orixrentec.jp/rentecinsight/robot/article-25",
+    "https://www.postation.jp/ai/staubli",
+    "https://www.spatial.com/ja/case-studies/staubli",
+    "https://en.wikipedia.org/wiki/Stäubli"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Stäubli Robotics France K.K.",
+   "results": [
+    "https://www.staubli.com/",
+    "https://www.linkedin.com/company/staubli",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://www.robotics247.com/company/staubli",
+    "https://www.youtube.com/user/roboticsStaubli",
+    "https://www.staubli.com/us/en/robotics/products.html",
+    "https://www.swisspolymerscluster.ch/en/membres/staubli-ag",
+    "https://www.youtube.com/watch?v=x7UJq4yVJJo",
+    "https://en.m.wikipedia.org/wiki/Stäubli",
+    "https://www.robotics-place.com/entreprises/staubli-robotics/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Stäubli Robotics France 日本 導入",
+   "results": [
+    "https://www.robot-digest.com/contents/?id=1710735817-652576",
+    "https://prtimes.jp/main/html/rd/p/000000687.000032317.html",
+    "https://www.staubli.com/jp/ja/about-us/our-business-units/staubli-france.html",
+    "https://go.orixrentec.jp/rentecinsight/robot/article-25",
+    "https://www.postation.jp/ai/staubli",
+    "https://www.spatial.com/ja/case-studies/staubli",
+    "https://www.robots-ai.com/post/staubli",
+    "https://www.staubli.com/jp/ja/home.html",
+    "https://robotstart.info/article/2026/02/25/381652.html",
+    "https://www.staubli.com/jp/ja/robotics/events.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Stäubli Robotics France 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.staubli.com/",
+    "https://www.staubli.com/jp/ja/contacts.html",
+    "https://underautomation.com/ja/contact?message=Angebotsanfrage%20f%C3%BCr%20UnderAutomation.Robotics%2C%20Lizenzen%3A%20Fanuc%2C%20Yaskawa%20(Pro).",
+    "https://pr.mono.ipros.com/staubli/information/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5518",
+    "https://metoree.com/companies/1102/distributors/",
+    "https://ivexl.com/company_overview.html?id=1417",
+    "https://www.directindustry.com/ja/prod/staubli-robotics-17645.html",
+    "https://rsi.jrcnet.co.jp/about/partner/",
+    "https://en.wikipedia.org/wiki/Stäubli"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Stäubli Robotics France Japan",
+   "results": [
+    "https://www.staubli.com/",
+    "https://www.linkedin.com/company/staubli",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://www.staubli.com/us/en/about-us/our-business-units/staubli-japan.html",
+    "https://howtorobot.com/robot-suppliers/staubli-faverges",
+    "https://www.robotics247.com/company/staubli",
+    "https://www.youtube.com/user/roboticsStaubli",
+    "https://mono.ipros.com/en/company/detail/2030045/",
+    "https://en.m.wikipedia.org/wiki/Stäubli",
+    "https://fr.m.wikipedia.org/wiki/Stäubli_International_AG"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Stäubli Robotics France manufacturing customer case study",
+   "results": [
+    "https://www.staubli.com/us/en/robotics/success-story.html",
+    "https://www.spatial.com/case-studies/staubli",
+    "https://www.youtube.com/@RoboticsStaubli",
+    "https://www.automate.org/robotics/news/st-ubli-robotics-is-changing-the-way-work-works-discover-how-at-automate-2024-staubli",
+    "https://www.youtube.com/watch?v=eEsT7I_kV8k",
+    "https://www.staubli.com/us/en/about-us/stories.html",
+    "https://www.therobotreport.com/staubli-designs-latest-robots-manufacturing-flexibility/",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://in.linkedin.com/company/staubli",
+    "https://www.staubli.com/global/en/robotics/success-story.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Stäubli Robotics France white label OR reseller OR partner program",
+   "results": [
+    "https://www.staubli.com/us/en/robotics/staubli-strategic-partner.html",
+    "https://www.staubli.com/",
+    "https://botasys.com/partner-network/",
+    "https://www.staubli.com/cz/en/about-us/our-business-units/staubli-france.html",
+    "https://www.sepro-group.com/about-us/we-are-sepro",
+    "https://cpl.thalesgroup.com/sites/default/files/content/case_studies/Staubli-licenses-scales-robotics-software-with-thales-sentinel-cs.pdf",
+    "https://ifr.org/case-studies/collaborative-robots/stihl-opens-up-new",
+    "https://www.automation-list.com/en/country/france",
+    "https://www.staubli.com/us/en/about-us/our-business-units.html",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Stäubli Robotics France founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/staubli",
+    "https://www.staubli.com/",
+    "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+    "https://www.owler.com/company/staubli",
+    "https://growjo.com/company/Staubli_Corporation",
+    "https://builtin.com/company/staubli/faq/stability-growth",
+    "https://pitchbook.com/profiles/company/186176-26",
+    "https://www.therobotreport.com/staubli-acquires-70-wft-gmbh/",
+    "https://rocketreach.co/staubli-profile_b5c70c16f42e0d33",
+    "https://en.m.wikipedia.org/wiki/Stäubli"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com Stäubli Robotics France",
+   "results": [
+    "https://note.com/kagawatomo/n/n5d9ceb89a7fd",
+    "https://note.com/yoichi1985/n/n7b8a0026603b?hl=en",
+    "https://note.com/sms_gi/n/n910906ed6950",
+    "https://note.com/science_totoron/n/n66937f409003",
+    "https://fr.m.wikipedia.org/wiki/Stäubli_International_AG",
+    "https://www.robotics-place.com/entreprises/staubli-robotics/",
+    "https://www.robot-magazine.fr/directory/staubli-robotics-france/",
+    "https://www.robotics-place.com/en/companies/staubli-robotics/",
+    "https://www.directindustry.com/soc/staeubli-robotics-17645.html",
+    "https://www.processregister.com/Staubli_Robotics/Supplier/sid153054.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Stäubli Robotics France",
+   "results": [
+    "https://x.com/StaubliRobots",
+    "https://x.com/fillatre6",
+    "https://x.com/CoboteamRA",
+    "https://x.com/lyc_Eucalyptus",
+    "https://fr.m.wikipedia.org/wiki/Stäubli_International_AG",
+    "https://www.robotics-place.com/entreprises/staubli-robotics/",
+    "https://www.robot-magazine.fr/directory/staubli-robotics-france/",
+    "https://www.robotics-place.com/en/companies/staubli-robotics/",
+    "https://www.directindustry.com/soc/staeubli-robotics-17645.html",
+    "https://www.processregister.com/Staubli_Robotics/Supplier/sid153054.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Stäubli Robotics France",
+   "results": [
+    "https://www.linkedin.com/company/staubli",
+    "https://ch.linkedin.com/showcase/staubli-robotics/",
+    "https://www.linkedin.com/company/staubli/jobs",
+    "https://www.linkedin.com/pub/francois-rod/0/601/b73",
+    "https://rs.linkedin.com/company/staubli",
+    "https://fr.linkedin.com/in/geraldvogt",
+    "https://www.linkedin.com/in/olivier-cremoux-4662602b",
+    "https://cn.linkedin.com/in/paul-tiberghien-098461ba",
+    "https://fr.linkedin.com/in/adrien-brouillard/fr",
+    "https://de.linkedin.com/in/rudolf-weiss"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Stäubli Robotics France",
+   "results": [
+    "https://www.facebook.com/StaubliGroup/videos/welovest%C3%A4ubli-why-do-we-love-st%C3%A4ubli-because-its-a-great-place-to-work-as-hr-off/985055148853211/",
+    "https://www.facebook.com/StaubliGroup/videos/welcome-to-your-factory-of-the-future-st%C3%A4ubli-robotics-will-be-showcasing-our-co/318995562759527/",
+    "https://www.facebook.com/media/set/?vanity=StaubliGroup&set=a.10155246863506118",
+    "https://www.facebook.com/StaubliGroup/videos/st%C3%A4ubli-fluid-connectors-expert-minute/227234212807400/",
+    "https://www.facebook.com/StaubliGroup/",
+    "https://www.facebook.com/1245474482234489",
+    "https://www.facebook.com/StaubliGroup/videos/because-flexibility-matters-/1284439763650569/",
+    "https://www.facebook.com/StaubliGroup/videos/do-you-want-to-boost-your-production-with-robotic-solutions-learn-more-here/536902010368267/",
+    "https://www.facebook.com/loic.herve.public/posts/soir%C3%A9e-de-gala-et-remise-de-prix-val-robot-challenge-campus-des-m%C3%A9tiers-et-des-q/10163585995099693/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Stäubli Robotics France note 社長",
+   "results": [
+    "https://howtorobot.com/robot-suppliers/staubli-faverges",
+    "https://www.staubli.com/content/dam/news/robotics/Trends_Topics_Issue2022_EN_Update_LR.pdf",
+    "https://www.stoeber.de/en/news/staeubli-expands-operating-range-of-robots-with-stober-axes/",
+    "https://nobainternational.com/insights/christophe-coulongeat-staeubli/",
+    "https://www.scanfil.com/newsroom/press_release/scanfil-and-staubli-robotics-form-strategic-partnership-to-drive-innovation/",
+    "https://emag.directindustry.com/2020/05/26/man-and-robot-not-a-duel-but-a-duo/",
+    "https://www.automationmag.com/staubli-to-welcome-new-ceo-plans-for-growth-in-north-america/",
+    "https://fr.linkedin.com/in/adrien-brouillard/fr",
+    "https://blog.wor-con.com/en/automation/gerald-vogt-succeeds-rolf-strebel-as-staubli-group-ceo/",
+    "https://www.staubli.com/fr/fr/about-us/how-we-are/executive-committee.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Stäubli Robotics France X 投稿",
+   "results": [
+    "https://www.staubli.com/cz/en/about-us/our-business-units/staubli-france.html",
+    "https://www.facebook.com/StaubliGroup/",
+    "https://www.staubli.com/us/en/robotics/products.html",
+    "https://www.youtube.com/user/RoboticsStaubli",
+    "https://howtorobot.com/robot-suppliers/staubli-faverges",
+    "https://www.microcontact.ch/en/staeubli-robot/",
+    "https://www.photoneo.com/bin-picking-studio/staubli/",
+    "https://www.instagram.com/reel/DPOp2sxAi1u/",
+    "https://ch.linkedin.com/showcase/staubli-robotics/",
+    "https://x.com/StaubliRobots"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

@@ -1,7 +1,7 @@
 # 分野_デジタル・サイバー_ニュース（業界ニュース（毎日）・顧客起点の3C＋PEST・事実のみ）
 
 ### 業界ニュース（毎日）｜定置用蓄電池（stationary energy storage battery）
-- 取得：2026-12-05T12:58・調査13回目・読んだ頁42
+- 取得：2026-12-06T13:58・調査14回目・読んだ頁42
 - 痛み・損（深さの印）（3件）：
   - ［記事］2026-12-01「対応しきれない案件、度重なるシミュレーションの修正、失注、顧客からの信頼失墜、そして優秀な社員の離職という、経営の根幹を揺るがす「業務崩壊」」https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc
   - ［記事］2026-12-01「営業担当者が提案書作成に余分にかけている時間、度重なる修正対応、メーカーからの返答を待つ間の機会損失、専門知識を持つ社員の心理的負担」https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc
@@ -12,7 +12,7 @@
   - ［一次］2026-11-10「⚫ 国内の事業環境や市場動向を調査し、定置用蓄電システムの中長期的な導入拡」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/20250307_1.pdf
   - ［一次］2026-11-10「系統用蓄電システム等の導入支援事業の審査項目等に関する議論」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/20250307_1.pdf
   - ［一次］2026-11-06「 国内の事業環境や市場動向を調査し、定置用蓄電システムの中長期的な導入拡大に向け」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
-- 顧客の顧客（発注元が求めること）（60件）：
+- 顧客の顧客（発注元が求めること）（63件）：
   - ［一次］2026-12-05「BCP価値単価 10,000円/kWh/年 • 2020年度定置用蓄電システム普及拡大検討会の結果とりまとめより設定」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
   - ［一次］2026-11-08「燃料電池・蓄電池市場の展望（前編）脱炭素を支える蓄電池（世界）」https://www.jetro.go.jp/biz/areareports/2026/35235847cd678650.html
   - ［一次］2026-11-08「世界的な脱炭素化の流れが加速する中、再生可能エネルギー（再エネ）の拡大やモビリティーの電動化、水素エネルギーなどの活用が重要な課題となっている」https://www.jetro.go.jp/biz/areareports/2026/35235847cd678650.html
@@ -36,12 +36,12 @@
   - ［一次］2026-11-06「系統用蓄電池等電力貯蔵システム導入支援関連の予算措置の状況」https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/shiryo06.pdf
   - ［一次］2026-11-06「• 2025年度当初予算案において、引き続き、GX経済移行債を活用した系統用蓄電池等電力貯蔵システム導入支」https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/shiryo06.pdf
   - ［一次］2026-11-06「家庭用、業務産業用、再エネ併設用蓄電システム導入支援関連の予算措置の状況」https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/shiryo06.pdf
-- 経済（規模・価格・為替）（51件）：
+- 経済（規模・価格・為替）（53件）：
   - ［一次］2026-12-05「蓄電システムの導入量 2024まで 実績値 富士経済「エネルギー・大型二次電池・材料の将来展望」シリーズ、「定置用蓄電池・ＥＳＳ関連市場の現状と将来展望2025」蓄電デバイスの市場規模推移・予測の日本における導入容量実績を引用」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
   - ［一次］2026-12-05「※3 ：時間帯別料金メニューの価格差を利用したタイムシフトも従量料金削減のユースケースとして考えられるが、余剰電力活用と比較して収益に与える影響は軽微であるため、考慮していない」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
   - ［一次］2026-11-06「国内家庭用蓄電システムの価格水準（2019年度）(1/2)」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
-  - ［記事］2026-12-05「OCCTOが2026年11月16日に公表した説明資料によると、実需給2028年度に影響する供給力提供開始時期の変更は、この時刻までに容量市場システムで申し込めば経済的ペナルティが約定価格×契約容量×5%、過ぎれば10%になる」https://sakuratrading.asia/bess-news
-  - ［記事］2026-12-05「資料1は、需給調整市場の募集量・上限価格の見直しと今後の多くの運転開始を踏まえ、「ほぼ需給調整市場のみで運用を行う従来のビジネスモデルに影響を及ぼす可能性がある」と書いた」https://sakuratrading.asia/bess-news
+  - ［記事］2026-12-06「上限価格は資料の表によって値が分かれていて、説明会資料の総括表は70,675〜74,417円/kW/年、募集要綱のエリア別表は71,140〜74,906円/kW/年と記載されています」https://bessnews.jp/institutional/standard/4629602102001/
+  - ［記事］2026-12-06「東京都の系統用大規模蓄電池導入支援事業は、助成率3分の2以内・上限20億円で、令和8年度の受付は9月1日から30日17時必着でした」https://bessnews.jp/institutional/standard/4629602102001/
 - 社会（人・担い手）（24件）：
   - ［一次］2026-11-10「4. 経済産業省/近畿経済産業局 関西蓄電池人材育成等コンソーシアム」https://www.baj.or.jp/about/ades5k0000000naj.html
   - ［一次］2026-11-10「⑴「関西蓄電池人材育成等コンソーシアムを設立します」https://www.baj.or.jp/about/ades5k0000000naj.html
@@ -55,6 +55,6 @@
   - ［記事］2026-12-05「東京都は2026年10月7日、業務用EVを電力の需給調整リソースとして使う実証事業「電力需給調整機能としてのEV活用促進事業」で、参加する事業者グループの募集を始めた」https://sakuratrading.asia/bess-news
   - ［記事］2026-12-05「データセンター等を早くつなぐため、系統用蓄電池にN-1充電停止装置の事後設置や充放電制限を求めることの検討を提起（次世代電力系統WG 第13回）」https://sakuratrading.asia/bess-news
 - SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - 検索結果の抜粋（1件）：
   - ［記事］2026-12-01「定置用 蓄電システム向け 蓄電池 の市場を調査。2045年の世界 ... — 定置用 蓄電システム向け 蓄電池 の市場を調査。2045年の世界 ... fkg-report.jp https://www.fkg-report.jp > market-trends」https://www.fkg-report.jp/market-trends/2026/3440.html
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）

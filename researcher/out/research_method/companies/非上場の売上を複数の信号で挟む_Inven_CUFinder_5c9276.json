@@ -8,7 +8,7 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-03T15:48:24.747287+00:00",
+ "researched_at": "2026-12-06T13:29:02.122805+00:00",
  "evidence": {
   "実例": [
    {
@@ -1105,12 +1105,7 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/isa99999/n/n7aadf977f2e7",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/casting_galante/n/n0caf0dee5629",
+    "url": "https://note.com/relic_kitajima/n/n36ec7aa9f53a",
     "status": "ok",
     "method": "http"
    },
@@ -1125,47 +1120,22 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/nayami_answer/n/ncacdf3ca4150",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/tender_clam9623/n/n58f8bc1ee9b5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/irshukatsu/n/n9fd752118742",
+    "url": "https://note.com/sk_kasou/n/n5f399867efe8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://bond.hexun.com/2013/shiborreversal/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/signal_news",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nstock.com/secondary",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/dnx_vc/n/n566bcb1316f4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://business.nikkei.com/atcl/gen/19/00798/111300027/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/fugenlaw/n/nc935d944593a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "url": "https://note.com/fas_cpa/n/n43d79bd96d63",
     "status": "ok",
     "method": "http"
    },
@@ -1175,9 +1145,69 @@
     "method": "http"
    },
    {
-    "url": "https://www.unifyr.com/ja/atlas/channel-revenue",
+    "url": "https://biz.moneyforward.com/ipo/basic/1686/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/smartround/n/n4e10b4de878b",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.andrew.ac.jp/soken/pdf_3-1/sokenk228-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nicmr.com/nicmr/report/repo/2021/2021spr07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://help.inven.ai/using-the-intent-to-sell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ha.athuman.com/akihabara/blog/assets_c/2018/05/%E3%82%A4%E3%83%B3%E3%83%99%E3%83%BC%E3%83%80%E3%83%BC4-84582.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.reddit.com/r/Minecraft/comments/lnsshh/multiple_hoppers_and_comparators_side_by_side/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.interactivebrokers.com/campus/trading-lessons/getting-started-with-the-order-entry-panel-japanese/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/redstone/comments/194u270/how_to_make_observer_fire_only_once/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://minecraftjapan.miraheze.org/wiki/%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF/%E3%83%AC%E3%83%83%E3%83%89%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E5%9B%9E%E8%B7%AF",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.morningstar.com/ja/funds/3-ways-private-companies-are-reshaping-public-markets",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.g-search.or.jp/column/trend/unlisted-company/",
@@ -1190,17 +1220,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/fas_cpa/n/n43d79bd96d63",
+    "url": "https://kabutan.jp/news/marketnews/?b=n202304110472",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
     "url": "https://board.fastcompany.com/fast-company-executive-board/stop-flying-blind-build-a-data-driven-revenue-model-with-bottom-up-forecasting/91338941/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cuttles.io/articles/bottom-up-market-sizing",
     "status": "ok",
     "method": "http"
    },
@@ -1210,17 +1235,22 @@
     "method": "browser"
    },
    {
-    "url": "https://www.raisemoney.ventures/resources/blog/bottom-up-market-sizing-analysis",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://learn.marsdd.com/wp-content/uploads/2011/05/Bottom-up-sales-forecasting-for-pre-revenue-startups-WorkbookGuide.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.m3ter.com/guides/a-guide-to-revenue-leakage",
+    "url": "https://www.wallstreetprep.com/knowledge/bottom-up-forecasting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.raisemoney.ventures/resources/blog/bottom-up-market-sizing-analysis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upwisecapital.com/top-line-revenue/",
     "status": "ok",
     "method": "http"
    }
@@ -1230,31 +1260,189 @@
   {
    "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） site:note.com",
    "results": [
-    "https://note.com/isa99999/n/n7aadf977f2e7",
-    "https://note.com/casting_galante/n/n0caf0dee5629",
+    "https://note.com/relic_kitajima/n/n36ec7aa9f53a",
     "https://note.com/rips_gh/n/nde5ed3b9459d",
     "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/nayami_answer/n/ncacdf3ca4150",
     "https://note.com/tender_clam9623/n/n58f8bc1ee9b5",
-    "https://note.com/irshukatsu/n/n9fd752118742",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
     "https://note.com/markeducation/n/n90132f936d08"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） note",
    "results": [
-    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://note.com/fas_cpa/n/n43d79bd96d63",
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://biz.moneyforward.com/ipo/basic/1686/",
+    "https://note.com/smartround/n/n4e10b4de878b",
+    "https://www.andrew.ac.jp/soken/pdf_3-1/sokenk228-1.pdf",
+    "https://www.nicmr.com/nicmr/report/repo/2021/2021spr07.pdf",
+    "https://www.rieti.go.jp/jp/publications/nts/15j005.html",
+    "https://www.fsa.go.jp/singi/singi_kinyu/market-system/siryou/20210525/05.pdf",
+    "https://www.gip.co.jp/2026/05/25/insights-14/",
+    "https://skywork.ai/skypage/ja/ai-deal-sourcing-inven/1984183337062682624"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） やり方",
+   "results": [
+    "https://help.inven.ai/using-the-intent-to-sell",
+    "https://www.youtube.com/watch?v=3iUkEPop7qk",
+    "https://ha.athuman.com/akihabara/blog/assets_c/2018/05/%E3%82%A4%E3%83%B3%E3%83%99%E3%83%BC%E3%83%80%E3%83%BC4-84582.php",
+    "https://www.reddit.com/r/Minecraft/comments/lnsshh/multiple_hoppers_and_comparators_side_by_side/?tl=ja",
+    "https://www.interactivebrokers.com/campus/trading-lessons/getting-started-with-the-order-entry-panel-japanese/",
+    "https://www.reddit.com/r/redstone/comments/194u270/how_to_make_observer_fire_only_once/?tl=ja",
+    "https://minecraftjapan.miraheze.org/wiki/%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF/%E3%83%AC%E3%83%83%E3%83%89%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E5%9B%9E%E8%B7%AF",
+    "https://www.youtube.com/watch?v=61XVXyQ4M_g",
+    "http://www.oracle.com/technetwork/jp/ondemand/branch/20131009-infiniband-2043671-ja.pdf",
+    "https://cufinder.io/ja"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） 事例",
+   "results": [
+    "https://www.morihamada.com/ja/insights/newsletters/o66093",
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "https://global.morningstar.com/ja/funds/3-ways-private-companies-are-reshaping-public-markets",
+    "https://biz.moneyforward.com/ipo/basic/1686/",
+    "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "https://www.nicmr.com/nicmr/report/repo/2021/2021spr07.pdf",
+    "https://www.cpa-ishiwari.jp/column/valuation-multiple-backsolve/",
+    "https://kabutan.jp/news/marketnews/?b=n202304110472",
+    "https://cufinder.io/ja"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "private company revenue estimate multiple signals top-down bottom-up conservative",
+   "results": [
+    "https://board.fastcompany.com/fast-company-executive-board/stop-flying-blind-build-a-data-driven-revenue-model-with-bottom-up-forecasting/91338941/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4695279",
+    "https://learn.marsdd.com/wp-content/uploads/2011/05/Bottom-up-sales-forecasting-for-pre-revenue-startups-WorkbookGuide.pdf",
+    "https://www.wallstreetprep.com/knowledge/bottom-up-forecasting/",
+    "https://www.raisemoney.ventures/resources/blog/bottom-up-market-sizing-analysis",
+    "https://upwisecapital.com/top-line-revenue/",
+    "https://www.financealliance.io/top-down-vs-bottom-up-forecasting/",
+    "https://www.netsuite.com/portal/resource/articles/financial-management/financial-projections-forecast-for-startups.shtml",
+    "https://eqvista.com/company-valuation/top-down-bottom-up-approaches/",
+    "https://reportlyai.com/blueprint/revenue-forecasting-model"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
+   "results": [
+    "https://note.com/kaijisummary/m/mc4ca0300395a",
+    "https://note.com/igapa/n/nb5b63568c21b",
+    "https://note.com/kibito_fx/n/nb7443e16bf04",
+    "https://note.com/noxnote/n/n6f93615c9d0a?hl=en",
+    "https://note.com/isa99999/n/n7aadf977f2e7",
+    "https://note.com/rips_gh/n/nde5ed3b9459d",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/tender_clam9623/n/n58f8bc1ee9b5",
+    "https://note.com/bloomo_economics/n/ncd864eb73506",
+    "https://note.com/hirokimiyano/n/nf56f7e6de1a5"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
+   "results": [
+    "https://x.com/xmmsparkx",
+    "https://x.com/labo_rabo/status/2079570844796473353",
+    "https://x.com/ecstasy_babu_/status/2127584573467017541",
+    "https://x.com/tenma417/status/2087123885007442319",
+    "https://x.com/nikkepedia_jp/status/2087109901323837507",
+    "https://x.com/Sheep_Fly_/status/2070733689651392815",
+    "https://x.com/nikkepedia_jp/status/2056315388565344706",
+    "https://x.com/taku_cx_jp/status/2122830668074008863"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
+   "results": [
+    "https://www.linkedin.com/posts/ivanfalco_this-is-how-to-get-40-more-booked-meetings-activity-7505644453056028672-c5YG",
+    "https://www.linkedin.com/posts/leemccabe_claymorepartners-notveryprivateequity-privateequity-activity-7393697763949068288-9nIy",
+    "https://www.linkedin.com/top-content/sales/startup-sales-fundamentals/signal-detection-strategies-for-founder-led-sales-teams/",
+    "https://www.linkedin.com/help/lms/answer/a420861/linkedin-insight-?lang=ja",
+    "https://www.linkedin.com/posts/%F0%9F%A7%99-christopher-booth-216072127_not-all-signals-are-created-equally-signals-activity-7397001990972751872-JCBg",
+    "https://www.linkedin.com/pulse/80-inbound-leads-never-get-worked-signal-can-fix-monica-wright-glhyc",
+    "https://jp.linkedin.com/pulse/%E3%83%9E%E3%83%AB%E3%83%81%E3%83%81%E3%83%A3%E3%83%8D%E3%83%AB%E4%BF%A1%E5%8F%B7%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%E9%96%A2%E9%80%A3%E4%BC%81%E6%A5%AD%E3%83%88%E3%83%83%E3%83%9710%E4%B8%80%E8%A6%A7-imbudias-gbc9e",
+    "https://jp.linkedin.com/pulse/7-types-linkedin-content-can-actually-generate-sales-leads-tj3se?tl=ja",
+    "https://www.linkedin.com/posts/tatsuya-inada-unpas_business-lesson-1-breaking-the-glass-ceiling-activity-7379150221609652224-qTDm",
+    "https://jp.linkedin.com/pulse/%E6%94%AA%E6%8B%8C%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E4%BA%8C%E9%87%8D%E6%A9%9F%E6%A2%B0%E3%82%B7%E3%83%BC%E3%83%AB%E3%81%AE%E4%B8%BB%E8%A6%81%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC10%E7%A4%BE-tyndryx-nexus-gbbpe"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
+   "results": [
+    "https://ja-jp.facebook.com/business/goals/increase-online-sales",
+    "https://www.facebook.com/lim.huiqii/videos/%E4%BB%8E0%E4%B8%9A%E7%BB%A95%E4%BD%8D%E6%95%B0%E4%B8%9A%E7%BB%A9%E8%BF%99%E5%B0%B1%E6%98%AF%E6%88%91%E4%BB%ACfinzo%E5%B9%BF%E5%91%8A%E7%BB%84%E7%9A%84%E5%88%9B%E9%80%A0%E5%8A%9B%E4%BB%A5%E5%89%8D%E6%B2%A1%E5%AE%A2%E6%88%B7%E5%B0%B1%E6%B2%A1%E5%8D%95%E7%8E%B0%E5%9C%A8%E7%9A%84%E8%B6%8B%E5%8A%BF%E7%9C%9F%E7%9A%84%E5%8F%AF%E4%BB%A5%E6%8C%81%E7%BB%AD%E7%9A%84%E5%81%9A%E4%B8%8B%E5%8E%BBfinzo-%E5%B9%BF%E5%91%8A%E7%BB%84%E5%B0%B1%E6%98%AF%E9%80%8F%E8%BF%87%E5%B9%BF%E5%91%8A%E6%89%93%E5%BC%80%E9%99%8C%E7%94%9F%E5%B8%82%E5%9C%BA%E5%86%8D%E7%BB%93%E5%90%88%E6%88%91%E4%BB%AC%E6%9C%89%E6%95%88%E7%9A%84%E6%88%90%E4%BA%A4/1865845173966842/",
+    "https://www.facebook.com/100054301940816/posts/%E3%81%9D%E3%81%AE%E6%88%90%E5%8A%9F%E8%80%85-%E6%9C%AC%E5%BD%93%E3%81%AB%E5%84%B2%E3%81%8B%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B-%E6%9C%80%E8%BF%91facebook%E3%82%92%E8%A6%8B%E3%82%8B%E3%81%A8-%E5%90%8C%E3%81%98%E3%82%88%E3%81%86%E3%81%AA%E5%8B%95%E7%94%BB%E5%BA%83%E5%91%8A-%E5%90%8C%E3%81%98%E3%82%88%E3%81%86%E3%81%AA%E6%88%90%E5%8A%9F%E8%AB%87%E3%81%B0%E3%81%8B%E3%82%8A%E3%81%8C-%E6%B5%81%E3%82%8C%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B-%E3%81%A7%E3%82%82-%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E8%80%83%E3%81%88%E3%81%A6%E3%81%BF/1638945411258841/",
+    "https://www.facebook.com/chanelleteam/posts/%E5%BD%93%E4%B8%8B%E5%BE%AE%E5%95%86%E4%BA%8B%E4%B8%9A%E7%AB%9E%E4%BA%89%E6%BF%80%E7%83%88%E8%AF%A5%E6%80%8E%E4%B9%88%E5%81%9A%E6%89%8D%E5%A5%BD%E6%96%B0%E6%89%8B%E5%BE%AE%E5%95%86%E6%AF%AB%E6%97%A0%E6%96%B9%E5%90%91%E7%9B%B2%E7%9B%AEpost%E5%9B%BE%E6%97%A7%E5%BE%AE%E5%95%86%E8%BE%BE%E5%88%B0%E4%BA%86%E7%9B%AE%E6%A0%87%E5%91%86%E5%9C%A8%E8%88%92%E9%80%82%E5%9C%88%E6%AF%AB%E6%97%A0%E6%A6%82%E5%BF%B5%E5%A6%82%E4%BD%95%E6%88%90%E4%BA%A4%E5%88%AB%E6%8B%85%E5%BF%83%E7%94%B1cellglo%E9%A2%86%E5%AF%BC%E7%BA%A7%E5%88%AB%E7%9A%84%E4%BC%99%E4%BC%B4%E4%BB%AC%E4%B8%BA%E5%A4%A7%E5%AE%B6%E5%B8%A6%E6%9D%A5%E4%BA%8614%E4%B8%AA/1437631359639606/",
+    "https://www.facebook.com/groups/cufinder/",
+    "https://www.facebook.com/cufinder/",
+    "https://www.facebook.com/celf.scsk/videos/日本語の指示だけで誰でも簡単データ集計/1388157590072474/",
+    "https://www.facebook.com/reel/4038660449792662/",
+    "https://www.facebook.com/nowaysangel/posts/複数のaiを使って未経験主婦層で組成した営業チームで売上300upに成功した事例やノウハウが学べる勉強会に興味ありますか売れる営業組織はaiをどのように使ってる/9866426680122955/",
+    "https://www.facebook.com/boehringerJP/posts/-入山章栄-氏が迫る-非上場企業の強み世界の経営理論に精通する入山章栄氏早稲田大学ビジネススクール教授と荻村正孝-日本ベーリンガーインゲルハイム-株式会社-代表/1080703100734951/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=1VVk_WS6CzI",
     "https://note.com/signal_news",
-    "https://nstock.com/secondary",
-    "https://www.youtube.com/watch?v=RXm-Qqrblps",
-    "https://note.com/dnx_vc/n/n566bcb1316f4",
+    "https://www.youtube.com/watch?v=7X7F6emrGRE",
+    "https://note.com/toru_miyagi/n/n4ce952d73a74",
+    "https://note.com/mabank/n/n7801bb5bebea",
+    "https://note.com/lakesidev/n/n1eef37b35cab",
+    "https://bizhint.jp/report/406358",
+    "http://n-minus.jp/guest/",
     "https://business.nikkei.com/atcl/gen/19/00798/111300027/",
-    "https://note.com/fugenlaw/n/nc935d944593a",
-    "https://www.youtube.com/watch?v=nGsGBnjFNOY",
-    "https://www.jpx.co.jp/derivatives/market-report/futures-options-report/archives/nlsgeu000000s9f6-att/rerk1504.pdf",
     "https://skywork.ai/skypage/ja/ai-deal-sourcing-inven/1984183337062682624"
    ],
    "engines": [
@@ -1264,126 +1452,18 @@
    "n_hits": 16
   },
   {
-   "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） やり方",
+   "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） X 投稿",
    "results": [
-    "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://www.unifyr.com/ja/atlas/channel-revenue",
-    "https://www.g-search.or.jp/column/trend/unlisted-company/",
-    "https://www.cpa-ishiwari.jp/column/valuation-multiple-backsolve/",
-    "https://note.com/fas_cpa/n/n43d79bd96d63",
-    "https://www.reddit.com/r/personalfinance/comments/slhb6y/how_do_you_liquidate_stock_in_a_private_company/?tl=ja",
-    "https://help.tableau.com/current/guides/get-started-tutorial/ja-jp/get-started-tutorial-build.htm",
-    "https://www.youtube.com/watch?v=vsuROR8Ypto",
-    "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "private company revenue estimate multiple signals top-down bottom-up conservative",
-   "results": [
-    "https://board.fastcompany.com/fast-company-executive-board/stop-flying-blind-build-a-data-driven-revenue-model-with-bottom-up-forecasting/91338941/",
-    "https://www.cuttles.io/articles/bottom-up-market-sizing",
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4695279",
-    "https://www.raisemoney.ventures/resources/blog/bottom-up-market-sizing-analysis",
-    "https://learn.marsdd.com/wp-content/uploads/2011/05/Bottom-up-sales-forecasting-for-pre-revenue-startups-WorkbookGuide.pdf",
-    "https://www.m3ter.com/guides/a-guide-to-revenue-leakage",
-    "https://upwisecapital.com/top-line-revenue/",
-    "https://www.wallstreetprep.com/knowledge/bottom-up-forecasting/",
-    "https://www.netsuite.com/portal/resource/articles/financial-management/financial-projections-forecast-for-startups.shtml"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:note.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
-   "results": [
-    "https://note.com/isa99999/n/n7aadf977f2e7",
-    "https://note.com/rips_gh/n/nde5ed3b9459d",
-    "https://note.com/casting_galante/n/n0caf0dee5629",
-    "https://note.com/zaimani_com/n/n55c23417fd36",
-    "https://note.com/bloomo_economics/n/ncd864eb73506",
-    "https://note.com/tender_clam9623/n/n58f8bc1ee9b5",
-    "https://note.com/hirokimiyano/n/nf56f7e6de1a5"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:x.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
-   "results": [
-    "https://x.com/labo_rabo/status/2079570844796473353",
-    "https://x.com/tenma417/status/2087123885007442319",
-    "https://x.com/IA_okada/status/2100364647786479788",
-    "https://x.com/nikkepedia_jp/status/2087109901323837507",
-    "https://x.com/taku_cx_jp/status/2122830668074008863",
-    "https://x.com/StockSun_ceo/status/2089055769820024942",
-    "https://x.com/Sheep_Fly_/status/2070733689651392815"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
-   "results": [
-    "https://www.linkedin.com/company/cufinder",
-    "https://jp.linkedin.com/company/inven-ai",
-    "https://www.linkedin.com/products/inven-ai-inven/",
-    "https://de.linkedin.com/in/mary-jalilibaleh",
-    "https://tr.linkedin.com/in/mujtaba-hashemi-725077282",
-    "https://ae.linkedin.com/in/seyyed-mohammad-razavi",
-    "https://jp.linkedin.com/pulse/非上場企業の中期経営計画-100億宣言という制度が思った以上に面白い-貴文-村上-y1szc"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
-   "results": [
-    "https://www.facebook.com/groups/cufinder/",
-    "https://www.facebook.com/cufinder/",
-    "https://www.facebook.com/celf.scsk/videos/日本語の指示だけで誰でも簡単データ集計/1392461412377327/",
-    "https://www.facebook.com/watch/?v=1023178446489253",
-    "https://www.facebook.com/boehringerJP/posts/-入山章栄-氏が迫る-非上場企業の強み世界の経営理論に精通する入山章栄氏早稲田大学ビジネススクール教授と荻村正孝-日本ベーリンガーインゲルハイム-株式会社-代表/1080703100734951/",
-    "https://www.facebook.com/reel/4038660449792662/",
-    "https://www.facebook.com/desinare.design/videos/スピードリソース確保複数施策を同時に前進/2174159776794394/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） note 社長",
-   "results": [
-    "https://note.com/smartround/n/n4e10b4de878b",
-    "https://note.com/fas_cpa/n/n43d79bd96d63",
-    "https://biz.moneyforward.com/ipo/basic/1686/",
-    "https://note.com/watanabeyuya/n/n620713fd3362",
-    "https://www.andrew.ac.jp/soken/pdf_3-1/sokenk228-1.pdf",
-    "https://persona-corporate.co.jp/blog/ceo/essence-of-corporate-value-for-unlisted-ceo/",
-    "https://www.nicmr.com/nicmr/report/repo/2020/2020win09.pdf",
-    "https://www.jsri.or.jp/publish/research/pdf/114/114_02.pdf",
-    "https://www.nikkei.com/article/DGXZQOUC19ALP0Z10C26A8000000/",
-    "https://diamond.jp/articles/-/388571"
+    "https://x.com/semicon_jpn/media",
+    "https://www.youtube.com/watch?v=1VVk_WS6CzI",
+    "https://futures.hexun.com/2014/0407/164567264/",
+    "https://www.youtube.com/watch?v=UlsFOOJFEXg",
+    "https://www.moomoo.com/ja/community/feed/multiple-insiders-selling-shares-could-be-a-red-flag-however-111732000358405",
+    "https://business.nikkei.com/atcl/gen/19/00798/111300027/",
+    "https://www.youtube.com/watch?v=RXm-Qqrblps",
+    "https://x.com/nvslive/status/2123430893624947194",
+    "https://navenue.jp/all-news/",
+    "https://cufinder.io/"
    ],
    "engines": [
     "ddgs:google",
@@ -1392,38 +1472,21 @@
    "n_hits": 16
   },
   {
-   "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） X 投稿",
-   "results": [
-    "https://fukuoka-ecsite.co.jp/blog/sns/twitter-engagement-to-sales-conversion/",
-    "https://www.jsri.or.jp/publish/research/pdf/114/114_02.pdf",
-    "https://www.nicmr.com/nicmr/report/repo/2020/2020win09.pdf",
-    "https://x.com/Nstock_jp",
-    "https://www.jsda.or.jp/about/kaigi/jisyukisei/gijigaiyou/files/201130_gaiyo.pdf",
-    "https://www.gckk.co.jp/event/gcc003-02/",
-    "https://www.youtube.com/watch?v=1ud6zYtb88o",
-    "https://www.nikkei.com/article/DGXZQOUC19ALP0Z10C26A8000000/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
    "query": "private company revenue estimate multiple signals top-down bottom-up conservative site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/top-content/business-strategy/understanding-revenue-operations/how-to-build-a-stable-revenue-baseline/",
+    "https://www.linkedin.com/posts/outboundphd_ill-just-say-it-company-revenue-data-points-activity-7534375991968841728-J4ES",
     "https://www.linkedin.com/pulse/complete-guide-revenue-forecasting-best-practices-pfeffer-cma-3smkf",
     "https://www.linkedin.com/posts/stableton_when-dario-amodei-put-ai-revenue-at-roughly-activity-7506610485317005312-X3wZ",
+    "https://www.linkedin.com/posts/tomgriffithscfo_most-business-owners-have-a-quick-glance-activity-7384906060802834433-m6vf",
+    "https://www.linkedin.com/posts/brianferoldi_8-ways-to-value-a-company-an-outstanding-activity-7183420164753793024-y66v",
+    "https://www.linkedin.com/posts/megobennett_cfostrategy-financialclarity-datadrivendecisions-activity-7350895025087524864-vouh",
+    "https://www.linkedin.com/posts/donnellychris_the-majority-of-entrepreneurs-are-tracking-activity-7375135767976747008-vknB",
     "https://www.linkedin.com/top-content/finance/private-equity-basics/financial-performance-metrics-for-portfolio-companies/",
-    "https://www.linkedin.com/posts/saanyaojha_anthropic-is-preparing-to-go-public-this-activity-7513298365158367233-s2Ah",
-    "https://www.linkedin.com/company/jpmorgan",
-    "https://www.linkedin.com/posts/zuhayeer_openai-just-raised-122b-at-an-852b-valuation-activity-7445602295364579329-uPNk",
-    "https://www.linkedin.com/in/rodrigo-ferreira-838902193",
-    "https://www.linkedin.com/in/thefpandaguy",
-    "https://www.linkedin.com/in/katie-burke-965767a",
-    "https://www.linkedin.com/in/nicolas-frendo"
+    "https://www.linkedin.com/posts/nikkie-freeman_businessvaluation-revenuegrowth-fractionalcmo-activity-7333134732785790977-186i"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1431,6 +1494,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 27,
+ "runs": 28,
  "first_researched_at": "2026-11-05T05:08:45.202393+00:00"
 }

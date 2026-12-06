@@ -1,0 +1,800 @@
+{
+ "name": "SPERONI SpA",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-06T14:15:11.968240+00:00",
+ "official_url": "https://speroni.info/en/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$28,000",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Via Po, 2 - Frazione Sostegno, Spessa, Pavia 27010, IT",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1963",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Presetting, measurement and",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "allows organizing your tools, single components, tool jobs and preparation lists in a simple and intuitive way, gathering all the information in a centralized database, thus avoiding data redundancy.",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The quality and uniqueness of our products are guided by our customers’ needs: to guarantee the ideal solution, SPERONI’s continuous innovation has led to over 500 different product configurations, all custom-made.",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Simple and essential: entry-level tool presetting and measuring system.",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The best & easiest way to improve your process.",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "To guarantee quality and precision, by protecting your NC machine and reducing production costs, choose STB Aequilibria!",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Digitalizing tool management processes is extremely simple with SPI!",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "https://speroni.info/wp-content/uploads/2024/02/Speroni_VideoCorporate_2024-En.mp4",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Classic Engineering is a manufacturing company that specializes in fabricating machines parts for varied Engineering industries. Welding, metal finishing, heavy metal fabrications are some of the other services provided by Classic Engineering. Exceeding customer’s expectations is their vision and they sincerely work to fulfill their demands to the best of their ability.",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "The second aspect was that the tool could be used until it wore out up to 80% after which it needed to be replaced again with the utmost precision and accuracy meeting every parameter correctly. Speroni ensured that the tool was replaced explicitly without any errors in the required parameters.",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "“Speroni tool has been very helpful in increasing efficiency. Subsequently, it reduces manpower as the tool sets the machine explicitly in the correct parameters which optimise our production.”, says Managing Director of Classic Engineering Shri. A K Chenniappan.",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Classic Engineering was able to function efficiently after overcoming this major setback. Customer’s needs were met as they delivered the products in time as per the criteria. This also developed a relationship of trust between Classic and Speroni thereafter Classic made sure that every tool is validated by Speroni before utilizing it.",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "\"The production time has reduced the utilization of machines by 25% and it is being used as an inspection machine for combination tools that set the machine accurately in the right parameters. The product has been very helpful, Speroni is not an instrument, it is like a machine, very rigid\" says, a happy customer Mr. Dinesh",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "& Speroni India Private Limited, Sr. 96 Opp Panjarpol, Nasik Pune Highway, Bhosari, Pune 41139 Tel: +91 702 818 1000 Email: india.support@speronispa.com",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Trumen Technologies: Advancing Indian Process Instrumentation with Reliable Measurement Solutions",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Compressed Air Will Matter More, Not Less: Gautam Khurana",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Bombay Tools Centre: Advancing Industrial Safety Through Precision Tools, Innovation and Customer-Centric Solutions",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing Perfection & Reviving Confidence With Speroni Presetter – MfgTechUpdate",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing Perfection & Reviving Confidence With Speroni Presetter",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "“We believe in investing in technology. It has been our aim to deliver high end solution, and for that one needs to have the proper and latest technologies in place,” says Jainesh Vora, Director, Vora Industries. The company caters to some of the most demanding industries like aerospace, automotive, medical and energy, etc where the precision level is high.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "“Customer satisfaction is our priority, and to fulfill the demand of the growing industry we needed tool presetter, a proper inspection machine,” says Jainesh.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "There are various domestic and global companies who still prefer using the conventional method rather than opting for a proper tool measuring machine. This at times affects the customers’ productivity and their own production time.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "“We were facing some problems in terms of getting the correct dimension. Our quality and inspection department used to put in lot of time inspecting the tool without getting the correct dimension. Since we cater to a diverse set of industries, we needed very special tools. To get the perfect dimension we were looking for the perfect solution,” he says.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "All Vora Industries was looking for was a perfect tool-measuring machine that would help them save time and most importantly provide a perfect dimension.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Vora industries bought the unique STP Esperia that represents the ideal solution for modern days measuring and tool presetting needs. The Esperia line of tool presetters embodies over 45 years of experience in the manufacturing of high quality tool presetting and measuring equipment.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Talking about the benefits, Jainesh says, “The overall experience with Speroni has been very good, we have understood the benefits as it has helped us enhance accuracy of our tools while cutting down on the time taken during production & inspection. The accuracy of the machine is within three microns and reputability is always the same.”",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "“No matter where we keep this machine and what the temperature is (though we keep always keep it under 18 degree), it functions smoothly. We have used this machine in other departments as well where there was no air conditioning and still the machine provided the same accuracy,” says Jainesh.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "In last two years, Vora Industries has developed lot of new products for industries like medical implant, aerospace and automobile industry where the requirement is very different, as the material and geometry changes in order to develop high-end tools.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales service plays a major role when a manufacturer purchases a machine. To address to its customers, Speroni always takes an extra effort. They send their engineer to the customer’s factory to train them and come back only if after the operator is confident. Apart from this they continuously visit them to provide time-to-time training.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "If a tool is not in the right geometry, the overall job’s performance would be different and later affects the productivity of the customer.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "More than anything it helped the operator/ engineers at Vora Industries become more confident in what they do. They are now confident about the correct dimensions of their product.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr Rainer Ohnheiser, President & CEO, Carl…",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Doosan to showcase optimized mould processing…",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Software, Mechanical Engineering, Measurement, Industry 4.0, Progettazione, Certifications, Ingegneria Meccanica, Lavorazioni Meccaniche, Ingegneria Elettronica, Tool Management, Training And Courses, Ingegneria Informatica, After Sale Assistance, Presetting",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SPERONI’s presetters STP ESSENTIA, MAGIS and FUTURA, our measurement solutions and our tool management system INTELLIGO, with over 500 customizable configurations, are known worldwide for their high performance and design. All SPERONI products are equipped with state-of-the-art technologies and are Industry 4.0 ready.",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SPERONI – future proof technology",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SPERONI spa has approximately",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Call us, send us an email or fill out the form: our Customer Service will contact you as soon as possible.",
+    "url": "https://speroni.info/en/",
+    "pass": 1
+   },
+   {
+    "quote": "For more details do write to Classic Tools & Services, No.454/2A, Mannur Village, Chennai Arakkonam Road, Sriperumbudhur Taluk, Kanchipuram District – 602105 Tel: +91- 9841568013 Email:",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "& Speroni India Private Limited, Sr. 96 Opp Panjarpol, Nasik Pune Highway, Bhosari, Pune 41139 Tel: +91 702 818 1000 Email: india.support@speronispa.com",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "info@themachinemaker.com",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Worldwide Offices - Speroni — +91 702 818 1000 india.support@speronispa.com speroni.info SPERONI MACHINERY (NANJING) CO. Ltd. ... +86 13611516192 sales@speronispa.com.cn",
+    "url": "https://speroni.info/en/worldwide-offices/",
+    "pass": 3
+   },
+   {
+    "quote": "Company ::: SperoniSpA.com — Speroni has always supplied solutions to the specific demands before anyone else, as documented by our long history. Today Speroni offers a vast line of products and solutions in the fields of Tool Preset, Measurement and Management, and Quality Inspection of the Manufacturing Process.",
+    "url": "https://speronispa.com/BIN/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "SPERONI spa Revenue, Funding & Valuation - prospeo.io — All SPERONI products are equipped with state-of-the-art technologies and are Industry 4.0 ready. With over 10,000 installed systems within different sectors in over 45 countries, SPERONI is experience, tradition and also future.",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SPERONI spa Information - RocketReach — SPERONI spa is a Machinery, Manufacturing General, and Design company located in Randers SV, Region Midtjylland with $22.4 million in revenue and 40 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/speroni-spa-profile_b465c868fc5d8249",
+    "pass": 3
+   },
+   {
+    "quote": "SPERONI SpA - Overview, News & Similar companies | ZoomInfo.com — View SPERONI SpA (www.speronispa.com) location in Region Midtjylland, Denmark , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/speroni-spa/74383895",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "SUSTAINABLE MANUFACTURING",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "MANUFACTURING EXCELLENCE",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "INDIA’S TOP MOST MEDIA PLATFORM FOR MANUFACTURING",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Maestros",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Voices of Manufacturing",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Classic Engineering is a manufacturing company that specializes in fabricating machines parts for varied Engineering industries. Welding, metal finishing, heavy metal fabrications are some of the other services provided by Classic Engineering. Exceeding customer’s expectations is their vision and they sincerely work to fulfill their demands to the best of their ability.",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Bombay Tools Centre: Advancing Industrial Safety Through Precision Tools, Innovation and Customer-Centric Solutions",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Transforming India into a Defence Manufacturing Hub Under Make in India Scheme",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw to showcase Future Factory solutions at IMTEX 2019",
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Some of the most sought after and high-end tools are manufactured right outside the financial capital of the country. Located around 30 kilometres away from Mumbai in Jawahar Industrial Estate, Navi Mumbai, Vora Industries has become well known name in the market.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "“We believe in investing in technology. It has been our aim to deliver high end solution, and for that one needs to have the proper and latest technologies in place,” says Jainesh Vora, Director, Vora Industries. The company caters to some of the most demanding industries like aerospace, automotive, medical and energy, etc where the precision level is high.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Vora industries bought the unique STP Esperia that represents the ideal solution for modern days measuring and tool presetting needs. The Esperia line of tool presetters embodies over 45 years of experience in the manufacturing of high quality tool presetting and measuring equipment.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "One of the key features of ESPERIA is that it suits the Indian manufacturers. It can function in any environment.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "In last two years, Vora Industries has developed lot of new products for industries like medical implant, aerospace and automobile industry where the requirement is very different, as the material and geometry changes in order to develop high-end tools.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales service plays a major role when a manufacturer purchases a machine. To address to its customers, Speroni always takes an extra effort. They send their engineer to the customer’s factory to train them and come back only if after the operator is confident. Apart from this they continuously visit them to provide time-to-time training.",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Ceramic end mills help optimize aerospace component machining",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Introducing CoroMill® Plura barrel – a step…",
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "pass": 3
+   },
+   {
+    "quote": "SPERONI spa Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SPERONI spa",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SPERONI spa?",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SPERONI spa generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SPERONI spa have?",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SPERONI spa - LinkedIn All SPERONI products are equipped with state-of-the-art technologies and are Industry 4.0 ready. With over 10,000 installed systems within different sectors in over 45 countries, SPERONI is ...",
+    "url": "https://www.linkedin.com/company/speroni-preset",
+    "pass": 3
+   },
+   {
+    "quote": "Andrea Speroni - C.E.O, Speroni S.p.A. | LinkedInGIACOMO SPERONE I.VI.S. S.p.A. | LinkedInSperoni India Pvt Ltd | LinkedIn2 \"Simona Speroni\" profiles | LinkedIn#waterpumps #madeinitaly | SPERONI S.P.A. - LinkedIn C.E.O, Speroni S.p.A. · Esperienza: Speroni S.p.a. · Formazione: Boston University Graduate School of Management · Località: Pavia · Più di 500 collegamenti su LinkedIn. Vedi il... La Gia",
+    "url": "https://it.linkedin.com/in/andrea-speroni-b6361420",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Speroni | Spessa - FacebookSperoni spa - FacebookSperoni Srl. | Verona - FacebookSperoni Irrigation - FacebookSperoni Pump - FacebookSperoni Pump - FacebookSperoni Irrigation | Harare - Facebook Mar 5, 2026 · Speroni, Spessa. 147 followers · 58 were here. Dal 1963 SPERONI offre una vasta linea di prodotti e soluzioni nel campo internazionale della misura,... Speroni spa - Facebook ... Speroni spa ",
+    "url": "https://www.facebook.com/SPERONIsince1963/",
+    "pass": 3
+   },
+   {
+    "quote": "Speroni spa - Facebook Speroni spa - Facebook ... Speroni spa",
+    "url": "https://www.facebook.com/Speroni-spa-308332862642220/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://speroni.info/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/SPERONI",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.speroni.it/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://speronispa.com/BIN/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.speroni.it/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.speroni.it/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/speroni-spa-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/speroni-spa-profile_b465c868fc5d8249",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/speroni-spa-profile_b42f0a43feb87c28",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/speroni-spa/74383895",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/speroni-preset",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/andrea-speroni-b6361420",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SPERONIsince1963/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Speroni-spa-308332862642220/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SPERONI SpA 日本 導入",
+   "results": [
+    "https://speroni.info/en/worldwide-offices/",
+    "https://www.yusaki.ne.jp/ブランド/SPERONI",
+    "https://speroni.info/en/company/",
+    "https://www.speroni.it/en/",
+    "https://www.speroni.it/en/company/",
+    "https://speroni.info/en/",
+    "https://pdf.directindustry.com/ja/pdf/speroni-37897.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPERONI SpA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://speroni.info/en/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.nokia.com/ja_jp/about-us/data/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPERONI SpA Japan",
+   "results": [
+    "https://speroni.info/worldwide-offices/",
+    "https://speroni.info/",
+    "https://speronispa.com/BIN/company.php",
+    "https://www.speroni.it/en/",
+    "https://www.speroni.it/en/company/",
+    "https://www.linkedin.com/company/speroni",
+    "https://www.linkedin.com/company/speroni-preset"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPERONI SpA manufacturing customer case study",
+   "results": [
+    "https://themachinemaker.com/case-stories/speroni-measuring-tool-system-that-modified-the-concept-of-machinery/",
+    "https://speroni.info/en/company/",
+    "https://www.speroni.it/en/",
+    "https://mfgtechupdate.com/providing-perfection-reviving-confidence-with-speroni-presetter/",
+    "https://speroni.info/en/",
+    "https://www.speroni.it/en/company/",
+    "http://www.speronispa.com/download_allegato.php?tabella=3&campo=allegato&id=32&id_linguaggio=IT"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPERONI SpA white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.sap.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPERONI SpA founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/speroni-spa-revenue",
+    "https://rocketreach.co/speroni-spa-profile_b465c868fc5d8249",
+    "https://rocketreach.co/speroni-spa-profile_b42f0a43feb87c28",
+    "https://www.zoominfo.com/c/speroni-spa/74383895",
+    "https://www.crunchbase.com/organization/speroni",
+    "https://discovery.patsnap.com/company/speroni/financial/",
+    "https://craft.co/speroni"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SPERONI SpA",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SPERONI SpA",
+   "results": [
+    "https://x.com/SperoniPvt",
+    "https://x.com/Speronishoes",
+    "https://x.com/ssperoni12",
+    "https://x.com/camillosperoni",
+    "https://x.com/JulianoSperoni",
+    "https://x.com/SperoniIris",
+    "https://x.com/noorlanderarjan/status/2121639571343740933"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SPERONI SpA",
+   "results": [
+    "https://www.linkedin.com/company/speroni",
+    "https://www.linkedin.com/company/speroni-preset",
+    "https://it.linkedin.com/in/andrea-speroni-b6361420",
+    "https://it.linkedin.com/company/giacomo-sperone-i-vi-s-s-p-a-",
+    "https://in.linkedin.com/company/speroni-india",
+    "https://www.linkedin.com/pub/dir/SIMONA/SPERONI",
+    "https://www.linkedin.com/posts/speroni_waterpumps-madeinitaly-activity-7234860835301392386-ktRJ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SPERONI SpA",
+   "results": [
+    "https://www.facebook.com/SPERONIsince1963/",
+    "https://www.facebook.com/Speroni-spa-308332862642220/",
+    "https://www.facebook.com/profile.php/?id=100063669488372",
+    "https://www.facebook.com/speroni.irrigation.9/",
+    "https://www.facebook.com/p/Speroni-Pump-100080090471338/",
+    "https://www.facebook.com/Speroni-Pump-1473373922944782/",
+    "https://www.facebook.com/speroniaquastrongg/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPERONI SpA note 社長",
+   "results": [
+    "https://speroni.info/",
+    "https://www.dnb.com/business-directory/company-profiles.speroni_spa.6080b9f8a4e69bc68229cd2aabf19bce.html",
+    "https://craft.co/speroni/executives",
+    "https://speroni.info/en/company/",
+    "http://www.speronispa.com/download_allegato.php?tabella=3&campo=allegato&id=32&id_linguaggio=IT",
+    "https://rocketreach.co/speroni-spa-management_b465c868fc5d8249",
+    "https://it.linkedin.com/in/andrea-speroni-b6361420"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPERONI SpA X 投稿",
+   "results": [
+    "https://speroni.info/",
+    "https://speroni.info/en/company/",
+    "https://www.speroni.it/en/",
+    "https://www.speroni.it/",
+    "https://speronispa.com/BIN/company.php",
+    "http://www.speronispa.com.cn/",
+    "https://x.com/Sponge_15g/status/2127766084795486237"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

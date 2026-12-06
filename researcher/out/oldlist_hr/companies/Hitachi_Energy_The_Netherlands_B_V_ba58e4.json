@@ -1,0 +1,488 @@
+{
+ "name": "Hitachi Energy The Netherlands B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AUMS不適合",
+ "researched_at": "2026-12-06T13:57:07.890023+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "besloten vennootschap met beperkte aansprakelijkheid (54M6)",
+    "url": "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "pass": 3
+   },
+   {
+    "quote": "Parent Information Not Provided",
+    "url": "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "pass": 3
+   },
+   {
+    "quote": "Hitachi Energy The Netherlands B.V. full company profile on Creditsafe",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "Private Limited Liability Company (Bv) With Ordinary Structure",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-Tax Profit (Total Profit):",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "Adverse payment profiles",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "Seldenrust Project Management B.V.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your business when trading in less familiar locations with comprehensive international reports.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "Easily add company profile data and director information into your apps and build bespoke tools for your business.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HITACHI ENERGY THE NETHERLANDS B.V. - LEI: 549300UDWBJMBYZT9Y07 — Dec 19, 2025 · ENTITY NAME: HITACHI ENERGY THE NETHERLANDS B.V., LEI: 549300UDWBJMBYZT9Y07, ADDRESS: GEORGE HINTZENWEG 81, ROTTERDAM, Zuid-Holland (NL-ZH), 3068 AX, NETHERLANDS",
+    "url": "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "pass": 3
+   },
+   {
+    "quote": "Hitachi Energy The Netherlands B.V. full company profile on ... — It was incorporated in 2019. Its headquarters are located at George Hintzenweg 85, 3068 AX, Rotterdam. The company number for Hitachi Energy The Netherlands B.V. is 74422634, with a safe number NL05082183. Review a full credit report on Hitachi Energy The Netherlands B.V. for free now.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "pass": 3
+   },
+   {
+    "quote": "Hitachi Energy The Netherlands B.V. | Company.info — Bekijk bedrijfsinformatie over Hitachi Energy The Netherlands B.V. (74422634-000042383463) in Rotterdam, sector 71120 - Activiteiten van ingenieurs en overig technisch ontwerp en advies.",
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/hitachi-energy-the-netherlands-b-v-rotterdam-74422634-000042383463",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hitachi Energy hiring Network Operations & Maintenance ... Jul 1, 2026 · As an Electrical Engineer in Network Operations & Maintenance at Hitachi Energy The Netherlands B.V., you will be a vital part of our team, responsible for ensuring the continuous and...",
+    "url": "https://www.linkedin.com/jobs/view/network-operations-maintenance-engineer-at-hitachi-energy-4428871963",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hitachi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/ja-jp/about/group-global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opentext.com/jp/about/office-locations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hitachienergy.com/news-and-events/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/en-us/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/en-eu/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/hitachi-energy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hitachivantara.com/en-us/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.paloaltonetworks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/view/network-operations-maintenance-engineer-at-hitachi-energy-4428871963",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Hitachi Energy The Netherlands B.V.",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/hitachi-energy-the-netherlands-b-v-rotterdam-74422634-000042383463",
+    "https://www.fme.nl/onze-leden/hitachi-energy-netherlands-bv",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "https://bidsfactory.com/en/companies/hitachi-energy-the-netherlands-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Hitachi Energy The Netherlands B.V.",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://assetcensus.com/company/hitachi-energy-the-netherlands-b-v-549300UDWBJMBYZT9Y07",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/hitachi-energy-the-netherlands-b-v-rotterdam-74422634-000042383463",
+    "https://www.northdata.com/Hitachi+Energy+The+Netherlands+B·V·,+Rotterdam/KVK+74422634",
+    "https://www.info-clipper.com/en/company/netherlands/hitachi-energy-the-netherlands-bv.nld85if68.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. 株式会社",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://assetcensus.com/company/hitachi-energy-the-netherlands-b-v-549300UDWBJMBYZT9Y07",
+    "https://www.northdata.com/Hitachi+Energy+The+Netherlands+B·V·,+Rotterdam/KVK+74422634",
+    "https://www.info-clipper.com/en/company/netherlands/hitachi-energy-the-netherlands-bv.nld85if68.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｈｉｔａｃｈｉ　Ｅｎｅｒｇｙ　Ｔｈｅ　Ｎｅｔｈｅｒｌａｎｄｓ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "https://www.lei-lookup.com/record/549300UDWBJMBYZT9Y07/",
+    "https://opendatalei.com/lei/549300UDWBJMBYZT9Y07",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/hitachi-energy-the-netherlands-b-v-rotterdam-74422634-000042383463"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HitachiEnergyTheNetherlandsB.V.",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://assetcensus.com/company/hitachi-energy-the-netherlands-b-v-549300UDWBJMBYZT9Y07",
+    "https://bidsfactory.com/en/companies/hitachi-energy-the-netherlands-bv",
+    "https://overit.nl/en/company/hitachi-energy-the-netherlands-b-v-74422634/",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://www.northdata.com/Hitachi+Energy+The+Netherlands+B·V·,+Rotterdam/KVK+74422634"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. Japan",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/hitachi-energy-the-netherlands-b-v-rotterdam-74422634-000042383463",
+    "https://www.hitachi.com/en/about/directory/",
+    "https://assetcensus.com/company/hitachi-energy-the-netherlands-b-v-549300UDWBJMBYZT9Y07"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日立エナジー",
+    "https://en.wikipedia.org/wiki/Hitachi",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://www.hitachi.com/ja-jp/about/group-global/",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/hitachi-energy-the-netherlands-b-v-rotterdam-74422634-000042383463"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. K.K.",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://www.northdata.com/Hitachi+Energy+The+Netherlands+B·V·,+Rotterdam/KVK+74422634",
+    "https://www.northdata.com/Hitachi+Energy+Holdings+The+Netherlands+B·V·,+Rotterdam/KVK+74781979",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/hitachi-energy-the-netherlands-b-v-rotterdam-74422634-000042383463",
+    "https://overit.nl/en/company/hitachi-energy-the-netherlands-b-v-74422634/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日立エナジー",
+    "https://en.wikipedia.org/wiki/Hitachi",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachi.com/ja-jp/about/group-global/",
+    "https://www.jetro.go.jp/biznews/2026/09/13d07e53f234b896.html",
+    "https://www.hitachienergy.com/jp/ja/news-and-events/features/2025/07/hitachi-and-air-products-pioneer-zero-emission-construction-site-in-the-netherlands-jp",
+    "https://www.jetro.go.jp/biznews/2025/08/a03e4084ec982ef2.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "https://www.opentext.com/jp/about/office-locations",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. Japan",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/netherlands-nl",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07",
+    "https://www.creditsafe.com/business-index/en-gb/company/hitachi-energy-the-netherlands-bv-nl05082183",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/hitachi-energy-the-netherlands-b-v-rotterdam-74422634-000042383463",
+    "https://www.hitachi.com/en/about/directory/",
+    "https://assetcensus.com/company/hitachi-energy-the-netherlands-b-v-549300UDWBJMBYZT9Y07"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. manufacturing customer case study",
+   "results": [
+    "https://www.hitachienergy.com/news-and-events/customer-stories",
+    "https://www.hitachi.com/en-us/insights/customer-stories/",
+    "https://www.hitachi.com/en-eu/insights/customer-stories/",
+    "https://www.casestudies.com/customer/hitachi-energy",
+    "https://global.hitachi-solutions.com/customer-stories/",
+    "https://social-innovation.hitachi.com/customer-stories/",
+    "https://www.hitachivantara.com/en-us/company/customer-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.hitachivantara.com/en-us/partners/resellers",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.paloaltonetworks.com/partners",
+    "https://www.google.com/",
+    "https://maps.google.com/",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Hitachi Energy The Netherlands B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Hitachi Energy The Netherlands B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Hitachi Energy The Netherlands B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/hitachienergy",
+    "https://nl.linkedin.com/in/sharité-obispo-29638161",
+    "https://www.linkedin.com/posts/hitachienergy_hitachienergynetherlands-energytransition-activity-7482456831567691777-iPZI",
+    "https://www.linkedin.com/jobs/view/network-operations-maintenance-engineer-at-hitachi-energy-4428871963",
+    "https://be.linkedin.com/in/gert-haesaerts",
+    "https://uk.linkedin.com/in/laura-fleming-hitachi-energy",
+    "https://bv.linkedin.com/company/hitachi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Hitachi Energy The Netherlands B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Hitachi Energy The Netherlands B.V. X 投稿",
+   "results": [
+    "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/Netherlands",
+    "https://x.com/hitachienergy",
+    "https://www.hitachienergy.com/",
+    "https://applywave.app/companies/hitachi-energy-the-netherlands-bv",
+    "https://www.prnewswire.com/news/hitachi-energy/",
+    "https://howtoin.nl/recognised-sponsors/hitachi-energy-the-netherlands-b-v",
+    "https://lei.bloomberg.com/leis/view/549300UDWBJMBYZT9Y07"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）"
+ }
+}

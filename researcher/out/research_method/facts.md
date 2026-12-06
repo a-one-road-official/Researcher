@@ -513,21 +513,21 @@
 ## 有価証券報告書・決算資料から稼ぎ方を読み解く方法（read annual reports business model analysis）
 - 文脈：企業
 - 手順・やり方：
+  - 「日本は人型ロボットの最先端だったのに…2000年に生まれた｢ホンダのASIMO｣がひっそり消えた決定的な理由」（https://president.jp/category/c05577）
+  - 「富裕層はトラブルの一瞬で｢信用｣を増やす…空港で荷物を失った経営者が｢手ぶらで会食を成功させた方法｣」（https://president.jp/category/c05577）
+  - 「まずは、利用する機会が多い主なIR資料の特徴と使い方を知っておこう」（https://www.nikkei.com/article/DGXZQOUB249UK0U5A720C2000000/）
+  - 「投資「インカムゲイン」で長い老後に備える 取り崩しつつ運用のコツ」（https://www.nikkei.com/article/DGXZQOUB249UK0U5A720C2000000/）
+  - 「投資で自分年金準備 社会トレンドに乗る大型株と中小型株を併せ持つ」（https://www.nikkei.com/article/DGXZQOUB249UK0U5A720C2000000/）
+  - 「500年後はみんな「佐藤」さん 心動かすユーモアの使い方」（https://www.nikkei.com/article/DGXZQOUB249UK0U5A720C2000000/）
+  - 「「ひとり社長」に向けてAI活用を徹底指南 稼ぐプロセスをサポートさせる方法」（https://www.nikkei.com/article/DGXZQOUB249UK0U5A720C2000000/）
+  - 「How to Analyze an Annual Report (10-K) Like a PRO | FMP」（https://site.financialmodelingprep.com/education/financial-analysis/how-to-analyze-an-annual-report-k-like-an-investor）
+  - 「How to Analyze an Annual Report (10-K) Like an Investor」（https://site.financialmodelingprep.com/education/financial-analysis/how-to-analyze-an-annual-report-k-like-an-investor）
+  - 「Revenue recognition methods」（https://site.financialmodelingprep.com/education/financial-analysis/how-to-analyze-an-annual-report-k-like-an-investor）
+  - 「Want to analyze companies like a pro? Explore how to use FMP's financial APIs to speed up your research and uncover hidden opportunities in SEC filings.」（https://site.financialmodelingprep.com/education/financial-analysis/how-to-analyze-an-annual-report-k-like-an-investor）
   - 「大学生がIR資料をAIで読み解く方法｜Sasuke Lab」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
   - 「この記事では、IR資料AI・有価証券報告書AIをどう使えば企業研究の負担が減るのか、実際にやっている方法をそのまま公開します」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
   - 「4. 実際に使っている企業研究AIの3ステップ」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
   - 「ステップ1：資料をAIに読み込ませる」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「ステップ2：財務数字の意味を分析する」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「ステップ3：複数企業を比較する」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「実際のやり方:企業研究AIの使い方3ステップ」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「ここからは、私が実際に使っているステップです」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「ChatGPTでもClaudeでも、やり方は基本的に同じです」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「ステップ1:読みたい章をそのまま貼る」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「ステップ2:財務数字の意味を聞く」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「そんなときは、数字だけでなく背景ごと聞くのがコツです」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「ステップ3:複数企業を比較表にしてもらう」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「就活を通じて企業分析・業界研究の効率化にAIを活用する方法を模索中」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「4. 分析を実務に活かすためのフレームワーク」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
 - 突き合わせ・推定：
   - 「家賃保証市場の成長と信用コストを検証した記事」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
   - 「投資仮説を検証｜社会・制度・技術の変化を数字で確かめる」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
@@ -545,21 +545,21 @@
   - 「生成AIの出力には誤りが含まれる可能性があるため、必ず一次資料での検証を前提としてお読みください」（https://note.com/irshukatsu/n/nec2070d76e3c）
   - 「手順4：出力を一次資料で検証する」（https://note.com/irshukatsu/n/nec2070d76e3c）
 - 一次情報の探し方：
-  - 「有価証券報告書を開いて、3時間かけて読み込んだ」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「この記事では、IR資料AI・有価証券報告書AIをどう使えば企業研究の負担が減るのか、実際にやっている方法をそのまま公開します」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「1. なぜ企業研究で有価証券報告書を読むのか」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「2. IR資料・有価証券報告書とは何か」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「決算説明資料やプレゼン資料など、図やグラフが多く比較的読みやすい」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「・有価証券報告書(有報):金融庁への法定開示書類」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「どちらも「その企業の中身」を知るための一次情報という点は共通しています」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「有価証券報告書AIの一番地味だけどありがたい使い道かもしれません」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「有報はEDINETや企業サイトのIRページからPDFで入手できます」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「IR資料や有価証券報告書は、正直しんどい読み物です」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
-  - 「はじめに：なぜ「決算資料」を読み解く必要があるのか」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
-  - 「「企業の将来性をどう見極めるべきか」――この問いに対する答えは、実は公開されている一次情報の中にすべて詰まっています」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
-  - 「多くの人がニュースサイトの要約で済ませてしまいがちですが、本当に実務レベルで企業を分析するには、IR資料（決算説明資料）と有価証券報告書の両輪を理解することが不可欠です」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
-  - 「本記事では、IR資料の「定性的なストーリー」と有価証券報告書の「定量的な裏付け」をどう組み合わせ、ビジネスの現場で使える分析を行うか、その勘所を解説します」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
-  - 「1. IR資料（決算説明資料）：企業の「意志」を読み解く」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「「『有価証券報告書で読み解く 決算書の「超」速読術』」の記事一覧 | PRESIDENT Online（プレジデントオンライン）」（https://president.jp/category/c05577）
+  - 「『有価証券報告書で読み解く 決算書の「超」速読術』」（https://president.jp/category/c05577）
+  - 「従業員数と平均給与から｢会社の姿勢｣がわかると…投資のプロが｢有価証券報告書｣をじっくり読み込む理由」（https://president.jp/category/c05577）
+  - 「資産100億円の会社と資産1000億円の会社はどちらが安全か…危ない企業を簡単に見極める｢決算書の読み方｣」（https://president.jp/category/c05577）
+  - 「まずは｢決算説明会資料｣に目を通す…企業を調べるときに投資のプロがやっている｢IR資料読み｣のコツ」（https://president.jp/category/c05577）
+  - 「有価証券報告書（有報）の読み方ガイド | EDINET DB」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「上場企業への投資判断で、決算短信やIR資料だけを見ていないでしょうか」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「（有報）には、決算短信には載らない情報が大量に詰まっています」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「有価証券報告書は、金融商品取引法に基づき全上場企業が毎年提出する法定開示書類です」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「日本企業の約7割は3月決算のため、毎年6月に有報の提出が集中します」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「決算日 (Day 0)」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「図1: 上場企業の主要開示書類タイムライン (3月決算企業の場合)」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「決算短信と有報は混同されやすいですが、役割がまったく違います」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「決算短信は速報、有報は確定報告書」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「決算日後30〜45日」（https://edinetdb.jp/blog/how-to-read-yuho）
 - 失敗・落とし穴：
   - 「5. AIで企業分析するときの注意点」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
   - 「・AIの出力を鵜呑みにしない:もっともらしく聞こえても、事実と異なる場合があります」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
@@ -577,6 +577,7 @@
   - 「15年超の投資歴（2020年から全記録を公開中）からの成功と失敗を、1本で見渡せます」（https://www.kensinhan.com/entry/2026/10/23/223812）
   - 「AIの要約を使うときの注意｜原本で数字を確認する」（https://www.kensinhan.com/entry/2026/10/23/223812）
 - 実例：
+  - 「業績の結果・進捗の詳細や要因の説明、事業セグメント別の収益、事業戦略や取り組み、株主還元の方針などの情報が図表を交えて分かりやすく記されている」（https://www.nikkei.com/article/DGXZQOUB249UK0U5A720C2000000/）
   - 「抽象的な表現が多い場合は、具体的な数値目標が未達であるケースが少なくありません」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
   - 「例えば、あるSaaS企業の分析を行うとします」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
   - 「Teamsのチャットに、有価証券報告書を読めるメンバーを1人足す（TeamsでEDINET DBを使っている方の実例から）」（https://edinetdb.jp/blog/how-to-read-yuho）
@@ -591,7 +592,6 @@
   - 「例えば、前期の売上高が1,000億円、今期が1,050億円なら、売上高成長率は+5.0%です」（https://www.kensinhan.com/entry/2026/10/23/223812）
   - 「：企業の重要な出来事（合併や買収、役員の異動、株主総会の議決権行使結果など）が、起きたときに、提出されます」（https://www.kensinhan.com/entry/2026/10/23/223812）
   - 「SEC Filings API Use Cases for Banks」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
-  - 「Explore SEC filings API use cases for banks, including credit risk, counterparty monitoring, M&A due diligence, filing alerts, and investment research.」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
 - 検索結果の抜粋：
   - 「Master the Art of Reading Annual Reports - InvestopediaHow to Quickly & Effectively Read an Annual ReportHow to Effectively Read a Company’s Annual ReportA Structured Approach to Annual Report AnalysisHow to Read an Annual Report: Investor Reading MapHow to read an annual report? A complete guide for investors12.1: Reading and Interpreting Annual Reports - Business ... — Feb 20, 2026 · Learn how t」（https://www.investopedia.com/articles/basics/10/efficiently-read-annual-report.asp）
   - 「How to Effectively Read a Company’s Annual ReportA Structured Approach to Annual Report AnalysisHow to Read an Annual Report: Investor Reading MapHow to read an annual report? A complete guide for investors12.1: Reading and Interpreting Annual Reports - Business ... — Apr 19, 2024 · Learn how to read a company's annual report effectively. This guide covers key sections and insights to assess the b」（https://www.efinancialmodels.com/how-to-read-a-companys-annual-report/）
@@ -612,21 +612,21 @@
 ## 1人あたり売上・労働生産性で会社の能力を比べる方法（revenue per employee benchmark analysis）
 - 文脈：能力
 - 手順・やり方：
+  - 「 注文方法の見直しに着目し、モバイルオーダーアプリを全店に導入」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
+  - 「Company Size Bands: How to Choose and Defend Them」（https://bizminer.com/revenue-per-employee-benchmarks/）
+  - 「Franchise Territory Analysis Data: What to Gather and How to Check It」（https://bizminer.com/revenue-per-employee-benchmarks/）
+  - 「Market Data Quality: How to Judge It Before You Rely on It」（https://bizminer.com/revenue-per-employee-benchmarks/）
+  - 「Certified Framework Professional」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
+  - 「APQC Process Classification Framework®」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
+  - 「APQC’s Process Classification Framework® (PCF) is a reliable and robust framework used by hundreds of leading companies worldwide.」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
+  - 「APQC Process Classification Framework® (PCF) Overview」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
+  - 「Become a Certified Framework Professional」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
+  - 「Process Framework Essentials Course」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
+  - 「Knowledge Management Strategic Framework」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
   - 「Further analysis identifies operational inefficiencies in contract management and sales operations. After improving revenue operations using frameworks such as」（https://www.hyperbots.com/glossary/revenue-per-employee-benchmark）
   - 「Prospect List Filters: How to Build a List That Fits」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「Quality assurance (QA) is a proactive set of processes that prevents defects by standardizing operations. Learn QA methods, metrics, and how equipment reliability connects to product quality.」（https://tractian.com/en/glossary/revenue-per-employee）
   - 「Range is the span of values a sensor or instrument can measure or operate within. Learn measurement range, operating range, resolution trade-offs, and how to select the right sensor range.」（https://tractian.com/en/glossary/revenue-per-employee）
-  - 「Local Industry Opportunity Assessment: How to Run One」（https://bizminer.com/revenue-per-employee-benchmarks/）
-  - 「Common Size Analysis: Formulas, Examples and How to Read Results」（https://bizminer.com/revenue-per-employee-benchmarks/）
-  - 「「付加価値生産性」（１人当たり付加価値額）を高めるための方策は、「設備集約型企業」であるか「知識集約型企業」であるかによって着眼点が異なります」（https://note.com/tama_salon/n/nffe68cf5979c）
-  - 「設備集約型企業は省力化投資で付加価値生産性を高めることを考えます」（https://note.com/tama_salon/n/nffe68cf5979c）
-  - 「知識集約型の会社が付加価値生産性を高めるには、価値を生み出せる人材が多く働いているかどうかがポイントとなります」（https://note.com/tama_salon/n/nffe68cf5979c）
-  - 「このような知識集約型の会社では、従業員全員が「１人当たり」という視点で会社の数字を考える習慣を定着させることが大切です」（https://note.com/tama_salon/n/nffe68cf5979c）
-  - 「１人当たり売上高を大きくする方法は、１人当たり労働時間を延ばすか、あるいは、１時間当たり売上高を増やすかのいずれかです」（https://note.com/tama_salon/n/nffe68cf5979c）
-  - 「How to Calculate Revenue Per Employee」（https://tractian.com/en/glossary/revenue-per-employee）
-  - 「Proactive maintenance eliminates root causes of equipment failure before symptoms appear. Learn core techniques, how it compares to preventive and predictive strategies, and how to implement it.」（https://tractian.com/en/glossary/revenue-per-employee）
-  - 「Pressure testing pressurises a vessel, pipe, or system above operating pressure to verify structural integrity and detect leaks. Covers hydrostatic, pneumatic, and leak test methods.」（https://tractian.com/en/glossary/revenue-per-employee）
-  - 「Process reliability is the probability that a production process performs its intended function consistently without interruption. Learn key metrics, improvement methods, and how it differs from asset reliability.」（https://tractian.com/en/glossary/revenue-per-employee）
 - 突き合わせ・推定：
   - 「経営効率を飛躍的に向上させる一人当たり売上高を向上させるには、ヒト×テクノロジー×経営戦略の掛け算の上に成り立つということになると思います」（https://d-pops-group.co.jp/column/revenue-per-employee/）
   - 「その為に必要なものが、ヒト×テクノロジー×経営戦略の掛け算であると、ディ・ポップスグループは考えます」（https://d-pops-group.co.jp/column/revenue-per-employee/）
@@ -634,6 +634,7 @@
   - 「M&Aや事業ポートフォリオ見直しの効果検証、業界内のベンチマーク、就職活動の企業研究まで幅広く活用されます」（https://kigyo-scope.jp/glossary/profit-per-employee/）
   - 「peppereffect measurement, September 2026. Medians, not averages. Quartile spread on the full set: current visits per employee 38 at the 25th percentile, 135 median, 577 at the 75th. Our figures are estimated monthly organic visits, which is close to but not identical with a GA4 session count.」（https://peppereffect.com/blog/revenue-per-employee-benchmarks）
 - 一次情報の探し方：
+  - 「（出所）中小企業庁「令和元年度中小企業実態基本調査」、厚生労働省「令和元年度毎月勤労統計調査」を基に作成」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
   - 「「作って売る！」という製造業は、決算書から外注加工費、材料費、運賃などの外部購入価値を集計したのち、付加価値額（売上高－外部購入価値）を売上高で割ることで付加価値率を計算します」（https://note.com/tama_salon/n/nffe68cf5979c）
   - 「「決算書」の読み方と「経営分析」のポイント」（https://note.com/tama_salon/n/nffe68cf5979c）
   - 「備忘録#011｜中小企業庁統計による経営指標」（https://note.com/yajirushi_works/n/nacbfd931b027）
@@ -648,8 +649,8 @@
   - 「CTC金融事業グループが取り組む「事業部主導」採用～タレントアクイジション戦略と実践プロセス～」（https://hrnote.jp/contents/soshiki-rodoseisansei-20200618/）
   - 「「法定雇用率を満たすため」の採用に奔走する企業も少なくない中、特例子会社や現場の最前線で問われているのは、障がい者雇用を個別の施策として捉えるのではなく、多様な人材が […]」（https://hrnote.jp/contents/soshiki-rodoseisansei-20200618/）
   - 「採用・組織・労務・HR Techなど、人事担当者や経営者の皆さまの課題に寄り添った幅広いコンテンツを公開しています」（https://hrnote.jp/contents/soshiki-rodoseisansei-20200618/）
-  - 「決算で初めて問題に気づくのではなく、毎月の数字の動きから兆しをつかめれば、」（https://www.mytaxpro.jp/tax-content/258）
 - 失敗・落とし穴：
+  - 「A non-profit organization, we provide independent, unbiased, and validated research and data to our more than 1,000 organizational members in 45 industries worldwide.」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
   - 「Common Mistakes」（https://www.hrbench.com/resource/learn/revenue-per-employee）
   - 「間違いだらけのリスク対応やいつまでもなくならない悪徳企業に対する対策について一言申し上げたく思います」（https://note.com/high_city/n/n0bdd75891593）
   - 「【オンデマンド配信】育成・コミュニケーションの 「意図せぬすれ違い」を生むバイアス ～企業事例をご紹介～」（https://hrnote.jp/contents/soshiki-rodoseisansei-20200618/）
@@ -664,23 +665,22 @@
   - 「だからこそ、実際の失敗から学ぶ姿勢が、ベンチャー企業には欠かせません」（https://d-pops-group.co.jp/column/revenue-per-employee/）
   - 「失敗しないように無難な道を選ぶのではなく、失敗を恐れず挑戦し、振り返りによって経験値を高めていく」（https://d-pops-group.co.jp/column/revenue-per-employee/）
   - 「登山でもビジネスでも、重要なのは失敗しないことではなく、失敗から何を学び、それを次にどう活かすかです」（https://d-pops-group.co.jp/column/revenue-per-employee/）
-  - 「経験を振り返り、失敗の原因を言語化し、次の行動を変えて初めて、その経験は「学び」に変わるのです」（https://d-pops-group.co.jp/column/revenue-per-employee/）
 - 実例：
+  - 「 取り組みの結果、全国から足を運ぶ顧客が増え、新規出店をせずに地域外需要の獲得に成功」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
+  - 「【事例】株式会社ひまわり市場（山梨県北杜市）」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
+  - 「（参考）顧客単価や顧客数の向上に成功した企業の事例(小売業)」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
+  - 「 取り組みの結果、待ち時間短縮により顧客満足度が向上しただけでなく、来店頻度も向上」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
+  - 「（参考）顧客単価や顧客数の向上に成功した企業の事例(飲食店)」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
+  - 「【事例】株式会社モアレリゾート（三重県志摩市）」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
+  - 「（参考）顧客単価や顧客数の向上に成功した企業の事例(宿泊業)」（https://www.meti.go.jp/shingikai/sankoshin/keieiryoku_kojo/pdf/005_04_00.pdf）
+  - 「Client Project Examples」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
+  - 「APQC's expertise focuses on five core functional areas. With APQC membership, you and every employee in your organization can access case studies, benchmarks, best practices, and other timely content for more than 70 process areas within these areas.」（https://www.apqc.org/resource-library/resource-listing/measuring-productivity-revenue-employee-0）
   - 「Give your people a confidential way to raise concerns anonymously, with tools to manage cases through to resolution.」（https://www.hibob.com/financial-metrics/revenue-per-employee/）
   - 「Common Size Analysis: Formulas, Examples and How to Read Results」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「この計算結果が大きいほど、設備投資の効率が良いことを意味します」（https://note.com/tama_salon/n/nffe68cf5979c）
   - 「「仕入れて売る！」という卸小売業では売上原価が外部購入価値なので、付加価値額は売上総利益と近い数字になり、結果として、付加価値率は売上総利益率（粗利益率）と近い数字となります」（https://note.com/tama_salon/n/nffe68cf5979c）
   - 「その結果、仕事とプライベートの両立を実現した健康で充実した幸せな人生を手にすることができるはずです」（https://note.com/tama_salon/n/nffe68cf5979c）
   - 「例えば、最新鋭設備の導入により省力化を図った場合、従業員数が減った分だけ労働生産性が上がります」（https://note.com/yajirushi_works/n/nacbfd931b027）
-  - 「限界利益は、企業の内部分析でも使われ、例えば、部門毎や商品毎、地域毎など、それぞれに限界利益率を求めることで簡単に利益分析（収益性の明確化）をすることができ、改善すべき点を洗い出すのに便利です」（https://note.com/yajirushi_works/n/nacbfd931b027）
-  - 「A common metric by which SaaS companies track their performance is annual recurring revenue (ARR) per employee. As was the case with the last post, the data and analysis below on ARR per employee comes from our 15th annual survey of more than 1,000 SaaS companies, which was completed in March.」（https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/）
-  - 「The chart below shows the median ARR per employee broken down by company size. For example, the chart shows that companies with $1 million to $3 million in ARR have a median ARR per employee of $109,644.」（https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/）
-  - 「The chart below shows the median ARR per employee broken down by company size and funding type, equity-backed or bootstrapped. For example, equity-backed companies with $5 million to $10 million in ARR have a median ARR per employee of $152,295. Meanwhile, bootstrapped companies of the same size show a median ARR per full-time equivalent (FTE) of $177,240.」（https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/）
-  - 「For example, if a company earns $100,000 in revenue and has 10 full-time people, the RPE would be $10,000.」（https://www.hibob.com/financial-metrics/revenue-per-employee/）
-  - 「For example, a sudden increase in RPE might look positive on the surface. But if the change stems from layoffs or high turnover, the story is very different. By digging into the “why” behind your RPE numbers, you can set thoughtful targets that evolve as your company grows.」（https://www.hibob.com/financial-metrics/revenue-per-employee/）
-  - 「For example, if a company generates $1 million in total revenue during 2022 and has 100 full-time people, the」（https://www.hibob.com/financial-metrics/revenue-per-employee/）
-  - 「For example:」（https://www.hibob.com/financial-metrics/revenue-per-employee/）
-  - 「Worked Example」（https://www.hrbench.com/resource/learn/revenue-per-employee）
 
 ## OSINT（公開情報調査）の手法（OSINT open source intelligence business research）
 - 文脈：探し方
@@ -2952,24 +2952,26 @@
 ## 非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか）（revenue per employee benchmark by industry and size private companies）
 - 文脈：推定
 - 手順・やり方：
-  - 「Common Size Analysis: Formulas, Examples and How to Read Results」（https://bizminer.com/revenue-per-employee-benchmarks/）
-  - 「Revenue per Employee by Industry: 2026 Benchmarks and How To Calculate Yours」（https://www.venasolutions.com/blog/average-revenue-per-employee）
-  - 「How To Calculate Revenue per Employee」（https://www.venasolutions.com/blog/average-revenue-per-employee）
-  - 「How To Measure Financial Efficiency: 10 Metrics To Track in 2026」（https://www.venasolutions.com/blog/average-revenue-per-employee）
-  - 「Find the true cost of your workforce beyond salary. Learn how to calculate total employee expenses, including hidden costs like benefits, taxes and overhead.」（https://www.venasolutions.com/blog/average-revenue-per-employee）
-  - 「Learn the difference between revenue and profit, the various methods of calculating each, and which metric matters most based on your business.」（https://www.venasolutions.com/blog/average-revenue-per-employee）
-  - 「Step 1: Pull your revenue figure.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「Step 2: Pull your employee count.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「Step 3: Define who counts.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「Step 4: Divide and interpret in context.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「Adjusts employee count to reflect full-time equivalents, giving part-time workers fractional weight. More precise for organizations with variable workforce composition, and often the better choice when benchmarking against peers who use the same method.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「Revenue figures may be finalized on a different cadence than headcount reporting. Document the sourcing method so period-over-period comparisons stay consistent.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「For private SaaS companies specifically, SaaS Capital's 2025 survey of more than 1,000 firms found a median of $129,724 per FTE, up from $125,000 in the prior year. This is one of the few sector figures with a disclosed methodology and sample size.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「How to use these figures:」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「RPE calculated using month-end headcount differs from RPE using average headcount for the period. Neither is wrong, but switching between them creates false trends. Document which method applies every time the number is reported.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
+  - 「Company Size Bands: How to Choose and Defend Them」（https://bizminer.com/revenue-per-employee-benchmarks/）
+  - 「Franchise Territory Analysis Data: What to Gather and How to Check It」（https://bizminer.com/revenue-per-employee-benchmarks/）
+  - 「Market Data Quality: How to Judge It Before You Rely on It」（https://bizminer.com/revenue-per-employee-benchmarks/）
+  - 「The average U.S. company brings in about $375,000 per employee. A mid-size manufacturer brings in $456,000. Here are the benchmarks for 17 industries by company size, and how to move your own number.」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「, released April 2025. Revenue per employee is total receipts divided by paid employment. See the methodology notes at the end.」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「You can check this in one step. Walmart, the largest general retailer in the country, reported about」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Most companies carry products and customers that take the same effort to serve and return a fraction of the profit. Shifting sales and marketing toward your highest-margin offer raises revenue and profit per person without adding anyone. This is the first step in our」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「How to Run Your Number in 15 Minutes」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 1」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 2」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 3」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 4」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Step 5」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「shows how to connect that spending to this number. And if you'd like help finding the highest-profit path to a better number, that's the work our」（https://5k.co/blog/revenue-per-employee-by-industry）
+  - 「Methodology and Sources」（https://5k.co/blog/revenue-per-employee-by-industry）
 - 突き合わせ・推定：
   - 「peppereffect measurement, September 2026. Medians, not averages. Quartile spread on the full set: current visits per employee 38 at the 25th percentile, 135 median, 577 at the 75th. Our figures are estimated monthly organic visits, which is close to but not identical with a GA4 session count.」（https://peppereffect.com/blog/revenue-per-employee-benchmarks）
 - 実例：
+  - 「Low end (below ~$35K in some cases)」（https://corpify.org/blog/revenue-per-employee-by-industry-2026-benchmarks）
+  - 「Revenue per employee is really a question about who's on the bus and what they're building. Collins' research on disciplined people and the flywheel is the clearest case for why fewer, better-leveraged hands beat a crowded payroll.」（https://corpify.org/blog/revenue-per-employee-by-industry-2026-benchmarks）
   - 「Schedule a 1:1 conversation today to support multi-user enterprise, academic, and non-profit use cases.」（https://bizminer.com/）
   - 「Solutions for your use case」（https://bizminer.com/）
   - 「Common Size Analysis: Formulas, Examples and How to Read Results」（https://bizminer.com/revenue-per-employee-benchmarks/）
@@ -2983,8 +2985,8 @@
   - 「TAM, SAM, and SOM: Definitions, Formulas, and Examples」（https://bizminer.com/revenue-per-employee-benchmarks/）
 - 検索結果の抜粋：
   - 「Revenue Per Employee Benchmarks : 2026 Ranges by Industry — Revenue Per Employee Benchmarks : 2026 Ranges by Industry Bizminer https://bizminer.com > revenue-per-e...」（https://bizminer.com/revenue-per-employee-benchmarks/）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ12頁・検索12回）
 
 ## 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）（OSINT evidence provenance origin vs collection method ICD 203 likelihood language）
 - 文脈：突き合わせ
@@ -10515,22 +10517,30 @@
 ## 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）（diagnosing empty search results retrieval vs extraction failure data journalism data diary）
 - 文脈：手法
 - 手順・やり方：
+  - 「LLM以前のAI（RNNやLSTMなど）は、文章を先頭から順番に一単語ずつ処理し、前の情報を「隠れ状態」として次のステップへ引き継ぐ仕組みでした」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「しかし実際に日本企業の現場を見ると、各部署が長年積み上げてきたやり方を統一するのは現実的に無理だということがわかりました」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「慣れた仕事のやり方をAIのために変更するのは、現場としては受け入れがたいのが実情です」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「対処方法としては、セル結合を明示的に展開し、各セルに独立した情報を持たせた形に変換することです」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「作業手順書や、問い合わせ対応フローなど、こちらも多くみられます」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「Step 1：現状分析—失敗パターンを把握する」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「Step 2：優先順位付け—改善効果の高いパターンを特定する」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「Step 3：実験—1つ選んで解決策を試す」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「この地道なサイクルが精度改善を現実的に進める方法です」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「FAQが増え、Webページが書き換えられ、古い手順が残り続ける」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「本文抽出では、HTMLからscript、style、nav、header、footer、breadcrumb、sidebarなどを除去し、定型文（ボイラープレート）も除外した上でテキスト化している」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「ここを定量評価に移すのが次のステップになる」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「テスト運用では検索品質が出ているが、FAQ、手順ページ、規約ページなどページ種別ごとに最適な粒度は異なる可能性がある」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
   - 「一方で、型番、エラーコード、社内の略語のように、文字列が一致することが大事な検索は苦手です」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
   - 「「検索結果の10件目あたりには正解があるのに、上位3件に入らない」という状態なら、効果が出やすい方法です」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
-  - 「型番、エラーコード、社内の略語など、文字列の一致が大事な質問が多いときです」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
-  - 「RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「重複データの削除：同一内容ファイル・改訂版の整理方法」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「RAGデータクレンジングの進め方：5つのステップ」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「ステップ1：データの棚卸し：対象ドキュメントの洗い出しと分類」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「ステップ2：信頼性評価：ソースのスコアリングと取捨選択」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「ステップ3：形式変換：PDF・Excelからテキストへの抽出処理」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「ステップ4：クレンジング処理の実施：自動化と手動対応の使い分け」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「ステップ5：効果検証：精度評価とフィードバックループの構築」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「メタデータ付与で検索精度を上げるコツ：作成日・カテゴリ・タグの活用」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「顧客マスタの名寄せや住所の正規化、Excelに混在する全角半角の統一などが、典型的な作業例として挙げられるでしょう」（https://data-viz-lab.com/rag-data-cleansing）
 - 突き合わせ・推定：
+  - 「検証として、英語で書かれた同等の複雑なフローチャートを使って試してみましたが、この「逆参照」の問題は言語によらず再現されました」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「これからSearch quality evaluationやCheck grounding APIで、検索品質と回答の根拠性の検証も自動化していく」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「回答が根拠にない情報を含んでいないかを検知する仕組みとして、今後検証する」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「評価クエリセットが整ってから、投入前にドキュメントを分割すべきか、あるいはdocument chunkingを有効にした別データストアで比較検証すべきかを判断する」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「「Agent Search」側のchunking設定はデータストア作成後に変更できないため、既存環境を直接いじるのではなく検証用データストアで試す前提でいる」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「Check grounding APIで検証」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「Difyは検証の速度を上げる道具としては有効だった」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「パイプラインを整備し、検証を自動化していくのは、そのための設計だった」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
   - 「ハルシネーションの抑制：古い情報・矛盾データの排除」（https://data-viz-lab.com/rag-data-cleansing）
   - 「ステップ5：効果検証：精度評価とフィードバックループの構築」（https://data-viz-lab.com/rag-data-cleansing）
   - 「ハルシネーションの多くは、LLM単体の問題というより、検索結果として渡された情報が矛盾していたり古かったりすることに引きずられて発生しています」（https://data-viz-lab.com/rag-data-cleansing）
@@ -10538,15 +10548,11 @@
   - 「ただし誤訂正のリスクもあるため、原本を保持しつつ修正履歴を残し、後から検証できる形で運用するのが安全でしょう」（https://data-viz-lab.com/rag-data-cleansing）
   - 「ここからは、実務で再現しやすいように、棚卸しから効果検証までの5ステップに分けて進め方を紹介します」（https://data-viz-lab.com/rag-data-cleansing）
   - 「クレンジングは一度きりの作業ではなく、棚卸し・信頼性評価・形式変換・処理実施・効果検証のサイクルを回す継続的な運用業務として位置づけていきましょう」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「また、出典に古い文書が含まれていないか、改定版と矛盾していないかも確認しなければなりません」（https://www.kotora.jp/c/221706/）
-  - 「技術部門では、仕様書、設計書、運用手順、障害対応記録、検証結果など、多くの専門資料を参照します」（https://www.kotora.jp/c/221706/）
-  - 「RAGは登録された文書を基に回答するため、古い規程、重複した資料、内容が矛盾する文書が残っていると、誤った回答につながる可能性があります」（https://www.kotora.jp/c/221706/）
-  - 「まずは対象部門や対象業務を絞り、小さな範囲で検証することが有効です」（https://www.kotora.jp/c/221706/）
-  - 「検証では、回答の自然さだけで評価するのではなく、正しい文書を検索できたか、回答に根拠があるか、誤った案内をしていないかを分けて確認することが重要です」（https://www.kotora.jp/c/221706/）
-  - 「本記事では具体的な使い方・料金プラン・つまずきやすいポイントと対処法を実際に検証した視点でまとめました」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
-  - 「ローカルLLMで社内PDFを検索できる環境を作り、ここ数回はRAGの精度を検証しています」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「前回までの検証で、少し困った状態になっていました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
 - 一次情報の探し方：
+  - 「英語はアルファベットの区別がシンプルですが、日本語は漢字・ひらがな・カタカナが混在し、特にスキャンPDFや低解像度の画像ではOCRおよびVision系LLMによる認識精度が落ちやすい」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「しかしMarkdownや素のPDF抽出テキストでは、空白セルは単なる「空」として渡されてしまいます」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「しかしPDFやMarkdownとしてテキスト抽出した場合、結合セルの情報は最初の行にしか現れず、神奈川県・千葉県の行には配送エリアも配送料も認識しづらい状態になります」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「例えば検索上位のチャンクを検索した後に、3-5件の回答候補をつくり、一番良い回答をチャット応答に採用すること」（https://note.com/ilujapan/n/nabff7a5a4710）
   - 「特にPDFやExcelでは、次のような崩れが起きやすいです」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
   - 「図の中の文字やスキャンしたPDFが、そもそもテキストになっていない」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
   - 「企業データ特有の課題：PDF・Excel・議事録など非構造化データの壁」（https://data-viz-lab.com/rag-data-cleansing）
@@ -10558,11 +10564,14 @@
   - 「実態としては、共有サーバーに散らばったPDFのマニュアル、Excelで作られた手順書、議事録のWordファイル、Teamsチャットのログといった非構造化データが大半を占めているのではないでしょうか」（https://data-viz-lab.com/rag-data-cleansing）
   - 「クレンジングによって信頼できる一次情報だけを残し、補助資料にはメタデータで優先度を下げる設定をしておくと、同じLLMでも体感精度が大きく向上します」（https://data-viz-lab.com/rag-data-cleansing）
   - 「残すべき一次情報を明確に定義し、古いバージョンはアーカイブ領域に隔離する運用ルールまで合わせて設計しておきましょう」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「PDFやWord文書をテキスト抽出すると、本来不要なページ番号、ヘッダー、フッター、透かし文字、白色の隠しテキストなどが混入しがちです」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「評価軸としては「一次情報か二次情報か」「改訂管理されているか」「所管部門が明確か」「更新日が妥当か」といった観点が扱いやすいでしょう」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「将来的に一次情報を拡充したタイミングで、スコア基準をチューニングしやすくなる点もメリットです」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「PDFならPyMuPDFやpdfplumber、ExcelならopenpyxlやPandas、WordならPython-docxといったように、形式ごとに適したライブラリを選んでいきましょう」（https://data-viz-lab.com/rag-data-cleansing）
 - 失敗・落とし穴：
+  - 「Transformer（トランスフォーマー）というアーキテクチャにより、「文章全体を並列に、かつすべての単語間の関係性を同時に考慮して処理する」（これを自己注意機構（Self-Attention）と言います）ことが可能になりました」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「RAGの精度改善は「全部一度に直す」ではなく、失敗パターンを特定して一つずつ潰していくアプローチが現実的です」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「Step 1：現状分析—失敗パターンを把握する」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「まずどんな質問で失敗しているかを記録し、分類してください」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「失敗には大きく3つのパターンに分類できます」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「注意したいのは、一度に全部やろうとしないこと」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「何が検索対象に入ったか、何が除外されたか、何が変わったか、いつ反映されたか、どこで失敗したか」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
   - 「RAGの精度が上がらないときは、プロンプトを直す前に、検索と生成のどちらで失敗しているかを切り分けます」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
   - 「実際には検索側で失敗していることが多く、元データ、チャンク、検索方式の順に見直すと、効果の大きいところから手を付けられます」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
   - 「根拠を示させると、利用者が原文で確かめられるだけでなく、開発側も間違いの原因を追いやすくなります」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
@@ -10571,29 +10580,22 @@
   - 「RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/rag-data-cleansing）
   - 「RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説」（https://data-viz-lab.com/rag-data-cleansing）
   - 「本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「RAGデータクレンジングでよくある失敗パターン」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「失敗1：人間向けレイアウトのまま読み込ませてしまう」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「失敗2：表や図のテキスト化を軽視して情報が欠落する」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「失敗3：表記揺れを放置して検索ヒット率が下がる」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「失敗4：一度きりのクレンジングで運用を止めてしまう」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「失敗5：データ整備にかかる工数を過小評価する」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「Excelやスライドの原稿にも、コメント、修正履歴、装飾のための罫線・矢印がテキスト化されて残ってしまうことがあるので注意が必要です」（https://data-viz-lab.com/rag-data-cleansing）
 - 実例：
+  - 「この比率が例えば20%程度に上がれば状況は変わると思いますが、現実的には難しいでしょう」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「左軸と右軸で単位が異なる複合グラフをVision LLMに読み取らせると、縦棒グラフの上の数値ラベルがメモリラベルと混同するケースが散見されました」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「検索結果は正しいが最後のモデル応答で異なる検索結果を捕まえて回答している」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「「2025年度の支店別の売上」を探す際、その情報が図表にのみ記載されていて検索でヒットしないケースがよく見られます」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「②ドキュメントは合っているが検索結果が違う」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「③検索結果は正しいが最後のモデル応答で異なる検索結果を捕まえて回答している」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「例えば検索上位のチャンクを検索した後に、3-5件の回答候補をつくり、一番良い回答をチャット応答に採用すること」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「例えば150文字程度の要約チャンクと、500文字前後の詳細チャンク、1,000文字以上の長大チャンクの3種類を準備することで端的な解答と詳細な解答、ディープリサーチ的な回答に対応できます」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「例えば「あの件はどうなったか」という議論の経緯が、日付もなく断片的に存在している状態です」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「議事録などで「○○について MTG」といった名称のみでフォルダやファイル作成をしている場合、AIが時列をうまく整理できず、回答内容に影響がでるケースがあります」（https://note.com/ilujapan/n/nabff7a5a4710）
+  - 「テスト運用の範囲では、期待する文書が検索結果に出る割合は自前RAG時代より改善している」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「クエリセットに期待URLを登録し、検索結果にそのURLが含まれるかをrecall、precision、NDCGで評価できる仕組みだ」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
+  - 「この挙動は実環境で確認した結果であり、公式ドキュメントで明文化されたものではない」（https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search）
   - 「最初に、間違った回答ごとに、LLMに渡した検索結果をログで確かめます」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
   - 「ポイント1：検索結果を見て切り分ける」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
-  - 「RAGは「関連する文書を検索する」と「検索結果をもとにLLMが回答を書く」の2段階で動いています」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
-  - 「そこで、BM25などのキーワード検索とベクトル検索を両方実行し、結果を合わせます」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
-  - 「ポイント5：検索結果を並べ替える（リランキング）」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
-  - 「「検索結果の10件目あたりには正解があるのに、上位3件に入らない」という状態なら、効果が出やすい方法です」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
-  - 「まずは間違った回答を5件選び、それぞれの検索結果を開いてみてください」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
-  - 「本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「自治体での事例：問い合わせ業務へのRAG導入と法令データ整備」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「金融業界での事例：社内文書検索における高正答率の実現」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「製造業での事例：技術ドキュメント・マニュアルのクレンジング」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「カスタマーサポート部門での事例：FAQ・対応履歴の標準化」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「検索ミス：表記揺れや不要記号の影響で、本来ヒットすべき文書が検索結果から漏れる」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「企業のナレッジは、整ったデータベースに綺麗に格納されているケースの方が稀です」（https://data-viz-lab.com/rag-data-cleansing）
-  - 「筆者が現場で関わったケースでも、モデル変更よりソース整理の方が精度向上効果が大きかった例は少なくありません」（https://data-viz-lab.com/rag-data-cleansing）
 
 ## 法人番号を主キーにした名寄せの実務（検査用の数字・個人事業主と外資の欠け・社名変更と移転の追い方・gBizINFO との突き合わせ）（corporate number master key entity resolution Japan check digit gBizINFO）
 - 文脈：手法

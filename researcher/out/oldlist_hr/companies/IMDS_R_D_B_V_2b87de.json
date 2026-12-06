@@ -1,0 +1,573 @@
+{
+ "name": "IMDS R&D B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T13:46:54.760117+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Interested to hire internationals",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Responsible consumption and production",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "IMDS (Interventional Medical Device Solutions) is dedicated to improve the patient outcome of percutaneous coronary interventions (PCI). With strong focus on game changing in-house technology we develop unique product solutions enabling advanced treatment options.",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "All of our manufacturing is performed in our Roden, The Netherlands, based facility. This enables end-to-end quality control and seamless transition from idea to final product.",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Great that you're interested to work here! Pro tip: personalize your application to the company and job to increase the chance of being invited for a follow-up!",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "‘I found my marketing internship through Make it in the North’ – Subhajit finds a new path",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Support for hiring internationals in the North",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "All of our manufacturing is performed in our Roden, The Netherlands, based facility. This enables end-to-end quality control and seamless transition from idea to final product.",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Didn’t find it? Contact us",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "IMDS R&D B.V. - Make it in the North — IMDS R&D B.V. - Make it in the North Make it in the North https://www.makeitinthenorth.nl > im...",
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imdsvascular.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://public.mdsystem.com/ja/web/imds-public-pages/new2imds",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japia.or.jp/files/user/japia/work/kankyo/IMDS/IMDS%231.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://imdsvascular.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imdsglobal.com/index.php/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imds-professional.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imds.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imdsvascular.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/company/imds_2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCZXLgQFvxjGV2TQY0abCUwg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://public.mdsystem.com/ja/web/imds-public-pages/imds-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960NPvF4DE6ra6oytNYEa_0XoMWmpfXpO05rDsGys5VGf6Pd3xF-",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.improving.com/case-studies/medtronic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mdic.org/resources/case-study-point-of-care-3d-printing-for-personalized-medical-devices/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idbs.com/customers/customer-success-stories/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://imdsvascular.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihdlab.com/digital-health-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://public.mdsystem.com/en/web/imds-public-pages/imds-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omnimd.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/491270-77",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medicaldesignandoutsourcing.com/rd-alert-research-and-development-spending-medtech-big-100/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imdsvascular.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medicaleconomics.com/view/interventional-medical-device-solutions-launches-direct-u-s-operations-names-jason-bottiglieri-president",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IMDS R&D B.V.",
+   "results": [
+    "https://imdsvascular.com/",
+    "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "https://nl.linkedin.com/company/imds_2",
+    "https://www.youtube.com/channel/UCZXLgQFvxjGV2TQY0abCUwg",
+    "https://www.businesswire.com/news/home/20250903234731/en/IMDS-Launches-Direct-U.S.-Operations-Appoints-Jason-Bottiglieri-President-of-IMDS-U.S.",
+    "https://rgbsi.com/qlm/imds/",
+    "https://www.creditsafe.com/business-index/en-ie/company/imds-operations-bv-nl02702106",
+    "https://www.mdsystem.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社IMDS R&D B.V.",
+   "results": [
+    "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "https://imdsvascular.com/",
+    "https://rgbsi.com/qlm/imds/",
+    "https://www.creditsafe.com/business-index/en-gb/company/imds-operations-bv-nl02702106",
+    "https://nl.linkedin.com/company/imds_2",
+    "https://www.imds-professional.com/",
+    "https://public.mdsystem.com/en/web/imds-public-pages",
+    "https://www.nexteer.com/wp-content/uploads/Nexteer-Supplier-IMDS-Reporting-Instructions.pdf",
+    "https://imdsglobal.com/index.php/about-us/",
+    "https://imds.nl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "IMDS R&D B.V. 株式会社",
+   "results": [
+    "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "https://imdsvascular.com/",
+    "https://public.mdsystem.com/en/web/imds-public-pages",
+    "https://www.imds-professional.com/",
+    "https://nl.linkedin.com/company/imds_2",
+    "https://www.aiag.org/expertise-areas/corporate-responsibility/chemical-management/international-material-data-system-(imds)",
+    "https://imdsglobal.com/index.php/about-us/",
+    "https://www.youtube.com/watch?v=8T4aaWIFYFY",
+    "https://www.j-display.com/pdf/sustainability/society/scm/supply/13_j_1.01_JDI_IMDS_Datasheet_Creation_Manual_00.pdf",
+    "https://imds.nl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ＩＭＤＳ　Ｒ＆Ｄ　Ｂ．Ｖ．",
+   "results": [
+    "https://imdsvascular.com/",
+    "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "https://nl.linkedin.com/company/imds_2",
+    "https://patent-i.com/report/ep_en/applicant/0090093/",
+    "https://www.youtube.com/channel/UCZXLgQFvxjGV2TQY0abCUwg",
+    "https://imdsvascular.com/about-us/",
+    "https://imdsglobal.com/index.php/about-us/",
+    "https://www.dicardiology.com/content/imds-introduces-new-microcatheter",
+    "https://www.imds-professional.com/",
+    "https://imds.nl/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "IMDSR&DB.V.",
+   "results": [
+    "https://www.multi-circuit-boards.eu/en/support/glossary/imds.html",
+    "https://en.wikipedia.org/wiki/International_Material_Data_System",
+    "https://www.imdb.com/?main",
+    "https://www.mdsystem.com/imdsnt/startpage/index.jsp",
+    "https://www.mdsystem.com/imdsnt/faces/login?language=en",
+    "https://currentmodel.mdsystem.com/imdsnt/faces/login",
+    "https://public.mdsystem.com/en/web/imds-public-pages/imds-a2",
+    "https://imdsvascular.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "IMDS R&D B.V. Japan",
+   "results": [
+    "https://imdsvascular.com/",
+    "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "https://nl.linkedin.com/company/imds_2",
+    "https://www.youtube.com/channel/UCZXLgQFvxjGV2TQY0abCUwg",
+    "https://www.amed.go.jp/en/",
+    "https://www.bloomberg.com/profile/company/1273649D:NA",
+    "http://www.asahi-intecc.co.jp/en/business/global/rd.html",
+    "https://public.mdsystem.com/ja/web/imds-public-pages/imds-partners",
+    "https://www.fda.gov/medical-devices/cdrh-international-affairs/us-japan-regulatory-collaboration",
+    "https://imds.nl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "IMDS R&D B.V. 日本",
+   "results": [
+    "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "https://imdsvascular.com/",
+    "https://public.mdsystem.com/ja/web/imds-public-pages/new2imds",
+    "https://www.nidec.com/files/user/www-nidec-com/nidec-mobility/procurement/green/RCM/IMDS_Entry_Manual_ja.pdf?rev=02fcf83f73844c4ab25a6131708a8be2&sc_lang=ja-JP",
+    "https://www.imds-professional.com/en/database-imds/",
+    "https://www.j-display.com/pdf/sustainability/society/scm/supply/13_j_1.01_JDI_IMDS_Datasheet_Creation_Manual_00.pdf",
+    "https://www.japia.or.jp/files/user/japia/work/kankyo/IMDS/IMDS%231.pdf",
+    "https://www.denso-ten.com/jp/ecology/management/img/20200626_IMDS_Operation_Manual(for_supplier)_J.pdf",
+    "https://www.youtube.com/watch?v=8T4aaWIFYFY",
+    "https://imds.nl/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "IMDS R&D B.V. K.K.",
+   "results": [
+    "https://www.biotronik.com/en-us/news/press-release/biotronik-and-imds-join-forces-launch-innovative-micro-rx-catheter",
+    "https://www.youtube.com/channel/UCZXLgQFvxjGV2TQY0abCUwg",
+    "https://imdsvascular.com/",
+    "https://www.dicardiology.com/content/imds-introduces-new-microcatheter",
+    "https://rgbsi.com/qlm/imds/",
+    "https://citoday.com/news/biotronik-brings-imds-micro-rx-rapid-exchange-microcatheter-to-united-states",
+    "https://public.mdsystem.com/en/web/imds-public-pages/faq/-/asset_publisher/AuVyF7A3kM3i/content/imds-chemistry-manager",
+    "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241611.pdf",
+    "https://www.medicaleconomics.com/view/interventional-medical-device-solutions-launches-direct-u-s-operations-names-jason-bottiglieri-president"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "IMDS R&D B.V. 日本 導入",
+   "results": [
+    "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "https://imdsvascular.com/",
+    "https://public.mdsystem.com/ja/web/imds-public-pages/new2imds",
+    "https://www.japia.or.jp/files/user/japia/work/kankyo/IMDS/IMDS%231.pdf",
+    "https://www.nidec.com/files/user/www-nidec-com/nidec-mobility/procurement/green/RCM/IMDS_Entry_Manual_ja.pdf?rev=02fcf83f73844c4ab25a6131708a8be2&sc_lang=ja-JP",
+    "https://www.z2data.com/ja/insights/everything-you-need-to-know-to-simplify-your-imds-submissions/",
+    "https://www.j-display.com/pdf/sustainability/society/scm/supply/13_j_1.01_JDI_IMDS_Datasheet_Creation_Manual_00.pdf",
+    "https://patent-i.com/report/ep_en/applicant/0090093/",
+    "https://www.think-reed.jp/%E8%A3%BD%E5%93%81%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%83%E3%83%97/imds%E8%AA%8D%E5%AE%9A%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "IMDS R&D B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://imdsvascular.com/",
+    "https://imdsglobal.com/index.php/about-us/",
+    "https://www.imds-professional.com/",
+    "https://imds.eu/",
+    "https://public.mdsystem.com/ja/web/imds-public-pages/imds-partners",
+    "https://www.chemical-info-jemai.net/merumagazinbatukunanba-1/imds%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+    "https://www.j-display.com/pdf/sustainability/society/scm/supply/13_j_1.01_JDI_IMDS_Datasheet_Creation_Manual_00.pdf",
+    "https://www.japia.or.jp/files/user/japia/work/kankyo/IMDS/IMDS%231.pdf",
+    "https://www.nidec.com/files/user/www-nidec-com/nidec-mobility/procurement/green/RCM/IMDS_Entry_Manual_ja.pdf?rev=02fcf83f73844c4ab25a6131708a8be2&sc_lang=ja-JP"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "IMDS R&D B.V. Japan",
+   "results": [
+    "https://imdsvascular.com/",
+    "https://nl.linkedin.com/company/imds_2",
+    "https://www.youtube.com/channel/UCZXLgQFvxjGV2TQY0abCUwg",
+    "https://public.mdsystem.com/ja/web/imds-public-pages/imds-partners",
+    "https://www.businesswire.com/news/home/20250903234731/en/IMDS-Launches-Direct-U.S.-Operations-Appoints-Jason-Bottiglieri-President-of-IMDS-U.S.",
+    "https://pitchbook.com/profiles/company/491270-77",
+    "https://www.emergobyul.com/services/medical-device-classification-consulting-and-japan-jmdn-code-research",
+    "https://www.youtube.com/watch?v=8T4aaWIFYFY",
+    "https://www.j-display.com/pdf/sustainability/society/scm/supply/13_j_1.01_JDI_IMDS_Datasheet_Creation_Manual_00.pdf",
+    "https://imds.nl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "IMDS R&D B.V. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960NPvF4DE6ra6oytNYEa_0XoMWmpfXpO05rDsGys5VGf6Pd3xF-",
+    "https://www.improving.com/case-studies/medtronic/",
+    "https://mdic.org/resources/case-study-point-of-care-3d-printing-for-personalized-medical-devices/",
+    "https://www.idbs.com/customers/customer-success-stories/",
+    "https://www.meridian-medical.com/case-studies/",
+    "https://www.kdimfg.com/projects/case-studies/",
+    "https://indx.com/case-studies",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://www.authentise.com/blog/categories/case-studies",
+    "https://imds.nl/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "IMDS R&D B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://imdsvascular.com/",
+    "https://www.ihdlab.com/digital-health-partners",
+    "https://public.mdsystem.com/en/web/imds-public-pages/imds-partners",
+    "https://omnimd.com/partner-program/",
+    "https://medicalprospects.com/use-cases/resellers/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.youtube.com/channel/UCZXLgQFvxjGV2TQY0abCUwg",
+    "https://www.imds-professional.com/",
+    "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "https://learn.microsoft.com/en-us/autopilot/partner-registration"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "IMDS R&D B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/491270-77",
+    "https://www.medicaldesignandoutsourcing.com/rd-alert-research-and-development-spending-medtech-big-100/",
+    "https://imdsvascular.com/",
+    "https://www.medicaleconomics.com/view/interventional-medical-device-solutions-launches-direct-u-s-operations-names-jason-bottiglieri-president",
+    "https://www.mpo-mag.com/imds-bought-by-coors-led-private-equity-group-970720/",
+    "https://investmentbank.com/insights/med-device-manufacturing",
+    "https://www.bloomberg.com/profile/company/1273649D:NA",
+    "https://news.impulse-dynamics.com/impulse-dynamics-completes-158m-financing-round/",
+    "https://investors.invivyd.com/news-releases/news-release-details/invivyd-reports-third-quarter-2025-financial-results-and-recent/",
+    "https://www.northdata.com/IMDS+R&D+B·V·,+Roden/KVK+01131948"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com IMDS R&D B.V.",
+   "results": [
+    "https://note.com/regal_ivy9760/n/n99189c6c24a2",
+    "https://note.com/wildroadrunner/n/nb311c9fb67e2",
+    "https://note.com/v_inc",
+    "https://note.com/tag/Genie+4",
+    "https://note.com/kyoppe1218/n/nedb6f8e211e8",
+    "https://note.com/zephel01/n/nce0d0c3328cd",
+    "https://note.com/iroiro_note/n/nc7e5b72940c9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com IMDS R&D B.V.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2111792660855869788",
+    "https://jf.x.com/images/media-preview/2123718564276473971",
+    "https://x.com/R7imds/status/2103341862270718382",
+    "https://x.com/Osint613/status/2124700843572359222",
+    "https://x.com/R7imds/status/2104430111953191109",
+    "https://x.com/RadioGenoa/status/2116673240860860429",
+    "https://x.com/Variety/status/2116722712718791114"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com IMDS R&D B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/imds_2",
+    "https://www.linkedin.com/company/imds-bv-and-imdsglobal-ltd",
+    "https://in.linkedin.com/company/imdstech",
+    "https://www.linkedin.com/company/imds-data",
+    "https://ca.linkedin.com/company/imds-software",
+    "https://ca.linkedin.com/in/gautschi-patrick-a127986",
+    "https://nl.linkedin.com/company/innovatech-rd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com IMDS R&D B.V.",
+   "results": [
+    "https://www.facebook.com/imdsroden/",
+    "https://www.facebook.com/IMDS-BV-1251467071677081/",
+    "https://www.facebook.com/imds.careers/posts/dear-concernedimds-institute-of-management-and-development-solutions-is-now-offe/566913833382079/",
+    "https://www.facebook.com/AIAG.org/posts/were-back-at-the-2026-aiag-imds-product-compliance-sustainability-conference-for/2021224879154365/",
+    "https://www.facebook.com/IMDSINDIA/posts/imdsmartimdslimitedimdsnidhiमीमहाउद्योजकopening-openingceremony-office-imds_offi/1124918658309556/",
+    "https://www.facebook.com/AIAG.org/photos/whats-on-the-horizon-for-automotive-complianceas-regulations-reporting-expectati/1998323391444514/",
+    "https://www.facebook.com/WorldVentures/posts/put-your-hands-together-for-our-newest-imds-roscoe-d-taylor-and-sarah-taylor-we-/10154302440958119/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IMDS R&D B.V. note 社長",
+   "results": [
+    "https://imds.nl/",
+    "https://www.dnb.com/business-directory/company-profiles.imds_rd_bv.29dc74c25a4f6abf56df765f4da81e56.html",
+    "https://theorg.com/org/interventional-medical-device-solutions/org-chart/edwin-schulting",
+    "https://www.northdata.com/IMDS+R&D+B·V·,+Roden/KVK+01131948",
+    "https://www.datocapital.nl/companies/Imds-R&d-Bv.html",
+    "https://imdsvascular.com/",
+    "https://imdsglobal.com/index.php/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IMDS R&D B.V. X 投稿",
+   "results": [
+    "https://imds.nl/",
+    "https://www.mdsystem.com/imdsnt/startpage/index.jsp",
+    "https://www.imds.eu/contact/",
+    "https://imdsvascular.com/careers/",
+    "https://www.makeitinthenorth.nl/companies/imds-rd-b-v/",
+    "https://imdsvascular.com/",
+    "https://imdsmedical.com/?page_id=358"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

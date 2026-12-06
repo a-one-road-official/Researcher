@@ -1,0 +1,1185 @@
+{
+ "name": "Wandercraft",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T14:32:50.582336+00:00",
+ "official_url": "https://www.wandercraft.eu/",
+ "identified_by": "search:ddgs:yahoo:Wandercraft",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters:",
+    "value": "Paris, France",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "88 rue rivoli, Paris, France 75004, FR",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$101,000",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$147,400,000",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2012",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our self-balancing gait technology sits inside every product we ship, from rehabilitation to industry.",
+    "url": "https://www.wandercraft.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether that day is spent in therapy, on the production line, or at home.",
+    "url": "https://www.wandercraft.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "That same technology now carries people through rehabilitation at more than 150 clinical and research sites, is moving out of the clinic and into the home with Eve, and stands inside Calvin, our family of humanoid robots built for the heaviest work in industry. Three products, two markets, one conviction — robotics should help people do what they can't.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The world's first clinical trials with our prototypes show that people with paraplegia can walk hands-free, without crutches.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The world's first self-balancing exoskeleton is approved in Europe, walking its first patients in rehabilitation clinics.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Renault Group takes a stake and joins us as an industrial partner, alongside a Series D round to scale production worldwide.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Built on more than a decade of exoskeleton engineering, the first Calvin prototype takes shape in 40 days. Calvin-40 is revealed with Renault Group as its first customer.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Robot production & operations",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We're not just hiring people. We're building a team of pioneers, curious minds and problem solvers who want to change the world, step by step.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The problems are genuinely hard",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Whole-body control, embedded AI, certifiable safety, robots that carry people and robots that carry payloads — and a production line waiting on the answer.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "“My motivation to be part of Wandercraft is three-fold: solving complex real-life problems in order to build a useful product, working with brilliant and dedicated teammates, and thriving in a diverse and healthy workplace environment.”",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Request our press kit",
+    "url": "https://www.wandercraft.eu/form",
+    "pass": 1
+   },
+   {
+    "quote": "Being a dreamer is the heart of WanderCraft. Wanderers imagine what could be, set ambitious goals, and take the steps toward turning ideas into reality. Whether it's building a massive project, creating content, or pursuing a lifelong passion, Wanderers aren't afraid to dream big. We encourage one another to become the best versions of ourselves and build the lives we've always imagined.",
+    "url": "https://playwandercraft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Wanderers recognize that the places we explore, both virtual and real, are worth caring for. We believe in conservation and respecting the communities and environments around us. From preserving the beauty of our planet to fostering a welcoming and supportive community, Wanderers take responsibility for the world they help build and inspire others to do the same.",
+    "url": "https://playwandercraft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We understand that even small actions can create lasting change, and that protecting what we love today helps ensure future generations can enjoy it tomorrow.",
+    "url": "https://playwandercraft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The latest from our creators — videos, streams, and behind the scenes.",
+    "url": "https://playwandercraft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Featured Insights & Content",
+    "url": "https://wandercraft.studio/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "With no known cure, Simon wanted to provide an alternative. So in 2012 he founded Wandercraft with the aim of developing an exoskeleton that would allow people disabled below the waist to walk again.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": ". Simcenter Madymo, which was developed primarily for the automotive industry, is used to develop better occupant and pedestrian safety solutions faster. Simcenter Madymo is part of the Siemens Xcelerator business platform of software, hardware and services.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "With the exoskeleton already proving functional, Wandercraft needed to adapt it to protect users so that they didn’t fear the possibility of an accident that would cause additional long-term injuries.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft was inspired by airbags used in vehicles as they are designed to cushion impact on humans and minimize injuries. The exoskeleton is designed so the center of mass of the system is on the back, so if there is a power failure an imbalance occurs, the person using it would naturally fall backwards. This means they could install the airbag on the back to protect the user.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "However, ensuring the effectiveness of the airbag required considerable analysis and assessment. It needed to be easy to add to the exoskeleton without incumbering the user, but also provide enough protection to significantly reduce the risk of injury in the event of a fall.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "“We first had to understand if it was even feasible,” says Expert. “We must be able to detect that a fall is happening and then deploy the airbag within a half second. It was important to determine whether multiple airbags or just one would be better, and to get the sizing correct so that it provided enough protection without adding too much weight to the exoskeleton.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "Building physical prototypes to test this would have been a very time-consuming process because each airbag had to be made by hand. Using physical dummies would also not give full data on potential injuries to users. Wandercraft needed a faster solution that could fully replicate the human body and predict how well the airbag protected it during a fall.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "that one large airbag gave as much protection as two or three smaller ones meant that we could reduce the complexity, making the whole unit easier and cheaper to manufacture.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "In fact, having just one airbag is not only more cost-effective but safer too. A multi-airbag system relies on each airbag to trigger at exactly the right moment. If one fails, then it’s the same as having no protection at all. The more complex a system is, the more chance there is of failure. So, by having just one airbag and one trigger the system immediately became",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "“Once the prototype is built it takes another full day to set up the test, but we can configure a simulation with any parameters we want in just a couple of hours.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "Regulations, improvements and new features",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "We're hiring worldwide!",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Atalante X – A self-balancing exoskeleton enabling hundreds of patients with mobility disabilities to take over 1 million steps per month in 100+ leading hospitals and research centers worldwide. It is designed to promote upright posture, cardiovascular health, neuroplasticity, and—most importantly—upright independence.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft has approximately",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "\"Wandercraft\" has improved its",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "based on feedback from medical institutions. More robust, more humanoid... the goal is to increase acceptance by practitioners and patients.",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On April 14, Paris-based startup Wandercraft announced the",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", but it has been improved \"thanks to feedback from work meetings and medical conferences,\" co-founder and head of development Jean-Louis Constanza told L'Usine Digitale.",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Improving Acceptability",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In practice, Atalante X improves its acceptability for both practitioners and patients by being \"thinner.\" In other words, \"it has a design that is easier to accept in a rehabilitation room,\" the co-founder explains. The more \"approachable\" it is perceived to be, the better the rehabilitation goes.",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We are working on prototypes designed to be much more agile, slimmer, and above all, low-cost and mass-producible than rehabilitation exoskeletons",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Redefining the impossible in the clinic, at home and on the factory floor.",
+    "url": "https://www.wandercraft.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether that day is spent in therapy, on the production line, or at home.",
+    "url": "https://www.wandercraft.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Our technology is deployed in leading research, rehabilitation, and factory settings on 5 continents.",
+    "url": "https://www.wandercraft.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "The same self-balancing technology at three scales — from a clinical exoskeleton to a humanoid built for the factory floor.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our humanoid robot, built for the heaviest and most repetitive work on an industrial floor.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Renault Group takes a stake and joins us as an industrial partner, alongside a Series D round to scale production worldwide.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Calvin-40 is running on the line at Renault's Douai plant, with a fleet of 350 robots committed by 2027.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "175+ world-class AI, robotics and industrial experts, working from our dual headquarters in Paris and New York.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & supply chain",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Whole-body control, embedded AI, certifiable safety, robots that carry people and robots that carry payloads — and a production line waiting on the answer.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": ". Simcenter Madymo, which was developed primarily for the automotive industry, is used to develop better occupant and pedestrian safety solutions faster. Simcenter Madymo is part of the Siemens Xcelerator business platform of software, hardware and services.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical, Healthcare, Automotive, Robotics, Industrial, Aerospace, Manufacturing, Disability, Automation, Logistics, Artificial Intelligence, AI, Factory, Humanoids, Exoskeletons",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We see robotics as the ultimate partners—machines that can do what humans cannot, or should not, do. That means giving back the ability to walk to someone with a spinal cord injury, or stepping in on a factory floor where work is too heavy, repetitive, or hazardous.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We pioneered the world’s first self-balancing exoskeleton—technology that doesn’t rely on crutches or walkers, but lets people stand and walk freely. Today, our work goes beyond healthcare. From rehabilitation centers to factory floors, and soon into homes and communities, we’re shaping a future where humans and robots move forward together.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Calvin-40 – Our first industrial humanoid robot. Autonomous and voice-operated, Calvin-40 is built to take on physically demanding or hazardous tasks in non-ergonomic environments. Based on the same platform as our exoskeletons, Calvin is already hard at work with Renault Group and more.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "That same technology now carries people through rehabilitation at more than 150 clinical and research sites, is moving out of the clinic and into the home with Eve, and stands inside Calvin, our family of humanoid robots built for the heaviest work in industry. Three products, two markets, one conviction — robotics should help people do what they can't.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "At Paris 2024, our exoskeletons carry the Olympic and Paralympic torches — including Thibault Simon, the brother whose story started it all.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Whole-body control, embedded AI, certifiable safety, robots that carry people and robots that carry payloads — and a production line waiting on the answer.",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "“My motivation to be part of Wandercraft is three-fold: solving complex real-life problems in order to build a useful product, working with brilliant and dedicated teammates, and thriving in a diverse and healthy workplace environment.”",
+    "url": "https://www.wandercraft.eu/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Ekso BionicsはChronoScale Holdings Corporation（Nasdaq: CHRN）の子会社として保有されており、今回の取引はその子会社からWandercraftへの移転という形式とされています",
+    "url": "https://therapist-x.jp/articles/ai-news-20261007",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraftは10月1日、Ekso Bionicsを買収し、かつて競合していた2社と4種類の医療用外骨格製品を、非上場ロボティクス企業1社の傘下に統合した",
+    "url": "https://www.remio.ai/ja/post/wandercraft-ekso-bionics-acquisition-turns-former-rivals-into-one-exoskeleton-ja",
+    "pass": 3
+   },
+   {
+    "quote": "WandercraftはChronoScale Holdingsの子会社からEkso Bionics, Inc.を買収した",
+    "url": "https://www.remio.ai/ja/post/wandercraft-ekso-bionics-acquisition-turns-former-rivals-into-one-exoskeleton-ja",
+    "pass": 3
+   },
+   {
+    "quote": "Cloudが会計上の取得企業となる一方、従来のEkso事業は独立した子会社として残った",
+    "url": "https://www.remio.ai/ja/post/wandercraft-ekso-bionics-acquisition-turns-former-rivals-into-one-exoskeleton-ja",
+    "pass": 3
+   },
+   {
+    "quote": ". Simcenter Madymo, which was developed primarily for the automotive industry, is used to develop better occupant and pedestrian safety solutions faster. Simcenter Madymo is part of the Siemens Xcelerator business platform of software, hardware and services.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "Now that Wandercraft is confident in the safety of its exoskeleton, the company is carrying out further testing to pass the necessary regulations. “We hope to achieve full regulatory clearance before the end of 2025,” says Expert. “Then we’ll be able to get it to market and we’ll see people using our exoskeleton in everyday life.”",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Wandercraft",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Wandercraft?",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Wandercraft have?",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "統合後に技術面でどのような製品改良や新製品開発が進むのか、日本を含むアジア市場への展開がどう変化するか、価格・契約条件がどう変わるかは現段階では明らかにされていません",
+    "url": "https://therapist-x.jp/articles/ai-news-20261007",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "リハビリ外骨格の2大企業が統合——WandercraftがEkso Bionicsを買収、... — Oct 7, 2026 · フランスのWandercraftが米国の外骨格メーカーEkso Bionicsを買収。 世界700以上のリハビリセンターに導入済みの両社製品が一体運営となり、脳卒中・脊髄損傷・多発性硬化症の患者支援体制に変化が生じる可能性があります。",
+    "url": "https://therapist-x.jp/articles/ai-news-20261007",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft、Calvin-40の顧客12社を発表 | Humanoid APAC — Oct 18, 2026 · Wandercraftは、定義したタスク群で信頼性を確立した後、導入から得るデータを使って能力を広げる方法を説明している。 また、運用データと開発の方向性を自社で管理するとしている。",
+    "url": "https://humanoidapac.ai/article-wandercraft-calvin40-customers-2026-jp.html",
+    "pass": 3
+   },
+   {
+    "quote": "WandercraftはSimcenter Madymoを使用して、外骨格の1回の設計反復に... — この目標を達成するために、Wandercraftはシーメンスデジタルインダストリーズソフトウェアの Simcenter™ Madymo™ソフトウェア を導入しました。",
+    "url": "https://resources.sw.siemens.com/ja-JP/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "WandercraftによるEkso Bionics買収、かつての競合を一つの外骨格プラ... — Wandercraftは10月1日、Ekso Bionicsを買収し、かつて競合していた2社と4種類の医療用外骨格製品を、非上場ロボティクス企業1社の傘下に統合した。 WandercraftによるEkso Bionics買収は、買い手側と売り手側の取締役会による全会一致の承認を受け、直ちに完了した。",
+    "url": "https://www.remio.ai/ja/post/wandercraft-ekso-bionics-acquisition-turns-former-rivals-into-one-exoskeleton-ja",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraftの個人用外骨格「Eve」、FDAの販売許可後に米国で商業展開... — 3 days ago · 松葉杖や歩行器でバランスを取る方式ではなく、操作にはジョイスティックを使う。 Wandercraftの発表では、利用開始にあたり臨床評価と試用を行い、試用後に医師の処方を受けた利用者向けに個別適合・製造し、個別訓練を経て引き渡す。",
+    "url": "https://physicalainews.jp/news/wandercraft-no-kojinyou-gaikotsu-kaku-eve-fda-no-hanbai-kyok-3a3f84",
+    "pass": 3
+   },
+   {
+    "quote": "WanderCraft — The Adventure Is Everywhere — WanderCraft is a Minecraft Creator SMP and community of dreamers, adventurers, and world builders. Come explore content, meet the creators, and join the community.",
+    "url": "https://playwandercraft.com/",
+    "pass": 3
+   },
+   {
+    "quote": "WandercraftはSimcenter Madymoを使用して、外骨格の1回の設計反復に... — Wandercraftは、人体を正確に再現し、転倒時にエアバッグが人体をどれだけ守れるかを予測できる、より高速なソリューションを必要としていました。",
+    "url": "https://resources.sw.siemens.com/ja-JP/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "About us | Wandercraft — A dream turned into a purpose. Wandercraft builds self-balancing exoskeletons and humanoid robots so people can do what they can’t.",
+    "url": "https://en.wandercraft.eu/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft - LinkedIn — We're hiring worldwide! https://wandercraft.welcomekit.co/ At Wandercraft, we believe movement is freedom. Since 2012, our mission has been simple but bold: restore mobility where it’s been...",
+    "url": "https://jp.linkedin.com/company/wandercraft",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft | Self-balancing exoskeletons and humanoid robots — Our self-balancing gait technology sits inside every product we ship, from rehabilitation to industry. Taken by real users, and every step trains the AI that powers our robots. Whether that day is spent in therapy, on the production line, or at home.",
+    "url": "https://en.wandercraft.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Wandercraft achieves crutchless, dynamic walking ... — Wandercraft (Medical Devices) partnered with SolidWorks (Information Technology and Services) to solve key challenges. \"Wandercraft - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/solidworks/case-study/wandercraft-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Wandercraft Studio — Case Studies - Wandercraft Studio Case Studies",
+    "url": "https://wandercraft.studio/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft Publishes First Case Study of Exoskeleton Use in ... — Paris, France (July 31, 2025) – Wandercraft, the global leader in self-balancing robotic exoskeletons, today announced the release of a new case study on the use of the Atalante X exoskeleton in long-term care.",
+    "url": "https://www.wandercraft.eu/articles/wandercraft-publishes-first-case-study-of-exoskeleton-use-in-long-term-care-new-results-from-the-walk-as-a-service-waas-program",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft uses Simcenter Madymo to save three days of ... — Thanks to simulation that made the first device possible, Wandercraft will continue to make use of it as they improve future products. “We’ve achieved the first target of getting patients out of wheelchairs,” says Expert.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Wandercraft Uses Software & Services — Explore case studies featuring Wandercraft as the customer — learn how vendors and partners helped Wandercraft solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/wandercraft",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft Revenue, Funding & Valuation - prospeo.io — Wandercraft has raised a total of $147,400,000 across 3 funding rounds. This investment has helped the company grow and expand its operations.",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft - 2026 Company Profile, Team, Funding ... - TracxnWandercraft – Funding, Acquisitions & Key Rivals – 2026Wandercraft 2026 Company Profile: Valuation, Funding ...Wandercraft revenue, results and funding - alion.ioWandercraft Stock Price, Funding, Valuation, Revenue ...Wandercraft: Funding & valuation — Jun 6, 2026 · Wandercraft is a series D company based in Paris (France), founded in 2",
+    "url": "https://tracxn.com/d/companies/wandercraft/__gx_83VxHDkEsbamKM11AAMTg9f9EM9lhbVdOhvdfohg",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft – Funding, Acquisitions & Key Rivals – 2026 — Discover Wandercraft's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/wandercraft",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft 2026 Company Profile: Valuation, Funding ...Wandercraft revenue, results and funding - alion.ioWandercraft Stock Price, Funding, Valuation, Revenue ...Wandercraft: Funding & valuation — Aug 31, 2026 · Information on valuation, funding, cap tables, investors, and executives for Wandercraft. Use the PitchBook Platform to explore the full profile. Nov 21, 2026 · Wandercraft Exoskeletons &",
+    "url": "https://pitchbook.com/profiles/company/125909-83",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft revenue, results and funding - alion.io — Nov 21, 2026 · Wandercraft Exoskeletons & Wearable Robotics · Humanoid Robots 24 open roles Paris, France Founded in 2012 200+ people wandercraft.eu View 24 jobs Follow Wandercraft Exoskeletons & Wearable Robotics · Humanoid Robots Rounds and grants How to cite",
+    "url": "https://alion.io/company/wandercraft/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "French Tech's \"Wandercraft\" announces \"Atalante X ... May 15, 2022 · Paris-based startup Wandercraft announced on April 14 the new exoskeleton \"Atalante X,\" the successor to the Atalante. Launched in 2019 after several years of development, it helps support gait relearning while reducing the workload of medical staff.",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "フレンチテックの”Wandercraft”、リハビリテーション用外骨格「Atalan... May 15, 2022 · パリのスタートアップ企業であるWandercraft社は、4月14日、Atalanteの後継となる新しい外骨格「Atalante X」を発表した。 数年の開発期間を経て2019年に発売され、医療スタッフの業務を軽減しながら歩行の再習得を支援します。",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "French Tech's \"Wandercraft\" Announces \"Atalante X\" Rehabilitation Exoskeleton｜Atsu 戦略コンサルタント（元MBB面接官）",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "French Tech's \"Wandercraft\" Announces \"Atalante X\" Rehabilitation Exoskeleton",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Atsu 戦略コンサルタント（元MBB面接官）",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Wandercraft\" has improved its",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "self-balancing walking exoskeleton dedicated to rehabilitation",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "based on feedback from medical institutions. More robust, more humanoid... the goal is to increase acceptance by practitioners and patients.",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On April 14, Paris-based startup Wandercraft announced the",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "new exoskeleton \"Atalante X,\" the successor to Atalante",
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "フレンチテックの”Wandercraft”、リハビリテーション用外骨格「Atalante X」を発表｜Atsu 戦略コンサルタント（元MBB面接官）",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   },
+   {
+    "quote": "フレンチテックの”Wandercraft”、リハビリテーション用外骨格「Atalante X」を発表",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   },
+   {
+    "quote": "Atsu 戦略コンサルタント（元MBB面接官）",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   },
+   {
+    "quote": "”Wandercraft”は、医療機関からのフィードバックにより、",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   },
+   {
+    "quote": "リハビリテーション専用の自己バランス型歩行外骨格を改良",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   },
+   {
+    "quote": "しました。より重厚に、よりヒューマノイドに...目的は、開業医や患者さんへの受容性を高めることです。",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   },
+   {
+    "quote": "パリのスタートアップ企業であるWandercraft社は、4月14日、",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   },
+   {
+    "quote": "Atalanteの後継となる新しい外骨格「Atalante X」を発表",
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "WanderCraft (@WanderCraftSmp) / Posts / X WanderCraft Season 4 is a go !! Don't have many screenshots but we'll be taking some over the days... 👀",
+    "url": "https://x.com/WanderCraftSMP",
+    "pass": 3
+   },
+   {
+    "quote": "Sara Elliott (@wandercraft) / X I love to record memories, take photographs, ponder, walk trails, make messes, be outside. I try to combine that all and make creative journals to share over at Detroit wandercraft.blogspot.com Joined May 2010 54Following 14Followers Mention Follow",
+    "url": "https://x.com/Wandercraft",
+    "pass": 3
+   },
+   {
+    "quote": "\"#Wandercraft\" - Results on X | Live Posts & Updates Results for \"#Wandercraft\" on X (Twitter). Find the latest posts, discussions, and updates about #Wandercraft. 20 results found.",
+    "url": "https://x.com/hashtag/Wandercraft",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft on X: \"What does Caroline love most about walking ... What does Caroline love most about walking in Eve? ️ Human connection. Eve by Wandercraft. Available September 17th. 🎥 Launch event: https://t.co/CktTUK2GOT",
+    "url": "https://x.com/WandercraftHQ/status/2094805375857954976",
+    "pass": 3
+   },
+   {
+    "quote": "WanderCraft (@WanderCraftSmp) / Posts / X Aug 3, 2022 · WanderCraft Season 4 is a go !! Don't have many screenshots but we'll be taking some over the days... 👀",
+    "url": "https://x.com/WanderCraftSMP",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Wandercraft - LinkedIn About us We're hiring worldwide! https://wandercraft.welcomekit.co/ At Wandercraft, we believe movement is freedom.",
+    "url": "https://www.linkedin.com/company/wandercraft/",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft Technologies - LinkedIn Wandercraft is an AI-powered, API-first infrastructure platform for travel - bringing the complexity of global travel supply into one intelligent tech stack.",
+    "url": "https://www.linkedin.com/company/wandercraft-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Jean-Louis Constanza - Wandercraft | LinkedInVaibhav Puri Goswami - Building WanderCraft | LinkedInFabien Expert - Chief Technical Officer at Wandercraft | CTO ...Matthieu Masselin - Wandercraft | LinkedInWondercraft - LinkedIn · Expérience : Wandercraft · Formation : INSEAD · Lieu : Paris et périphérie · 500 relations ou plus sur LinkedIn. Consultez le profil de Jean-Louis Constanza sur LinkedIn,",
+    "url": "https://fr.linkedin.com/in/jeanlouisconstanza",
+    "pass": 3
+   },
+   {
+    "quote": "Vaibhav Puri Goswami - Building WanderCraft | LinkedInFabien Expert - Chief Technical Officer at Wandercraft | CTO ...Matthieu Masselin - Wandercraft | LinkedInWondercraft - LinkedIn 1 day ago · Building WanderCraft · Technology leader and product engineering executive with two decades of experience building scalable software products, shaping technology strategy, and leading... Doctor in bio-insp",
+    "url": "https://in.linkedin.com/in/vaibhavgoswami",
+    "pass": 3
+   },
+   {
+    "quote": "Matthieu Masselin - Wandercraft | LinkedInWandercraft | Self-balancing exoskeletons and humanoid robotsWandercraft Management Team | Org Chart - RocketReachMatthieu Masselin - CEO @ Wandercraft - Crunchbase Person Profile3min Insights Wandercraft - YouTubeWandercraft CEO, Founder, Key Executive Team, Board of ... Wandercraft lève 4M€ pour son tour de table \"Series A\" Wandercraft lève 4 millions d'",
+    "url": "https://www.linkedin.com/in/matthieu-masselin-64585537",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Wandercraft | Paris - FacebookWandercraft - Facebookwandercraft - FacebookWandercraft - FacebookWandercraft on Reels - FacebookWandercraft - Meet Eve. A self-balancing ... - FacebookThe Wandercraft exoskeleton is designed to move hands-free ... At Wandercraft, we're ready to scale thanks to years of experience, solid technological foundations, and our partnership with Renault Group. We believe tha",
+    "url": "https://www.facebook.com/wandercraft.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft - Facebook Wandercraft was born when we, (Jamie and Naé), longtime friends and creative companions, dreamed up a mobile craft workshop that brings creativity to you. Over the past nine years, we've painted, crafted, and laughed together, and now we’re channeling that shared passion into something magical.",
+    "url": "https://www.facebook.com/p/Wandercraft-61578145183249/",
+    "pass": 3
+   },
+   {
+    "quote": "wandercraft - Facebook Oct 23, 2019 · Today is the day... say hello to wandercraft and its brand-new website! wandercraft is an extension of my love for travel, trip planning, list making, and creating creative content.",
+    "url": "https://www.facebook.com/wandercraftco/",
+    "pass": 3
+   },
+   {
+    "quote": "Wandercraft - Facebook Woooosh! Like a dandelion floof drifting on a breeze, our journey began with a simple idea & took flight with joy. Wandercraft-wandering through our community, bringing crafts, connection, & good times your way. We can’t wait to get carried away with you! Follow",
+    "url": "https://www.facebook.com/people/Wandercraft/61578145183249/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wandercraft.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wandercraft.eu/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wandercraft.eu/form",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/6a5e1730e4dc3d8a81f2d73d/6a5e1a89bb33f24b18c90898_logos-and-brand-logo-wandercraft.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6a5e1730e4dc3d8a81f2d73d/6abebd2dd222cbb1b64c4007_home-news-1-wandercraft-acquires-ekso-43-v3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://therapist-x.jp/articles/ai-news-20261007",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://humanoidapac.ai/article-wandercraft-calvin40-customers-2026-jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/ja-JP/case-study-wandercraft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remio.ai/ja/post/wandercraft-ekso-bionics-acquisition-turns-former-rivals-into-one-exoskeleton-ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://playwandercraft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/ja-JP/case-study-wandercraft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wandercraft.eu/about-us",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/wandercraft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/solidworks/case-study/wandercraft-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://wandercraft.studio/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.minecraft.net/en-us/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/wandercraft-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/wandercraft/__gx_83VxHDkEsbamKM11AAMTg9f9EM9lhbVdOhvdfohg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/wandercraft",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/125909-83",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tom_mba/n/na259e24998cb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/WanderCraftSMP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Wandercraft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Wandercraft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/WandercraftHQ/status/2094805375857954976",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/wandercraft/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/wandercraft-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/jeanlouisconstanza",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/vaibhavgoswami",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wandercraft.eu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Wandercraft-61578145183249/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wandercraftco/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Wandercraft/61578145183249/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/matthieu-masselin-64585537",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/WanderCraftSMP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Wandercraft",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wandercraft",
+   "results": [
+    "https://www.wandercraft.eu/",
+    "https://www.wandercraft.eu/articles/wandercraft-personal-exoskeleton-ai",
+    "https://en.wandercraft.eu/about-us",
+    "https://playwandercraft.com/",
+    "https://en.wandercraft.eu/eve",
+    "https://www.linkedin.com/company/wandercraft/",
+    "https://www.youtube.com/@Wandercraft_exo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wandercraft 日本 導入",
+   "results": [
+    "https://therapist-x.jp/articles/ai-news-20261007",
+    "https://humanoidapac.ai/article-wandercraft-calvin40-customers-2026-jp.html",
+    "https://resources.sw.siemens.com/ja-JP/case-study-wandercraft/",
+    "https://www.remio.ai/ja/post/wandercraft-ekso-bionics-acquisition-turns-former-rivals-into-one-exoskeleton-ja",
+    "https://physicalainews.jp/news/wandercraft-no-kojinyou-gaikotsu-kaku-eve-fda-no-hanbai-kyok-3a3f84",
+    "https://therapist-x.jp/articles/ai-news-20261009",
+    "https://robohorizon.com/ja/news/2026/03/renault-humanoid-robots-factory/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wandercraft 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.ssyglobal.com/registered-offices",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wandercraft Japan",
+   "results": [
+    "https://playwandercraft.com/",
+    "https://resources.sw.siemens.com/ja-JP/case-study-wandercraft/",
+    "https://en.wandercraft.eu/about-us",
+    "https://jp.linkedin.com/company/wandercraft",
+    "https://en.wandercraft.eu/",
+    "https://www.wandercraft.eu/articles/wandercraft-personal-exoskeleton-ai",
+    "https://techcrunchjapan.com/2022/01/21/2022-01-19-french-robotic-exoskeleton-maker-eyes-us-expansion-courtesy-of-a-45m-series-c/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wandercraft manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/solidworks/case-study/wandercraft-customer-case-study",
+    "https://wandercraft.studio/case-studies/",
+    "https://www.wandercraft.eu/articles/wandercraft-publishes-first-case-study-of-exoskeleton-use-in-long-term-care-new-results-from-the-walk-as-a-service-waas-program",
+    "https://resources.sw.siemens.com/en-US/case-study-wandercraft/",
+    "https://www.casestudies.com/customer/wandercraft",
+    "https://www.wandercraft.eu/articles/wandercrafts-atalante-x-enables-significant-gait-improvements-in-post-stroke-gait-rehabilitation-in-new-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/solidworks_wandercraft_544169.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wandercraft white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.minecraft.net/en-us/partner",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wandercraft founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/wandercraft-revenue",
+    "https://tracxn.com/d/companies/wandercraft/__gx_83VxHDkEsbamKM11AAMTg9f9EM9lhbVdOhvdfohg",
+    "https://compworth.com/company/wandercraft",
+    "https://pitchbook.com/profiles/company/125909-83",
+    "https://alion.io/company/wandercraft/financials",
+    "https://www.cbinsights.com/company/wandercraft/financials",
+    "https://alion.io/company/wandercraft/funding"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Wandercraft",
+   "results": [
+    "https://note.com/mainichi_ai_new/n/ncd75a844f174?hl=en",
+    "https://note.com/tom_mba/n/na259e24998cb?hl=en",
+    "https://note.com/tom_mba/n/na259e24998cb",
+    "https://note.com/fab_kanano",
+    "https://note.com/kai_claudecode/n/na1827351a027?hl=en",
+    "https://note.com/mainichi_ai_new/n/ncd75a844f174",
+    "https://note.com/kai_claudecode/n/na1827351a027"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Wandercraft",
+   "results": [
+    "https://x.com/WanderCraftSMP",
+    "https://x.com/Wandercraft",
+    "https://x.com/hashtag/Wandercraft",
+    "https://x.com/WandercraftHQ/status/2094805375857954976",
+    "https://x.com/Tsubaki38157877/status/2098227345861861635",
+    "https://x.com/wondercraft_ai",
+    "https://x.com/WonderCraftRB"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Wandercraft",
+   "results": [
+    "https://www.linkedin.com/company/wandercraft/",
+    "https://www.linkedin.com/company/wandercraft-technologies",
+    "https://fr.linkedin.com/in/jeanlouisconstanza",
+    "https://in.linkedin.com/in/vaibhavgoswami",
+    "https://fr.linkedin.com/in/fabien-expert-b51aa735",
+    "https://www.linkedin.com/in/matthieu-masselin-64585537",
+    "https://www.linkedin.com/company/wondercraftai"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Wandercraft",
+   "results": [
+    "https://www.facebook.com/wandercraft.eu/",
+    "https://www.facebook.com/p/Wandercraft-61578145183249/",
+    "https://www.facebook.com/wandercraftco/",
+    "https://www.facebook.com/people/Wandercraft/61578145183249/",
+    "https://www.facebook.com/61578145183249/videos/1496145665574544/",
+    "https://www.facebook.com/wandercraft.eu/posts/meet-eve-a-self-balancing-personal-exoskeleton-built-for-people-living-with-seve/1742756603903123/",
+    "https://www.facebook.com/MarceTurnage/videos/wandercraft-exoskeleton/1530361935086500/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wandercraft note 社長",
+   "results": [
+    "https://www.wandercraft.eu/articles/izon-exclusive-interview-with-wandercraft-ceo-matthieu-masselin",
+    "https://www.linkedin.com/in/matthieu-masselin-64585537",
+    "https://en.wandercraft.eu/",
+    "https://rocketreach.co/wandercraft-management_b5edac18f42e7f89",
+    "https://www.crunchbase.com/person/matthieu-masselin",
+    "https://www.youtube.com/watch?v=dpIdmN3Uizk",
+    "https://www.cbinsights.com/company/wandercraft/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wandercraft X 投稿",
+   "results": [
+    "https://x.com/WanderCraftSMP",
+    "https://x.com/Wandercraft",
+    "https://www.wandercraft.eu/",
+    "https://playwandercraft.com/",
+    "https://www.youtube.com/@WanderCraftWM",
+    "https://en.wandercraft.eu/atalante",
+    "https://www.wandercraft.eu/articles/wandercraft-showcases-advancements-in-rehabilitation-with-atalante-x-at-rehabweek-2025"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部40頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部40頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部40頁・検索13回）"
+ }
+}

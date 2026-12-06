@@ -1,0 +1,406 @@
+{
+ "name": "Koninklijke Begeer B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T14:49:35.577159+00:00",
+ "official_url": "https://begeer.nl/",
+ "identified_by": "search:ddgs:google:Koninklijke Begeer B.V. 株式会社",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Wie een bezoek brengt aan Koninklijke Begeer ontdekt dat traditie en ambacht er nog steeds een belangrijke plaats innemen. De exclusieve aard van de producten van Koninklijke Begeer vereisen nu eenmaal zorg en vakmanschap.",
+    "url": "https://begeer.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Lees meer over het productieproces",
+    "url": "https://begeer.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "🏅 Een week na de Amsterdam Marathon kijken wij met trots terug op een prachtig evenement. Afgelopen weekend stonden duizenden...",
+    "url": "https://begeer.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Locatie: Zeist Aantal uren: full- en parttime is beide bespreekbaar Salarisindicatie: vanaf € 2500 op basis van een fulltime contract...",
+    "url": "https://begeer.nl/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "B.V. Koninklijke Van Kempen & Begeer Company Profile ...BV Koninklijke Van Kempen & Begeer - Company Profile and NewsPenningen & Eremedailles - Koninklijke BegeerHome - Royal van Kempen & BegeerKoninklijke Begeer B.V. :: Netherlands :: OpenCorporates — Find company research, competitor information, contact details & financial data for B.V. Koninklijke Van Kempen & Begeer of Wateringen, Zuid-Hollan",
+    "url": "https://www.dnb.com/business-directory/company-profiles.bv_koninklijke_van_kempen__begeer.f78bd4f53ae1b9d2d5b3a2d9ce04d696.html",
+    "pass": 3
+   },
+   {
+    "quote": "Koninklijke Begeer B.V. - LinkedIn — Bij Koninklijke Begeer B.V. zijn wij er trots op dat onze medailles en trofeeën onderdeel mochten zijn van deze bijzondere prestatie. Van ontwerp tot eindproduct: achter iedere medaille en...",
+    "url": "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Koninklijke Begeer | Zeist - FacebookKoninklijke Begeer B.V.... - Koninklijke Begeer - FacebookKoninklijke Begeer - FacebookKoninklijke Begeer - FacebookKoninklijke Begeer BV is volop aan de... - Koninklijke BegeerAfgelopen zaterdag is het startschot... - Koninklijke BegeerKoninklijke Van Kempen & Begeer - Facebook Feb 28, 2024 · En daarnaast zijn ze gewoon in Nederland geproduceerd bij Koninklijk",
+    "url": "https://www.facebook.com/koninklijkebegeer/",
+    "pass": 3
+   },
+   {
+    "quote": "Koninklijke Begeer B.V.... - Koninklijke Begeer - Facebook Jun 21, 2014 · Koninklijke Begeer B.V. Dochtermaatschappij van Van Veluw Beheer B.V. Woudenbergseweg 19B 3707 HW ZEIST",
+    "url": "https://www.facebook.com/koninklijkebegeer/posts/koninklijke-begeer-bvdochtermaatschappij-van-van-veluw-beheer-bvwoudenbergseweg-/436064823202133/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Koninklijke Begeer B.V. - LinkedIn In 1858 werd ons het predicaat ‘Koninklijk’ verleend, dat heden ten dage nog steeds geldt. Sinds 2007 is Koninklijke Begeer gevestigd in Zeist.",
+    "url": "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://begeer.nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.bv_koninklijke_van_kempen__begeer.f78bd4f53ae1b9d2d5b3a2d9ce04d696.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2966954Z:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kpmg.com/in/en/services/kpmg-case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/maximizer-software_koninklijke-auping_50325.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://danielrosslawfirm.com/2025/10/06/white-labeling-for-manufacturers-and-resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/koninklijke-van-kempen-begeer/ge6kcq9gnn0fowimx",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/bv-koninklijke-van-kempen--begeer/425355755",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/bv-koninklijke-van-kempen-begeer-profile_b5c4535ef42e0ded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/123784-30",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/koninklijkebegeer/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/koninklijkebegeer/posts/koninklijke-begeer-bvdochtermaatschappij-van-van-veluw-beheer-bvwoudenbergseweg-/436064823202133/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Koninklijke Begeer B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社Koninklijke Begeer B.V.",
+   "results": [
+    "https://begeer.nl/",
+    "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "https://www.dnb.com/business-directory/company-profiles.bv_koninklijke_van_kempen__begeer.f78bd4f53ae1b9d2d5b3a2d9ce04d696.html",
+    "https://begeer.nl/ons-bedrijf/",
+    "https://www.bloomberg.com/profile/company/2966954Z:NA",
+    "https://www.kompass.com/z/nl/c/koninklijke-begeer-b-v/nl248599/",
+    "http://www.kempen-begeer.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koninklijke Begeer B.V. 株式会社",
+   "results": [
+    "https://begeer.nl/",
+    "https://www.bloomberg.com/profile/company/2966954Z:NA",
+    "https://begeer.nl/producten/",
+    "https://www.dnb.com/business-directory/company-profiles.bv_koninklijke_van_kempen__begeer.f78bd4f53ae1b9d2d5b3a2d9ce04d696.html",
+    "https://gb.kompass.com/c/koninklijke-begeer-b-v/nl248599/",
+    "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "http://www.kempen-begeer.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koninklijke Begeer B.V. 日本 導入",
+   "results": [
+    "https://begeer.nl/",
+    "https://www.dnb.com/business-directory/company-profiles.bv_koninklijke_van_kempen__begeer.f78bd4f53ae1b9d2d5b3a2d9ce04d696.html",
+    "https://www.bloomberg.com/profile/company/2966954Z:NA",
+    "https://begeer.nl/producten/penningen-eremedailles/",
+    "https://royalvankempenenbegeer.com/en-int",
+    "https://opencorporates.com/companies/nl/27117211",
+    "http://www.kempen-begeer.nl/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koninklijke Begeer B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koninklijke Begeer B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Koninklijke Begeer B.V. manufacturing customer case study",
+   "results": [
+    "https://begeer.nl/",
+    "https://kpmg.com/in/en/services/kpmg-case-studies.html",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/maximizer-software_koninklijke-auping_50325.pdf",
+    "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "https://www.exidegroup.com/eu/en/document/koninklijke-dekker-case-study",
+    "https://opencorporates.com/companies/nl/27117211",
+    "https://www.factbird.com/resources/case-studies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koninklijke Begeer B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://danielrosslawfirm.com/2025/10/06/white-labeling-for-manufacturers-and-resellers/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://opengear.com/partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koninklijke Begeer B.V. founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/koninklijke-van-kempen-begeer/ge6kcq9gnn0fowimx",
+    "https://www.zoominfo.com/c/bv-koninklijke-van-kempen--begeer/425355755",
+    "https://rocketreach.co/bv-koninklijke-van-kempen-begeer-profile_b5c4535ef42e0ded",
+    "https://pitchbook.com/profiles/company/123784-30",
+    "https://www.dnb.com/business-directory/company-profiles.bv_koninklijke_van_kempen__begeer.f78bd4f53ae1b9d2d5b3a2d9ce04d696.html",
+    "https://mergr.com/company/b-v-koninklijke-van-kempen-begeer",
+    "https://acquirezy.com/organization/bv-koninklijke-van-kempen-and-begeer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Koninklijke Begeer B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Koninklijke Begeer B.V.",
+   "results": [
+    "https://x.com/HBegeer",
+    "https://x.com/jnbarrot/status/2124491108008833414",
+    "https://x.com/hawkblogger/status/2127457087718666377",
+    "https://x.com/Marcel_LJ/status/2127080020673769498",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496",
+    "https://x.com/Bidaultfabrice/status/2111490756586185089"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Koninklijke Begeer B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Koninklijke Begeer B.V.",
+   "results": [
+    "https://www.facebook.com/koninklijkebegeer/",
+    "https://www.facebook.com/koninklijkebegeer/posts/koninklijke-begeer-bvdochtermaatschappij-van-van-veluw-beheer-bvwoudenbergseweg-/436064823202133/",
+    "https://www.facebook.com/koninklijkebegeer/posts/1646380328837237/",
+    "https://www.facebook.com/koninklijkebegeer/menu/",
+    "https://www.facebook.com/koninklijkebegeer/posts/862629440545667/",
+    "https://www.facebook.com/koninklijkebegeer/posts/afgelopen-zaterdag-is-het-startschot-gegeven-voor-de-viering-van-75-jaar-vrijhei/1571634352978502/",
+    "https://www.facebook.com/Koninklijke-Van-Kempen-Begeer-1418836555021577/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koninklijke Begeer B.V. note 社長",
+   "results": [
+    "https://begeer.nl/",
+    "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "https://kr.kompass.com/c/koninklijke-begeer-bv/nl248599/",
+    "https://opencorporates.com/companies/nl/27117211",
+    "https://nl.linkedin.com/in/walter-de-vroege-5b0a3621",
+    "https://begeer.nl/ons-bedrijf/",
+    "https://ie.kompass.com/c/koninklijke-begeer-bv/nl248599/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koninklijke Begeer B.V. X 投稿",
+   "results": [
+    "https://begeer.nl/",
+    "https://begeer.nl/contact/",
+    "https://www.linkedin.com/company/koninklijke-begeer-b-v",
+    "https://en.numista.com/catalogue/mint.php?id=4845",
+    "https://opencorporates.com/companies/nl/27117211",
+    "https://www.dnb.com/business-directory/company-profiles.bv_koninklijke_van_kempen__begeer.f78bd4f53ae1b9d2d5b3a2d9ce04d696.html",
+    "http://www.kempen-begeer.nl/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索15回）"
+ }
+}

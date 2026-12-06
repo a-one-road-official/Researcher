@@ -1,0 +1,493 @@
+{
+ "name": "Merford Holding B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T14:22:46.044501+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Merford is a Dutch company with 70 years of experience in delivering high-performance solutions in the fields of specialized doors, noise control, and room acoustics. From its Dutch production facility, the company develops and manufactures tailored solutions that are used in demanding environments worldwide.",
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "A key innovation within Merford’s portfolio is Merford Inside, a concept focused on reducing product noise at the source. This approach contributes to quieter, safer, and more efficient working environments, particularly in settings where noise reduction is critical for both operational performance and user comfort.",
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "The company also offers advanced room acoustics solutions that optimize sound quality within interior spaces. These solutions enhance speech intelligibility, concentration, and overall acoustic comfort in control rooms, technical spaces, and other professional environments where clarity and focus are essential.",
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "With an integrated approach covering engineering, manufacturing, and project execution, Merford delivers customized, turnkey solutions tailored to specific client requirements. Its in-house expertise ensures high levels of quality control, flexibility, and innovation throughout the entire process.",
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Through its long-standing experience, strong technical capabilities, and continuous innovation, Merford is well positioned to contribute to sectors where acoustic performance, safety, and reliability are critical. Its solutions support complex and high-demand environments where precision, discretion, and robustness are key requirements.",
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "With an integrated approach covering engineering, manufacturing, and project execution, Merford delivers customized, turnkey solutions tailored to specific client requirements. Its in-house expertise ensures high levels of quality control, flexibility, and innovation throughout the entire process.",
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "In addition, Merford is a specialist in noise control solutions, including acoustic enclosures, silencers, and custom-engineered barriers. These systems help reduce sound emissions from equipment and installations, supporting compliance with strict environmental and operational standards.",
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Merford Holding b.v. - detail.de — Merford Holding b.v. Company expertise Doors and gates Merford Holding b.v.",
+    "url": "https://www.detail.de/en/73658/merford-holding-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Merford Holding B.V. - NIDV — With an integrated approach covering engineering, manufacturing, and project execution, Merford delivers customized, turnkey solutions tailored to specific client requirements. Its in-house expertise ensures high levels of quality control, flexibility, and innovation throughout the entire process.",
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Merford Holding b.v.: Company Profile, Ownership & M&A ... — Merford Holding b.v. company profile with ownership history, M&A activity, investors, and available advisor relationships. Explore acquisitions, exits, and deal involvement.",
+    "url": "https://mergr.com/company/merford-holding-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Merford Information - RocketReachMerford Holding b.v. - Crunchbase Company Profile & FundingMerford Holding b.v. - Financial Details - CrunchbaseMerford Holding BV - Company Profile and News - Bloomberg MarketsMerford Holding Bv 23057853 - datocapital.nl — Merford is an Industrial Machinery Manufacturing, Architecture, Engineering & Design, and Construction company located in Gorinchem, Zuid-Holla",
+    "url": "https://rocketreach.co/merford-profile_b5c270bcf42e0ef3",
+    "pass": 3
+   },
+   {
+    "quote": "Merford Holding b.v. - Crunchbase Company Profile & Funding — Merford Holding is a specialist in industrial noise control, is launching in the UK with the aim of significantly reducing noise pollution.",
+    "url": "https://www.crunchbase.com/organization/merford-holding-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Merford Holding b.v. - Financial Details - Crunchbase — Merford Holding is a specialist in industrial noise control, is launching in the UK with the aim of significantly reducing noise pollution.",
+    "url": "https://www.crunchbase.com/organization/merford-holding-b-v/financial_details",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.detail.de/en/73658/merford-holding-b-v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merford.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/merford",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/simscale/case-study/merford-acoustic-and-thermal-design-of-transformer-enclosures",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.merford.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://source.thenbs.com/en/gb/manufacturer/merford/bDbFDLJWQVXMHXpHHqk3Wy/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/reseller-programmes/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infor.com/partners/find-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/merford-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/merford-holding-bv/359135327",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/merford-profile_b5c270bcf42e0ef3",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/merford-holding-b-v",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Merford Holding B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.merford.com/en",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/merford-holding-b-v-gorinchem-23057853-000016981235",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://www.merford.com/nl"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Merford Holding B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://discovery.patsnap.com/company/merford-holding/",
+    "https://www.datocapital.nl/companies/Merford-Holding-Bv.html",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://www.merford.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. 株式会社",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://www.merford.com/en",
+    "https://discovery.patsnap.com/company/merford-holding/",
+    "https://www.datocapital.nl/companies/Merford-Holding-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｍｅｒｆｏｒｄ　Ｈｏｌｄｉｎｇ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.merford.com/en",
+    "https://www.creditsafe.com/business-index/en-gb/company/merford-holding-bv-nl01155046",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://craft.co/merford-holding-b-v",
+    "https://www.zoominfo.com/c/merford-holding-bv/359135327"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MerfordHoldingB.V.",
+   "results": [
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.merford.com/en",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://www.creditsafe.com/business-index/en-gb/company/merford-holding-bv-nl01155046",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/merford-holding-b-v-gorinchem-23057853-000016981235"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://www.merford.com/en",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://www.merford.com/en/about-merford",
+    "https://discovery.patsnap.com/company/merford-holding/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. 日本",
+   "results": [
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.merford.com/en",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://www.merford.com/en/about-merford",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://discovery.patsnap.com/company/merford-holding/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. K.K.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://www.merford.com/en",
+    "https://discovery.patsnap.com/company/merford-holding/",
+    "https://www.datocapital.nl/companies/Merford-Holding-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Merford Holding B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.grifols.com/en/japan",
+    "https://www.benichu.com/network/group_overseas/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://www.merford.com/en",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://www.merford.com/en/about-merford",
+    "https://discovery.patsnap.com/company/merford-holding/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/merford",
+    "https://www.casestudies.com/company/simscale/case-study/merford-acoustic-and-thermal-design-of-transformer-enclosures",
+    "https://www.merford.com/en",
+    "https://source.thenbs.com/en/gb/manufacturer/merford/bDbFDLJWQVXMHXpHHqk3Wy/case-studies",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://resato-waterjet.com/en/references/merford/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/conbit_merford_851481.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.greatpartners.net/reseller-channel/reseller-programmes/",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.infor.com/partners/find-a-partner",
+    "https://danielrosslawfirm.com/2025/10/06/white-labeling-for-manufacturers-and-resellers/",
+    "https://bluelynx.com/job-description/uncategorized/what-is-the-difference-between-a-reseller-agreement-and-a-white-label-partnership/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/merford-revenue",
+    "https://www.zoominfo.com/c/merford-holding-bv/359135327",
+    "https://rocketreach.co/merford-profile_b5c270bcf42e0ef3",
+    "https://www.crunchbase.com/organization/merford-holding-b-v",
+    "https://www.crunchbase.com/organization/merford-holding-b-v/financial_details",
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.datocapital.nl/companies/Merford-Holding-Bv.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Merford Holding B.V.",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tag/ゴジラ‑0.0",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/tag/みいちゃんと山田さん",
+    "https://note.com/tag/わたしの知らない子どもたち",
+    "https://note.com/nosuke0607/n/n09d02c47e173",
+    "https://note.com/narumi/n/n5fa598e40140"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Merford Holding B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Merford Holding B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Merford Holding B.V.",
+   "results": [
+    "https://www.facebook.com/Metagro/videos/merford-cabins-is-now-metagro-after-a-successful-integration-we-are-stronger-tha/3592847437599830/",
+    "https://www.facebook.com/MerfordNL/",
+    "https://www.facebook.com/Merford-Noise-Control-BV-109182929154769/",
+    "https://www.facebook.com/portxgroup/videos/merford-now-metagro-cabins-has-long-established-themselves-as-a-leading-brand-of/953208549235284/",
+    "https://www.facebook.com/Metagro/videos/metagro-bv-has-launched-a-new-website-with-a-new-logo-this-is-due-to-a-restructu/622864725004219/",
+    "https://www.facebook.com/MerfordNL/videos/merford-shaping-sound/606603710283065/",
+    "https://www.facebook.com/MerfordNL/posts/-from-8-to-11-july-the-30th-international-congress-on-sound-and-vibration-will-t/894982192626764/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://rocketreach.co/merford-holding-bv-management_b7d2da0ec0e07a0a",
+    "https://www.datocapital.nl/companies/Merford-Holding-Bv.html",
+    "https://mergr.com/company/merford-holding-b-v",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://nl.linkedin.com/in/rjterhorst"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merford Holding B.V. X 投稿",
+   "results": [
+    "https://x.com/Merford",
+    "https://x.com/MerfordCabins",
+    "https://www.bloomberg.com/profile/company/2380379D:NA",
+    "https://www.merford.com/en",
+    "https://www.detail.de/en/73658/merford-holding-b-v",
+    "https://www.nidv.eu/en/industry-guide/merford-holding-b-v/",
+    "https://www.merford.com/en/about-merford"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

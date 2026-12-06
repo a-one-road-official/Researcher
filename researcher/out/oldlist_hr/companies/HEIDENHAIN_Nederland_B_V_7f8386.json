@@ -1,0 +1,517 @@
+{
+ "name": "HEIDENHAIN Nederland B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AUMS不適合",
+ "researched_at": "2026-12-06T14:16:27.998382+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HEIDENHAIN Netherlands - LinkedIn Dit is het lokale LinkedIn profiel van HEIDENHAIN NEDERLAND B.V., met het hoofdkantoor in Ede.",
+    "url": "https://www.linkedin.com/company/heidenhain-nederland-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Jaap Bazuin - Managing Director bij HEIDENHAIN NEDERLAND BV ...Besturingen, encoders en digitale uitlezingen HEIDENHAINHEIDENHAIN Netherlands - LinkedInPaul Venema - Account Manager Machine Tools at HEIDENHAIN ...HEIDENHAIN Netherlands Information - RocketReachHeidenhain Nederland B.V. | Company.info Managing Director bij HEIDENHAIN NEDERLAND BV · Ervaring: HEIDENHAIN NEDERLAND BV · Locatie: Breda",
+    "url": "https://nl.linkedin.com/in/jaap-bazuin",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Heidenhain Nederland B.V. - Facebook Heidenhain Nederland B.V.",
+    "url": "https://www.facebook.com/Heidenhain-Nederland-BV-583053398424472/",
+    "pass": 3
+   },
+   {
+    "quote": "HDW Nederland | Heinenoord - FacebookHeidenhain - FacebookHeidenhain Corporation | Schaumburg IL - FacebookJNB Nederland BV - FacebookSylvia van den Top-Manuputty - Facebook Nov 20, 2026 · HDW Nederland, Heinenoord. 156 followers · 1 talking about this · 4 were here. Importeur van kwaliteit hoogwerkers, verreikers en ruwterreinheftrucks. Meer dan 30 jaar ervaring in verkoop, reparatie,... Mar 27, ",
+    "url": "https://www.facebook.com/HDWNederland/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.heidenhain.co.jp/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heidenhain.nl/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heidenhain.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heidenhain.de/fileadmin/pdf/ja/Prospekte/PR_General_Catalog_ID350457_ja.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heidenhain.com/about-us/contact/heidenhain-around-the-world",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heidenhain.nl/over-ons/contact-1/heidenhain-wereldwijd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heidenhain.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heidenhain.nl/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/arends/case-study/heidenhain-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/heidenhain",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gebhardt-group.com/en/case-studies/case-study-heidenhain.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gb.gebhardt-group.com/case-studies/heidenhain.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.veeam.com/partners/find-a-partner.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://automation.honeywell.com/us/en/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/heidenhain-netherlands-profile_b5c81f26f42e1529",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/heidenhain-8f51",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/heidenhain-k-k-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/heidenhain-7f4d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/heidenhain-nederland-bv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Heidenhain-Nederland-BV-583053398424472/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HDWNederland/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/jaap-bazuin",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HEIDENHAIN Nederland B.V.",
+   "results": [
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.com/",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://www.heidenhain.nl/over-ons/contact",
+    "https://www.bloomberg.com/profile/company/0643952D:NA",
+    "https://fhi.nl/en/profiel/heidenhain-nederland-b-v/",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/heidenhain-nederland-b-v-ede-30066646-000015788830"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HEIDENHAIN Nederland B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/0643952D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://en.industryarena.com/heidenhain-nederland",
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.com/",
+    "https://www.heidenhain.nl/over-ons/contact-1/heidenhain-wereldwijd",
+    "https://www.linkedin.com/company/heidenhain-nederland-bv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. 株式会社",
+   "results": [
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.com/",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://www.bloomberg.com/profile/company/0643952D:NA",
+    "https://en.industryarena.com/heidenhain-nederland",
+    "https://www.heidenhain.nl/over-ons/contact/heidenhain-wereldwijd",
+    "https://dutchhts.nl/company/heidenhain-nederland/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＨＥＩＤＥＮＨＡＩＮ　Ｎｅｄｅｒｌａｎｄ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.nl/over-ons/contact/heidenhain-wereldwijd",
+    "https://en.industryarena.com/heidenhain-nederland",
+    "https://www.heidenhain.com/",
+    "https://www.linkedin.com/company/heidenhain-nederland-bv",
+    "https://prospeo.io/c/heidenhain-netherlands",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAINNederlandB.V.",
+   "results": [
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.us/",
+    "https://en.industryarena.com/heidenhain-nederland",
+    "https://www.heidenhain.com/",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://www.bloomberg.com/profile/company/0643952D:NA",
+    "https://www.linkedin.com/company/heidenhain-nederland-bv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. Japan",
+   "results": [
+    "https://www.heidenhain.com/about-us/contact/heidenhain-around-the-world",
+    "https://www.heidenhain.nl/over-ons/contact-1/heidenhain-wereldwijd",
+    "https://www.heidenhain.com/",
+    "https://www.heidenhain.co.jp/",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.us/about-us/heidenhain-around-the-world/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. 日本",
+   "results": [
+    "https://www.heidenhain.co.jp/",
+    "https://www.heidenhain.com/",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://www.heidenhain.co.jp/企業情報/お問い合わせ",
+    "https://jp.linkedin.com/company/heidenhain-nederland-bv",
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.nl/over-ons/contact-1/heidenhain-wereldwijd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. K.K.",
+   "results": [
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.nl/over-ons",
+    "https://www.heidenhain.com/",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://www.bloomberg.com/profile/company/0643952D:NA",
+    "https://en.industryarena.com/heidenhain-nederland",
+    "https://www.linkedin.com/company/heidenhain-nederland-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. 日本 導入",
+   "results": [
+    "https://www.heidenhain.co.jp/",
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.com/",
+    "https://www.heidenhain.de/fileadmin/pdf/ja/Prospekte/PR_General_Catalog_ID350457_ja.pdf",
+    "https://news.heidenhain.com/ja/工作機械",
+    "https://www.heidenhain.co.jp/企業情報/会社",
+    "https://semiconductor.heidenhain.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.kuehne-nagel.com/jp/company/local-contacts",
+    "https://www.parker.com/jp/ja/home.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. Japan",
+   "results": [
+    "https://www.heidenhain.com/about-us/contact/heidenhain-around-the-world",
+    "https://www.heidenhain.nl/over-ons/contact-1/heidenhain-wereldwijd",
+    "https://www.heidenhain.com/",
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.co.jp/",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://www.heidenhain.us/about-us/heidenhain-around-the-world/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/arends/case-study/heidenhain-customer-case-study",
+    "https://www.casestudies.com/customer/heidenhain",
+    "https://gebhardt-group.com/en/case-studies/case-study-heidenhain.html",
+    "https://gb.gebhardt-group.com/case-studies/heidenhain.html",
+    "https://www.heidenhain.us/application-stories/control-of-direct-high-speed-cutting/",
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.veeam.com/partners/find-a-partner.html",
+    "https://automation.honeywell.com/us/en/partners",
+    "https://www.google.com/",
+    "https://open.spotify.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/heidenhain-netherlands-profile_b5c81f26f42e1529",
+    "https://www.crunchbase.com/organization/heidenhain-8f51",
+    "https://prospeo.io/c/heidenhain-k-k-revenue",
+    "https://www.crunchbase.com/organization/heidenhain-7f4d",
+    "https://www.ampliz.com/company/heidenhain-nederland-bv/82579202",
+    "https://www.dnb.com/business-directory/company-profiles.heidenhain_nederland_bv.d552549fbf4195d09cc09659537f0dea.html",
+    "https://www.thecompanycheck.com/company/b/heidenhain/32d7fa1403354c0e8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HEIDENHAIN Nederland B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/keiga/n/n679dddf768cf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HEIDENHAIN Nederland B.V.",
+   "results": [
+    "https://x.com/hfi_bv",
+    "https://x.com/faureolivier/status/2125867593395216673",
+    "https://x.com/Metropoles/status/2122645962095014391",
+    "https://x.com/financialjuice/status/2118766217683247129",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/Prefet44/status/2118359120126316635",
+    "https://x.com/geocrises/status/2111435063967486411"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HEIDENHAIN Nederland B.V.",
+   "results": [
+    "https://www.linkedin.com/company/heidenhain-nederland-bv",
+    "https://nl.linkedin.com/company/heidenhain",
+    "https://nl.linkedin.com/company/heidenhain-numeric-eindhoven",
+    "https://de.linkedin.com/in/maria-meyer-3026b1146",
+    "https://nl.linkedin.com/in/bernard-heijs-2104684a",
+    "https://nl.linkedin.com/in/jaap-bazuin",
+    "https://www.linkedin.com/posts/heidenhain-nederland-bv_heidenhain-tncclub-tnc-activity-7091915435465420800-R0na"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HEIDENHAIN Nederland B.V.",
+   "results": [
+    "https://www.facebook.com/Heidenhain-Nederland-BV-583053398424472/",
+    "https://www.facebook.com/Heidenhain-Nederland-109822183989974/",
+    "https://www.facebook.com/HDWNederland/",
+    "https://www.facebook.com/pages/Heidenhain/108753492483046/",
+    "https://www.facebook.com/HEIDENHAINCorporation/",
+    "https://www.facebook.com/profile.php/?id=100091200706788",
+    "https://www.facebook.com/sylvia.vandentopmanuputty/photos/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. note 社長",
+   "results": [
+    "https://rocketreach.co/heidenhain-netherlands-management_b5c81f26f42e1529",
+    "https://nl.linkedin.com/in/jaap-bazuin",
+    "https://www.heidenhain.nl/",
+    "https://www.linkedin.com/company/heidenhain-nederland-bv",
+    "https://nl.linkedin.com/in/paul-venema",
+    "https://rocketreach.co/heidenhain-netherlands-profile_b5c81f26f42e1529",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/heidenhain-nederland-b-v-ede-30066646-000015788830"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HEIDENHAIN Nederland B.V. X 投稿",
+   "results": [
+    "https://www.heidenhain.nl/",
+    "https://www.heidenhain.com/",
+    "https://www.heidenhain.nl/hne",
+    "https://dutchhts.nl/company/heidenhain-nederland/",
+    "https://en.industryarena.com/heidenhain-nederland",
+    "https://www.linkedin.com/company/heidenhain-nederland-bv",
+    "https://www.facebook.com/Heidenhain-Nederland-BV-583053398424472/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

@@ -1,0 +1,497 @@
+{
+ "name": "Scharff Techniek B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T14:32:28.470669+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Bernard Scharff - Director Scharff Techniek BV stoomketels ...Scharff Techniek B.V. - Vraag & AanbodDas Familienunternehmen Scharff Techniek besteht 40 jahrenScharff Techniek B.v. - to Utrecht, Netherlands | Kompass — Director Scharff Techniek BV stoomketels, thermische olieketels, appendages · Ervaring: Scharff Techniek BV · Opleiding: EVO · Locatie: Utrecht · 482 connecties op LinkedIn. Bekijk h",
+    "url": "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "pass": 3
+   },
+   {
+    "quote": "Scharff Techniek B.V. - Vraag & Aanbod — Blader per categorie Anders (16) Gereedschappen en toebehoren (13) Handel/Groothandel in machines, apparaten en toebehoren voor industrie (19) Handel/Groothandel in metalen en metaalertsen (10) Handel/Groothandel overig (17) Kunststoffen vervaardiging (9) Lassen (3) Machine/apparatenbouw (25) Metaalproducten vervaardiging (41) Onderwijs/Opleidingen (0) Oppe",
+    "url": "https://www.vraagenaanbod.nl/bedrijf/scharff-techniek-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Scharff Techniek B.v. - to Utrecht, Netherlands | KompassContact opnemen | Scharff TechniekScharff Techniek BV - LinkedInBernard Scharff - Director Scharff Techniek BV stoomketels ...Scharff Techniek B.v. - to Utrecht, Netherlands | KompassScharff Techniek B.V. :: Netherlands :: OpenCorporates — Scharff Techniek B.V. (Boilers, Utrecht) Distributor • Importer Exporter 3543 AC Utrecht - Netherlands ",
+    "url": "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "pass": 3
+   },
+   {
+    "quote": "Bernard Scharff - Director Scharff Techniek BV stoomketels ...Scharff Techniek B.v. - to Utrecht, Netherlands | KompassScharff Techniek B.V. :: Netherlands :: OpenCorporates — Reliable condensate removal is essential for efficient steam systems. The ADCA FLT21 float and thermostatic steam trap provides continuous condensate discharge, automatic air venting, and durable... Activities - Scharff Tech",
+    "url": "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bernard Scharff - Director Scharff Techniek BV stoomketels ...Over Scharff Techniek | Specialist in stoomScharff Techniek Bv 30070772 - datocapital.nlBernard Scharff Email & Phone Number | Scharff Techniek BV ...Scharff Techniek B.v. - Utrecht 3543 AC (Utrecht ... Director Scharff Techniek BV stoomketels, thermische olieketels, appendages · Ervaring: Scharff Techniek BV · Opleiding: EVO · Locatie:",
+    "url": "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://scharfftechniek.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/scharff-techniek/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://scharfftechniek.nl/scharff-techniek/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%9E%E3%83%B3%E3%83%86%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://scharfftechniek.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://scharfftechniek.nl/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/scharff-techniek/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://scharfftechniek.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ScharffTechniek/posts/interessante-case-study-van-certuss-usa-met-betrekking-tot-beer-garden-restauran/2146551475576869/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ScharffTechniek/posts/lees-waarom-onze-klanten-voor-scharff-techniek-hebben-gekozen-en-hoe-zij-de-kwal/2384862738412407/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gartner.com/reviews/market/software-resellers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/scharff-techniek-b-v",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/scharff-techniek-bv-management_b4493b06fcdf9ea5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/scharff-techniek-bv/429686101",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Scharff-Techniek-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Scharff Techniek B.V.",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://scharfftechniek.nl/contact/",
+    "https://stoomketels.nl/",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://scharff-dampfkessel-vermietung.de/",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0519135671"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Scharff Techniek B.V.",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://scharfftechniek.nl/scharff-techniek/",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0519135671",
+    "http://www.hyfoma.com/en/companies/scharff-techniek-bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/scharff-techniek-bv-nl01666124"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. 株式会社",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://scharfftechniek.nl/contact/",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://rocketreach.co/scharff-techniek-bv-management_b4493b06fcdf9ea5",
+    "https://www.creditsafe.com/business-index/en-gb/company/scharff-techniek-bv-nl01666124",
+    "https://nl1574764089wafb.trustpass.alibaba.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｓｃｈａｒｆｆ　Ｔｅｃｈｎｉｅｋ　Ｂ．Ｖ．",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://scharfftechniek.nl/stoomketels/",
+    "https://stoomketels.nl/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://www.creditsafe.com/business-index/en-gb/company/scharff-techniek-bv-nl01666124",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0519135671",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ScharffTechniekB.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Schunk_Group",
+    "https://www.schrack.com/",
+    "https://www.schaeffler.com/en/group/",
+    "https://www.stsbv.nl/",
+    "https://www.nvent.com/en-us/schroff",
+    "https://www.spartech.com/company",
+    "https://schaefer-scientific.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. Japan",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://scharfftechniek.nl/contact/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "https://gb.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://opencorporates.com/companies/nl/30070772"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. 日本",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://scharfftechniek.nl/scharff-techniek/",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://stoomketels.nl/",
+    "https://rocketreach.co/scharff-techniek-bv-profile_b4493b06fcdf9ea5",
+    "https://www.creditsafe.com/business-index/en-gb/company/scharff-techniek-bv-nl01666124"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. K.K.",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://scharfftechniek.nl/scharff-techniek/",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://stoomketels.nl/",
+    "http://scharff-dampfkessel-vermietung.de/",
+    "https://search.infobelpro.com/netherlands/en/businessdetails/NL/0519135671",
+    "https://www.linkedin.com/company/scharff-techniek/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. 日本 導入",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://scharfftechniek.nl/scharff-techniek/",
+    "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "https://www.vraagenaanbod.nl/bedrijf/scharff-techniek-b-v/",
+    "https://scharff-dampfkessel-vermietung.de/nachrichten/das-familienunternehmen-scharff-techniek-besteht-seit-40-jahren/",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シマンテック",
+    "https://www.msh-systems.com/partners/",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.supermicro.com/ja-jp/about",
+    "https://www.ptc.com/ja/About/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. Japan",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://xk.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://scharfftechniek.nl/contact/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "https://gb.kompass.com/c/scharff-techniek-b-v/nl235534/",
+    "https://opencorporates.com/companies/nl/30070772"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. manufacturing customer case study",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://www.facebook.com/ScharffTechniek/posts/interessante-case-study-van-certuss-usa-met-betrekking-tot-beer-garden-restauran/2146551475576869/",
+    "https://www.facebook.com/ScharffTechniek/posts/lees-waarom-onze-klanten-voor-scharff-techniek-hebben-gekozen-en-hoe-zij-de-kwal/2384862738412407/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://scharfftechniek.nl/klantverhalen/ontwikkeling/",
+    "https://www.microsoft.com/en/customers/story/20385-schaeffler-microsoft-fabric"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.gartner.com/reviews/market/software-resellers",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.carahsoft.com/partners",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/scharff-techniek-b-v",
+    "https://rocketreach.co/scharff-techniek-bv-management_b4493b06fcdf9ea5",
+    "https://www.zoominfo.com/c/scharff-techniek-bv/429686101",
+    "https://www.datocapital.nl/companies/Scharff-Techniek-Bv.html",
+    "https://craft.co/scharff-techniek",
+    "https://rocketreach.co/scharff-profile_b454d676fc932b09",
+    "https://www.linkedin.com/company/scharff-techniek?originalSubdomain=nl"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Scharff Techniek B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/dashboard",
+    "https://note.com/hikarusan",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/shin_yoshimura/n/n2e2873a61087"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Scharff Techniek B.V.",
+   "results": [
+    "https://x.com/scharfftechniek",
+    "https://x.com/jasonscharff",
+    "https://x.com/andrew_scharff",
+    "https://x.com/mattscharff",
+    "https://x.com/aurorascharff",
+    "https://x.com/",
+    "https://x.com/JoshDubowAP/status/2128207812199342457"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Scharff Techniek B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Scharff Techniek B.V.",
+   "results": [
+    "https://www.facebook.com/ScharffTechniek/",
+    "https://www.facebook.com/ScharffTechniek/posts/2546536802244999/",
+    "https://www.facebook.com/ScharffTechniek/posts/scharff-techniek-houdt-jouw-productie-op-stoom-met-de-appendages-van-adca-al-rui/2371420883089926/",
+    "https://www.facebook.com/ScharffTechniek/posts/1961983134033705/",
+    "https://www.facebook.com/utrechtsebierbrouwersfestival/posts/1191967454185517/",
+    "https://www.facebook.com/ScharffTechniek/posts/2324705467761468/",
+    "https://www.facebook.com/ScharffTechniek/videos/scharff-techniek-sterk-in-stoom-thuis-in-thermische-olie/1954005494831469/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. note 社長",
+   "results": [
+    "https://scharfftechniek.nl/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://nl.linkedin.com/in/bernard-scharff-7a901811",
+    "https://scharfftechniek.nl/scharff-techniek/",
+    "https://www.datocapital.nl/companies/Scharff-Techniek-Bv.html",
+    "https://rocketreach.co/bernard-scharff-email_82901115",
+    "https://kr.kompass.com/c/scharff-techniek-b-v/nl235534/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Scharff Techniek B.V. X 投稿",
+   "results": [
+    "https://x.com/scharfftechniek",
+    "https://scharfftechniek.nl/",
+    "https://scharfftechniek.nl/contact/",
+    "https://www.linkedin.com/company/scharff-techniek/",
+    "https://www.youtube.com/channel/UCFv-ec5PParioVGiSZsX55w",
+    "https://www.youtube.com/watch?v=lZfZaQc3Eu0",
+    "https://nl.linkedin.com/in/bernard-scharff-7a901811"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

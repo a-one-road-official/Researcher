@@ -8,11 +8,141 @@
  ],
  "context": "統計の読み方",
  "kind": "market",
- "researched_at": "2026-12-03T15:39:42.534893+00:00",
+ "researched_at": "2026-12-06T13:45:17.910422+00:00",
  "evidence": {
+  "一次情報の探し方": [
+   {
+    "quote": "referred to as “ e-Stat”) are being enhanced. During the spread of the novel coronavirus",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In particular, the government shall continue to address such issues related to e-Stat, the",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "by creating a database on the e-Stat in May 2019. In addition, the government expanded",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "statistical data into e-Stat to realize the one-stop services, expand data provision in machine-",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "continuously promote consolidation to e-Stat and expansion of data provision in machine-",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the user interface of e-Stat, enhance metadata development, and add a data catalog function,",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "characteristics including data bias, and the progress of digitalization. These efforts shall be",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "3 A case in which changes in the method of estimate in the operation manual, which is directly related to",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "on Construction Works, enhanced the Quarterly Estimate of GDP (hereafter referred to as",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "“QE”) and annual estimate, published the Quarterly National Accounts for Value Added by",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Economic Activity QNA by production approach in addition to the Quarterly Estimates of",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "compensation of employees in annual estimates and enhancing the accuracy of deflators,",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "compilation methods in QE and annual estimate, the seamless use of compilation methods,",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "allocation ratios for some items in annual estimates). In the short term, securing and",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "improving the accuracy of the current estimate is the primary goal to be achieved for these",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the accuracy of estimates, not only in crisis response but also in normal times.",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and intermediate year estimates, including in areas that have not yet made their use. In",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "input survey are necessary for the SUT estimate of the benchmark year.",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the basis for the benchmark year and intermediate year estimates in the National Accounts,",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "method of estimate for the National Accounts, an important factor is to publish source",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "addition to the necessity in the estimate of the National Accounts with regard to the early",
+    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "seamless connection between QE and annual estimates to improve the accuracy of the",
     "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -201,141 +331,26 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "3 A case in which changes in the method of estimate in the operation manual, which is directly related to",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "on Construction Works, enhanced the Quarterly Estimate of GDP (hereafter referred to as",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "“QE”) and annual estimate, published the Quarterly National Accounts for Value Added by",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Economic Activity QNA by production approach in addition to the Quarterly Estimates of",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "compensation of employees in annual estimates and enhancing the accuracy of deflators,",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "compilation methods in QE and annual estimate, the seamless use of compilation methods,",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "allocation ratios for some items in annual estimates). In the short term, securing and",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "improving the accuracy of the current estimate is the primary goal to be achieved for these",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the accuracy of estimates, not only in crisis response but also in normal times.",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and intermediate year estimates, including in areas that have not yet made their use. In",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "input survey are necessary for the SUT estimate of the benchmark year.",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the basis for the benchmark year and intermediate year estimates in the National Accounts,",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "method of estimate for the National Accounts, an important factor is to publish source",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "addition to the necessity in the estimate of the National Accounts with regard to the early",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "seamless connection between QE and annual estimates to improve the accuracy of the",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "referred to as “ e-Stat”) are being enhanced. During the spread of the novel coronavirus",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In particular, the government shall continue to address such issues related to e-Stat, the",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "by creating a database on the e-Stat in May 2019. In addition, the government expanded",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "statistical data into e-Stat to realize the one-stop services, expand data provision in machine-",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "continuously promote consolidation to e-Stat and expansion of data provision in machine-",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the user interface of e-Stat, enhance metadata development, and add a data catalog function,",
-    "url": "https://www.soumu.go.jp/main_content/000977405.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/mbaai/n/n76a73a3c0483",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/great_stork8925/n/nb8112319af4d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/goukaku_charge/n/nf163b9f084ee",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/tommy_tomo/n/n83e6cf9cb47b",
     "status": "ok",
@@ -352,57 +367,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/context_lab/n/n445575b47062",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hinachan_04/n/n2ecf2ad8ccff",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/koginbearstyle/n/nac1772bd451d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000614762.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nier.go.jp/_uploads/2026/04/c2ab75c3513b8e4618c49a5764306bf39ebf22b6.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.pref.kochi.lg.jp/doc/2024032800399/file_contents/file_2026521418483_1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.npsc.go.jp/policy/list/sotai/sotai20261119.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://dl.ndl.go.jp/view/download/digidepo_3050691_po_201003.pdf?contentNo=1",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://lib.u-gakugei.ac.jp/sites/default/files/2021-02/%E9%80%9A%E5%8F%B2%E7%B7%A8.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000844.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/tokumei/index.html",
+    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/index.html",
     "status": "ok",
     "method": "http"
    },
@@ -412,7 +377,17 @@
     "method": "http"
    },
    {
-    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
+    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kiyohara-keiko.org/view/1226",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/kenkyu/kagaku/r3/pdf/1sanko2.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -422,22 +397,32 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/070627/shiryou3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000520.html",
+    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000827.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
+    "url": "https://www.stat.go.jp/info/tokumei/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://laws.e-gov.go.jp/law/419AC0000000053/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.stat.go.jp/info/kenkyu/kagaku/r3/pdf/1sanko2.pdf",
+    "url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/events/bbl/20012201_mukai.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -447,7 +432,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/index.html",
+    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000520.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hououkai.com/iryo-houjin/tokei-kazu-chigau-riyuu-qa",
     "status": "ok",
     "method": "http"
    },
@@ -457,19 +447,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_2_business_1805_sbr_mys14_survey_frame_methodology.pdf",
+    "url": "https://www.asahi.com/articles/ASPDS5VTFPDSULFA011.html",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/english/info/guide/pdf/panph2025.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://unstats.un.org/UNSDWebsite/statcom/session_57/documents/BG-3k-Handbook_on_Surveys_of_Household_and_Individuals-E.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://unstats.un.org/unsd/statcom/decisions-ref/",
@@ -477,14 +457,29 @@
     "method": "http"
    },
    {
+    "url": "https://www.stat.go.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://devinit.org/files/unsd/hhsurveys/pdf/household_surveys.pdf",
-    "status": "http_520",
+    "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.nippon.com/en/articles/-/14605",
+    "url": "https://unfccc.int/sites/default/files/resource/2.UNSD_Climate_GlobalSet.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unescap.org/sites/default/d8files/event-documents/D1_S3_1_UNSD_Emil%20Ivanov_Climate%20Change.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://assets-eu.researchsquare.com/files/rs-10461082/v1_covered_65dfb7b7-bd4a-4b25-bc24-9c29ef2b7091.pdf?c=1785147241",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -492,51 +487,75 @@
   {
    "query": "統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目） site:note.com",
    "results": [
+    "https://note.com/mbaai/n/n76a73a3c0483",
+    "https://note.com/great_stork8925/n/nb8112319af4d",
+    "https://note.com/goukaku_charge/n/nf163b9f084ee",
     "https://note.com/tommy_tomo/n/n83e6cf9cb47b",
     "https://note.com/team_mirai_log/n/n9dcf4a98a9fd",
     "https://note.com/hide_sekihara/n/nc406738de242",
-    "https://note.com/context_lab/n/n445575b47062",
     "https://note.com/hinachan_04/n/n2ecf2ad8ccff",
-    "https://note.com/koginbearstyle/n/nac1772bd451d",
-    "https://note.com/koyagi_village/n/nc58fc376ee99"
+    "https://note.com/kazucallnote/n/n01dcdf1770c4",
+    "https://note.com/context_lab/n/n445575b47062",
+    "https://note.com/koginbearstyle/n/nac1772bd451d"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目） note",
    "results": [
-    "https://www.soumu.go.jp/main_content/000614762.pdf",
-    "https://www.nier.go.jp/_uploads/2026/04/c2ab75c3513b8e4618c49a5764306bf39ebf22b6.pdf",
-    "https://www.pref.kochi.lg.jp/doc/2024032800399/file_contents/file_2026521418483_1.pdf",
-    "https://www.npsc.go.jp/policy/list/sotai/sotai20261119.pdf",
-    "https://www.ndl.go.jp/diet/publication/document/2011/201003_08.pdf",
-    "https://lib.u-gakugei.ac.jp/sites/default/files/2021-02/%E9%80%9A%E5%8F%B2%E7%B7%A8.pdf",
-    "https://www.city.chuo.lg.jp/documents/17040/04_kodomokeikaku.pdf",
-    "https://www.city.arakawa.tokyo.jp/documents/42648/080130chogi.pdf",
-    "https://www.moj.go.jp/content/001142708.pdf",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/index.html",
+    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
+    "https://www.kiyohara-keiko.org/view/1226",
+    "https://www.stat.go.jp/info/kenkyu/kagaku/r3/pdf/1sanko2.pdf",
+    "https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/index.html",
+    "https://hououkai.com/iryo-houjin/tokei-kazu-chigau-riyuu-qa",
+    "https://www.mof.go.jp/pri/reference/ssc/summary/shiryou01_20230327.pdf",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/topix/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目） やり方",
+   "results": [
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000827.html",
+    "https://www.stat.go.jp/info/tokumei/index.html",
+    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "https://laws.e-gov.go.jp/law/419AC0000000053/",
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
+    "https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
+    "https://www.rieti.go.jp/jp/events/bbl/20012201_mukai.pdf",
+    "https://www5.cao.go.jp/keizai-shimon/kaigi/special/reform/committee/290428/sankou3-2.pdf",
     "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/index.html"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
   },
   {
-   "query": "統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目） やり方",
+   "query": "統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目） 事例",
    "results": [
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000844.html",
-    "https://www.stat.go.jp/info/tokumei/index.html",
-    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/index.html",
     "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
+    "https://www.stat.go.jp/info/kenkyu/kagaku/r3/pdf/1sanko2.pdf",
     "https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/070627/shiryou3.pdf",
-    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
-    "https://www.rieti.go.jp/jp/events/bbl/20012201_mukai.pdf",
-    "https://www.sdc4society.org/article/4492/"
+    "https://www.kiyohara-keiko.org/view/927",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000520.html",
+    "https://hououkai.com/iryo-houjin/tokei-kazu-chigau-riyuu-qa",
+    "https://www.jsest.jp/wp-content/uploads/Toukeigaku/journal/50kinen/stat50_2.pdf",
+    "https://www.asahi.com/articles/ASPDS5VTFPDSULFA011.html"
    ],
    "engines": [
     "yahoo_jp"
@@ -544,55 +563,35 @@
    "n_hits": 9
   },
   {
-   "query": "統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目） 事例",
+   "query": "Statistics Commission Japan consultation report survey change discontinuation sampling frame",
    "results": [
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000520.html",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
-    "https://www.stat.go.jp/info/kenkyu/kagaku/r3/pdf/1sanko2.pdf",
-    "https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf",
-    "https://www.kiyohara-keiko.org/view/927",
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/index.html",
-    "https://www.jsest.jp/wp-content/uploads/Toukeigaku/journal/50kinen/stat50_2.pdf",
-    "https://www.asahi.com/articles/ASPDS5VTFPDSULFA011.html",
-    "https://www.nikkei.com/article/DGXZQOUA1724M0X11C21A2000000/",
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/index.html"
+    "https://unstats.un.org/unsd/statcom/decisions-ref/",
+    "https://www.stat.go.jp/english/",
+    "https://devinit.org/files/unsd/hhsurveys/pdf/household_surveys.pdf",
+    "https://unfccc.int/sites/default/files/resource/2.UNSD_Climate_GlobalSet.pdf",
+    "https://www.unescap.org/sites/default/d8files/event-documents/D1_S3_1_UNSD_Emil%20Ivanov_Climate%20Change.pdf",
+    "https://www.researchsquare.com/article/rs-10461082/v1.pdf",
+    "https://documents1.worldbank.org/curated/en/742581588695955271/pdf/Guidelines-on-Sampling-Design.pdf",
+    "https://www.unsiap.or.jp/sites/default/files/pdf/programmes_ms_materials_ms10ms10_p_session3_japan.pdf",
+    "https://www.fao.org/statistics/events/events-detail/57th-session-of-the-united-nations-statistical-commission/en",
+    "https://www.stat.go.jp/english/info/guide/2025pamphlet.html"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
   },
   {
-   "query": "Statistics Commission Japan consultation report survey change discontinuation sampling frame",
-   "results": [
-    "https://www.unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_2_business_1805_sbr_mys14_survey_frame_methodology.pdf",
-    "https://www.stat.go.jp/english/info/guide/pdf/panph2025.pdf",
-    "https://unstats.un.org/UNSDWebsite/statcom/session_57/documents/BG-3k-Handbook_on_Surveys_of_Household_and_Individuals-E.pdf",
-    "https://unstats.un.org/unsd/statcom/decisions-ref/",
-    "https://devinit.org/files/unsd/hhsurveys/pdf/household_surveys.pdf",
-    "https://www.nippon.com/en/articles/-/14605",
-    "https://www.researchsquare.com/article/rs-10461082/v1.pdf",
-    "https://www.stat.go.jp/english/data/kagaku/1530.html",
-    "https://www.e-stat.go.jp/en/whats-new",
-    "https://www.stat.go.jp/english/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
    "query": "site:note.com 統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目）",
    "results": [
     "https://note.com/team_mirai_log/n/n9dcf4a98a9fd",
-    "https://note.com/ya_w/n/n7c32418f0d0b",
     "https://note.com/hinachan_04/n/n2ecf2ad8ccff",
+    "https://note.com/ya_w/n/n7c32418f0d0b",
     "https://note.com/tommy_tomo/n/n83e6cf9cb47b",
     "https://note.com/koginbearstyle/n/nac1772bd451d",
-    "https://note.com/ya_w/n/n38dad01ed99c",
-    "https://note.com/uranus_xii_jp/n/n474076cbba77"
+    "https://note.com/hide_sekihara/n/nc406738de242",
+    "https://note.com/context_lab/n/n445575b47062"
    ],
    "engines": [
     "ddgs:google"
@@ -602,29 +601,29 @@
   {
    "query": "site:x.com 統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目）",
    "results": [
-    "https://x.com/buu34/status/1100707182377496576",
-    "https://x.com/isashinichi/status/2064535690948571426",
     "https://x.com/MIC_JAPAN",
     "https://x.com/filesystem_888/status/2114323356317343897",
+    "https://x.com/isashinichi/status/2064535690948571426",
     "https://x.com/hiroaki_skm/status/2062729397459910881",
-    "https://x.com/autumn_good_35/status/2062007621553701251",
-    "https://x.com/junpeiterada/status/2088430653981487408"
+    "https://x.com/HiromitsuTakagi/status/2068617564205518893",
+    "https://x.com/junpeiterada/status/2088430653981487408",
+    "https://x.com/buu34/status/1100707182377496576"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com 統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目）",
    "results": [
-    "https://uk.linkedin.com/in/simonedegale",
-    "https://jp.linkedin.com/pulse/customer-advisory-boards-cab-irene-yam-jqbuc?tl=ja",
+    "https://www.linkedin.com/in/martyriley",
     "https://jp.linkedin.com/posts/sango-kana-7915681aa_総務省報道資料ネットワーク環境の変化を踏まえた接続政策等の在り方の情報通信審議会-activity-7386578048218849280-NAOa",
     "https://jp.linkedin.com/posts/弘和-吉井-492b80b_人事院が開催している人事行政諮問会議の中間報告が公表されました一部の構成員の先生方-activity-7194255621246894081-0axo",
     "https://www.linkedin.com/posts/kenji-sarukura-56416b66_2025年土壌汚染対策法改正の議論とその方向性-牛島総合法律事務所ushijima-activity-7308347896146378753-ohAX",
-    "https://www.linkedin.com/jobs/director-software-quality-assurance-jobs",
-    "https://jp.linkedin.com/pulse/what-advisory-board-do-board-appointments-international-0jdac?tl=ja"
+    "https://jp.linkedin.com/pulse/what-advisory-board-do-board-appointments-international-0jdac?tl=ja",
+    "https://jp.linkedin.com/pulse/what-engagement-types-exist-advisory-boards-andrew-seerden-odcie?tl=ja",
+    "https://jp.linkedin.com/pulse/what-you-need-know-advisory-boards-advisoryboardcentre-wfq3c?tl=ja"
    ],
    "engines": [
     "ddgs:google"
@@ -635,12 +634,12 @@
    "query": "site:facebook.com 統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目）",
    "results": [
     "https://www.facebook.com/stat.japan/",
+    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/総務省第190回統計委員会第39回企画部会に総務省会議室で出席しました公的統計の整備に関する基本的な計画の変更について寄せられたパブリックコメント等及び答申案に/604750008332564/",
     "https://www.facebook.com/AsakoOmi.jp/posts/統計委員会にてご挨拶をするとともに令和５年度からの新たな公的統計の整備に関する基本的な計画の諮問書を手交しました新たな計画が時代の変化に応えまた日本の統計行政が/615831697035585/",
-    "https://www.facebook.com/MICJAPAN.gov/",
-    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/総務省統計委員会第7回デジタル部会に参加し再確認するデジタル化と統計の関係の重要性９月１２日に総務省統計委員会デジタル部会が会議室とオンラインによるハイブリッド/1236291408511751/",
     "https://www.facebook.com/KiyoharaKeikoMitaka/posts/総務省-統計委員会-新旧委員及び各府省の統計幹事等関係者による意見交換会に第6期に続く現在の第7期の委員として出席しました会議の冒頭長屋聡-総務審議官-は政府を/471822326768491/",
-    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/茶話会で再確認した総務省統計委員会の委員をつとめさせていただいたことの幸いと感謝私は三鷹市長在任中の2015年10月14日付けで当時の安倍晋三内閣総理大臣の任命/1261031756037716/",
-    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/総務省第190回統計委員会第39回企画部会に総務省会議室で出席しました公的統計の整備に関する基本的な計画の変更について寄せられたパブリックコメント等及び答申案に/604750008332564/"
+    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/私は三鷹市長在任中から総務省統計委員会委員を務めており昨年10月に再任されました統計委員会は統計に関する基本的事項基本計画の案基幹統計調査の変更など統計法に定め/1008302876453764/",
+    "https://www.facebook.com/MICJAPAN.gov/",
+    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/総務省を訪問して総務審議官の横田信孝さんと面談しました私は総務省では行政評価局アドバイザーと統計委員会委員をつとめています横田さんはその両方を担当されています横/965423248931903/"
    ],
    "engines": [
     "ddgs:google"
@@ -650,59 +649,57 @@
   {
    "query": "統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目） note 社長",
    "results": [
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/simon/02shingi05_02000077.html",
-    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
-    "https://www.stat.go.jp/library/pdf/cgogai3001.pdf",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
-    "https://www.centralbank-project.jp/wp-content/uploads/2019/12/%E3%80%8C%E7%B5%B1%E8%A8%88%E5%95%8F%E9%A1%8C%E3%81%AE%E6%9C%AC%E8%B3%AA%E3%80%8D_%E7%B5%8C%E6%B8%88%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC6%E3%83%BB7%E6%9C%88%E5%8F%B7_%E8%A5%BF%E6%9D%91.pdf",
-    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
-    "https://www5.cao.go.jp/keizai-shimon/kaigi/special/reform/committee/290428/sankou3-2.pdf",
-    "https://www.sdc4society.org/article/4492/",
-    "https://www.rieti.go.jp/jp/events/bbl/20012201_mukai.pdf",
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/index.html"
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/index.html",
+    "https://www.stat.go.jp/info/kenkyu/kagaku/r3/pdf/1sanko2.pdf",
+    "https://www.kiyohara-keiko.org/view/927",
+    "https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/index.html",
+    "https://hououkai.com/iryo-houjin/tokei-kazu-chigau-riyuu-qa",
+    "https://www.nikkei.com/article/DGXZQOUA04AQ10U6A600C2000000/",
+    "https://www.asahi.com/articles/ASPDS5VTFPDSULFA011.html",
+    "https://www.jsest.jp/wp-content/uploads/2023/12/2023%E5%B9%B4%E5%BA%A6_JSES%E5%85%A8%E5%9B%BD%E7%A0%94%E7%A9%B6%E5%A4%A7%E4%BC%9A_%E5%A0%B1%E5%91%8A%E8%A6%81%E6%97%A8%E9%9B%86.pdf"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目） X 投稿",
    "results": [
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000844.html",
-    "https://www.stat.go.jp/",
-    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
-    "https://www.centralbank-project.jp/wp-content/uploads/2019/12/%E3%80%8C%E7%B5%B1%E8%A8%88%E5%95%8F%E9%A1%8C%E3%81%AE%E6%9C%AC%E8%B3%AA%E3%80%8D_%E7%B5%8C%E6%B8%88%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC6%E3%83%BB7%E6%9C%88%E5%8F%B7_%E8%A5%BF%E6%9D%91.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/070627/shiryou3.pdf",
-    "https://www.rieti.go.jp/jp/events/bbl/20012201_mukai.pdf",
-    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
-    "https://www.sdc4society.org/article/4492/",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000520.html",
+    "https://www.stat.go.jp/info/kenkyu/kagaku/r3/pdf/1sanko2.pdf",
+    "https://x.com/MIC_JAPAN/with_replies",
+    "https://www.kiyohara-keiko.org/view/927",
+    "https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf",
+    "https://hououkai.com/iryo-houjin/tokei-kazu-chigau-riyuu-qa",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/inquiry.html",
+    "https://www.asahi.com/articles/DA3S13903992.html",
+    "https://www.nikkei.com/article/DGXZQOUA1724M0X11C21A2000000/",
     "https://www.soumu.go.jp/main_sosiki/singi/toukei/inquiry/index.html"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "Statistics Commission Japan consultation report survey change discontinuation sampling frame site:linkedin.com",
    "results": [
     "https://www.linkedin.com/in/haoyi-chen-47b62528",
-    "https://www.linkedin.com/in/dale-rhoda-a01747a",
-    "https://uk.linkedin.com/company/european-social-survey",
-    "https://www.linkedin.com/in/christinaknudson",
-    "https://www.linkedin.com/in/dmatekenya",
-    "https://www.linkedin.com/in/jeri-mulrow-55055475",
-    "https://www.linkedin.com/company/sisinternationalresearch",
-    "https://www.linkedin.com/posts/alain-labrique-a678a7_last-week-who-successfully-launched-the-activity-7513292557293092866-OlW6",
+    "https://www.linkedin.com/in/papa-seck-6420408b",
     "https://www.linkedin.com/in/romesh-silva-2262231a",
-    "https://www.linkedin.com/in/charles-q-lau"
+    "https://www.linkedin.com/in/dale-rhoda-a01747a",
+    "https://www.linkedin.com/in/jeri-mulrow-55055475",
+    "https://www.linkedin.com/posts/50x2030_50x2030-activity-7501281611691229184-8jY4",
+    "https://www.linkedin.com/in/charles-q-lau",
+    "https://www.linkedin.com/in/dmatekenya",
+    "https://www.linkedin.com/posts/alain-labrique-a678a7_last-week-who-successfully-launched-the-activity-7513292557293092866-OlW6",
+    "https://www.linkedin.com/pulse/case-study-use-misuse-statistics-visualization-elbert-or"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -710,6 +707,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T13:54:54.359227+00:00"
 }

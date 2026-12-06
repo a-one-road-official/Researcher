@@ -6,17 +6,17 @@
 
 - 判定の正解例の点検（4-38）：19／19件が期待どおり
 - 正解例の照合（4-47）：TP 10・混入FP 0・落としFN 0／精度 1.0・再現率 1.0・F1 1.0
-- 出どころの記録が欠けた数字：0件／10478件（URLか取得日が無い）
-- 一次の割合（4-90）：引用の件数で 81/10478（1%）／品目で 29/2347（1%）
-- 1つの言語だけの品目（4-91・3件以上）：841／2347品目：11X、36ZERO Vision、3D Spark GmbH、3D Systems、75F、7Learnings、A & P TECHNOLOGY、A&P Technologyほか。別の言語の別名で取り直すまで「見つからない」を言い切らない
+- 出どころの記録が欠けた数字：0件／10509件（URLか取得日が無い）
+- 一次の割合（4-90）：引用の件数で 81/10509（1%）／品目で 29/2358（1%）
+- 1つの言語だけの品目（4-91・3件以上）：845／2358品目：11X、36ZERO Vision、3D Spark GmbH、3D Systems、75F、7Learnings、A & P TECHNOLOGY、A&P Technologyほか。別の言語の別名で取り直すまで「見つからない」を言い切らない
 - 図・グラフの見出しに見える引用（4-91）：4件。図の写しは載せず、元の表・本文の数字だけを使う
 - 桁の感覚の外れで外した人数（1,000万人超・4-31）：15件
-- 要確認（文脈不明か年が無い）：10134件／10478件。この数字は結論に使う前に引用の本文で確かめる
-- 除外の点検（規則ごとに外した数字の件数・4-39）：見出し・題名・検索結果の抜粋（4-5） 3112件、生のIPアドレス・スパムのURL（4-109） 229件、求人サイトの検索結果ページ（4-31） 129件、規模区分の境目（4-5） 67件、金額の階級の境目（4-40） 58件、疑問文の中の数字（4-61） 40件、一覧・目次のページの題名の行（4-60） 38件、分位の名前（上位・下位10%・4-81） 36件、1あたりの分母の1（4-5） 13件、0以下の金額 3件
+- 要確認（文脈不明か年が無い）：10165件／10509件。この数字は結論に使う前に引用の本文で確かめる
+- 除外の点検（規則ごとに外した数字の件数・4-39）：見出し・題名・検索結果の抜粋（4-5） 3122件、生のIPアドレス・スパムのURL（4-109） 229件、求人サイトの検索結果ページ（4-31） 129件、規模区分の境目（4-5） 68件、金額の階級の境目（4-40） 58件、疑問文の中の数字（4-61） 40件、一覧・目次のページの題名の行（4-60） 38件、分位の名前（上位・下位10%・4-81） 36件、1あたりの分母の1（4-5） 13件、0以下の金額 3件
 - 短すぎる引用（12字未満・メニューや表の切れ端の疑い・4-39）から取った数字：22件。結論に使う前に本文で確かめる
-- 目で確かめる抜き取り（品目ごと・件数に比例・4-50）：HashStudioz Technologies Pvt Ltd（7件）、Peacock（5件）、Safetywing（9件）。この品目の引用は全件を本文と照らす
-  - ⚠ 翻訳・要約・又聞きの型の引用から取った数字 51件（例：Testrigor）：元の一次と見比べるまで採る値・裏付けにしない（4-55）
-  - ⚠ 出典がサイトの入口（トップページ）の数字 1283件（例：alembic.com）：数字が載った個別のページで取り直すまで裏付けに数えない（4-72）
+- 目で確かめる抜き取り（品目ごと・件数に比例・4-50）：Cimatron（5件）、BLT Europe GmbH（1件）、Safetywing（9件）。この品目の引用は全件を本文と照らす
+  - ⚠ 翻訳・要約・又聞きの型の引用から取った数字 52件（例：Testrigor）：元の一次と見比べるまで採る値・裏付けにしない（4-55）
+  - ⚠ 出典がサイトの入口（トップページ）の数字 1287件（例：alembic.com）：数字が載った個別のページで取り直すまで裏付けに数えない（4-72）
   - ⚠ 小数4桁以上の数字 3件（例：Zetwerk）：測った値でなく推計・計算の出力の疑い。【推定】側で読み、出どころの算出方法を確かめる（4-73）
   - ⚠ 会社の閉鎖・解散・消滅の語がある引用の数字 1件（例：Marelli）：今の事実として使わず、法人番号公表サイトの変更履歴（閉鎖・合併）で時点を確かめる（4-74）
   - ⚠ 推計された件数（社・件・事業所）1件（例：Partnerstack）：一覧・名簿から数えた数ではないので、件数の事実の欄に入れず【推定】で読む（4-74）
@@ -26,27 +26,27 @@
   - ⚠ 異体字（髙・﨑など）を含む引用 12件（例：栗林商船）：社名の突き合わせは字をそろえてから。そろえずに「別の会社」「見つからない」としない（4-75）
   - ⚠ 常勤換算・延べの人数 2件（例：Perfectcorp）：頭数の従業者数と同じ分母にしない。換算の基準時間（所定労働時間）が分かるまで1人あたりの割り算に使わない（4-77）
   - ⚠ 小数の人数 2件（例：PITTLER）：頭数でなく換算値（労働時間÷1800時間・常勤換算）か平均の疑い。頭数の従業者数と同じ分母にしない（4-111）
-  - ⚠ 表を平たくした文の疑い（数字6つ以上・かなほぼ無し）386件（例：Prefixbox）：列・行の見出しとの対応が崩れている恐れ。表のファイル・原文の表で列を確かめるまで採る値にしない（4-76）
+  - ⚠ 表を平たくした文の疑い（数字6つ以上・かなほぼ無し）390件（例：Prefixbox）：列・行の見出しとの対応が崩れている恐れ。表のファイル・原文の表で列を確かめるまで採る値にしない（4-76）
   - ⚠ SNS申告の社員数 1件（例：Chatbase）：本人の申告で、退職者・外注・同名の別会社・子会社の合算を含む。製造業は載らない人が多い。頭数の一次にせず、登記・開示・採用ページの人数と幅で並べる（4-78）
   - ⚠ グループ・連結の人数 4件（例：株式会社日本製鋼所）：子会社を足した人数。単体・事業所の人数や1人あたりの分母と同じ系列にしない（4-78）
   - ⚠ 求人の件数 5件（例：Island）：複数媒体・複数地域の重複と常時募集の再掲を含む空席の在庫。人数・伸びの事実にせず、重複を除いた件数の推移としてだけ読む（4-78）
-  - ⚠ 母数の書かれていない割合 8667件（例：Confidotech）：何件で計算した割合か分からない。母数を原表で確かめるまで向き・比較の根拠にしない（4-78）
+  - ⚠ 母数の書かれていない割合 8688件（例：Confidotech）：何件で計算した割合か分からない。母数を原表で確かめるまで向き・比較の根拠にしない（4-78）
   - ⚠ 社名変更・旧社名の語がある引用 4件（例：オムロン株式会社）：旧名と新名を同じ会社の別名として照合するまで、片方の名での0件・食い違いを確定しない（4-84）
   - 推定の3本目の切り口（物理の足跡：床面積・拠点数・設備台数）の材料がある品目 4（例：Fluxauto）：人数×1人あたり・人件費からの逆算と並べ、幅の確かめに使う（4-84）
   - ⚠ 資金調達・評価額と売上が同じ引用 6件（例：川崎重工業株式会社）：評価額からの売上の逆算は直近に調達した若い会社だけ。設立の古い中小の受託加工には当てない（4-84）
   - ⚠ 和暦の年が書かれているのに行の年が空 1件（例：津覇車輌工業株式会社）：西暦への換算が抜けて系列に入っていない。換算してから年ごとに並べる（4-85）
   - PDF から取った値 178件のうち、引用にページの手がかりが無いもの 178件：結論に使う値は原本のページと単位の行を scan.md に書き添える（4-86）
-  - ⚠ 値が1か所・1回の取得だけの品目 1510件／2347品目（例：Abnormal）：最初に見つけた出どころで止まった疑い（満足化）。2か所目を探す品目として inputs に戻す（4-86）
+  - ⚠ 値が1か所・1回の取得だけの品目 1518件／2358品目（例：Abnormal）：最初に見つけた出どころで止まった疑い（満足化）。2か所目を探す品目として inputs に戻す（4-86）
   - 調査の割合（%）の引用 53件のうち、n・回答数・回収率が書かれていないもの 53件（例：INDEX）：答えた会社の中の割合としか書かない。主題に関心のある先ほど答える偏り（人手不足の調査なら困っている先が多めに答える）の向きを添える（4-87）
   - 出資・持株の割合の引用がある品目 4件のうち、違う割合が並ぶもの 1件（例：DMG MORI EMEA Holding GmbH）：時点の違いか、間に別の会社（中間の持株会社）が挟まる疑い。登記・有報・本国の届出で持分の連なりを確かめるまで支配の向きを書かない（4-87）
   - 集約サイトと届出の原本が並ぶ品目 0件／集約サイトだけの品目 6件（例：Zoominfo）：集約サイトだけの値は名の照合違いがありうる。届出の原本で取り直すまで【一次で確認】にしない（4-87）
-  - 引用の機械検証（4-56）：値の原文の数字が引用の中に見えない行 0件／10478件。161字目より後ろの値で引用を値の前後の窓にした行 2354件
+  - 引用の機械検証（4-56）：値の原文の数字が引用の中に見えない行 0件／10509件。161字目より後ろの値で引用を値の前後の窓にした行 2359件
   - ⚠ 書き手の仮置き（「仮に」「と仮定」など）から取った数字 5件：実測・統計でないので、向き・裏付け・採る値に入れない（4-56）
   - 検索語の向きの片寄り（4-56）：一方の向きの語だけで探している品目 0件／8229件
   - 前提を置いた問いの形の品目（4-62）：0件／8229件
   - 検索語の数字のこだま（4-63）：数字を入れた品目 0件／8229件、そのうち検索語の数字と同じ値を拾った品目 0件
-  - 取得の記録の連鎖（4-55）：c7dac9bd33ef（前回 beb1fdfa02ae から変わった：足された・消えた・書き換えられた行がある）
-- 鍵の欠け率（照合の前の棚卸し・4-42）：年 9819/10478件（94%）、規模区分 10478/10478件（100%）、文脈 7437/10478件（71%）、取得日 0/10478件（0%）
+  - 取得の記録の連鎖（4-55）：285f1dd4bfed（前回 c7dac9bd33ef から変わった：足された・消えた・書き換えられた行がある）
+- 鍵の欠け率（照合の前の棚卸し・4-42）：年 9848/10509件（94%）、規模区分 10509/10509件（100%）、文脈 7461/10509件（71%）、取得日 0/10509件（0%）
 
 ## +90 3D Digital Factory
 
@@ -126,6 +126,8 @@
   - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明0・報道2・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
   - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：49.5%（年不明年・2件・出典1か所）
   - 【推定】保守側の値（低い側に寄せる・低確度）：46%
+
+## 3D4MEC
 
 ## 3DEUS DYNAMICS
 
@@ -11929,6 +11931,8 @@
   - 【推定】保守側の値（低い側に寄せる・低確度）：15%
   - 中間帯（中央値の1.2〜3倍・機械で決めない）：1件。本文で定義・年・地域を確かめる（4-40）
 
+## Presikhaaf Schoolmeubelen B.V.
+
 ## Presti
 
 ## Prevu3D
@@ -12012,6 +12016,30 @@
   - 【推定】保守側の値（低い側に寄せる・低確度）：15%
   - 【推定】中ほど半分の幅（第1〜第3四分位）：15〜43、中央値 20
   - 中間帯（中央値の1.2〜3倍・機械で決めない）：3件。本文で定義・年・地域を確かめる（4-40）
+
+## Prodways
+- 【未確認】 規模・親会社［不明］（人）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 139〜495（食い違い3.6倍）
+  - 書き方（4-23）：「prtimes.jpによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：C6
+  - ⚠ 方法の開示が見えない推計 2件（4-68）：標本数・調査方法・調査対象の語が引用に無い。方法を開示した版（報告書の概要・調査概要）を取るまで、採る値・裏付けにしない
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明0・報道0・推定2。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：317人（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：139人
+  - ⚠ 定義が混在：連結2件、単体2件（同じ定義どうしで比べる）
+  - 中間帯（中央値の1.2〜3倍・機械で決めない）：2件。本文で定義・年・地域を確かめる（4-40）
+- 【未確認】 規模・親会社［不明］（社）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 1〜14（食い違い14.0倍）
+  - 書き方（4-23）：「prtimes.jpによると」と出どころを文中に名指しする（1か所だけ）。数え上げは漏れがありうるので「少なくとも」を付ける／格付け（4-28・出どころA〜F×情報1〜6）：C6
+  - ⚠ 方法の開示が見えない推計 2件（4-68）：標本数・調査方法・調査対象の語が引用に無い。方法を開示した版（報告書の概要・調査概要）を取るまで、採る値・裏付けにしない
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明0・報道0・推定2。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：7.5社（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：1社
+  - ⚠ 定義が混在：連結2件、単体2件（同じ定義どうしで比べる）
+  - 中間帯（中央値の1.2〜3倍・機械で決めない）：1件。本文で定義・年・地域を確かめる（4-40）
+- 【未確認】 規模・親会社［売上・決算］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 11.01〜62.31（食い違い5.7倍）
+  - 書き方（4-23）：「stockanalysis.comによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：36.66%（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：11.01%
+  - 中間帯（中央値の1.2〜3倍・機械で決めない）：1件。本文で定義・年・地域を確かめる（4-40）
 
 ## Proemion
 
@@ -13254,6 +13282,8 @@
   - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：93%（年不明年・3件・出典1か所）
   - 【推定】保守側の値（低い側に寄せる・低確度）：93%
 
+## SEB Professional
+
 ## SGL Carbon
 
 ## SGTEC
@@ -13357,6 +13387,14 @@
 
 ## SIGA
 
+## SINTRONES
+- 【未確認】 規模・親会社［売上・決算］（%）：3件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 9.76〜15.41（食い違い1.6倍）
+  - 書き方（4-23）：「stockanalysis.comによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明3・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：11.1%（年不明年・3件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：9.76%
+  - 中間帯（中央値の1.2〜3倍・機械で決めない）：1件。本文で定義・年・地域を確かめる（4-40）
+
 ## SMA Solar Technology
 
 ## SMART MACHINE TOOL
@@ -13420,6 +13458,14 @@
   - 【推定】保守側の値（低い側に寄せる・低確度）：50%
 
 ## SPEE3D Pty Ltd
+
+## SPERONI SpA
+- 【未確認】 採用・広告の製品［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 25〜80（食い違い3.2倍）
+  - 書き方（4-23）：「themachinemaker.comによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：52.5%（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：25%
+  - 中間帯（中央値の1.2〜3倍・機械で決めない）：2件。本文で定義・年・地域を確かめる（4-40）
 
 ## SPG Prints B.V.
 
@@ -15057,6 +15103,13 @@
   - 【推定】中ほど半分の幅（第1〜第3四分位）：36.25〜59.275、中央値 40
   - 中間帯（中央値の1.2〜3倍・機械で決めない）：1件。本文で定義・年・地域を確かめる（4-40）
 
+## Söhner Kunststofftechnik
+- 【未確認】 採用・広告の製品［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 50〜50（食い違い1.0倍）
+  - 書き方（4-23）：「www.soehner.shopによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：50%（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：50%
+
 ## T4L Co., Ltd.
 - 【未確認】 採用・広告の製品［市場規模］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 49〜63（食い違い1.3倍）
   - 書き方（4-23）：「wefunder.comによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
@@ -16360,6 +16413,15 @@
 
 ## VEM
 
+## Vahle
+- ⚠ 合併・統合・事業譲渡の語が1件：1社・1事業所あたりの向きは再配分・構成の変化を含む。内側の改善と書かない（4-42）
+- 【未確認】 日本の担い手［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 100〜100（食い違い1.0倍）
+  - 書き方（4-23）：「www.vahle.jpによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：100%（2025年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：100%
+  - 【推定】年ごとの中央値（記事含む）：2025年 100 → 向き：判定不可（年が3点未満）
+
 ## ValCUN BV
 
 ## Vanta
@@ -16531,6 +16593,8 @@
   - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
   - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：90%（年不明年・2件・出典1か所）
   - 【推定】保守側の値（低い側に寄せる・低確度）：90%
+
+## Vertiv Benelux B.V.
 
 ## Veryfi
 - 【未確認】 採用・広告の製品［市場規模］（%）：3件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 15〜25（食い違い1.7倍）
@@ -16737,6 +16801,15 @@
 ## Wallwork Heat Treatment Ltd.
 
 ## Wandelbots
+
+## Wandercraft
+- ⚠ 合併・統合・事業譲渡の語が2件：1社・1事業所あたりの向きは再配分・構成の変化を含む。内側の改善と書かない（4-42）
+- 【未確認】 規模・親会社［不明］（社）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 1〜2（食い違い2.0倍）
+  - 書き方（4-23）：「www.remio.aiによると」と出どころを文中に名指しする（1か所だけ）。数え上げは漏れがありうるので「少なくとも」を付ける／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：1.5社（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：1社
+  - 中間帯（中央値の1.2〜3倍・機械で決めない）：2件。本文で定義・年・地域を確かめる（4-40）
 
 ## Wanhua Chemical Group Co.,Ltd
 - 【未確認】 規模・親会社［シェア・構成比］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 10.7〜47.92（食い違い4.5倍）
@@ -17181,6 +17254,14 @@
   - 【推定】保守側の値（低い側に寄せる・低確度）：0.6%
 
 ## Zahnradfabrik Friedrichshafen
+
+## Zarges
+- 【未確認】 日本の担い手［不明］（万円）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 0.63〜1.26（食い違い2.0倍）
+  - 書き方（4-23）：「www.pfsonline.jpによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：0.945万円（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：0.63万円
+  - 中間帯（中央値の1.2〜3倍・機械で決めない）：2件。本文で定義・年・地域を確かめる（4-40）
 
 ## Zeliq
 - 【未確認】 連絡先［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 60〜80（食い違い1.3倍）
@@ -20210,10 +20291,15 @@
 - 試算値・推計値として事実の向きから外した数字：3件
 
 ## 前回からの変化（採る値・確度・年。4-38）
-- 新しく出た：Liebherr-Verzahntechnik｜規模・親会社［売上・決算］（%） 1.65（年不明年）【未確認】
-- 新しく出た：SHAREATE TOOLS LTD.｜規模・親会社［売上・決算］（%） 68.83（年不明年）【未確認】
-- 新しく出た：Schleuniger｜製造業の実績［売上・決算］（%） 79（年不明年）【未確認】
-- 新しく出た：TKH Group N.V.｜規模・親会社［売上・決算］（%） 9.11（年不明年）【未確認】
+- 新しく出た：Prodways｜規模・親会社［不明］（人） 317（年不明年）【未確認】
+- 新しく出た：Prodways｜規模・親会社［不明］（社） 7.5（年不明年）【未確認】
+- 新しく出た：Prodways｜規模・親会社［売上・決算］（%） 36.66（年不明年）【未確認】
+- 新しく出た：SINTRONES｜規模・親会社［売上・決算］（%） 11.1（年不明年）【未確認】
+- 新しく出た：SPERONI SpA｜採用・広告の製品［不明］（%） 52.5（年不明年）【未確認】
+- 新しく出た：Söhner Kunststofftechnik｜採用・広告の製品［不明］（%） 50（年不明年）【未確認】
+- 新しく出た：Vahle｜日本の担い手［不明］（%） 100（2025年）【未確認】
+- 新しく出た：Wandercraft｜規模・親会社［不明］（社） 1.5（年不明年）【未確認】
+- 新しく出た：Zarges｜日本の担い手［不明］（万円） 0.945（年不明年）【未確認】
 
 ## 同じ文の中の割り出し（総額÷人数・4-39）
 （なし）
@@ -20283,12 +20369,12 @@
 - 延べ・二重計上・重複に触れた引用のある品目：2件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
   - Perfectcorp
   - 長野ポンプ株式会社
-- 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：810件／数字のある品目 2319件（35%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
-  - note.com と www.casestudies.com：品目の重なり 21/475（4%）
-  - note.com と en.wikipedia.org：品目の重なり 14/448（3%）
+- 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：813件／数字のある品目 2330件（35%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
+  - note.com と www.casestudies.com：品目の重なり 21/476（4%）
+  - note.com と en.wikipedia.org：品目の重なり 14/449（3%）
   - www.casestudies.com と en.wikipedia.org：品目の重なり 3/145（2%）
-  - note.com と 調査会社：品目の重なり 9/436（2%）
-  - en.wikipedia.org と stockanalysis.com：品目の重なり 1/90（1%）
+  - note.com と 調査会社：品目の重なり 9/438（2%）
+  - 調査会社 と stockanalysis.com：品目の重なり 1/76（1%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - 11X｜日本の担い手［不明］
@@ -21436,6 +21522,9 @@
 - Primer｜規模・親会社［売上・決算］
 - Primer｜日本の担い手［不明］
 - Productsup｜SNS・note（note・本文）［不明］
+- Prodways｜規模・親会社［不明］
+- Prodways｜規模・親会社［不明］
+- Prodways｜規模・親会社［売上・決算］
 - Prolific｜採用・広告の製品［不明］
 - Proovstation｜採用・広告の製品［不明］
 - Prophetsecurity｜SNS・note（note・本文）［不明］
@@ -21557,6 +21646,7 @@
 - SIEMENS K.K.｜規模・親会社［市場規模］
 - SIEMENS K.K.｜SNS・note（note・本文）［不明］
 - SIEMENS K.K.｜SNS・note（note・本文）［不明］
+- SINTRONES｜規模・親会社［売上・決算］
 - SMART MACHINE TOOL｜採用・広告の製品［不明］
 - SNR｜採用・広告の製品［不明］
 - SNR｜SNS・note（note・本文）［不明］
@@ -21564,6 +21654,7 @@
 - SOGYO Co.,Ltd.｜規模・親会社［不明］
 - SOGYO Co.,Ltd.｜SNS・note（note・本文）［市場規模］
 - SPARETECH｜採用・広告の製品［不明］
+- SPERONI SpA｜採用・広告の製品［不明］
 - SPREAD AI｜採用・広告の製品［不明］
 - STAR MICRONICS CO., LTD.｜規模・親会社［売上・決算］
 - SW｜日本の担い手［不明］
@@ -21723,6 +21814,7 @@
 - Synthflow｜採用・広告の製品［不明］
 - Syrup｜日本の担い手［不明］
 - Syte｜製造業の実績［不明］
+- Söhner Kunststofftechnik｜採用・広告の製品［不明］
 - T4L Co., Ltd.｜採用・広告の製品［市場規模］
 - TAIZHOU HONGYI FURNITURE MANUFACTURING CO.LTD.｜採用・広告の製品［不明］
 - TAIZHOU SHAOSHI TOOLS CO.,LTD.｜採用・広告の製品［不明］
@@ -21856,6 +21948,7 @@
 - V7Labs｜採用・広告の製品［不明］
 - VBC Group｜採用・広告の製品［不明］
 - VBN Components AB｜製造業の実績［不明］
+- Vahle｜日本の担い手［不明］
 - Vanta｜SNS・note（note・本文）［不明］
 - Vanta｜SNS・note（note・本文）［体積・重さ・時間あたりの単価］
 - Vapi｜採用・広告の製品［不明］
@@ -21891,6 +21984,7 @@
 - WIDIA｜採用・広告の製品［不明］
 - WaMatrix｜連絡先［不明］
 - WaMatrix｜規模・親会社［売上・決算］
+- Wandercraft｜規模・親会社［不明］
 - Wanhua Chemical Group Co.,Ltd｜規模・親会社［シェア・構成比］
 - Wareiq｜製造業の実績［不明］
 - Wareiq｜規模・親会社［売上・決算］
@@ -21933,6 +22027,7 @@
 - Yhangry｜採用・広告の製品［不明］
 - ZHEJIANG MEIRI INTELLIGENT MACHINERY CO., LTD｜採用・広告の製品［売上・決算］
 - ZWSOFT｜規模・親会社［売上・決算］
+- Zarges｜日本の担い手［不明］
 - Zeliq｜連絡先［不明］
 - Zeorouteplanner｜製造業の実績［不明］
 - Zhuhai Cloudprinting Technology Co. , Ltd｜採用・広告の製品［市場規模］
@@ -22159,6 +22254,7 @@
 - A-RYUNG
 - A. Mannesmann Maschinenfabrik GmbH
 - A. Nobel en Zn. Employees B.V.
+- A. Nobel en Zn. Filtration/Separation B.V.
 - A. de Jong B.V.
 - A.A.P. farm B.V.
 - A.T.G. COMPOSITE
@@ -22200,6 +22296,7 @@
 - AFPT
 - AGATHON AG
 - AGCO GmbH
+- AGCO Wire Harnesses B.V.
 - AGMACHINE TECHNO CO.LTD
 - AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş.
 - AHP Gesellschaft für Informationsverarbeitung mbH
@@ -22331,6 +22428,7 @@
 - Across International LLC
 - Activeloop
 - Acutronic
+- Ad.A. Klein Transporttechniek B.V.
 - Additive Assurance Pty Ltd
 - Additive Center
 - Additive Flow
@@ -22381,6 +22479,7 @@
 - AltForm S.r.l.
 - Altair Engineering GmbH
 - Alterya
+- Altop Kunststoftechniek B.V.
 - Altrad Fort B.V.
 - Altris
 - Alumentry LTD
@@ -22426,10 +22525,12 @@
 - Assemblyhoa
 - Assfalg GmbH
 - Astava B.V.
+- Astralift B.V.
 - Astrix
 - AtMoves B.V.
 - Ati Motors
 - Ati Robotics 🇮🇳🇺🇸
+- Atlas Copco Internationaal B.V.
 - Atling Steady Rest
 - Atomising Systems Ltd.
 - Aumatis
@@ -22441,6 +22542,7 @@
 - Autodesk GmbH
 - Automate-X
 - Autumn Labs
+- Auxanoo SF1 B.V.
 - Auxanoo SF2 B.V.
 - Avairsense
 - Axis
@@ -22544,6 +22646,7 @@
 - Berlin Partner für Wirtschaft und Technologie GmbH
 - Bernhardt Kunststoffverarbeitungs GmbH
 - Best Gmbh
+- Beumer Group Benelux B.V.
 - Bihl+Wiedemann
 - Biobot
 - Biomotion Technologies
@@ -22558,6 +22661,7 @@
 - Bockwoldt
 - Boge Kompressoren
 - Boldmetrics
+- Bolloré Logistics
 - Boomerang Carbide Australia
 - Boon Edam B.V.
 - Borit NV
@@ -22732,6 +22836,7 @@
 - Composite Integration Ltd
 - Composite Recycling SA
 - Computer Engineering & Consulting Ltd.
+- Condoor Group B.V.
 - Conflux Technology
 - Constructor
 - Continuumpowders
@@ -22835,6 +22940,7 @@
 - Daeyoung Industrial Electronics
 - Dains
 - Dalisoft Technologies
+- Dallara
 - Danatronıcs
 - Dasan Carbon
 - Dashlabs
@@ -22876,9 +22982,12 @@
 - Dosteducation
 - Draftaid
 - Dragonfly - a brand of Comet Technologies
+- Draka Holding B.V.
 - Driessen B.V.
+- Dru Verwarming B.V.
 - Dutch Machine Factory Group B.V.
 - Dutch Water Management B.V.
+- DutchPowerGroup B.V.
 - Dutek Energy Solutions B.V.
 - Duve
 - DyeMansion GmbH
@@ -22921,6 +23030,7 @@
 - EMDSOL Pvt Ltd
 - EML (Eloi MateriaLs)
 - EML (Eloi Materials)
+- EN Motoren Nijmegen B.V.
 - ENCY Software LTD G.kibris
 - ENCY YAZILIM LTD. ŞTİ
 - ENGINEERED PRESSURE SYSTEMS INTERNATIONAL NV
@@ -23033,6 +23143,7 @@
 - FIBERTECH GROUP
 - FIBRECOAT
 - FICEP S.P.A.
+- FIFI4MARINE B.V.
 - FIMAT
 - FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ.
 - FISCHER
@@ -23097,6 +23208,7 @@
 - Flyability
 - Focke & Co
 - Fokker Elmo B.V.
+- Fokker Techniek B.V.
 - Fontawesome
 - ForgeJobShop
 - FormAlloy Technologies
@@ -23278,6 +23390,7 @@
 - HEBEI RUIAO MACHINE TOOL ACCESSORIES PRODUCING CO.,LTD
 - HEESS
 - HEIDENHAIN
+- HEIDENHAIN Nederland B.V.
 - HELLER
 - HENAN BELLO NEW MATERIAL CO LTD
 - HENAN TONGTAI HEAVY INDUSTRY TECHNOLOGY CO.,LTD.
@@ -23303,6 +23416,7 @@
 - HOWA MACHINERY, LTD.
 - HOWFIT SCIENCE AND TECHNOLOGY CO.LTD.
 - HP International Sarl
+- HP Valves B.V.
 - HP-Textiles GmbH
 - HPMT INDUSTRIES SDN. BHD.
 - HRTSYSTEM
@@ -23353,7 +23467,9 @@
 - Hingeto
 - Hipeople
 - Hiperbaric SA
+- Hitachi Energy The Netherlands B.V.
 - Hitmetal Holding B.V.
+- Hittech Group B.V.
 - Hitz日立造船向島地区協友会
 - Hoffmann
 - Hoffmann Additive Manufacturing GmbH
@@ -23368,12 +23484,14 @@
 - Howden Group B.V.
 - Hprobe
 - Hsiangsang Carbon Enterprise Co., Ltd
+- Huisman Equipment B.V.
 - Huizhou Brint Precision Co., Ltd.
 - Human Composites Co., Ltd.
 - Humandx
 - Humanlinker
 - Humanly
 - Hunan Hualiu New Materials Co., Ltd.
+- Hutchinson
 - Huzhou Machine Tool Works Co., Ltd
 - HyImpulse
 - Hylight
@@ -23403,6 +23521,7 @@
 - ILKESTER
 - IMA Group
 - IMAO CLAMP
+- IMDS R&D B.V.
 - IMEAS spa
 - IMPAS B.V.
 - IMR Metal Powder Technologies GmbH
@@ -23445,6 +23564,7 @@
 - Imprintec GmbH
 - Imt
 - InUse
+- Inalfa Roof Systems B.V.
 - Incrmntal
 - Incus GmbH
 - Indart3D S. Coop
@@ -23593,6 +23713,7 @@
 - Kassow Robots
 - Kautex Maschinenbau
 - Keller Lufttechnik
+- Kelvion Machine Cooling B.V.
 - Kernalbio
 - Keycard
 - Kidato
@@ -23604,11 +23725,15 @@
 - Knorr-Bremse Systeme
 - Knowtex
 - Kobaltlabs
+- Kobelco Construction Machinery Europe B.V.
 - Koch Pac-Systeme
+- Koel- en Vriestechniek De Beer V.O.F.
 - Kognitiv Spark
 - KoiReader Technologies
 - Kompaflex
 - Konfuzio
+- Koninklijke Ahrend B.V.
+- Koninklijke Begeer B.V.
 - Koninklijke De Vries Scheepsbouw B.V.
 - Koninklijke Gazelle N.V.
 - Koninklijke Van Leeuwen B.V.
@@ -23697,6 +23822,7 @@
 - Litum
 - Litz Hitech Corporation
 - Livehomeroom
+- Logiqs B.V.
 - Lollipuff
 - Loombotic
 - Loop Technology Centre
@@ -23852,6 +23978,7 @@
 - Meetz AI
 - Mefion B.V.
 - Meltio - Directedmetal 3D S.L.
+- Merford Holding B.V.
 - Merford Plaatbewerking B.V.
 - Merford Special Doors B.V.
 - Merz Verpackungsmaschinen
@@ -24049,6 +24176,7 @@
 - Oechsler
 - Ohsung System Co., Ltd.
 - Okuma Europe GmbH
+- Oldelft Benelux B.V.
 - Olive CNS
 - OnRobot
 - Oneclickmetal
@@ -24414,6 +24542,7 @@
 - SKA MAKİNA OTOM. İTH. İHR. SAN. VE TİC. LTD. ŞTİ.
 - SMARTES TEKNOLOJİ YAZILIM DANIŞMANLIK SANAYİ VE TİCARET ANONİM ŞİRKETİ
 - SMCT ENDÜSTRİ MAKİNELERİ SAN. TİC. LTD. ŞTİ.
+- SMEC Co. LTD Republic Of Korea
 - SMG Gear Cutting
 - SMOX Smart Logistics
 - SMOXH CUTTING TOOLS
@@ -24437,6 +24566,7 @@
 - STEINMEYER Test ve Kalibrasyon Sistemleri
 - STIRTEC
 - STM SAINT MACHINERY
+- STRAUSAK AG
 - STRIGON
 - SUHNER SCHWEIZ AG.
 - SUNMASTER
@@ -24450,6 +24580,7 @@
 - SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.
 - SWANCOR ROBOTECH
 - SWISS TOOL SYSTEMS AG
+- SWİSS TEKNİK TAKIM TEKNOLOJİLERİ SAN VE TİC LTD. ŞTİ.
 - SYIL
 - SYNAOS
 - SYNCRON
@@ -24473,6 +24604,7 @@
 - Schaeffler Italy
 - Schaeffler Sondermaschinenbau AG & Co. KG
 - Schaeffler Special Machinery
+- Scharff Techniek B.V.
 - Schaublin Machines SA
 - Schaublin SA
 - Scheepswerf Slob B.V.
@@ -24537,6 +24669,7 @@
 - Simmonds Marshall Limited
 - Sims Lifecycle Services B.V.
 - Sinai
+- Single Quantum B.V.
 - Singuli
 - Sinter Sud
 - Skuld LLC
@@ -24551,6 +24684,7 @@
 - Snaptrade
 - SocialPilot
 - Socialconstructco
+- Socomec
 - Sodick France
 - Sofidel
 - Solarmente
@@ -24597,6 +24731,7 @@
 - Sunway (Benelux) B.V.
 - Superior Intelligent Manufacturing ( Shenzhen) Limited
 - Superkalam
+- Supfina Grieshaber GmbH & C.o KG
 - Sustainable Durable Systems B.V.
 - Sustainable Steel Region - On demand 2033
 - Suzhou Han\\\\ s Songu Intelligent Equipment Co.,Ltd
@@ -24680,6 +24815,7 @@
 - TUROMAK MAKİNA SAN. VE TİC. LTD. ŞTİ.
 - TagBox Solutions
 - Taiwan Carbon Materials Corp.
+- Taiwan TAKISAWA Technology Co.
 - Takım Tezgahları Sanayici ve İş İnsanları Derneği (TİAD) -TİAD TAKIM TEZGAHLARI SANAYİ VE TİCARET A.Ş.
 - Talkshoplive
 - Tambua
@@ -24747,6 +24883,7 @@
 - Touchandpay
 - Toyal Europe S.A.S.U.
 - Tracecat
+- Tradinco Instrumenten-Apparaten B.V.
 - Transcriptic
 - Trata AI
 - Traxmate
@@ -24822,10 +24959,12 @@
 - VENOX Systems GmbH
 - VERA OTOMASYON MAKİNA SAN. VE DIŞ TİC. LTD. ŞTİ.
 - VERTEX MACHINERY WORKS CO. ,LTD.
+- VEYSEL KÜTÜKLÜ MAK. SAN. VE TİC. A.Ş.
 - VIA Consult GmbH & Co. KG
 - VIBRO-LASER INTERNATIONAL CO.,LTD.
 - VICI VISION
 - VISIOTECH GmbH
+- VLB GROUP
 - VLM SAS
 - VOLLMER
 - VOORTMAN
@@ -24833,6 +24972,7 @@
 - Vaassen Flexible Packaging B.V.
 - Validere
 - Valinktx
+- Van Grevenstein's Scheepwerf B.V.
 - Van Otterloo B.V.
 - Van Schijndel Metaal
 - Vansen Intelligent Manufacturing Technology (Tianjin) Co., Ltd
@@ -24860,6 +25000,7 @@
 - Vision Wide
 - Visionic
 - Visitech AS
+- VitalFluid B.V.
 - VitalScientific B.V.
 - Vitau
 - Vivun
@@ -24874,11 +25015,13 @@
 - WASP SRL
 - WEIHAI HUADONG AUTOMATION CO. LTD
 - WEILER
+- WEILER Werkzeugmaschinen GmbH
 - WELL MÜHENDİSLİK TALAŞLI İMALAT ÇÖZÜMLERİ MÜMESSİLLİK TİC. LTD. ŞTİ.
 - WENLING YONGXIN TOOLS CO.,LTD.
 - WENZHOU HYSEM HYDRAULICS CO.,LTD
 - WEVO-CHEMIE GmbH
 - WFB Wirtschaftsförderung Bremen GmbH
+- WFL MILLTURN TECHNOLOGIES GmbH & Co.KG
 - WIKUS-Sägenfabrik Wilhelm H. Kullmann GmbH & Co. KG
 - WILSON TOOL
 - WIN & WIN
@@ -24886,6 +25029,7 @@
 - WIPRO PARI INDIA LIMITED
 - WOLFANGEL GmbH
 - WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ.
+- WOM COOLAND SAVE
 - WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.
 - WZR ceramic solutions GmbH
 - Wafios
@@ -24945,12 +25089,14 @@
 - YAMASAKI GIKEN CO., LTD.
 - YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ
 - YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.
+- YAMER ENDÜSTRİYEL ÜRÜNLER TİC LTD ŞTİ
 - YANTAI FULLOVE CUTTING TOOLS CO.,LTD
 - YASDA PRECISION TOOLS K.K.
 - YCM - YEONG CHIN MACHINERY INDUSTRIES CO., LTD
 - YENASOFT YAZ. DON. VE DAN. SAN TİC LTD. ŞTİ.
 - YIH TROUN ENTERPRISE CO. LTD.
 - YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ.
+- YILDIZ ODS MAKİNE SAN. VE TİC. LTD. ŞTİ.
 - YU-CHEN SYSTEM TECHNOLOGY
 - YULIM
 - Yardbook
@@ -24963,6 +25109,7 @@
 - ZF Services Nederland B.V.
 - ZHANGJIAGANG CITY ZHANGYUN MACHINERY MANUFACTURING CO.,LTD.
 - ZHANGJIAGANG XINGFEI CHEMICAL MACHINERY FACTORY
+- ZHEJIANG BOLLY SAW INDUSTRY CO., LTD.
 - ZHEJIANG CHR INTELLIGENT EQUIPMENT CO. LTD.
 - ZHEJIANG JINAOLAN MACHINE TOOL CO., LTD.
 - ZHEJIANG MARKWAY MACHINERY CO., LTD.
@@ -25193,7 +25340,7 @@
 
 ## 時間の三角測量（4-95・機械）
 - 同じ品目・年・単位・文脈で、別の取得日の値が1割超ずれた欄：0件（取り直しで変わった。版・ページの差し替え・別の表の混入を本文で確かめるまで、どちらも採らない）
-- すべての引用が1つの取得日に固まった品目：2347件／2347件（時を変えた取り直しが無い。結論に効く品目から次の回で取り直す）
+- すべての引用が1つの取得日に固まった品目：2358件／2358件（時を変えた取り直しが無い。結論に効く品目から次の回で取り直す）
 
 ## 二重の選別の疑い（4-95・機械）
 - 調査の回答の値で平均・1人あたりを語る品目：1件。標本は「答えた先かつ残った先」。四分位の幅が狭くても中心が上にずれうるので、全数の統計（経済センサス・工業統計）の同じ欄と並べるまで向き・水準の根拠にしない
@@ -25208,7 +25355,7 @@
 - 1つの品目に別々の13桁の法人番号が2つ以上ある品目：0件（同名の別法人・グループ会社の疑い。本店所在地・法人種別で1つに決めるまで数字を足さない）
 
 ## 同じ出どころの中の複数の値（4-96・機械）
-- 同じホスト・品目・年・単位で別の値が2つ以上ある品目：1279件。scan.md で、どの値を採ったかの規則（表の値・通年・確報・低い側・4-21）を1行で書く
+- 同じホスト・品目・年・単位で別の値が2つ以上ある品目：1286件。scan.md で、どの値を採ったかの規則（表の値・通年・確報・低い側・4-21）を1行で書く
   - 11X
   - 1Mind
   - 1Up
@@ -25372,7 +25519,7 @@
   - 大同信号株式会社：1件
   - Guangzhou Haozhi Industrial Co., Ltd.：1件
   - オムロン株式会社：1件
-- 元社員・退職者・OB の証言の引用：1132件。辞めた経緯（良い別れか悪い別れか）で見方が偏り、今の中の事実とは時点も違うので【言明】にとどめ、時点を添える（4-46・4-94）
+- 元社員・退職者・OB の証言の引用：1135件。辞めた経緯（良い別れか悪い別れか）で見方が偏り、今の中の事実とは時点も違うので【言明】にとどめ、時点を添える（4-46・4-94）
   - Alembic：A Fortune 500 B2B technology leader expanded its s
   - Alembic：See how a Fortune 500 technology company used Alem
   - Evocon：At the heart of our company is a supportive, engag
@@ -25387,7 +25534,7 @@
 
 ## 書いた結論の数字の照らし合わせ・欧州式の数字・大きい数字から検算（4-107・機械）
 - 前回の scan.md の数字（単位つき）0個のうち、今回の scan_auto.md・cross.csv に見当たらないもの：0個。写し違い・古い回の値・頭で計算した値の疑いとして、scan.md を書き直すときに scan_auto.md の値に置き換えるか消す
-- 日本語でない引用で欧州式の数字（1.234.567 の点の桁区切り・12,5 % のカンマの小数点）：50件。千倍・千分の一の読み違いを疑い、値の読みを本文で確かめるまで採る値にしない
+- 日本語でない引用で欧州式の数字（1.234.567 の点の桁区切り・12,5 % のカンマの小数点）：51件。千倍・千分の一の読み違いを疑い、値の読みを本文で確かめるまで採る値にしない
   - 3D Formtech Oy：Liiketoiminnan voitto oli 226 000 euroa ja liikevo
   - Recycling Fabrik GmbH：GREEN WEEKS BIS 31. DEZEMBER. MIX & MATCH AB 15,20
   - Recycling Fabrik GmbH：Match ab 15,20 € pro kg. Dazu 25 € Shop-Guthaben a
@@ -25395,10 +25542,10 @@
   - Yalo：. The villagers paid a fixed tax rate of 33,3% on 
 - 単位ごとの最大の値が中央値の100倍以上：6単位。大きい数字ほど検算されずに残るので、この値から本文・原表で桁を確かめる
   - %：WIDIA（中央値の約93165473倍）：%3A%2F%2Fedge.prnewswire.com%2Fc%2Flink%2F%3Ft%3D0
-  - 社：Flexim（中央値の約85044倍）：東京都 全体の登録法人数は 1,190,618 社です
-  - 万円：INCOM（中央値の約23522倍）：ですが、現在の日本の税収は約70兆円
+  - 社：Flexim（中央値の約99218倍）：東京都 全体の登録法人数は 1,190,618 社です
+  - 万円：INCOM（中央値の約23842倍）：ですが、現在の日本の税収は約70兆円
   - 件：Chowdeck（中央値の約4340倍）：MARROW Brand Case Study | Clothing and Fashion Bra
-  - 人：Creativemarket（中央値の約588235倍）：Creative Marketは、米国発のデザイン素材マーケットプレイスです。フォント・テンプレート
+  - 人：Creativemarket（中央値の約555556倍）：Creative Marketは、米国発のデザイン素材マーケットプレイスです。フォント・テンプレート
   - 台：CMM（中央値の約120675倍）：1997~2023年の年次平均では約9774665台であり、日本が依然として世界有数の自動車生産国で
 
 ## 既定の日付・平均と中央値の片寄り・刊行終了の出典・捨てた情報の見直し（4-108・機械）
@@ -25413,11 +25560,11 @@
   - Malvern Panalytical GmbH（%・4件・平均÷中央値 33.8・最小 1.111・最大 279）
   - Fero Labs（社・5件・平均÷中央値 33.8・最小 3・最大 500）
 - 刊行終了の年鑑・名簿（帝国データバンク会社年鑑・全国企業あれこれランキングは2025年で終了ほか）を出典にした引用：0件、うち2026年以降の値：0件。最新版として扱わず、2026年以降の値はどこからの写しかを先に疑う
-- 今回捨てた引用の理由の内訳：3725件・10種。捨てた情報は新しい事実が出たら見直す（多い理由から、正しい数字まで捨てていないかを正解例で点検・4-38・4-47）
-  - 見出し・題名・検索結果の抜粋（4-5）：3112件
+- 今回捨てた引用の理由の内訳：3736件・10種。捨てた情報は新しい事実が出たら見直す（多い理由から、正しい数字まで捨てていないかを正解例で点検・4-38・4-47）
+  - 見出し・題名・検索結果の抜粋（4-5）：3122件
   - 生のIPアドレス・スパムのURL（4-109）：229件
   - 求人サイトの検索結果ページ（4-31）：129件
-  - 規模区分の境目（4-5）：67件
+  - 規模区分の境目（4-5）：68件
   - 金額の階級の境目（4-40）：58件
   - 疑問文の中の数字（4-61）：40件
 
@@ -25546,7 +25693,7 @@
 
 ## 共通の元・掲載の年率・因果の言明・統計の訂正（4-124・機械）
 - 同じ品目で、引用が同じ元の発表（研究所・工業会・省庁など＋によると／の調査）を名指しし、2ホスト以上に出る組：0組。別のホストでも元が1つなら独立の裏付けに数えず1系統に束ねる。同じ報告様式・宣伝方針に従う出どころどうしの一致も重みを下げる（4-23・4-57・4-124）
-- 引用に掲載の年率（年平均・年率・CAGR）がある行：72件。算出方法（端点の複利か、各年の平均か、期間）を本文で確かめるまで、scan.py が端点から出した複利の年率と同じ欄に並べない。食い違っても誤記と決めつけず両方を区別して残す（4-37・4-124）
+- 引用に掲載の年率（年平均・年率・CAGR）がある行：74件。算出方法（端点の複利か、各年の平均か、期間）を本文で確かめるまで、scan.py が端点から出した複利の年率と同じ欄に並べない。食い違っても誤記と決めつけず両方を区別して残す（4-37・4-124）
 - 数字の引用で因果の言明（原因・要因・影響で・起因など）がある行：10件。「起きたか」（発生）と「それが原因か」（因果）を別の問いにし、因果は話し手の主張として書く。原因か結果かを一度で決めず、時期で区切って経路を書く（4-106・4-124）
 - 引用に統計の訂正・不適切・二重計上・遡及改定・再集計の語がある行：0件。その統計は所管の訂正の発表で影響の期間を確かめるまで、その期間をまたいで向きを書かない（4-26・4-51・4-124）
 
@@ -25562,7 +25709,7 @@
 - 引用に自称の創業・設立からの年数がある行：6件。会社の自称は登記（gBizINFO・登記事項の設立年月日、法人番号の付番日）と照らし、食い違えば自称を採らない。業種の自称も登記の目的・許認可の登録と照らす（4-8・4-125）
 - 引用に「過大・急増」などの評価語と、手法・基準・定義の変更の語が並ぶ行：0件。連続性の切れた系列の増減には評価語を付けず、新旧の両方式で出した重なりの年（併記・参考値）があるときだけつなぐ（4-26・4-125）
 
-- 同じ品目・区分・単位で、最大が最小の10倍以上の欄（桁のずれ）：546欄。平均・中央値で丸めず、先に単位（千円・万円・百万円）と範囲（全社・1事業所・1人）の読み違いを元の表で確かめる（4-31・4-126）
+- 同じ品目・区分・単位で、最大が最小の10倍以上の欄（桁のずれ）：547欄。平均・中央値で丸めず、先に単位（千円・万円・百万円）と範囲（全社・1事業所・1人）の読み違いを元の表で確かめる（4-31・4-126）
   - 株式会社日本製鋼所／SNS・note（note・本：0.0322〜5e+09万円
   - Blissway／SNS・note（note・本：0.1〜3.1e+09万円
   - 三菱重工業株式会社／日本の担い手：0.0912〜1.25e+09万円
@@ -25575,7 +25722,7 @@
   - Eramet：4.61%（newscast.jp）
   - Rudolf Riester：6.0%（note.com）
   - TAKISAWA MACHINE TOOL CO., LTD：60.0%（www.takisawa.co.jp）
-- 貿易（輸出・輸入）の数字の行：106件のうち、基準（通関か国際収支か・CIF/FOB・一般か特別か・原産国か仕向国か）の語が無い行：93件。基準の違う値を同じ欄で比べず、ミラーの食い違いはゼロにならない前提で型（評価・範囲・時期・相手国の付け方・秘匿）を書く（4-117・4-127）
+- 貿易（輸出・輸入）の数字の行：108件のうち、基準（通関か国際収支か・CIF/FOB・一般か特別か・原産国か仕向国か）の語が無い行：95件。基準の違う値を同じ欄で比べず、ミラーの食い違いはゼロにならない前提で型（評価・範囲・時期・相手国の付け方・秘匿）を書く（4-117・4-127）
 - 人の声（専門家・元社員・関係者の話）の数字の行：26件、品目で13品目。うち出典が1か所だけの品目：13品目。同じ問いの型で2人以上に当てるまで証言どまりにし、要の数字は話の原文で確かめる（4-106・4-127）
   - Caper
   - 株式会社アイチコーポレーション
@@ -25584,8 +25731,8 @@
 
 ## 直しの偏り・相手国の付け方・最古の掲載・強い語の裏（4-128・機械）
 - 同じ欄・同じ年に速報と確報・改定がそろう組：0組（確報で上に直った 0組・下に直った 0組）。偏りの判定には3組以上で片側が他方の2倍＋1以上を要する（4-128）
-- 貿易の数字の行：106件のうち、相手国の付け方（輸入は原産国・輸出は最終仕向国など）の語がある行：0件、輸送の時間差の語がある行：0件。2国の数字を突き合わせる前に、①食い違いを総額に対する割合で測り ②CIF/FOB・時間差（年末の船便は翌年に入る）・相手国の付け方・範囲の順で元を調べる（4-117・4-127・4-128）
-- 同じ品目で同じ値が2ホスト以上に出る組：203組。取得日のいちばん古いホストを元の候補として先に本文で確かめる（取得日は掲載日ではないので、元と決めるのは公開日を本文で見てから・4-24・4-128）
+- 貿易の数字の行：108件のうち、相手国の付け方（輸入は原産国・輸出は最終仕向国など）の語がある行：0件、輸送の時間差の語がある行：0件。2国の数字を突き合わせる前に、①食い違いを総額に対する割合で測り ②CIF/FOB・時間差（年末の船便は翌年に入る）・相手国の付け方・範囲の順で元を調べる（4-117・4-127・4-128）
+- 同じ品目で同じ値が2ホスト以上に出る組：204組。取得日のいちばん古いホストを元の候補として先に本文で確かめる（取得日は掲載日ではないので、元と決めるのは公開日を本文で見てから・4-24・4-128）
   - Botika：90.0% → 最古 botika.com（2026-12-01）／3ホスト
   - Cybord：100.0% → 最古 cybord.ai（2026-11-11）／3ホスト
   - Boldvoice：100.0% → 最古 boldvoice.com（2026-12-01）／3ホスト

@@ -4118,6 +4118,10 @@
 - 「We studied the Sinic influences on Japanese art.」（https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/）
 - 「（私たちは日本の芸術に対する中国の影響を研究しました」（https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/）
 
+## SINTRONES（https://www.sintrones.com/）
+- 「At Japan IT Week Spring 2026, Enabling IEC 62443-4-1–Aligned Security and Real-Time Intelligence Across Connected Infrastructure」（https://www.prnewswire.com/apac/news-releases/sintrones-to-demonstrate-secure-edge-ai-for-industrial-mobility-and-mission-critical-applications-302731545.html）
+- 「Cash increase of NT$17,920,000, bringing the paid-up capital to NT$175,000,000. Stock listed on the over-the-counter market.」（https://www.sintrones.com/InvestorRelations/company-profile/）
+
 ## SNR（https://hearmetrics.com/）
 - 「N°1 in the market for bearings for machine tools in Japan, NTN collaborates with the world leaders and offers you a wide range of state of the art technology. We guarantee you high-technology bearings and expert assistance during the development of your machine tool.」（https://www.ntn-snr.com/ntn-snr-japanese-excellence）
 - 「NTN-SNR was founded in 2007 by merger of Japanese company NTN and French company SNR. NTN-SNR Group is one of the world's top three manufacturers of bearings, represented in all sectors - from automotive and aerospace industries to mining and wind power.」（https://asg.ua/en/brands/ntn-snr）
@@ -4127,6 +4131,9 @@
 ## Sodick Europe Ltd.（https://sodick.eu/）
 - 「Japanese engineering. European expertise. A shared commitment to advancing manufacturing.」（https://sodick.eu/about-sodick）
 - 「About Sodick Europe | Japanese engineering & European support」（https://sodick.eu/about-sodick）
+
+## STRAUSAK AG（https://strausak-ag.ch/）
+- 「Shibuya-ku TOKYO 151-0063 Japan」（https://www.strausak-mikro.ch/en/about-us/）
 
 ## SUNMASTER（https://www.sunmasterinc.com/）
 - 「Toffy Sunmaster Instant UV Protector Parasol and Umbrella | Japan Trend Shop」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
@@ -4170,6 +4177,10 @@
 ## WENZHOU HYSEM HYDRAULICS CO.,LTD（https://www.hysemhyd.com/）
 - 「Wenzhou Hysem Hydraulics Co.,Ltd. is located in China. We specialize in R&D and manufacturing of hydraulic components and drive motors. Our company is furnished with precision processing & testing equipment imported from Germany, Japan, USA: CNC lathes, CNC double surface grinding machines, automati」（https://www.maktekfuari.com/en/brand/wenzhou-hysem-hydraulics-coltd）
 - 「Wenzhou Hysem Hydraulics Co.,Ltd. is located in China. We specialize in R&D and manufacturing of hydraulic components and drive motors. Our company is furnished with precision processing & testing equipment imported from Germany, Japan, USA: CNC lathes, CNC double surface grinding machines, automati」（https://www.maktekfuari.com/en/product-detail/brand/wenzhou-hysem-hydraulics-coltd）
+
+## WFL MILLTURN TECHNOLOGIES GmbH & Co.KG（https://www.wfl.at/）
+- 「JIMTOF2026 第33回日本国際工作機械見本市」（https://bizexpo.jp/companies/wfl）
+- 「JIMTOF2026 第33回日本国際工作機械見本市に出展した企業」（https://bizexpo.jp/companies/wfl）
 
 ## YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.（）
 - 「Yamazaki Mazak Corporation was founded in 1919 in Nagoya, Japan. Now has over 8300 employees worldwide.」（https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti）
@@ -4386,6 +4397,9 @@
 - 「SCHÜTZ CONTAINER SYSTEMS CO.,LTD. is the Japanese subsidiary of SCHÜTZ.」（https://www.schuetz-packaging.net/schuetz-japan/en/）
 - 「SCHÜTZ CONTAINER SYSTEMS CO.,LTD. is the Japanese subsidiary of SCHÜTZ.」（https://www.schuetz-packaging.net/schuetz-japan/en/）
 
+## Söhner Kunststofftechnik（https://www.soehner.de/）
+- 「: 中国、日本、インド、オーストラリア、ASEAN、韓国、その他のアジア太平洋地域」（https://www.kingsresearch.com/ja/report/hazmat-packaging-market-3003）
+
 ## Voss Automotive（https://www.voss.net/de/）
 - 「Von den USA über Europa bis nach Indien, Südkorea, Japan und China – unsere Vertriebspartner für hydraulische Verbindungstechnik sind in über 50 Ländern präsent und bilden ein dichtes Netzwerk, das schnelle Lieferzeiten und lokal angepasste, erstklassige Services ermöglicht.」（https://www.voss.net/de/vertriebspartner-finden/）
 - 「The center of attention was the miniature VOSS car display, which was shipped in from Japan just in time for the start of the event. The 24/7 availability from the on-site Exponents Supervision team added to the seamless event experience for the exhibitor.」（https://www.exponents.com/case-study/voss-automotive/）
@@ -4404,6 +4418,10 @@
 - 「The Type 12 SSM: Japan’s Standoff Strike Revolution」（https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/）
 - 「Japan Defense Industry」（https://defenseandtech.com/naval-group-company-profile-products-employees-revenue/）
 - 「With nearly 5,000 employees in France and abroad, the Services Department supports Naval Group’s customer navies throughout the life cycle of their ships as well as port and nuclear infrastructures.」（https://www.naval-group.com/en）
+
+## Wandercraft（https://www.wandercraft.eu/）
+- 「統合後に技術面でどのような製品改良や新製品開発が進むのか、日本を含むアジア市場への展開がどう変化するか、価格・契約条件がどう変わるかは現段階では明らかにされていません」（https://therapist-x.jp/articles/ai-news-20261007）
+- 「Ekso BionicsはChronoScale Holdings Corporation（Nasdaq: CHRN）の子会社として保有されており、今回の取引はその子会社からWandercraftへの移転という形式とされています」（https://therapist-x.jp/articles/ai-news-20261007）
 
 ## Mecaplast（https://www.novaresteam.com/）
 - 「HUDメーカーに液晶ディスプレイを売り込みたく、日本国内のコンタクト先の会社名、組織名、責任者名をリスト化して」（https://www.marklines.com/ja/news/346178）
@@ -4475,6 +4493,10 @@
 ## Aalberts Surface Treatment Beuningen（https://www.aalberts-st.com/locations/beuningen/）
 - 「Comprehensive Japanese Company Reports」（https://databasesets.com/national-company/id/126181742）
 
+## Condoor Group B.V.（）
+- 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320）
+- 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/condoor-group-bv-nl01853320）
+
 ## Mannesmann Precision Tubes Netherlands B.V.（https://www.mannesmann.com/）
 - 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/mannesmann-precision-tubes-netherlands-bv-nl00767707）
 - 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/mannesmann-precision-tubes-netherlands-bv-nl00767707）
@@ -4506,6 +4528,13 @@
 - 「NPK Europe Holding B.V. - 在蘭日本商工会議所」（https://www.jcc-holland.nl/npk-europe-holding-bv/）
 - 「(The Japanese Chamber of Commerce and Industry in the Netherlands)」（https://www.jcc-holland.nl/npk-europe-holding-bv/）
 - 「A worldwide Sales- and Service network consisting of NPK Japan, NPK Construction Equipment (USA), NPK Middle East and NPK Europe ensures optimal conditions for all our users.」（https://prospeo.io/c/npk-europe-holland-revenue）
+
+## Auxanoo SF1 B.V.（）
+- 「Comprehensive Japanese Company Reports」（https://databasesets.com/national-company/id/126064260）
+
+## Koninklijke Ahrend B.V.（）
+- 「本社・所有・生産・日本での取扱いなどは 2026年10月21日に確認」（https://miraph.com/brands/ahrend）
+- 「その後、投資会社のEgeriaとHALが株式を引き受ける形で上場は取りやめられ、Ahrendは独立した非上場企業として存続することになる」（https://miraph.com/brands/ahrend）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

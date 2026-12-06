@@ -1,0 +1,502 @@
+{
+ "name": "Oldelft Benelux B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T14:08:10.676481+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ", you can read how we process your personal data.",
+    "url": "https://elinex.nl/en/cases/oldelft-benelux/",
+    "pass": 3
+   },
+   {
+    "quote": "In collaboration with Oldelft Benelux BV, ELINEX has provided an emergency power solution to the Solutions Diagnostic Center of Jahmale Med in Liberia, Africa.",
+    "url": "https://elinex.nl/en/cases/oldelft-benelux/",
+    "pass": 3
+   },
+   {
+    "quote": "“The collaboration with ELINEX is just great. The ELINEX team is not afraid to get their hands dirty, they address unexpected actions immediately, and ensure everything is arranged in a flexible way.” says Albert Lenten, Project Manager at Oldelft Benelux: “In the past, Oldelft Benelux has realized several international projects",
+    "url": "https://elinex.nl/en/cases/oldelft-benelux/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "“The collaboration with ELINEX is just great. The ELINEX team is not afraid to get their hands dirty, they address unexpected actions immediately, and ensure everything is arranged in a flexible way.” says Albert Lenten, Project Manager at Oldelft Benelux: “In the past, Oldelft Benelux has realized several international projects",
+    "url": "https://elinex.nl/en/cases/oldelft-benelux/",
+    "pass": 3
+   },
+   {
+    "quote": "ELINEX carried out the electrical installation and commissioning of the UPS. This UPS is applied as a central UPS, which can be used for multiple medical applications such as MRI and CT scanners, mammography, and ultrasound equipment. The",
+    "url": "https://elinex.nl/en/cases/oldelft-benelux/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Oldelft Benelux b.v. - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Oldelft-Benelux-bv-168487516676776/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%83%87%E3%83%AB%E3%83%95%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://oldelftbenelux.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oldelftbenelux.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.steute-controltec.com/ja/news-media/press-releases/article/battery-ventures-backed-steute-technologies-announces-acquisition-of-oldelft-ultrasound-further-expanding-its-global-meditec-footprint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%83%87%E3%83%AB%E3%83%95%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://oldelftbenelux.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oldelftbenelux.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://oldelftbenelux.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oldelftbenelux.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elinex.nl/en/cases/oldelft-benelux/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oldelft.com/partnership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/oldelft-benelux-profile_b5c7303df42e0d3e",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/oldelft-benelux/372663952",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/oldelft/425313907",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/oldelft-benelux-bv",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Oldelft-Benelux-bv-168487516676776/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Oldelft Benelux B.V.",
+   "results": [
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-medische-en-tandheelkundige-instrumenten-verpleeg-en-orthopedische-artikelen-en-laboratoriumbenodigdheden/oldelft-benelux-b-v-veenendaal-27237631-000018916910",
+    "https://www.oldelft.com/about-oldelft/",
+    "https://www.creditsafe.com/business-index/en-gb/company/oldelft-benelux-bv-nl01455027",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Oldelft Benelux B.V.",
+   "results": [
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/oldelft-benelux-bv-nl01455027",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-medische-en-tandheelkundige-instrumenten-verpleeg-en-orthopedische-artikelen-en-laboratoriumbenodigdheden/oldelft-benelux-b-v-veenendaal-27237631-000018916910",
+    "https://www.oldelft.com/",
+    "https://www.oldelft.com/about-oldelft/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. 株式会社",
+   "results": [
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://www.linkedin.com/company/oldelft-benelux",
+    "https://www.oldelft.com/about-oldelft/",
+    "https://www.creditsafe.com/business-index/en-gb/company/oldelft-benelux-bv-nl01455027",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｏｌｄｅｌｆｔ　Ｂｅｎｅｌｕｘ　Ｂ．Ｖ．",
+   "results": [
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.oldelft.com/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/oldelft-benelux-bv-nl01455027",
+    "https://prospeo.io/c/oldelft-benelux",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-medische-en-tandheelkundige-instrumenten-verpleeg-en-orthopedische-artikelen-en-laboratoriumbenodigdheden/oldelft-benelux-b-v-veenendaal-27237631-000018916910"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OldelftBeneluxB.V.",
+   "results": [
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.oldelft.com/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://www.linkedin.com/company/oldelft-benelux",
+    "https://prospeo.io/c/oldelft-benelux",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-medische-en-tandheelkundige-instrumenten-verpleeg-en-orthopedische-artikelen-en-laboratoriumbenodigdheden/oldelft-benelux-b-v-veenendaal-27237631-000018916910"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/オールドデルフト",
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://jp.linkedin.com/company/oldelft-benelux",
+    "https://www.oldelft.com/about-oldelft/",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/オールドデルフト",
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://jp.linkedin.com/company/oldelft-benelux",
+    "https://www.oldelft.com/about-oldelft/",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. K.K.",
+   "results": [
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://www.linkedin.com/company/oldelft-benelux",
+    "https://www.oldelft.com/about-oldelft/",
+    "https://www.creditsafe.com/business-index/en-gb/company/oldelft-benelux-bv-nl01455027",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/オールドデルフト",
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.steute-controltec.com/ja/news-media/press-releases/article/battery-ventures-backed-steute-technologies-announces-acquisition-of-oldelft-ultrasound-further-expanding-its-global-meditec-footprint",
+    "https://jp.linkedin.com/company/oldelft-benelux",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.bms.com/jp/about-us/key-facts.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/オールドデルフト",
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://jp.linkedin.com/company/oldelft-benelux",
+    "https://www.oldelft.com/about-oldelft/",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. manufacturing customer case study",
+   "results": [
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://elinex.nl/en/cases/oldelft-benelux/",
+    "https://www.oldelft.com/partnership/",
+    "https://patents.justia.com/assignee/oldelft-b-v",
+    "https://www.oldelft.com/",
+    "https://www.gimv.com/sites/default/files/media/PR_Oldelft_22032019_Gimv_ENG_final.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://canonical.com/partners/find-a-partner",
+    "https://www.google.com/",
+    "https://www.joinfleek.com/home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/oldelft-benelux-profile_b5c7303df42e0d3e",
+    "https://www.zoominfo.com/c/oldelft-benelux/372663952",
+    "https://www.zoominfo.com/c/oldelft/425313907",
+    "https://www.crunchbase.com/organization/oldelft-benelux-bv",
+    "https://www.crunchbase.com/organization/oldelft-benelux",
+    "https://prospeo.io/c/idelft-bv-revenue",
+    "https://www.nextsource.io/company-profile/oldelft-benelux_ce1226ff"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Oldelft Benelux B.V.",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/tag/ヴァイスシュヴァルツ",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/mounting_p/n/nf67b085fd09c",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Oldelft Benelux B.V.",
+   "results": [
+    "https://x.com/oldelftbenelux",
+    "https://x.com/hashtag/Oldelft",
+    "https://x.com/ems_benelux",
+    "https://x.com/KWS_Benelux",
+    "https://x.com/CanonMedicalEU/status/1013776848642347008",
+    "https://x.com/timecaptales/status/2127906199655903318",
+    "https://x.com/Bidaultfabrice/status/2111490756586185089"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Oldelft Benelux B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Oldelft Benelux B.V.",
+   "results": [
+    "https://www.facebook.com/pages/Oldelft-Benelux/138173092992776/",
+    "https://www.facebook.com/Oldelft-Benelux-121199214557073/",
+    "https://www.facebook.com/Oldelft-Benelux-bv-168487516676776/",
+    "https://www.facebook.com/Oldelft-200165520181963/",
+    "https://www.facebook.com/Oldelft-Ultrasound-473082882799461/",
+    "https://www.facebook.com/Oldelft-Leeuwarden-814669145225676/",
+    "https://www.facebook.com/ITCBenelux/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. note 社長",
+   "results": [
+    "https://oldelftbenelux.nl/en/",
+    "https://oldelftbenelux.nl/",
+    "https://www.bloomberg.com/profile/company/6650104Z:NA",
+    "https://rocketreach.co/oldelft-benelux-management_b5c7303df42e0d3e",
+    "https://nl.linkedin.com/in/luc-wijnhoven-70a6965",
+    "https://rocketreach.co/luc-wijnhoven-email_61631600",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oldelft Benelux B.V. X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/オールドデルフト",
+    "https://oldelftbenelux.nl/en/",
+    "https://x.com/oldelftbenelux",
+    "https://oldelftbenelux.nl/",
+    "https://www.oldelft.com/about-oldelft/",
+    "https://www.linkedin.com/company/oldelft-benelux",
+    "https://www.oldelft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

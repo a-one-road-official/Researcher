@@ -1,0 +1,1483 @@
+{
+ "name": "SINTRONES",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T13:46:20.225728+00:00",
+ "official_url": "https://www.sintrones.com/",
+ "identified_by": "search:ddgs:google:SINTRONES",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "marketing@sintrones.com",
+    "url": "https://www.sintrones.com/news/sintrones-partnered-with-otobrite-for-seamless-integration-of-edge-ai-and-gmsl-2-solutions/",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "gingerchin@sintrones.com",
+    "url": "https://www.sintrones.com/news/iec-62443-aligned-edge-ai-solutions/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Intel® Processor N150",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Policy and Principles",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Main Business and Introduction of Products and Services",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES Wins the 2026 New Taipei City Enterprise Classic Award",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES In-Vehicle Computing products provide a total solution for in-vehicle applications including driving performance monitoring as well asself-driving ability.",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES Edge AI GPU Computing products have the ability to process deep learning operations and support end-to-end deep learning solutions.",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES offers a variety of cutting-edge Display Computing systems incorporating touch screen, dust & water-proof features for indoor and outdoor applications. It features a metal-enclosure, detachable stand for wall-mounting applications.",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Core™ Processors Series 3 Edge AI Computer",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Core™ Series 2 Processors",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Twin Lake Processor N150",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Twin Lake Processor N150 Ultra-Compact",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AMD Ryzen™ Embedded R2312 w/ 2x HDMI® / 2 x GbE PoE / 2 x COM / DC-IN 9-36V /EN 50155/ IP66 Waterproof Computer",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "720P High Resolution / 560 nits / 1000:1 Contract Ratio / Projected Capacitive Touch / DC 9~48V Front Panel IP65 / In-Vehicle Monitor",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Processor N150",
+    "url": "https://www.sintrones.com/about/alliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Policy and Principles",
+    "url": "https://www.sintrones.com/about/alliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Main Business and Introduction of Products and Services",
+    "url": "https://www.sintrones.com/about/alliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Processor N150",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Policy and Principles",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Main Business and Introduction of Products and Services",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Stone, Staffordshire, ST15 8TT, U",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Na Radosti 298/4, 155 21 Praha 5, Czech Republic",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Akermann Electronic Praha s.r.o",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Moskevská 949/86 101 00 Praha 10, Czech Republic",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Processor N150",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Policy and Principles",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Main Business and Introduction of Products and Services",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Processor N150",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Policy and Principles",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Main Business and Introduction of Products and Services",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry 5.0 is transforming manufacturing with smarter, more connected operations. SINTRONES industrial automation solutions combine rugged edge AI computing, secure OT-IT integration, and real-time intelligence to enhance production efficiency, minimize downtime, and accelerate smart factory transformation.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Railways connect communities and keep world transit moving safely every day. Our EN 50155-certified railway rolling stock solutions bring intelligence directly onboard, empowering predictive safety and smarter operations to protect every passenger, secure every journey, and advance the future of intelligent rail transit.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous vehicles depend on real-time edge AI for safe and reliable operation. SINTRONES delivers rugged in-vehicle computing with intelligent sensor fusion to enable precise navigation, faster decision-making, and autonomous mobility.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart logistics depends on intelligent and reliable autonomous mobility. SINTRONES AGV and AMR solutions combine rugged edge AI computing, real-time navigation, and advanced sensor fusion to optimize fleet efficiency, improve operational safety, and support flexible industrial automation.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart mobility relies on intelligent, connected, and reliable fleet operations. SINTRONES fleet management solutions combine rugged edge AI computing, real-time connectivity, and intelligent vehicle management to improve operational efficiency, fleet safety, and transportation reliability.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern security demands intelligent, real-time situational awareness. SINTRONES intelligent surveillance solutions combine rugged edge AI computing, advanced video analytics, and multi-sensor integration to improve security, accelerate response, and enable smarter monitoring.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Intel® Processor N150",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Policy and Principles",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Main Business and Introduction of Products and Services",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", AMD, and NVIDIA, and Hailo, SINTRONES delivers high-performance Edge AI platforms that ensure consistent reliability in harsh environments. Backed by a proven track record with global enterprises and a collaborative ecosystem, we provide comprehensive, end-to-end solutions that drive innovation in AI-driven automation and create long-term value worldwide.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-driven computing for Factory 5.0, robotics, and predictive maintenance.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision AI platforms for advanced medical imaging and healthcare diagnostics.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "revolution, delivering high-performance platforms specifically engineered for complex, real-time data processing in demanding environments. By integrating advanced NPU and GPU accelerators from",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "are precision-engineered to sustain peak Edge Computing performance even in extreme environmental conditions, featuring a wide and stable operational temperature range from -40°C to 70°C. By selecting AEC-Q100 certified automotive-grade components and adhering to",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "functional safety standards, we ensure that our computing platforms remain resilient under intense vibration, mechanical shock, and voltage fluctuations. Furthermore, we integrate advanced technologies such as intelligent power management and ruggedized chassis design to safeguard data integrity. This robust foundation makes SINTRONES the premier choice for intelligent transportation,",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", and digitalized law enforcement applications where uninterrupted, real-time edge processing is absolutely non-negotiable.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ensures seamless GMSL2 use, providing high-speed, low-latency video feeds for advanced ADAS and autonomous driving. By combining these world-class techs, SINTRONES continues to pioneer the future of V2X and AMR, co-creating a safer and more efficient intelligent transport landscape with our partners worldwide.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our hardware is built to withstand the most challenging operational conditions, featuring wide temperature resilience, fanless thermal management, and certified anti-shock protection to ensure 24/7 reliability.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "From intelligent power ignition and battery backup solutions to high-precision GPS dead reckoning, our core technologies provide a seamless integration foundation for advanced Edge Computing and IoT applications.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At SINTRONES, we prioritize agility and professionalism to significantly accelerate your project’s time-to-market. Our highly skilled engineering team is dedicated to delivering tailor-made solutions supported by a robust and scalable manufacturing process. We demonstrate our unwavering dedication by responding to sample trial requests within an industry-leading",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "timeframe, ensuring the prompt delivery of your first functional prototype for immediate evaluation. From initial needs analysis and hardware feasibility studies to final mass production, we offer a long-term commitment and personalized technical support. Our goal is to ensure the total success of your intelligent transportation and",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "projects by being the reliable partner you can count on during every critical phase of development.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide high-value, modular computing solutions by leveraging our extensive expertise in advanced display technologies and complex embedded systems. Our comprehensive, one-stop customization service covers the entire product lifecycle—starting from initial ideation and conceptualization to hardware/software development, specialized packaging design, and full-scale mass production.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We strictly prohibit the use of minerals that are illegally taxed or controlled by non-governmental military groups. To maintain this commitment, SINTRONES implements the following mandates:",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier Accountability: All suppliers must provide a signed commitment to refuse conflict minerals.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry Leadership: We continue to lead efforts in ethical sourcing, ensuring our products empower innovation without compromising human rights.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We ensure our entire product line remains in full compliance with Directive 2011/65/EU. By eliminating these substances, we minimize our ecological footprint and ensure a safer lifecycle for our high-performance computing platforms.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Standards: Our manufacturing processes align with the latest EU environmental guidelines.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Transparency: We provide up-to-date RoHS availability through our sales channels and official website.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES takes pride in being a Taiwan-based company, with products that are",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ". Beyond pursuing profitability, we prioritize the well-being of our greatest asset: our employees. We foster a supportive work environment through stock options, enhanced benefits, and a rigorous focus on health and safety. By fulfilling our social responsibilities, we aim to create a positive, lasting impact on the local community and the global tech ecosystem.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Rugged Edge AI Computers for Transportation, Industrial Automation & Defense Systems",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES Launches VDM-101HD: Rugged Vehicle Monitor with One-Cable Solution for Fleet Management and Industrial Vehicles",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Ship Now: SINTRONES Expands Edge Computer Lineup for Intelligent Transportation, Smart Factory and Rolling Stock",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES Unveils SBOX-2625-SF: Ultra-Slim Flat-Surface Fanless Computer for Space-Constrained Industrial Enclosures",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES fanless industrial computers offer an ultra-small, embedded design for demanding industrial use and utilized as the industrial embedded computers, fanless embedded PCs or rugged industrial computers.",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "10.1\" High Brightness Fanless Industrial Panel PC for In-Vehicle Edge Computing",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "10.1\" High Brightness Fanless Industrial Display for In-Vehicle Edge Computing",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2009, SINTRONES Technology (TPEx 6680) is a global innovator in rugged industrial and Edge AI computing solutions. Guided by its vision to power every moving industry with reliable edge intelligence and make smart cities safer and smarter, SINTRONES continues to advance intelligent computing for mission-critical applications worldwide.",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/about/alliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/about/alliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/about/alliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Edge AI Solutions for Autonomous Mobility, Railway & Industrial Automation | SINTRONES",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Edge AI Computing for Industrial Automation",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry 5.0 is transforming manufacturing with smarter, more connected operations. SINTRONES industrial automation solutions combine rugged edge AI computing, secure OT-IT integration, and real-time intelligence to enhance production efficiency, minimize downtime, and accelerate smart factory transformation.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Edge AI brings intelligence closer to where data is generated, enabling real-time decision-making without cloud latency. SINTRONES edge AI solutions combine high-performance NVIDIA Jetson platforms with rugged industrial design to accelerate AI deployment across transportation, automation, robotics, and smart city applications.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart logistics depends on intelligent and reliable autonomous mobility. SINTRONES AGV and AMR solutions combine rugged edge AI computing, real-time navigation, and advanced sensor fusion to optimize fleet efficiency, improve operational safety, and support flexible industrial automation.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-driven computing for Factory 5.0, robotics, and predictive maintenance.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Stable and Reliable Automotive Engineering",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "are precision-engineered to sustain peak Edge Computing performance even in extreme environmental conditions, featuring a wide and stable operational temperature range from -40°C to 70°C. By selecting AEC-Q100 certified automotive-grade components and adhering to",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "integrates Twin Lake CPUs into fanless systems, optimizing performance for power-efficient industrial IoT. To meet surging AI demands, we work with",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At SINTRONES, we prioritize agility and professionalism to significantly accelerate your project’s time-to-market. Our highly skilled engineering team is dedicated to delivering tailor-made solutions supported by a robust and scalable manufacturing process. We demonstrate our unwavering dedication by responding to sample trial requests within an industry-leading",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial automation",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Green Manufacturing: RoHS Directive Compliance",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Standards: Our manufacturing processes align with the latest EU environmental guidelines.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainable Quality: SINTRONES bridges the gap between rugged industrial performance and eco-friendly engineering, delivering reliability that respects the planet.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Edge AI Computers for Transportation, Industrial Automation & Defense Systems",
+    "url": "https://www.sintrones.com/partner-zone/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/partner-zone/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/partner-zone/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/partner-zone/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "In-vehicle computers, fanless GPU in-vehicle computer systems, industrial-grade embedded computers, and in-vehicle LCD displays.",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade embedded computers",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Developing corresponding in-vehicle computers tailored to different automotive market demands.",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/about/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/about/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/about/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure Product Development Lifecycle for Industrial Cybersecurity",
+    "url": "https://www.sintrones.com/about/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/about/technologies/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Embedded Motherboards",
+    "url": "https://www.sintrones.com/about/technologies/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.sintrones.com/about/technologies/",
+    "pass": 1
+   },
+   {
+    "quote": "Stable and Reliable Automotive Computer",
+    "url": "https://www.sintrones.com/about/technologies/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality and reliability are paramount to SINTRONES. We select components from internationally renowned manufacturers, obtaining AEC-Q100 certification to meet automotive industry functional safety standards (",
+    "url": "https://www.sintrones.com/about/technologies/",
+    "pass": 1
+   },
+   {
+    "quote": "Rugged Industrial Computer",
+    "url": "https://www.sintrones.com/about/services/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SINTRONES Breaks the Cooling Barrier with ABOX-5221(P)(G)LC, The World’s First Rugged Edge AI Computer with Patented Fanless, Pumpless Phase-Change Liquid Cooling",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/about/alliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Carrer de Villarroel, 216, L'Eixample, 08036 Barcelona, ESPAÑA",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ". Beyond pursuing profitability, we prioritize the well-being of our greatest asset: our employees. We foster a supportive work environment through stock options, enhanced benefits, and a rigorous focus on health and safety. By fulfilling our social responsibilities, we aim to create a positive, lasting impact on the local community and the global tech ecosystem.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/partner-zone/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Cash increase of NT$17,920,000, bringing the paid-up capital to NT$175,000,000. Stock listed on the over-the-counter market.",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/about/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/about/technologies/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/about/services/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/news/sintrones-partnered-with-otobrite-for-seamless-integration-of-edge-ai-and-gmsl-2-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.com/news/iec-62443-aligned-edge-ai-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisitions, Mergers & Takeovers",
+    "url": "https://www.prnewswire.com/apac/news-releases/sintrones-to-demonstrate-secure-edge-ai-for-industrial-mobility-and-mission-critical-applications-302731545.html",
+    "pass": 3
+   },
+   {
+    "quote": "Telecommunications Carriers & Services",
+    "url": "https://www.prnewswire.com/apac/news-releases/sintrones-to-demonstrate-secure-edge-ai-for-industrial-mobility-and-mission-critical-applications-302731545.html",
+    "pass": 3
+   },
+   {
+    "quote": "Statement of Operating Revenue",
+    "url": "https://www.sintrones.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical & Warranty Help",
+    "url": "https://www.amd.com/en/resources/case-studies/sintrones.html",
+    "pass": 3
+   },
+   {
+    "quote": "Sintrones Technology (TPEX:6680) Revenue",
+    "url": "https://stockanalysis.com/quote/tpex/6680/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Sintrones Technology Revenue",
+    "url": "https://stockanalysis.com/quote/tpex/6680/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Sintrones Technology had revenue of 155.06M TWD in the quarter ending September 30, 2026, with 9.76% growth. This brings the company's total for the last twelve months to 629.10M, up 11.10% year-over-year. In the year 2025, Sintrones Technology had annual revenue of 563.87M, down 15.41%. That makes Sintrones Technology the 34,193rd largest company in the world by revenue and 1,744th in Taiwan.",
+    "url": "https://stockanalysis.com/quote/tpex/6680/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/tpex/6680/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "SINTRONES Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/sintrones/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/sintrones/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/about/alliance/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@things-embedded.com",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@assured-systems.com",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@sphinxfrance.fr",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/region/europe/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/partner-zone/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/about/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/about/technologies/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/about/services/",
+    "pass": 1
+   },
+   {
+    "quote": "Email: marketing@sintrones.com",
+    "url": "https://www.sintrones.com/news/sintrones-partnered-with-otobrite-for-seamless-integration-of-edge-ai-and-gmsl-2-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/news/sintrones-partnered-with-otobrite-for-seamless-integration-of-edge-ai-and-gmsl-2-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: gingerchin@sintrones.com",
+    "url": "https://www.sintrones.com/news/iec-62443-aligned-edge-ai-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss the latest SINTRONES innovations! Subscribe now for exclusive updates. Your email is safe with us and will never be shared.",
+    "url": "https://www.sintrones.com/news/iec-62443-aligned-edge-ai-solutions/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "This exclusive area is dedicated to our authorized resellers and distributors of SINTRONES products. Here, you will find the latest updates on our products, services, comprehensive collection of marketing resources, and materials exclusively for our partners and distributors.",
+    "url": "https://www.sintrones.com/partner-zone/",
+    "pass": 1
+   },
+   {
+    "quote": "Customized OEM/ODM projects for new products.",
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SINTRONES | Edge AI Applied Computing — 既設のバス用アナログカメラにエッジAIを導入するには？ SINTRONES IBOX-601-TVI8なら、既設のアナログカメラとBNC同軸ケーブルをそのまま活かし、車載エッジAIによるリアルタイム画像解析を導入できます。",
+    "url": "https://www.sintrones.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SINTRONES | Edge AI Solutions for Transportation & Defense — SINTRONES provides certified Edge AI solutions for V2X, factory automation, and rugged defense computing. Explore our reliable intelligent infrastructure.",
+    "url": "https://www.sintrones.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AMD を採用した車載コンピューターを提供している SINTRONES — SINTRONES のケース スタディ AMD を採用した車載コンピューターを提供している SINTRONES SINTRONES は AMD を採用したファンレス車載コンピューターに、ハイパフォーマンス コンピューティング、グラフィックス、AI 機能を統合しています。 ケース スタディを読む",
+    "url": "https://www.amd.com/ja/resources/case-studies/sintrones.html",
+    "pass": 3
+   },
+   {
+    "quote": "Worldwide Partners & Global Sales Network | SINTRONES — Locate your nearest SINTRONES authorized partner or distributor worldwide. Our global network delivers local sales, technical expertise, and support for rugged Edge AI computing solutions across transportation, industrial automation, and defense industries.",
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "pass": 3
+   },
+   {
+    "quote": "SINTRONES組込みPC の製品一覧｜サンテックス｜イプロスものづくり — Feb 26, 2026 · 台湾の優れた産業用電子機器を日本の技術者に提供する。 現在、台湾は産業用電子機器の世界的な供給基地になっており、当社は、台湾の優れた産業用電子機器を日本の技術者に提供することにより、日本の産業発展に貢献したいと考えております。",
+    "url": "https://mono.ipros.com/company/detail/118066/category/34495/",
+    "pass": 3
+   },
+   {
+    "quote": "SINTRONES to Demonstrate Secure Edge AI for Industrial ... — Apr 2, 2026 · /PRNewswire/ -- SINTRONES Technology Corp. (TWSE: 6680), a global provider of rugged embedded and Edge AI computing solutions, will present its IEC...",
+    "url": "https://www.prnewswire.com/apac/news-releases/sintrones-to-demonstrate-secure-edge-ai-for-industrial-mobility-and-mission-critical-applications-302731545.html",
+    "pass": 3
+   },
+   {
+    "quote": "SINTRONES | Edge AI Applied Computing — SINTRONES is a global leader in rugged industrial and edge AI computing, delivering reliable and high-performance solutions for transportation, automation, military and defense, and healthcare—sectors where innovation and mission-critical reliability are essential.",
+    "url": "https://www.sintrones.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Edge AI Computing & Rugged Industrial Products | SINTRONES — Explore SINTRONES' full range of Edge AI computers. Certified rugged GPU solutions for transportation, automation, and defense featuring fanless design.",
+    "url": "https://www.sintrones.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan IT Week Spring 2027 - SINTRONES — Nov 23, 2026 · Visit SINTRONES at Japan IT Week Spring 2027, April 7–9, at Tokyo Big Sight. Explore rugged Edge AI computers for embedded systems and industrial applications.",
+    "url": "https://www.sintrones.com/news/japan-it-week-spring-2027/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan IT Week 2026 Spring | SINTRONES參展資訊 | 鑫創電子 SINTRONESSINTRONES車載PC販売 - suntex.co.jp — Discover SINTRONES' cutting-edge Edge AI solutions for transportation, automation, and military applications at Tokyo Big Sight, April 8-10, 2026. Book a meeting today. 查看鑫創電子最新參展訊息。 SINTRONES社は、台湾の組込みPC専門メーカーです。 車載用組込みPCを開発しています。",
+    "url": "https://landing.sintrones.com/japan-it-week-2026-spring-sintrones",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | SINTRONES Technology Corp. — 8F., No. 95, Zhongyuan St., Zhonghe Dist., New Taipei City 235024, Taiwan (R.O.C.) +886-2-8228-0101 sales@sintrones.com Contact Us",
+    "url": "https://www.sintrones.com/CaseStudy/",
+    "pass": 3
+   },
+   {
+    "quote": "SINTRONES Delivers In-Vehicle Computers Powered by AMD — SINTRONES integrates high-performance compute, graphics and AI capabilities in fanless in-vehicle computers powered by AMD.",
+    "url": "https://www.amd.com/en/resources/case-studies/sintrones.html",
+    "pass": 3
+   },
+   {
+    "quote": "AMD Case Study: SINTRONES – SINTRONES Delivers In-Vehicle ... — SINTRONES (Computer Hardware Manufacturing) partnered with AMD (Semiconductor Manufacturing) to solve key challenges. \"SINTRONES Delivers In-Vehicle Computers Powered by AMD\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/amd/case-study/sintrones-delivers-in-vehicle-computers-powered-by-amd",
+    "pass": 3
+   },
+   {
+    "quote": "INDUSTRY: IN-VEHICLE COMPUTING SINTRONES Integrates ... - AMD — AMD Embedded R-Series SOCs and AMD RyzenTM Embedded SOCs provide SINTRONES with a range of high-performance processing solutions to accommodate its aggressive design goals across a growing portfolio of thermally-adept, in-vehicle computers.",
+    "url": "https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/sintrones_case_study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Sintrones Technology (TPEX:6680) Revenue - Stock Analysis — Nov 23, 2026 · Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/tpex/6680/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "SINTRONES, Taipei - 2026 Company Profile | The Company Check — Jul 7, 2026 · SINTRONES was established in 2009 in Taipei, Taiwan, as a manufacturer within the automotive sector. Various parts and accessories are produced for vehicle applications, including components for electronics and structural elements.",
+    "url": "https://www.thecompanycheck.com/company/b/sintrones/batrz8n16vvttpx0x",
+    "pass": 3
+   },
+   {
+    "quote": "SINTRONES Stock Price, Funding, Valuation, Revenue ... — See SINTRONES funding rounds, investors, investments, exits and more. Evaluate their financials based on SINTRONES's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/sintrones/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Sintrones Technology (TPEX:6680) Financials Overview — Nov 25, 2026 · Financials overview for Sintrones Technology (TPEX:6680) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends.",
+    "url": "https://stockanalysis.com/quote/tpex/6680/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Statement of Operating Revenue | SINTRONES Technology Corp. — Statement of Operating Revenue | SINTRONES Technology Corp. In thousands of New Taiwan Dollars",
+    "url": "https://www.sintrones.com/InvestorRelations/monthly-revenue-report/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "At Japan IT Week Spring 2026, Enabling IEC 62443-4-1–Aligned Security and Real-Time Intelligence Across Connected Infrastructure",
+    "url": "https://www.prnewswire.com/apac/news-releases/sintrones-to-demonstrate-secure-edge-ai-for-industrial-mobility-and-mission-critical-applications-302731545.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Sintron Tech Corp. (@SintronUSA) / Posts / X The new ABOX-5100 series from Sintrones is designed to delivers ultra smooth performance for AI and Deep Learning applications with an AMD Ryzen Embedded V1000 processor paired with an AMD Radeon Embedded E9260 or NVIDIA GTX-1050TI GPU.",
+    "url": "https://x.com/SintronUSA",
+    "pass": 3
+   },
+   {
+    "quote": "@sintrones | X The latest posts from @sintrones",
+    "url": "https://x.com/sintrones",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SINTRONES, Edge AI Applied Computing. - LinkedIn Where Reliability Becomes Intelligent Progress | Founded in 2009, SINTRONES Technology (TWSE 6680) is a global innovator in rugged industrial and edge AI computing solutions.",
+    "url": "https://www.linkedin.com/company/sintrones-technology-corp/",
+    "pass": 3
+   },
+   {
+    "quote": "Sintron Technology (USA) | LinkedIn SINTRONES, based in Taiwan, is a world-renowned and ISO 9001 certified company of in-vehicle computing system products.",
+    "url": "https://www.linkedin.com/company/sintron-technology-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Kevin Hsu - CEO at Sintrones Technology Corp. | LinkedInJerry Lin - Sintrones Project Manager | LinkedInSintrones Jobs in United States (6,000+ Open Roles) | LinkedInSINTRONES Opens Global Headquarters, Aiming to be ... - LinkedIn#automate2026 #edgeai #sintrones #ruggedcomputing - LinkedIn SINTRONES is a world-renowned and ISO 9001 ，ISO22163 IRIS and ISO27001 certified company of Edge AI Applied C",
+    "url": "https://tw.linkedin.com/in/kevin-hsu-66bab0a8",
+    "pass": 3
+   },
+   {
+    "quote": "Jerry Lin - Sintrones Project Manager | LinkedInSintrones Jobs in United States (6,000+ Open Roles) | LinkedInSINTRONES Opens Global Headquarters, Aiming to be ... - LinkedIn#automate2026 #edgeai #sintrones #ruggedcomputing - LinkedIn Sintrones Project Manager · 工作經歷：SINTRONES, Computing for Moving. · 地點：永和 · 50 位 LinkedIn 聯絡人。 上 LinkedIn 查看Jerry Lin的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。 Today’s top 6,00",
+    "url": "https://tw.linkedin.com/in/jerry-lin-1991191b3",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "In-Vehicle Computer, Embedded Computer, Rugged Tablet ...FacebookFacebook - log in or sign up#SINTRONES' #new #website... - SINTRONES TECHNOLOGY CORP.鑫創電子提供完整的火車車載電腦產品系列，專門為了軌道產業所開... -...2009年成立的 #鑫創電子... - SINTRONES TECHNOLOGY CORP. | Facebook台灣領先的 #車載電腦 解決方案供應商 #鑫創電子... - SINTRONES TECH... Aug 19, 2020 · SINTRONES New Intelligent Transportation Systems: ABOX-5210G Certified Fanless Computer SIN",
+    "url": "https://www.facebook.com/sintroncorp/",
+    "pass": 3
+   },
+   {
+    "quote": "FacebookFacebook - log in or sign up#SINTRONES' #new #website... - SINTRONES TECHNOLOGY CORP.鑫創電子提供完整的火車車載電腦產品系列，專門為了軌道產業所開... -...2009年成立的 #鑫創電子... - SINTRONES TECHNOLOGY CORP. | Facebook台灣領先的 #車載電腦 解決方案供應商 #鑫創電子... - SINTRONES TECH... When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. Create an account or lo",
+    "url": "https://www.facebook.com/SINTRONES/",
+    "pass": 3
+   },
+   {
+    "quote": "#SINTRONES' #new #website... - SINTRONES TECHNOLOGY CORP. #SINTRONES' #new #website provides comprehensive and in-depth product information, allowing users to easily perceive the product features, technical specifications, and relevant applications.",
+    "url": "https://www.facebook.com/SINTRONES/posts/sintrones-new-website-provides-comprehensive-and-in-depth-product-information-al/729961628929264/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sintrones.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/about/alliance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/region/europe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/about/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/partner-zone/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/about/certifications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/about/technologies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/about/services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/worldwide-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/news/sintrones-partnered-with-otobrite-for-seamless-integration-of-edge-ai-and-gmsl-2-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.com/news/iec-62443-aligned-edge-ai-solutions/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sintrones.com/wp-content/uploads/2023/06/intel_corporation_logo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sintrones.com.tw/wp-content/uploads/2023/06/partner-logo-hailo-300x55.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sintrones.com/wp-content/uploads/2023/06/amd_logo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20160%2064'%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sintrones.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amd.com/ja/resources/case-studies/sintrones.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.prnewswire.com/apac/news-releases/sintrones-to-demonstrate-secure-edge-ai-for-industrial-mobility-and-mission-critical-applications-302731545.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintrones.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amd.com/en/resources/case-studies/sintrones.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/amd/case-study/sintrones-delivers-in-vehicle-computers-powered-by-amd",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mimecast.com/partners/reseller-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tpex/6680/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/sintrones/batrz8n16vvttpx0x",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/sintrones/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tpex/6680/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SintronUSA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sintrones-technology-corp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sintron-technology-corp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/kevin-hsu-66bab0a8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/jerry-lin-1991191b3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sintroncorp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SINTRONES/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SINTRONES/posts/sintrones-new-website-provides-comprehensive-and-in-depth-product-information-al/729961628929264/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sintrones",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SINTRONES",
+   "results": [
+    "https://ja.wikipedia.org/wiki/SixTONES",
+    "https://www.sintrones.com/",
+    "https://www.sintrones.com/product/",
+    "https://www.sintrones.com.tw/",
+    "https://www.sintrones.jp/",
+    "https://www.linkedin.com/company/sintrones-technology-corp/",
+    "https://www.sintrones.com.tw/solution/",
+    "https://www.sintroncorp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SINTRONES 日本 導入",
+   "results": [
+    "https://www.sintrones.jp/",
+    "https://www.sintrones.com/",
+    "https://www.amd.com/ja/resources/case-studies/sintrones.html",
+    "https://www.sintrones.com/worldwide-partner/",
+    "https://mono.ipros.com/company/detail/118066/category/34495/",
+    "https://www.sintrones.jp/application/",
+    "https://www.phileweb.com/news/d-av/202612/04/66549.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINTRONES 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.prnewswire.com/apac/news-releases/sintrones-to-demonstrate-secure-edge-ai-for-industrial-mobility-and-mission-critical-applications-302731545.html",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://sinotrans.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINTRONES Japan",
+   "results": [
+    "https://www.sintrones.jp/",
+    "https://www.sintrones.jp/product/",
+    "https://www.sintrones.com/",
+    "https://www.sintrones.com/news/japan-it-week-spring-2027/",
+    "https://landing.sintrones.com/japan-it-week-2026-spring-sintrones",
+    "https://www.suntex.co.jp/sintrones/index.htm",
+    "https://www.sintrones.com.tw/NewsCategory/events/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINTRONES manufacturing customer case study",
+   "results": [
+    "https://www.sintrones.com/CaseStudy/",
+    "https://www.sintrones.com/application/",
+    "https://www.amd.com/en/resources/case-studies/sintrones.html",
+    "https://www.casestudies.com/company/amd/case-study/sintrones-delivers-in-vehicle-computers-powered-by-amd",
+    "https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/sintrones_case_study.pdf",
+    "https://www.sintrones.com.tw/CaseStudy/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sintrones_case_study.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINTRONES white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.mimecast.com/partners/reseller-partners/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.merriam-webster.com/dictionary/reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINTRONES founded funding employees revenue",
+   "results": [
+    "https://stockanalysis.com/quote/tpex/6680/revenue/",
+    "https://www.thecompanycheck.com/company/b/sintrones/batrz8n16vvttpx0x",
+    "https://www.cbinsights.com/company/sintrones/financials",
+    "https://stockanalysis.com/quote/tpex/6680/financials/",
+    "https://www.sintrones.com/InvestorRelations/monthly-revenue-report/",
+    "https://app.dealroom.co/companies/sintrones",
+    "https://www.investing.com/equities/sintrones-tech-income-statement"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SINTRONES",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/dkarakama/all",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SINTRONES",
+   "results": [
+    "https://x.com/",
+    "https://x.com/SintronUSA",
+    "https://help.x.com/en",
+    "https://x.com/X",
+    "https://x.com/you932510/status/2128405495321080091",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/BobHGL/status/2116480054280736787"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SINTRONES",
+   "results": [
+    "https://www.linkedin.com/company/sintrones-technology-corp/",
+    "https://www.linkedin.com/company/sintron-technology-corp",
+    "https://tw.linkedin.com/in/kevin-hsu-66bab0a8",
+    "https://tw.linkedin.com/in/jerry-lin-1991191b3",
+    "https://www.linkedin.com/jobs/sintrones-jobs",
+    "https://www.linkedin.com/posts/sintrones-technology-corp_sintrones-opens-global-headquarters-aiming-activity-7297807380770103296-KMBp",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7477291083236798464/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SINTRONES",
+   "results": [
+    "https://www.facebook.com/sintroncorp/",
+    "https://www.facebook.com/SINTRONES/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/SINTRONES/posts/sintrones-new-website-provides-comprehensive-and-in-depth-product-information-al/729961628929264/",
+    "https://www.facebook.com/SINTRONES/posts/2009年成立的-鑫創電子-已於2019年掛牌上櫃旗下產品應用範圍十分廣泛智能交通則是其中重要一環鑫創電子的主要產品可分為三類其中vbox屬於泛用型車載電腦可用/640691171189644/",
+    "https://www.facebook.com/SINTRONES/posts/台灣領先的-車載電腦-解決方案供應商-鑫創電子-隆重宣布其-全新官方網站-正式上線自2009年成立以來鑫創電子一直在智能車載電腦市場的開發與創新上扮演領導角色新/736536624938431/",
+    "https://www.facebook.com/SINTRONES/posts/鑫創電子提供完整的火車車載電腦產品系列專門為了軌道產業所開發設計的例如-vbox-3611-ip65-及-vbox-3620-系列產品除了通過歐洲鐵道法規的相關/3167193506848313/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINTRONES note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.sintrones.com/",
+    "https://note.com/sadaaki",
+    "https://www.sintrones.com/InvestorRelations/company-profile/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINTRONES X 投稿",
+   "results": [
+    "https://www.sintrones.com/",
+    "https://x.com/sintrones",
+    "https://www.sintrones.com.tw/",
+    "https://www.sintrones.com/product/",
+    "https://www.sintrones.com/product/sbox-2602/",
+    "https://x.com/SintronUSA",
+    "https://x.com/tuinositone/status/2128600773852582255"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部27頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部27頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部27頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部27頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部27頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像4件／外部27頁・検索13回）"
+ }
+}
