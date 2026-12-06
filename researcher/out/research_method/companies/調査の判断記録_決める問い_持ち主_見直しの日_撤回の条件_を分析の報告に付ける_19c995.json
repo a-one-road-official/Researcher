@@ -8,7 +8,7 @@
  ],
  "context": "手順",
  "kind": "market",
- "researched_at": "2026-12-03T10:46:17.040062+00:00",
+ "researched_at": "2026-12-06T07:16:38.388446+00:00",
  "evidence": {
   "実例": [
    {
@@ -191,402 +191,88 @@
  },
  "figures": {},
  "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/amane_bombaye/n/n0ebef46f27a8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/lucid_lotus6287/n/n94547300a6d4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ichi_twnovel/n/nefb3b6c86d61",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kntn123/n/n6c5da3b8e68c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/chucon/n/n6d87843d2f04",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/note_ir/n/nee66bbe1398e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nfrc.co.jp/evaluation/example.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/asterlore777/n/ne6324760b54f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20260814520256/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nikkei-r.co.jp/service/analytics-consulting",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://consult.nikkeibp.co.jp/service/research-advisory/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ctp.co.jp/service/bpr/knowhow3/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.dir.co.jp/business/consulting/global-research/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.arts-crafts.co.jp/post-16243/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rolandberger.com/ja/insights/publications/article/honsha-kino-o-toinaosu-dai-1-kai-zen-2-kai",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://philarchive.org/archive/HUARKPv1",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.gpif.go.jp/operation/keieiiinkai2120.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://jicpa.or.jp/specialized_field/publication/files/2-3-32-2a-20130722.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://cms03.jftc.go.jp/soshiki/kyotsukoukai/ebpm_torikumi/jigohyoka_files/r4hontai.pdf",
-    "status": "network_error:SSLError",
-    "method": "pdf"
-   },
-   {
-    "url": "https://studio.m-anage.com/agu/agu24/meetingapp.cgi/Paper/1606346",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://mtfinstitute.com/insights/executive-decision-log-template/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sentra.app/articles/decision-log",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://novatools.org/articles/decision-log/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://quire.io/blog/p/the-decision-log.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://monday.com/blog/project-management/decision-log/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sufficientcertainty.com/decision-making-tool",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
+  "pass3": []
  },
  "search_log": [
   {
    "query": "調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資） site:note.com",
-   "results": [
-    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
-    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
-    "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
-    "https://note.com/amane_bombaye/n/n0ebef46f27a8",
-    "https://note.com/lucid_lotus6287/n/n94547300a6d4",
-    "https://note.com/ichi_twnovel/n/nefb3b6c86d61",
-    "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68",
-    "https://note.com/advertising/n/n573a79965bda",
-    "https://note.com/amane_bombaye/n/ndc9fd964b9a9",
-    "https://note.com/amane_bombaye/n/nd413ae7bface"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 20
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資） note",
-   "results": [
-    "https://note.com/kntn123/n/n6c5da3b8e68c",
-    "https://note.com/chucon/n/n6d87843d2f04",
-    "https://note.com/note_ir/n/nee66bbe1398e",
-    "https://www.nfrc.co.jp/evaluation/example.html",
-    "https://note.com/asterlore777/n/ne6324760b54f",
-    "https://www.nikkei.com/nkd/disclosure/tdnr/20260814520256/",
-    "https://note.com/koyomi_ct/n/n02a8f3f02097",
-    "https://www.dir.co.jp/report/research/law-research/securities/20231012_023791.html",
-    "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11251-7/MediaObjects/41586_2026_11251_MOESM4_ESM.pdf",
-    "https://www.weblio.jp/content/調査"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資） やり方",
-   "results": [
-    "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "https://www.nikkei-r.co.jp/service/analytics-consulting",
-    "https://consult.nikkeibp.co.jp/service/research-advisory/",
-    "https://www.ctp.co.jp/service/bpr/knowhow3/",
-    "https://www.dir.co.jp/business/consulting/global-research/index.html",
-    "https://www.arts-crafts.co.jp/post-16243/",
-    "https://jicpa.or.jp/specialized_field/publication/files/2-3-32-2a-20130722.pdf",
-    "https://note.com/ulcons/n/n4e5578444b56",
-    "https://www.fsa.go.jp/common/law/guide/kashikin.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資） 事例",
-   "results": [
-    "https://www.rolandberger.com/ja/Insights/Publications/%E6%9C%AC%E7%A4%BE%E6%A9%9F%E8%83%BD%E3%82%92%E5%95%8F%E3%81%84%E7%9B%B4%E3%81%99%EF%BC%9A%E7%AC%AC1%E5%9B%9E%EF%BC%88%E5%85%A82%E5%9B%9E%EF%BC%89.html",
-    "https://philarchive.org/archive/HUARKPv1",
-    "https://www.gpif.go.jp/operation/keieiiinkai2120.pdf",
-    "https://jicpa.or.jp/specialized_field/publication/files/2-3-32-2a-20130722.pdf",
-    "https://cms03.jftc.go.jp/soshiki/kyotsukoukai/ebpm_torikumi/jigohyoka_files/r4hontai.pdf",
-    "https://agu.confex.com/agu/agu24/meetingapp.cgi/Paper/1606346",
-    "https://doi.org/10.15017/7183617",
-    "https://www.meti.go.jp/policy/economy/chizai/chiteki/pdf/h26jittai.pdf",
-    "https://www.boj.or.jp/mopo/mpmsche_minu/record_2015/gjrk150807a.pdf",
-    "https://kuroma-akuto.com/?p=12192"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "decision log review date reversal trigger analysis assumptions",
-   "results": [
-    "https://mtfinstitute.com/insights/executive-decision-log-template/",
-    "https://www.sentra.app/articles/decision-log",
-    "https://novatools.org/articles/decision-log/",
-    "https://quire.io/blog/p/the-decision-log.html",
-    "https://monday.com/blog/project-management/decision-log/",
-    "https://www.sufficientcertainty.com/decision-making-tool",
-    "https://raidlog.com/book-excerpts/decisions-log/",
-    "https://aviy.ai/blog/decision-log-template",
-    "https://microsoft.github.io/code-with-engineering-playbook/design/design-reviews/decision-log/",
-    "https://en.wikipedia.org/wiki/Decision"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:note.com 調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資）",
-   "results": [
-    "https://note.com/ocaml/n/n2c027478b941",
-    "https://note.com/huge_kamaitachi/n/n706aab16767f",
-    "https://note.com/ocaml/n/n25a2c177afc3",
-    "https://note.com/natty_impala4797/n/nce001a681862",
-    "https://note.com/marukiyo/n/n14d5084cb896",
-    "https://note.com/ezuremanagement/n/n62ac85c83529",
-    "https://www.weblio.jp/content/調査",
-    "https://jisho.org/search/調査",
-    "https://en.wiktionary.org/wiki/調査",
-    "https://kotobank.jp/word/調査-568403"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:x.com 調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資）",
-   "results": [
-    "https://www.weblio.jp/content/調査",
-    "https://jisho.org/search/調査",
-    "https://en.wiktionary.org/wiki/調査",
-    "https://kotobank.jp/word/調査-568403",
-    "https://imijiten.net/調査とは？意味、類語、使い方・例文をわかりや/",
-    "https://www.japandict.com/調査",
-    "https://word-dictionary.jp/posts/3032/",
-    "https://www.wordhippo.com/what-is/the-meaning-of/japanese-word-197536648b6ab589585b93ee3afc4639eeac5a4b.html",
-    "https://www.weblio.jp/content/調査する",
-    "https://kokugo.jitenon.jp/word/p33076"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 10
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資）",
-   "results": [
-    "https://www.weblio.jp/content/調査",
-    "https://jisho.org/search/調査",
-    "https://en.wiktionary.org/wiki/調査",
-    "https://kotobank.jp/word/調査-568403",
-    "https://imijiten.net/調査とは？意味、類語、使い方・例文をわかりや/",
-    "https://www.japandict.com/調査",
-    "https://word-dictionary.jp/posts/3032/",
-    "https://www.wordhippo.com/what-is/the-meaning-of/japanese-word-197536648b6ab589585b93ee3afc4639eeac5a4b.html",
-    "https://www.weblio.jp/content/調査する",
-    "https://kokugo.jitenon.jp/word/p33076"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 10
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資）",
-   "results": [
-    "https://www.weblio.jp/content/調査",
-    "https://jisho.org/search/調査",
-    "https://en.wiktionary.org/wiki/調査",
-    "https://kotobank.jp/word/調査-568403",
-    "https://imijiten.net/調査とは？意味、類語、使い方・例文をわかりや/",
-    "https://www.japandict.com/調査",
-    "https://word-dictionary.jp/posts/3032/",
-    "https://www.wordhippo.com/what-is/the-meaning-of/japanese-word-197536648b6ab589585b93ee3afc4639eeac5a4b.html",
-    "https://www.weblio.jp/content/調査する",
-    "https://kokugo.jitenon.jp/word/p33076"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 10
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資） note 社長",
-   "results": [
-    "https://note.com/kntn123/n/n6c5da3b8e68c",
-    "https://note.com/chucon/n/n6d87843d2f04",
-    "https://note.com/asterlore777/n/ne6324760b54f",
-    "https://www.nikkei.com/nkd/disclosure/tdnr/20260814520256/",
-    "https://www.nfrc.co.jp/evaluation/example.html",
-    "https://www.dir.co.jp/report/research/law-research/securities/20231012_023791.html",
-    "https://note.com/consult_nikkeibp",
-    "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11251-7/MediaObjects/41586_2026_11251_MOESM4_ESM.pdf",
-    "https://www.mercer.com/ja-jp/insights/consultant-column/916/",
-    "https://www.weblio.jp/content/調査"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資） X 投稿",
-   "results": [
-    "https://www.nks.co.jp/thinkx/research_report/ir/",
-    "https://www.dir.co.jp/business/research/index.html",
-    "https://www.nfrc.co.jp/evaluation/example.html",
-    "https://philarchive.org/archive/HUARKPv1",
-    "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11251-7/MediaObjects/41586_2026_11251_MOESM4_ESM.pdf",
-    "https://www.international-arbitration-attorney.com/wp-content/uploads/arbitrationlawjbic_RIJ_2004005.pdf",
-    "https://www.morihamada.com/ja/insights/newsletters/146891",
-    "https://www.wis-jma.go.jp/sataid/nw/IR20210705.Z2210",
-    "https://www.boj.or.jp/about/services/tame/faq/t_naito.htm",
-    "https://www.weblio.jp/content/調査"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "decision log review date reversal trigger analysis assumptions site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/top-content/productivity/avoiding-decision-fatigue/creating-decision-protocols/",
-    "https://www.linkedin.com/top-content/productivity/techniques-for-better-decision-making/techniques-for-creating-a-decision-making-playbook/",
-    "https://www.linkedin.com/posts/paulbassat_ive-always-put-a-premium-on-optionality-activity-7506131036909572096-aq4t",
-    "https://www.linkedin.com/top-content/organizational-culture/inclusivity-in-decision-making/agile-decision-making-techniques/",
-    "https://www.linkedin.com/pulse/eu-ai-act-compliance-playbook-step-by-step-guide-high-risk-khan-g7htf",
-    "https://ca.linkedin.com/in/glenndietzel",
-    "https://cm.linkedin.com/in/charh-zion-akinibom-73074a236",
-    "https://www.linkedin.com/top-content/finance/budget-variance-analysis/discrepancy-management-methods/",
-    "https://www.linkedin.com/pulse/5-stages-transformation-failure-why-digital-change-andre-hjyze",
-    "https://www.linkedin.com/top-content/event-planning/event-contingency-planning/managing-major-claim-events/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ0頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ0頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ0頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-07T01:58:51.516255+00:00"
 }

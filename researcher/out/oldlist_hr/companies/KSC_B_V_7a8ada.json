@@ -1,0 +1,480 @@
+{
+ "name": "KSC B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T07:32:42.832026+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KSC BV. - Detacheert ICT-deskundigen op contract- en ...KSC - LinkedInKSC Import B.V. - LinkedInKSC Satcom B.V. - LinkedInKoen Sips - KSC BV | LinkedInKSC GROUP - LinkedInKSC Venture Studio | LinkedIn Detacheert ICT-deskundigen op contract- en projectbasis · Knowledge Sharing Company (KSC) detacheert ICT-deskundigen op contract- en projectbasis. Wij zijn in staat uw complexe automatiseringsprocess",
+    "url": "https://nl.linkedin.com/in/ksc-bv-3479b891",
+    "pass": 3
+   },
+   {
+    "quote": "KSC Import B.V. - LinkedIn KSC Import B.V. is an automotive company based out of De Sondert 13, VENLO, Netherlands. Our corebusiness is the import and distribution of light alloy wheels, suspension and exhaustsystems.",
+    "url": "https://be.linkedin.com/company/kscimport",
+    "pass": 3
+   },
+   {
+    "quote": "KSC Satcom B.V. - LinkedIn KSC Satcom B.V. | 121 volgers op LinkedIn. Uw wereldwijde partner in satellietcommunicatie en telefonie, die u altijd verbonden houdt, ook in noodsituaties! | Met meer dan 35 jaar ervaring is KSC Satcom B.V. dé specialist in satellietcommunicatie en telefonie. Wij leveren wereldwijde noodcommunicatie-oplossingen aan bedrijven, overheidsinstanties en organisaties die alti",
+    "url": "https://nl.linkedin.com/company/kscsatcombv",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kscsoft.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exksc.co.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exksc.com/jap/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mexarairsoft.com/japan/airsoft-brands-and-distributors/ksc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exksc.co.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.ksc_kk.e5e805bcd9a8ce1fcd9c52f42a027d54.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://explosionsafe.net/en/ex-market/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ksc-inc/case-study/3m-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://graitec.com/us/wp-content/uploads/sites/32/2026/10/ksc-case-study.pdf",
+    "status": "network_error:ConnectionError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ksc-inc/case-study/lead-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/KSC_case_study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ksc-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ksc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ksc-bau-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/KSC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/ksc-bv-3479b891",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/company/kscimport",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/kscsatcombv",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KSC B.V.",
+   "results": [
+    "https://ja.wikipedia.org/wiki/KSHB-TV",
+    "https://www.kscimport.nl/",
+    "https://www.dnb.com/business-directory/company-profiles.ksc_group_bv.cac7cad987d6ec6ee8673cf2cd4a9a3a.html",
+    "https://www.kscehv.com/",
+    "https://www.dnb.com/business-directory/company-profiles.ksc_publishing_bv.f9544ea71a4ba3e8bedec4adb984fed3.html",
+    "https://ksc-international.com/",
+    "https://www.kscimport.nl/about-ksc?lang=EN",
+    "https://be.linkedin.com/company/kscimport"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社KSC B.V.",
+   "results": [
+    "https://www.kscsoft.co.jp/",
+    "https://www.ksc-kk.co.jp/",
+    "http://k-ksc.com/",
+    "http://ksc-jp.com/",
+    "https://ksc.co.jp/",
+    "https://www.tokyoksc.com/",
+    "https://ksc-re.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. 株式会社",
+   "results": [
+    "https://ksc.co.jp/",
+    "https://www.kscsoft.co.jp/",
+    "https://ksc-re.co.jp/",
+    "https://www.tokyoksc.com/",
+    "https://ksc-crp.jp/",
+    "https://ksc-re.co.jp/outline/",
+    "http://k-ksc.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＫＳＣ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.kscimport.nl/",
+    "https://www.signalhire.com/companies/ksc-import-b-v",
+    "https://www.facebook.com/KSCimport/",
+    "https://www.creditsafe.com/business-index/en-gb/company/ksc-import-bv-nl04279449",
+    "https://www.kscimport.nl/&",
+    "https://www.dnb.com/business-directory/company-profiles.ksc_import_bv.b9280ee2450343b9bca88932a17201ee.html",
+    "https://www.linkedin.com/company/kscimport",
+    "https://ja.wikipedia.org/wiki/KSHB-TV"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "KSCB.V.",
+   "results": [
+    "https://ja.wikipedia.org/wiki/KSHB-TV",
+    "https://en.wikipedia.org/wiki/KSCB",
+    "https://www.kscbnews.net/",
+    "https://www.kscbnews.net/kscb/",
+    "https://www.kscb.de/",
+    "https://www.airnav.com/airport/KSCB",
+    "https://www.kscb.life/home",
+    "https://www.youtube.com/watch?v=KSCB0KLsUqk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "KSC B.V. Japan",
+   "results": [
+    "https://mexarairsoft.com/japan/airsoft-brands-and-distributors/ksc",
+    "https://exksc.co.jp/index.html",
+    "https://www.dnb.com/business-directory/company-profiles.ksc_kk.e5e805bcd9a8ce1fcd9c52f42a027d54.html",
+    "https://explosionsafe.net/en/ex-market/",
+    "https://ksc-guns.co.jp/",
+    "https://ksc.co.jp/",
+    "https://www.kscjapan.co.jp/overview/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ケーエスシー",
+    "https://www.exksc.com/jap/index.html",
+    "https://exksc.com/jap/company02.html",
+    "https://exksc.co.jp/index.html",
+    "https://ksc-guns.co.jp/",
+    "https://ksc.co.jp/",
+    "https://www.kscjapan.co.jp/overview/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. K.K.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ksc_kk.e5e805bcd9a8ce1fcd9c52f42a027d54.html",
+    "https://www.bloomberg.com/profile/company/0674280D:JP",
+    "https://www.dnb.com/business-directory/company-profiles.ksc_kk.2582449a7702a41519ea09b6c8f0a292.html",
+    "https://www.ksc.net/EN/",
+    "https://kscdirect.com/",
+    "https://www.kscehv.com/",
+    "https://www.ksc.net/EN/products.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. 日本 導入",
+   "results": [
+    "https://www.kscsoft.co.jp/business/",
+    "https://ksc.co.jp/",
+    "https://exksc.co.jp/index.html",
+    "https://www.exksc.com/jap/index.html",
+    "https://www.jetro.go.jp/biznews/2024/05/f51d2e361db67f54.html",
+    "https://ksc.co.jp/caseStudy/",
+    "http://www.kscnova.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KSC B.V. Japan",
+   "results": [
+    "https://mexarairsoft.com/japan/airsoft-brands-and-distributors/ksc",
+    "https://exksc.co.jp/index.html",
+    "https://www.dnb.com/business-directory/company-profiles.ksc_kk.e5e805bcd9a8ce1fcd9c52f42a027d54.html",
+    "https://explosionsafe.net/en/ex-market/",
+    "https://ksc-guns.co.jp/",
+    "https://ksc.co.jp/",
+    "https://www.kscjapan.co.jp/overview/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/ksc-inc/case-study/3m-customer-case-study",
+    "https://graitec.com/us/wp-content/uploads/sites/32/2026/10/ksc-case-study.pdf",
+    "https://www.casestudies.com/company/ksc-inc/case-study/lead-customer-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/KSC_case_study.pdf",
+    "https://www.featuredcustomers.com/vendor/ksc-inc/case-studies",
+    "https://info.graitec.com/ksc-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/ksc.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.sap.com/partners/partner-program",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/ksc-revenue",
+    "https://compworth.com/company/ksc",
+    "https://prospeo.io/c/ksc-bau-revenue",
+    "https://growjo.com/company/KSC",
+    "https://craft.co/ksc",
+    "https://craft.co/ksc-de2f7ce033",
+    "https://www.zoominfo.com/c/ksc-inc/356753388"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KSC B.V.",
+   "results": [
+    "https://note.com/gunboat/n/nc35a3e09143b",
+    "https://note.com/gunboat/n/na02fd13df902",
+    "https://note.com/toudou_meigen858/n/nbbda2981b7c9",
+    "https://note.com/srt_taka/n/nff6c2d40c11b",
+    "https://note.com/kuriage_tosikane/n/n3963949e7b04",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KSC B.V.",
+   "results": [
+    "https://x.com/KSC_318",
+    "https://x.com/KSC_guns",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2121445594598350919",
+    "https://jf.x.com/images/media-preview/2106073039347552354",
+    "https://x.com/ExploreSpaceKSC",
+    "https://x.com/AmsterArchitect"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KSC B.V.",
+   "results": [
+    "https://nl.linkedin.com/in/ksc-bv-3479b891",
+    "https://www.linkedin.com/company/ksc",
+    "https://be.linkedin.com/company/kscimport",
+    "https://nl.linkedin.com/company/kscsatcombv",
+    "https://be.linkedin.com/in/koen-sips-3984bb8",
+    "https://www.linkedin.com/company/ksc-group",
+    "https://in.linkedin.com/company/ksc-venture-studio"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KSC B.V.",
+   "results": [
+    "https://www.facebook.com/KSCimport/",
+    "https://www.facebook.com/KSCimport/photos/1878916800010294/",
+    "https://www.facebook.com/KSCimport/posts/sporty-and-full-speed-ahead-with-the-bilstein-b14-street-performance-coiloverswe/1004591897442793/",
+    "https://www.facebook.com/KSCimport/posts/here-a-picture-of-our-bmw-m3-to-get-you-through-the-weekfollow-kscimport-for-all/1023758945526088/",
+    "https://www.facebook.com/KSCimport/posts/bmw-5-series-g30-fitted-with-an-eibach-pro-kitthanks-to-bandencentrum-jan-stever/1562683270506019/",
+    "https://www.facebook.com/KSCimport/posts/have-you-already-taken-a-look-at-our-collection-tec-wheels-which-we-offer-we-off/1033105107924805/",
+    "https://www.facebook.com/KSCimport/videos/on-july-9th-we-hosted-the-carstacrew-summer-ride-out-it-was-an-awesome-day-to-lo/681564347118484/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KSC B.V. X 投稿",
+   "results": [
+    "https://space.bilibili.com/630962",
+    "https://space.bilibili.com/630962/video?tid=0&page=1&order=pubdate",
+    "https://x.com/KSC_guns",
+    "https://space.bilibili.com/630962/dynamic",
+    "https://x.com/ksc_the_16th/status/2042934138920186169",
+    "https://x.com/KSK884/status/2128777816405930185",
+    "https://x.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）"
+ }
+}

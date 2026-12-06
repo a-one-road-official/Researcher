@@ -1,0 +1,517 @@
+{
+ "name": "Pentair Water Process Technology B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T08:03:21.989993+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Pentair Water Process Technology BV - Company Profile and ... — Pentair Water Process Technology B.V. engages in the development and production of membrane technology for water, food, and beverage industries. The Company serves customers worldwide.",
+    "url": "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "pass": 3
+   },
+   {
+    "quote": "Pentair - 2026 Company Profile, Funding, Competitors ... - TracxnAnnual & Other Reports | Pentair plcPentair Water Process Technology BV - Company Profile and ...Pentair – Strategic Position & Company Metrics – 2026COMPANY OVERVIEW - PentairPentair revenue, results and funding - alion.io — Sep 17, 2026 · Pentair is a public company based in Germany, founded in 1966. Pentair has raised an undisclos",
+    "url": "https://tracxn.com/d/companies/pentair/__wxO8sx5elBqmaz_5K_zsbe01-7HFRNjVwDoqJ4TCeHI",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Martin Vloon - Engineer Process Automation bij Pentair Water ...Mirjam Gaasbeek - Jr. HR Business Partner at Pentair Water ...Damian Skrzynski – Pentair Water Process Technology B.V ...Pentair | LinkedInPentair Water & Wastewater Filtration Solutions | LinkedIn2 \"Nico Kerssenberg\" profiles | LinkedIn Engineer Process Automation bij Pentair Water Process Technology BV · Ervaring: Pentair Water Proc",
+    "url": "https://nl.linkedin.com/in/martin-vloon-019b6615b",
+    "pass": 3
+   },
+   {
+    "quote": "Mirjam Gaasbeek - Jr. HR Business Partner at Pentair Water ...Damian Skrzynski – Pentair Water Process Technology B.V ...Pentair | LinkedInPentair Water & Wastewater Filtration Solutions | LinkedIn2 \"Nico Kerssenberg\" profiles | LinkedIn Jr. HR Business Partner at Pentair Water Process Technology BV · HR professional with a demonstrated history of working in international profit organizations. Ski",
+    "url": "https://nl.linkedin.com/in/mirjamgaasbeek",
+    "pass": 3
+   },
+   {
+    "quote": "Damian Skrzynski – Pentair Water Process Technology B.V ... Doświadczenie: Pentair Water Process Technology B.V. · Wykształcenie: Helm Mechanical (formerly, Mechanical Incorporated) · Lokalizacja: 33-130. Wyświetl profil użytkownika Damian Skrzynski w LinkedIn – społeczności profesjonalistów liczącej 1 miliard członków.",
+    "url": "https://pl.linkedin.com/in/damian-skrzynski-696825424",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pentair.asia/country/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xflow.pentair.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pentair.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fairbanksnijhuis.pentair.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xylem.com/ja-jp/about-xylem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.grantthornton.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pentair.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.volza.com/company-profile/pentair-water-process-technology-bv-1075574/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://foodandbeverage.pentair.com/en/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xflow.pentair.com/en/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/pentair",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://foodandbeverage.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/industrial-solutions/bfs/case-studies/p-cs-case-study-bmf-einbecker-brewery-11963-en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pentair.com/content/dam/extranet/nam/filtration/everpure/commercial/documents/online-reseller-agreement.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pentair.com/content/dam/extranet/web/nam/pentair/business-documents/4006397-cws-reseller-agreement.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pentair.com/content/dam/extranet/enterprise/resources/brand-content/Pentair_Overview.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/pentair/__wxO8sx5elBqmaz_5K_zsbe01-7HFRNjVwDoqJ4TCeHI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://investors.pentair.com/financial-information/annual-other-reports",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/martin-vloon-019b6615b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/mirjamgaasbeek",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pl.linkedin.com/in/damian-skrzynski-696825424",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Pentair Water Process Technology B.V.",
+   "results": [
+    "https://www.pentair.com/",
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://xflow.pentair.com/",
+    "https://xflow.pentair.com/en/contact.html",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://www.verif.com/en/company/Pentair-Water-Process-Technology-B-V--68d9c86712992303380a0643/",
+    "https://www.gevernova.com/software/industrial-partners/pentair-water-process-technology"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Pentair Water Process Technology B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://www.pentair.com/",
+    "https://www.verif.com/en/company/Pentair-Water-Process-Technology-B-V--68d9c86712992303380a0643/",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://xflow.pentair.com/",
+    "https://www.info-clipper.com/en/company/netherlands/pentair-water-process-technology-bv.nld6tmsbj.html",
+    "https://xflow.pentair.com/en/about-us.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. 株式会社",
+   "results": [
+    "https://www.pentair.com/",
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://www.verif.com/en/company/Pentair-Water-Process-Technology-B-V--68d9c86712992303380a0643/",
+    "https://xflow.pentair.com/",
+    "https://www.info-clipper.com/en/company/netherlands/pentair-water-process-technology-bv.nld6tmsbj.html",
+    "https://www.kompass.com/z/nl/c/pentair-water-process-technology-b-v/nl116926/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｐｅｎｔａｉｒ　Ｗａｔｅｒ　Ｐｒｏｃｅｓｓ　Ｔｅｃｈｎｏｌｏｇｙ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.pentair.com/",
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://xflow.pentair.com/en/contact.html",
+    "https://xflow.pentair.com/",
+    "https://www.kompass.com/z/nl/c/pentair-water-process-technology-b-v/nl116926/",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://www.info-clipper.com/en/company/netherlands/pentair-water-process-technology-bv.nld6tmsbj.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PentairWaterProcessTechnologyB.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://www.pentair.com/",
+    "https://www.verif.com/en/company/Pentair-Water-Process-Technology-B-V--68d9c86712992303380a0643/",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://www.info-clipper.com/en/company/netherlands/pentair-water-process-technology-bv.nld6tmsbj.html",
+    "https://xflow.pentair.com/en/contact.html",
+    "https://www.gevernova.com/software/industrial-partners/pentair-water-process-technology"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. Japan",
+   "results": [
+    "https://www.pentair.com/",
+    "https://www.volza.com/company-profile/pentair-water-process-technology-bv-1075574/",
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://xflow.pentair.com/",
+    "https://pentair.asia/country/japan/",
+    "https://www.itcmt.co.jp/products/2025/03/bmfpentair-water-process-bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. 日本",
+   "results": [
+    "https://www.pentair.com/",
+    "https://pentair.asia/country/japan/",
+    "https://xflow.pentair.com/",
+    "https://www.volza.com/company-profile/pentair-water-process-technology-bv-1075574/",
+    "https://jp.raptorsupplies.com/b/pentair",
+    "https://www.pentair.com/en-us/about-pentair/our-locations.html",
+    "https://www.itcmt.co.jp/products/2025/03/bmfpentair-water-process-bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. K.K.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://www.pentair.com/",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://www.volza.com/company-profile/pentair-water-process-technology-bv-1075574/",
+    "https://www.verif.com/en/company/Pentair-Water-Process-Technology-B-V--68d9c86712992303380a0643/",
+    "https://xflow.pentair.com/",
+    "https://www.gevernova.com/software/industrial-partners/pentair-water-process-technology"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. 日本 導入",
+   "results": [
+    "https://pentair.asia/country/japan/",
+    "https://xflow.pentair.com/",
+    "https://www.pentair.com/",
+    "https://www.fairbanksnijhuis.pentair.com/en",
+    "https://jp.raptorsupplies.com/b/pentair",
+    "https://www.jadesun.com/ja/--2/pentair/",
+    "https://www.itcmt.co.jp/products/2025/03/bmfpentair-water-process-bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.xylem.com/ja-jp/about-xylem/",
+    "https://www.msh-systems.com/partners/",
+    "https://www.grantthornton.jp/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://unitreefitness.jp/pages/about",
+    "https://www.xylem.com/ja-jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. Japan",
+   "results": [
+    "https://www.pentair.com/",
+    "https://www.volza.com/company-profile/pentair-water-process-technology-bv-1075574/",
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://xflow.pentair.com/",
+    "https://pentair.asia/country/japan/",
+    "https://www.itcmt.co.jp/products/2025/03/bmfpentair-water-process-bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. manufacturing customer case study",
+   "results": [
+    "https://foodandbeverage.pentair.com/en/case-studies.html",
+    "https://xflow.pentair.com/en/case-studies.html",
+    "https://www.casestudies.com/customer/pentair",
+    "https://foodandbeverage.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/industrial-solutions/bfs/case-studies/p-cs-case-study-bmf-einbecker-brewery-11963-en.pdf",
+    "https://www.casestudies.com/company/dynamicweb/case-study/pentair-customer-case-study",
+    "https://xflow.pentair.com/en/case-studies/coca-cola-wakefield.html",
+    "https://engineeredfiltration.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/industrial-solutions/bfs/case-studies/bmf-cs-s4-jacobsen-denmark-case-study-11916-en.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.pentair.com/content/dam/extranet/nam/filtration/everpure/commercial/documents/online-reseller-agreement.pdf",
+    "https://www.pentair.com/content/dam/extranet/web/nam/pentair/business-documents/4006397-cws-reseller-agreement.pdf",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.cloud.google.com/",
+    "https://pdf.wondershare.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. founded funding employees revenue",
+   "results": [
+    "https://www.pentair.com/content/dam/extranet/enterprise/resources/brand-content/Pentair_Overview.pdf",
+    "https://tracxn.com/d/companies/pentair/__wxO8sx5elBqmaz_5K_zsbe01-7HFRNjVwDoqJ4TCeHI",
+    "https://investors.pentair.com/financial-information/annual-other-reports",
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://compworth.com/company/pentair",
+    "https://www.pentair.com/content/dam/extranet/enterprise/resources/brand-content/Pentair+Overview.pdf",
+    "https://alion.io/company/pentair-com/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Pentair Water Process Technology B.V.",
+   "results": [
+    "https://note.com/nasimaru/n/n97ffd2aa5e96",
+    "https://note.com/genba_shoruidana/n/ne3b14458186b",
+    "https://note.com/suits_ceo/n/n0847730f8242",
+    "https://note.com/investor_gadget/n/n06e5b2d9f46f",
+    "https://note.com/hitori_cm/n/n3cde894ce4cd",
+    "https://note.com/naikaitakeo/n/ndfbd8f959330",
+    "https://note.com/lifemoneyguide/n/n58be89bfd136"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Pentair Water Process Technology B.V.",
+   "results": [
+    "https://x.com/pentair",
+    "https://x.com/VeoliaWaterTech",
+    "https://jf.x.com/images/media-preview/2122545691188961493",
+    "https://jf.x.com/images/media-preview/2115885714449866818",
+    "https://x.com/WorldWaterTech/status/1433108646116970504",
+    "https://x.com/BVWater",
+    "https://x.com/elonmusk/status/1652349875017879552"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Pentair Water Process Technology B.V.",
+   "results": [
+    "https://www.linkedin.com/company/pentair",
+    "https://nl.linkedin.com/in/martin-vloon-019b6615b",
+    "https://nl.linkedin.com/in/mirjamgaasbeek",
+    "https://pl.linkedin.com/in/damian-skrzynski-696825424",
+    "https://in.linkedin.com/company/pentair",
+    "https://in.linkedin.com/showcase/pentair-water-and-wastewater-filtration-solutions/",
+    "https://www.linkedin.com/pub/dir/nico/kerssenberg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Pentair Water Process Technology B.V.",
+   "results": [
+    "https://www.facebook.com/pentair/",
+    "https://www.facebook.com/public/Pentair-Water-Process-Tech-BV/",
+    "https://www.facebook.com/Pentair-Water-Process-Technology-158332354374797/",
+    "https://www.facebook.com/pentair.india/",
+    "https://www.facebook.com/pentairpool/",
+    "https://www.facebook.com/pentair/posts/pentair-x-flow-ultrafiltration-membrane-technology-is-helping-to-deliver-reliabl/2223543651052835/",
+    "https://www.facebook.com/pentair/videos/pentair-and-pool-brain/28179630601630864/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. note 社長",
+   "results": [
+    "https://www.pentair.com/",
+    "https://www.bloomberg.com/profile/company/1360969D:NA",
+    "https://xflow.pentair.com/",
+    "https://www.pentair.com/en-us/about-pentair/our-leadership-team.html",
+    "https://www.pentairwater.cn/",
+    "https://www.bloomberg.com/profile/company/1360970D:NA",
+    "https://xflow.pentair.com/en/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pentair Water Process Technology B.V. X 投稿",
+   "results": [
+    "https://xflow.pentair.com/",
+    "https://www.pentair.com/",
+    "https://xflow.pentair.com/en/about-us.html",
+    "https://x.com/pentair",
+    "https://www.pentair.com/en-us/brands/x-flow.html",
+    "https://www.gevernova.com/software/industrial-partners/pentair-water-process-technology",
+    "https://www.pentairwater.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）"
+ }
+}

@@ -8,44 +8,18 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-03T08:04:19.228788+00:00",
+ "researched_at": "2026-12-06T07:22:21.055029+00:00",
  "evidence": {
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
+  "検索結果の抜粋": [
    {
-    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism ... GIJN asked speakers and attendees in Investigative Reporters and Editors' #NICAR2024 conference hallways for the data journalism gaps they see, and for under-covered topic areas and under-used ...",
-    "url": "https://www.linkedin.com/posts/global-investigative-journalism-network_lessons-learned-10-common-mistakes-in-data-activity-7188844481549393920-wpb9",
+    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism — Apr 24, 2024 · 3. Failure to Double-Check Outliers in Official Data “One of the aspects that worries me the most is when the data leads us to wrong conclusions,” said Argentina-based data journalism trainer Sandra Crucianelli, ICIJ member and founder of Sololocal.info, in a separate interview with GIJN. “The data may be incomplete, outdated,",
+    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
     "pass": 3,
     "first_seen": "2026-12-03"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "<p>Sorting in Google Sheets is <a href=\"https://www.youtube.com/watch?v=7nwp0fYm99w&amp;list=PLv9Pf9aNgemt61gjKQaYZHjvZlVp4OANq&amp;index=6\">surprisingly straightforward</a> — and is even helped by pop-up suggestions from the program — but it requires a step by step sequence on the Sheet.</p>",
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
    },
    {
-    "quote": "— and is even helped by pop-up suggestions from the program — but it requires a step by step sequence on the Sheet.",
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Tip sheets and explainers to help journalists understand academic research methods, find and recognize high-quality research, investigate scientific misconduct and errors, and avoid missteps when reporting on studies and public opinion polls.",
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How to interrogate AI regulations",
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How to make a donation to The Journalist’s Resource",
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism — Lessons Learned: 10 Common Mistakes in Data Journalism Global Investigative Journalism Network (GIJN) https://gijn.org > stories > 10-commo...",
+    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
@@ -142,18 +116,44 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "検索結果の抜粋": [
+  "手順・やり方": [
    {
-    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism — Apr 24, 2024 · 3. Failure to Double-Check Outliers in Official Data “One of the aspects that worries me the most is when the data leads us to wrong conclusions,” said Argentina-based data journalism trainer Sandra Crucianelli, ICIJ member and founder of Sololocal.info, in a separate interview with GIJN. “The data may be incomplete, outdated,",
-    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism — Lessons Learned: 10 Common Mistakes in Data Journalism Global Investigative Journalism Network (GIJN) https://gijn.org > stories > 10-commo...",
-    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
+    "quote": "<p>Sorting in Google Sheets is <a href=\"https://www.youtube.com/watch?v=7nwp0fYm99w&amp;list=PLv9Pf9aNgemt61gjKQaYZHjvZlVp4OANq&amp;index=6\">surprisingly straightforward</a> — and is even helped by pop-up suggestions from the program — but it requires a step by step sequence on the Sheet.</p>",
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "pass": 3,
     "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "— and is even helped by pop-up suggestions from the program — but it requires a step by step sequence on the Sheet.",
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Tip sheets and explainers to help journalists understand academic research methods, find and recognize high-quality research, investigate scientific misconduct and errors, and avoid missteps when reporting on studies and public opinion polls.",
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How to interrogate AI regulations",
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How to make a donation to The Journalist’s Resource",
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism ... GIJN asked speakers and attendees in Investigative Reporters and Editors' #NICAR2024 conference hallways for the data journalism gaps they see, and for under-covered topic areas and under-used ...",
+    "url": "https://www.linkedin.com/posts/global-investigative-journalism-network_lessons-learned-10-common-mistakes-in-data-activity-7188844481549393920-wpb9",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
@@ -161,7 +161,52 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/mle_marketing/n/n1f5e5c127713",
+    "url": "https://note.com/kazukio/n/n6d006d6486c3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ikkaku0121/n/n8a338ea34fe9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/nedb9fb057839",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/strategy_shimura/n/ne9a9a709aaec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ryomakom/n/n2a463a9bdd77",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/_sintaro0221_/n/nec45ab4bc3b2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/n00e3e77c5a9d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/strategy_shimura/n/n28d2008e3305",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/ne0d901869bb7",
     "status": "ok",
     "method": "http"
    },
@@ -171,132 +216,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/tatako1515/n/n183660e58761",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kazukio/n/n2a704557e23c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/propmteam/n/n95c580c71b85",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yasu_maru/n/n7b93ad5a210e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://aiwork-lab.com/note-article-creation-ai-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://maviel625.hatenablog.com/entry/2026/02/20/123828",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://news.mynavi.jp/techplus/article/datadriven_howto-zwSCEsFy/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://maviel625.hatenablog.com/entry/2026/02/12/124917",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lifepf.net/action/consulting/misconduct-and-scandal/436/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://n-works.link/blog/marketing/why-analysis",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://prtimes.com/magazine/press-correspondence/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://techgym.jp/column/doga-87/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/statistics-data-cleaning",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mhr-cci.or.jp/yeg/000/yeg_110523_001_2.pdf",
-    "status": "network_error:ConnectTimeout",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.creativehope.co.jp/crh_media/media/data-utilization-failure-reason.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://aurant-technologies.com/blog/utilization-case-study-guide-practical-failure-practical-gui-2190/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://crexgroup.com/ja/data/column/data-ops/data-management-failure-examples/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/aokikenichi/items/7986b76d9dac265326a3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://crexgroup.com/ja/data/column/data-ops/statistics-data-utilization-failure-examples/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cvmax.jp/big-data-failure-examples/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ukjournohub.com/data-journalism/data-journalism-publishing-workflow",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ap.org/insights/ai-and-data-journalism-why-verification-matters-more-than-ever/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://datajournalism.com/read/handbook/verification-1/additional-materials/creating-a-verification-workflow",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmethod.net/data-verification/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "status": "ok",
     "method": "http"
    },
@@ -306,9 +226,89 @@
     "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/posts/global-investigative-journalism-network_lessons-learned-10-common-mistakes-in-data-activity-7188844481549393920-wpb9",
+    "url": "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creativehope.co.jp/crh_media/media/data-utilization-failure-reason.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pressrelease-syokunin.com/column/10629/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.com/magazine/press-release-disadvantages/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahishimbun-saiyou.com/company/datajournalism",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/n2a704557e23c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asahi.com/miraimedia/dj/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/BONZINE/items/ac72913248013e037a65",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gri.jp/media/maintenance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.netone.co.jp/media/detail/20190703-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crexgroup.com/ja/data/column/data-ops/statistics-data-utilization-failure-examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ap.org/insights/ai-and-data-journalism-why-verification-matters-more-than-ever/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ukjournohub.com/data-journalism/data-journalism-publishing-workflow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://americanpressinstitute.org/data-reporting-common-mistakes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/pitdesi/status/2095650690656027038",
     "status": "robots_disallowed",
     "method": ""
+   },
+   {
+    "url": "https://atlan.com/data-quality-issues/",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -316,194 +316,242 @@
   {
    "query": "データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム） site:note.com",
    "results": [
-    "https://note.com/mle_marketing/n/n1f5e5c127713",
-    "https://note.com/strategy_shimura/n/ne5bffa7e3589",
-    "https://note.com/tatako1515/n/n183660e58761",
-    "https://note.com/kazukio/n/n2a704557e23c",
-    "https://note.com/propmteam/n/n95c580c71b85",
-    "https://note.com/yasu_maru/n/n7b93ad5a210e",
-    "https://note.com/press961/n/n679ce9072c79"
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://note.com/ikkaku0121/n/n8a338ea34fe9",
+    "https://note.com/kazukio/n/nedb9fb057839",
+    "https://note.com/strategy_shimura/n/ne9a9a709aaec",
+    "https://note.com/ryomakom/n/n2a463a9bdd77",
+    "https://note.com/_sintaro0221_/n/nec45ab4bc3b2",
+    "https://note.com/vaaaaanquish/n/n943d4fe8a930",
+    "https://note.com/shotar/n/na9976b91b636",
+    "https://note.com/strategy_shimura/n/ndb11066408b9",
+    "https://note.com/shitameru/n/nc925f48f8d3c"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム） note",
    "results": [
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://note.com/ryomakom/n/n2a463a9bdd77",
+    "https://note.com/kazukio/n/n00e3e77c5a9d",
+    "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
+    "https://note.com/kazukio/n/nedb9fb057839",
+    "https://note.com/strategy_shimura/n/n28d2008e3305",
+    "https://note.com/kazukio/n/ne0d901869bb7",
+    "https://note.com/strategy_shimura/n/ne5bffa7e3589",
     "https://aiwork-lab.com/note-article-creation-ai-guide/",
-    "https://note.com/mle_marketing/n/n1f5e5c127713",
-    "https://note.com/tatako1515/n/n183660e58761",
-    "https://maviel625.hatenablog.com/entry/2026/02/20/123828",
-    "https://news.mynavi.jp/techplus/article/datadriven_howto-zwSCEsFy/",
-    "https://maviel625.hatenablog.com/entry/2026/02/12/124917",
-    "https://lifepf.net/action/consulting/misconduct-and-scandal/436/"
+    "https://note.com/mle_marketing/n/n1f5e5c127713"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム） やり方",
    "results": [
-    "https://n-works.link/blog/marketing/why-analysis",
-    "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "https://prtimes.com/magazine/press-correspondence/",
-    "https://techgym.jp/column/doga-87/",
-    "https://maviel625.hatenablog.com/entry/2026/02/20/123828",
-    "https://data-viz-lab.com/statistics-data-cleaning",
-    "https://www.mhr-cci.or.jp/yeg/000/yeg_110523_001_2.pdf"
+    "https://gijn.org/stories/10-common-mistakes-data-journalism/",
+    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
+    "https://www.creativehope.co.jp/crh_media/media/data-utilization-failure-reason.html",
+    "https://pressrelease-syokunin.com/column/10629/",
+    "https://prtimes.com/magazine/press-release-disadvantages/",
+    "https://www.asahishimbun-saiyou.com/company/datajournalism",
+    "https://www.gixo.jp/blog/559/",
+    "https://school.data-learning.com/media/データ分析のやり方完全ガイド：初心者でも実践/",
+    "https://data-viz-lab.com/specific-examples-of-data-cleansing",
+    "https://n-works.link/blog/marketing/why-analysis"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム） 事例",
    "results": [
+    "https://note.com/kazukio/n/n2a704557e23c",
+    "http://www.asahi.com/miraimedia/dj/case/",
+    "https://qiita.com/BONZINE/items/ac72913248013e037a65",
     "https://www.creativehope.co.jp/crh_media/media/data-utilization-failure-reason.html",
-    "https://aurant-technologies.com/blog/utilization-case-study-guide-practical-failure-practical-gui-2190/",
-    "https://crexgroup.com/ja/data/column/data-ops/data-management-failure-examples/",
-    "https://qiita.com/aokikenichi/items/7986b76d9dac265326a3",
+    "https://gri.jp/media/entry/37390",
+    "https://www.netone.co.jp/media/detail/20190703-1/",
+    "https://prtimes.com/magazine/press-release-disadvantages/",
+    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
     "https://crexgroup.com/ja/data/column/data-ops/statistics-data-utilization-failure-examples/",
-    "https://cvmax.jp/big-data-failure-examples/",
-    "https://qiita.com/BONZINE/items/ac72913248013e037a65"
+    "https://aurant-technologies.com/blog/utilization-case-study-guide-practical-failure-practical-gui-2190/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "data journalism workflow mistakes denominator year latest data verification",
    "results": [
-    "https://www.ukjournohub.com/data-journalism/data-journalism-publishing-workflow",
-    "https://www.ap.org/insights/ai-and-data-journalism-why-verification-matters-more-than-ever/",
-    "https://datajournalism.com/read/handbook/verification-1/additional-materials/creating-a-verification-workflow",
-    "https://researchmethod.net/data-verification/",
-    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "https://gijn.org/stories/10-common-mistakes-data-journalism/",
-    "https://tech-champion.com/data-science/how-to-catch-statistical-figure-errors-before-publication-a-five-step-verification-workflow/"
+    "https://www.ap.org/insights/ai-and-data-journalism-why-verification-matters-more-than-ever/",
+    "https://www.ukjournohub.com/data-journalism/data-journalism-publishing-workflow",
+    "https://americanpressinstitute.org/data-reporting-common-mistakes/",
+    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "https://x.com/pitdesi/status/2095650690656027038",
+    "https://atlan.com/data-quality-issues/",
+    "https://www.thehammadtariq.com/blog/silent-data-quality-failures",
+    "https://theconversation.com/catching-ais-mistakes-is-a-mental-burden-and-a-drag-on-productivity-291748",
+    "https://en.wikipedia.org/wiki/Data_journalism"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム）",
    "results": [
-    "https://biz.note.com/n/n39fc991197b6",
-    "https://note.com/mle_marketing/n/n1f5e5c127713",
-    "https://note.com/strategy_shimura/n/ne5bffa7e3589",
-    "https://note.com/tatako1515/n/n183660e58761",
-    "https://note.com/propmteam/n/n95c580c71b85",
-    "https://note.com/kazukio/n/n2a704557e23c",
-    "https://note.com/slownewsjp/n/n4b80e5bc077b"
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://note.com/kazukio/n/nedb9fb057839",
+    "https://note.com/strategy_shimura/n/ne9a9a709aaec",
+    "https://note.com/cozy_quokka1514/n/nc5056daf3fd7",
+    "https://note.com/dandy_ram5425/n/n38bc3ba87ebf",
+    "https://note.com/_sintaro0221_/n/nec45ab4bc3b2",
+    "https://note.com/shotar/n/n3e78bf61fba8",
+    "https://note.com/hirokimiyano/n/n15004c99b4e3",
+    "https://note.com/shuichi_ai/n/nff325fd178fb",
+    "https://note.com/sikiikis/n/n1e2f3894651b"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム）",
    "results": [
-    "https://x.com/kumada_slownews/status/2082303053269786730",
-    "https://x.com/nkinvestigation",
-    "https://help.x.com/ja/rules-and-policies/x-law-enforcement-support",
-    "https://help.x.com/ja/rules-and-policies/personal-information",
-    "https://blog.x.com/ja/marketing/case_nihontv",
-    "https://x.com/ryomakom",
-    "https://x.com/WEINBackstageTT/status/2126692520704823512"
+    "https://x.com/it_trend/status/2122924697465897447",
+    "https://x.com/pop_ikeda/status/2122860640700440749",
+    "https://x.com/KagawaTomo/status/2123542353877320112",
+    "https://x.com/zakiryo1533/status/2057114765563142208",
+    "https://x.com/h_a_t_a_r_a_k_e/status/2127298725378969956",
+    "https://x.com/fujikawa/status/2122817005321617795",
+    "https://x.com/fujikawa/status/2121367499321332044",
+    "https://x.com/forttalkcom/all",
+    "https://x.com/FalconG_J/status/2128610139297173646",
+    "https://x.com/ny__marketing/article/2093184899545219201"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム）",
    "results": [
-    "https://ch.linkedin.com/in/holger-ebel",
-    "https://lt.linkedin.com/in/ieva-andriulaityte-98371649",
-    "https://www.linkedin.com/pub/dir/Ryoma/Komiyama",
-    "https://ar.linkedin.com/in/eduardowassi",
-    "https://jp.linkedin.com/pulse/how-succeed-data-analytics-projects-challenges-failures-ribeiro?tl=ja",
-    "https://jp.linkedin.com/pulse/causes-failure-data-science-projects-kokou-letsou?tl=ja",
-    "https://www.linkedin.com/posts/datascience222_データサイエンスの失敗事例集-activity-7223447135323578368-lYnZ"
+    "https://jp.linkedin.com/pulse/why-server-side-tracking-still-fails-common-mistakes-costing-alam-bktdc?tl=ja",
+    "https://jp.linkedin.com/pulse/how-protect-your-bank-credit-union-age-ai-10-basics-get-bishop-1fdlc?tl=ja",
+    "https://jp.linkedin.com/pulse/japans-idcf-cloud-ransomware-incident-critical-lessons-puneet-tambi-por3f?tl=ja",
+    "https://jp.linkedin.com/pulse/cybersecurity-threat-roundup-microsoft-365-breach-ai-driven-rajora-4dfdc?tl=ja",
+    "https://jp.linkedin.com/pulse/making-sense-ambiguity-through-dialogue-collaborative-ben-hutchinson?tl=ja",
+    "https://jp.linkedin.com/pulse/case-study-outsmarting-system-1-chresten-heide-anderson-wifmf?tl=ja",
+    "https://jp.linkedin.com/pulse/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88-%EF%BC%99%E3%81%A4%E3%81%AE%E7%A7%98%E5%AF%86-shuichiro-yamamoto",
+    "https://jp.linkedin.com/pulse/chapter-14-deviation-vs-conditions-chris-gagn%C3%A9-7dazf?tl=ja",
+    "https://jp.linkedin.com/pulse/digital-justice-revolution-from-paper-courts-systems-decker-ujl8e?tl=ja",
+    "https://jp.linkedin.com/pulse/how-make-a-wish-fixed-hidden-costs-from-fragmented-a94xe?tl=ja"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム）",
    "results": [
-    "https://www.facebook.com/SlowNewsJP/posts/データ可視化の歴史的な傑作とはあのナイチンゲールが軍部を説得するために制作したインフォグラフィックをはじめ数々の実例を紹介そしてデータ報道の進化とその意義につい/1121694458479710/",
-    "https://www.facebook.com/note.poc/posts/データ報道で広く使われるscrollytellingとは2010年代中盤から広まりもっとも使われている表現手段のひとつだというscrollytellingユーザ/3850676905009138/",
-    "https://www.facebook.com/NewsweekJAPAN/posts/現代的なデータ報道のニュース体験は読むから体験するに変わっていく-by-荻原和樹google-news-lab-ティーチングフェロー-新型コロナ禍で普及したデー/930843602377647/",
-    "https://www.facebook.com/cgtnjapanese/videos/中国外交部日本の右翼勢力によるデータポイズニングを批判外交部の毛寧報道官は10月9日の定例記者会見で日本の右翼勢力が七七事変盧溝橋事変を日中間の軍事衝突南京大虐/1417971783053495/",
-    "https://www.facebook.com/SlowNewsJP/posts/新シリーズスタート荻原和樹のビジュアルデータウォッチ-データ可視化やデータ報道のスペシャリスト荻原和樹さんdata-graphics-inc-がデータの分析や可/657284697055520/",
-    "https://www.facebook.com/PowerfulFactory/videos/なぜ今工場に2種類の生きたデータを残すべきなのか過去のトラブル報告書は山ほどあるのになぜ同じ不良が再発するのか工場に残すべきは使われない死んだデータではなく次の/1683751406754426/",
-    "https://www.facebook.com/wstandardjournal/videos/wsj_1101_村上nスペmp4/29135001339429742/"
+    "https://www.facebook.com/groups/hoctiengnhatthuvi/posts/1667969647505664/",
+    "https://www.facebook.com/groups/hoctiengnhatthuvi/posts/1619405255695437/",
+    "https://www.facebook.com/kidera.yoshi/posts/%E4%B8%96%E7%95%8C%E3%81%AEai%E6%B4%BB%E7%94%A8%E7%B5%8C%E5%96%B6%E6%9C%80%E5%89%8D%E7%B7%9A2026%E5%B9%B410%E6%9C%8826%E6%97%A5%E7%89%88%E8%AA%BF%E6%9F%BB%E5%9F%BA%E6%BA%962026%E5%B9%B410%E6%9C%8826%E6%97%A5%E5%8D%88%E5%89%8D8%E6%99%82%E6%97%A5%E6%9C%AC%E6%99%82%E9%96%93%E4%B8%96%E7%95%8C%E3%81%AE%E4%BC%81%E6%A5%AD%E7%B5%8C%E5%96%B6ai%E6%8A%95%E8%B3%87%E7%B5%84%E7%B9%94%E6%94%B9%E9%9D%A9ma%E8%B3%87%E6%9C%AC%E6%94%BF%E7%AD%96ai%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%8B%E6%A5%AD%E5%A4%89%E9%9D%A9%E3%81%AB%E9%96%A2%E3%81%99/10164612998619194/",
+    "https://www.facebook.com/toshiaki.nishi/posts/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6-it%E3%83%91%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88%E8%A9%A6%E9%A8%93%E3%81%AE%E5%85%AC%E9%96%8B%E5%95%8F%E9%A1%8C%E5%85%A8100%E5%95%8F%E3%82%921%E6%9C%AC%E3%81%AB%E3%81%BE%E3%81%A8%E3%82%81%E3%81%9F%E8%A7%A3%E8%AA%AC%E5%8B%95%E7%94%BB%E3%81%A7%E3%81%99-%E6%AD%A3%E8%A7%A3%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AA%E3%81%8F%E3%81%BB%E3%81%8B%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E3%81%8C%E3%81%AA%E3%81%9C%E9%81%95%E3%81%86%E3%81%AE%E3%81%8B%E3%81%BE%E3%81%A71%E5%95%8F%E3%81%9A%E3%81%A4%E8%A7%A3%E8%AA%AC%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%83%81%E3%83%A3%E3%83%97%E3%82%BF%E3%83%BC%E3%81%8B%E3%82%89/29178716905123006/",
+    "https://www.facebook.com/jeeadis/",
+    "https://www.facebook.com/maxxpl/",
+    "https://www.facebook.com/systemexe.co.jp/",
+    "https://www.facebook.com/nint.jp/posts/%E6%98%A8%E6%97%A5%E3%81%8B%E3%82%89itweek%E9%96%A2%E8%A5%BF%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%BC%8A%E7%A4%BE%E3%83%96%E3%83%BC%E3%82%B9%E3%81%AF15-123%E9%9A%8E-6%E5%8F%B7%E9%A4%A8cweb%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0expo%E5%86%85%E3%81%A7%E3%81%99%E6%98%AF%E9%9D%9E%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84hp%E9%96%8B%E5%82%AC%E6%A6%82%E8%A6%81-%E5%BC%8A%E7%A4%BEfb/861572500634244/",
+    "https://www.facebook.com/midoucoffee3/?locale=ja_JP",
+    "https://www.facebook.com/nint.jp/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム） note 社長",
    "results": [
-    "https://note.com/registry/n/n82d34e8fa2b9",
-    "https://note.com/_sintaro0221_/n/nff20aa156cf5",
-    "https://lifepf.net/action/consulting/misconduct-and-scandal/436/",
-    "https://www.creativehope.co.jp/crh_media/media/data-utilization-failure-reason.html",
-    "https://somurix.co.jp/lp/dx-failure-cases/",
-    "https://book.st-hakky.com/purpose/data-analysis-failure-and-success",
-    "https://prtimes.com/magazine/press-correspondence/"
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://kitamurakouzaburou.blog.fc2.com/blog-entry-244.html",
+    "https://note.com/strategy_shimura/n/n59f2dabfdc79",
+    "https://note.com/sawa_writer_8998/n/n9a2ebf65545e",
+    "https://note.com/daytrade_keiri/n/n6ed0c4db316c",
+    "https://note.com/mariyatsu/n/ne7c231b3e221",
+    "https://www.instagram.com/reel/De2a5vhGctA/",
+    "https://note.com/bax36410/n/n870471515f66",
+    "https://note.com/nakagawa/n/nc2c1c965cec8",
+    "https://note.com/registry/n/n82d34e8fa2b9"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム） X 投稿",
    "results": [
-    "https://note.com/akio_t/n/n3761653e0e64",
-    "https://x.com/overconfidence/article/2086047368957530453",
-    "https://maviel625.hatenablog.com/entry/2026/02/20/123828",
-    "https://kotanigawakenji.com/generative-ai-marketing/chatgpt-x-analysis",
-    "https://www.nishinippon-adv.jp/news/64/",
+    "https://ai-buzzcloud.com/buzz-analysis/1453/",
+    "https://s--line.co.jp/x-twitter-business-2026/",
+    "https://socialbiz.jp/column/x%E3%81%AE%E9%81%8B%E7%94%A8%E3%81%A7%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E5%A4%B1%E6%95%97%E3%81%A8%E3%81%9D%E3%81%AE%E5%AF%BE%E7%AD%96",
+    "https://note.com/shioshio38/n/nf99e946ceed9",
     "https://help.x.com/ja/resources/addressing-misleading-info",
-    "https://hasshin-lab.comtri.jp/x-community-notes/"
+    "https://pressrelease-syokunin.com/column/6495/",
+    "https://note.prx-studio-q.com/n/n0c1efb738b13",
+    "https://www.nttcoms.com/service/social/column/20220131/",
+    "https://www.asahi.com/articles/DA3S16509812.html",
+    "https://note.com/akio_t/n/n3761653e0e64"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "data journalism workflow mistakes denominator year latest data verification site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/global-investigative-journalism-network_lessons-learned-10-common-mistakes-in-data-activity-7188844481549393920-wpb9",
-    "https://www.linkedin.com/advice/3/what-most-common-data-journalism-pitfalls-avoid-skills-journalism-vmswc",
-    "https://uk.linkedin.com/posts/journalists-resource_10-simple-data-errors-that-can-ruin-an-investigation-activity-7043581283641237505-ze1d",
-    "https://gt.linkedin.com/posts/global-investigative-journalism-network_10-simple-data-errors-that-can-ruin-an-investigation-activity-7041005334248718336-MH7n",
-    "https://www.linkedin.com/posts/ellenclegg_lessons-learned-10-common-mistakes-in-data-activity-7192541676035264513-yMuV",
-    "https://www.linkedin.com/posts/awake-to-power-communications_healthcare-public-health-analytics-with-activity-7485647698382000128-fD0s",
-    "https://www.linkedin.com/pulse/denominator-effect-data-interpretation-why-can-rakesh-mittal-k2nxe"
+    "https://www.linkedin.com/top-content/design/data-visualization-tips/mistakes-to-avoid-in-data-graph-projects/",
+    "https://www.linkedin.com/top-content/writing/writing-annual-reports/common-reporting-mistakes/",
+    "https://www.linkedin.com/posts/robertwmcmillan_ai-produced-mistakes-do-not-look-like-mistakes-activity-7505360320425578496-VUgE",
+    "https://www.linkedin.com/posts/amney-mounir_as-a-data-analyst-i-beg-you-please-learn-activity-7533711570619564032-88Xi",
+    "https://www.linkedin.com/posts/marcusbernardi_claude-code-changed-everything-and-were-activity-7439273758483341313-WGze",
+    "https://www.linkedin.com/in/nicole-myers-msaa-ba67711b",
+    "https://www.linkedin.com/in/fchirigati",
+    "https://www.linkedin.com/in/chaitanyaramineni",
+    "https://www.linkedin.com/in/huayinwang",
+    "https://www.linkedin.com/in/darren-dowdy-1ab075154"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
@@ -511,24 +559,7 @@
   "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism ... GIJN asked speakers and attendees in Investigative Reporters and Editors' #NICAR2024 conference hallways for the data journalism gaps they see, and for under-covered topic areas and under-used ...",
-    "url": "https://www.linkedin.com/posts/global-investigative-journalism-network_lessons-learned-10-common-mistakes-in-data-activity-7188844481549393920-wpb9",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "Lessons Learned: 10 Common Mistakes in Data Journalism — Apr 24, 2024 · 3. Failure to Double-Check Outliers in Official Data “One of the aspects that worries me the most is when the data leads us to wrong conclusions,” said Argentina-based data journalism trainer Sandra Crucianelli, ICIJ member and founder of Sololocal.info, in a separate interview with GIJN. “The data may be incomplete, outdated,",
-    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ]
- },
- "runs": 4,
+ "new_this_run": {},
+ "runs": 5,
  "first_researched_at": "2026-11-09T07:11:58.144551+00:00"
 }

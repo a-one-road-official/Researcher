@@ -1,0 +1,404 @@
+{
+ "name": "Wisa B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T07:26:49.928948+00:00",
+ "official_url": "https://www.wisa-sanitair.com/nl",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We are running a quick security check to protect this site from bots. This should only take a few seconds.",
+    "url": "https://www.wisa-sanitair.com/nl",
+    "pass": 1
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "WISA B.V. (@WISAsanitair) / Posts / X Sep 29, 2010 · WISA B.V. is een bedrijf van Nederlandse bodem die sanitair van hoge kwaliteit ontwikkelt, produceert en verkoopt, al sinds 1865.",
+    "url": "https://x.com/WISAsanitair",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wisa-sanitair.com/nl",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://audioxpress.com/news/wisa-certified-onkyo-sound-sphere-home-theater-audio-system-launches-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wisatechnologies.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://online.stereosound.co.jp/_ct/17590719",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wisa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xshiftgearboxes.com/ja/dealers-network",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://y-d.co.jp/jpdf2/gpm8213_m.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nikkai-kmo.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shop.michaelbarnaart.jp/policies/contact-information?srsltid=AY6E962YSzZJcr9PiEZ_BXyr0rBBnRzfbV-yjeJsWc-sqHKLOM93Ew5n",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://audioxpress.com/news/wisa-certified-onkyo-sound-sphere-home-theater-audio-system-launches-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wisatechnologies.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/WiSATechnologies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962omPCUDT910gD6LiUAJgmiO12EAD8P_ZZW-pbkAypWJ5QyiXzU",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highqa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.wisatechnologies.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ir.datavaultsite.com/news-events/press-releases/detail/287/wisa-technologies-executes-210-million-definitive-agreement-to-purchase-assets-including-high-performance-computing-hpc-software-and-acoustic-technologies-ip-from-data-vault-holdings-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://research.danskebank.com/link/WISAGroup301026cr/$file/WISA%20Group_301026_cr.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://x.com/WISAsanitair",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wisa B.V. 日本 導入",
+   "results": [
+    "https://audioxpress.com/news/wisa-certified-onkyo-sound-sphere-home-theater-audio-system-launches-in-japan",
+    "https://wisatechnologies.com/",
+    "https://online.stereosound.co.jp/_ct/17590719",
+    "https://wisa.jp/",
+    "https://www.youtube.com/watch?v=MBGNvdHu_8c",
+    "https://prtimes.jp/main/html/rd/p/000000329.000027644.html",
+    "https://archived.regza.com/tvs/news/20210721.htm",
+    "https://www.phileweb.com/news/audio/202302/24/24044.html",
+    "http://www.microsummit.co.jp/news/2023052674.html",
+    "https://www.wakamono-isa.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Wisa B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.xshiftgearboxes.com/ja/dealers-network",
+    "https://y-d.co.jp/jpdf2/gpm8213_m.pdf",
+    "https://www.nikkai-kmo.com/",
+    "https://shop.michaelbarnaart.jp/policies/contact-information?srsltid=AY6E962YSzZJcr9PiEZ_BXyr0rBBnRzfbV-yjeJsWc-sqHKLOM93Ew5n",
+    "https://www.venta-air.jp/information/venta-turns-40/?srsltid=AY6E962Mo_DScx49PFvp1tQN38yJDbqnezmd6h4Wqcgi7PZ39Gss7y3-",
+    "https://www.jcc-holland.nl/job-vacancy/nabtesco20261105-2/",
+    "https://www.bcdtravel.com/privacy-policy/",
+    "https://www.agriexpo.online/ja/seizomoto-agri/kiwado-5088.html",
+    "https://www.nuvei.com/jp/legal/licences-and-certifications",
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Wisa B.V. Japan",
+   "results": [
+    "https://audioxpress.com/news/wisa-certified-onkyo-sound-sphere-home-theater-audio-system-launches-in-japan",
+    "https://wisatechnologies.com/",
+    "https://www.facebook.com/WiSATechnologies/",
+    "https://www.wisa-sanitair.com/en/",
+    "https://www.linkedin.com/company/wisatechnologies",
+    "https://www.creditsafe.com/business-index/en-gb/company/wisa-bv-nl00429210",
+    "https://www.youtube.com/watch?v=J0tfFs8G1ms",
+    "https://wisa.jp/",
+    "https://en.wikipedia.org/wiki/WiSA",
+    "https://www.wisa-sanitair.com/en/organisation/about-wisa/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Wisa B.V. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962omPCUDT910gD6LiUAJgmiO12EAD8P_ZZW-pbkAypWJ5QyiXzU",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://highqa.com/case-studies/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.verint.com/case-studies/",
+    "https://www.wibu.com/case-studies.html",
+    "https://www.casestudies.com/company/tradewindow/case-study/wisa-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Wisa B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://wisatechnologies.com/certified-retailers",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Wisa B.V. founded funding employees revenue",
+   "results": [
+    "https://wisatechnologies.com/company",
+    "https://bullfincher.io/",
+    "https://ir.datavaultsite.com/news-events/press-releases/detail/287/wisa-technologies-executes-210-million-definitive-agreement-to-purchase-assets-including-high-performance-computing-hpc-software-and-acoustic-technologies-ip-from-data-vault-holdings-inc",
+    "https://research.danskebank.com/link/WISAGroup301026cr/$file/WISA%20Group_301026_cr.pdf",
+    "https://getlatka.com/blog/how-wistia-achieved-40m-revenue-a-journey-of-strategic-growth-and-debt-financing",
+    "https://www.wisa-sanitair.com/en/blog/fluidmaster-acquires-wisa-bv",
+    "https://www.creditsafe.com/business-index/en-gb/company/wisa-bv-nl00429210",
+    "https://audioxpress.com/news/wisa-technologies-changes-name-to-datavault-and-acquires-company-that-manages-registration-for-ces-infocomm-and-nab-trade-shows",
+    "https://gaps.com/finance/",
+    "https://www.thecompanycheck.com/company/b/wisa-technologies/lsesi2adsur5xkn1i"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Wisa B.V.",
+   "results": [
+    "https://note.com/wisa_japan",
+    "https://note.com/seigo77",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/wisa_japan/n/n092f45c5b773?hl=en",
+    "https://note.com/wisa_japan/n/n092f45c5b773",
+    "https://note.com/wisa_japan/n/n092f45c5b773?hl=ko",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Wisa B.V.",
+   "results": [
+    "https://x.com/WISAsanitair",
+    "https://x.com/wisaenschedebv",
+    "https://x.com/wisa2023",
+    "https://x.com/coenrebel/status/1642062469701988352",
+    "https://x.com/its_wisa",
+    "https://x.com/WaterInstSA",
+    "https://x.com/coenrebel"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Wisa B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/wisa-bv",
+    "https://www.linkedin.com/company/wisa",
+    "https://www.linkedin.com/company/wisatechnology",
+    "https://nl.linkedin.com/in/simone-verheij-967944105",
+    "https://be.linkedin.com/in/karenbisschop",
+    "https://nl.linkedin.com/in/andrej-kobal-650a74112",
+    "https://nl.linkedin.com/posts/wisa-bv_ish2025-activity-7308444159147663360-tI5h",
+    "https://nl.linkedin.com/company/wisa-enschede-bv",
+    "https://nl.linkedin.com/in/nic-leijgraaf-398580402",
+    "https://wf.linkedin.com/company/wisa-bv"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Wisa B.V.",
+   "results": [
+    "https://www.facebook.com/p/WISA-BV-100067580266376/",
+    "https://www.facebook.com/wisaenschede/",
+    "https://www.facebook.com/pages/wisa-sanitair/1414668682082908",
+    "https://www.facebook.com/100067580266376/videos/wil-je-weten-hoe-je-een-wisa-xs-eenvoudig-demonteert-in-onze-nieuwste-video-late/871903508420034/",
+    "https://www.facebook.com/100067580266376/videos/maak-kennis-met-de-melbourne-het-nieuwste-wandcloset-van-wisa-dit-randloze-wandc/7285843168184974/",
+    "https://www.facebook.com/100067580266376/videos/-klaar-voor-een-snelle-installatie-bekijk-nu-onze-handige-instructievideo-voor-h/497660579777281/",
+    "https://www.facebook.com/SuraHmij/posts/toiletpot-compleet-met-wisa-cistern-weer-op-voorraad-alles-wat-u-nodig-heeft-in/934220612316076/",
+    "https://www.facebook.com/acel.parera/",
+    "https://www.facebook.com/groups/1756590207929182/posts/4449162868671889/",
+    "https://www.facebook.com/WISA-BV-103918155196709/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Wisa B.V. note 社長",
+   "results": [
+    "https://note.com/wisa_japan",
+    "https://note.com/bvbv",
+    "https://x.com/sadaaki",
+    "https://keiei-note.wizbiz.jp/about/",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://www.nasdaq.com/press-release/wisa-technologies-closes-purchase-data-vault-holdings-assets-and-names-nate-bradley",
+    "https://wisatechnologies.com/company",
+    "https://note.com/wisa_japan/n/nba1299006af0",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Wisa B.V. X 投稿",
+   "results": [
+    "https://wisatechnologies.com/wisa-at-ces-2026",
+    "https://ir.datavaultsite.com/news-events/press-releases/detail/307/wisa-e-multichannel-wireless-audio-shipping-in-sagemcoms-vsb-video-soundbox-set-top-box",
+    "https://www.wisa.com/products/wisa-duo/",
+    "https://www.facebook.com/WiSATechnologies/",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0856bc553d3e3b9827e5140d0ad3bf8d-Abstract-Conference.html",
+    "https://www.youtube.com/watch?v=J0tfFs8G1ms",
+    "https://audioxpress.com/news/voxx-international-expands-membership-with-the-wireless-speaker-and-audio-wisa-association",
+    "https://www.linkedin.com/company/wisa",
+    "https://www.youtube.com/watch?v=uvO6l2KZu5g",
+    "https://x.com/WISAsanitair"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

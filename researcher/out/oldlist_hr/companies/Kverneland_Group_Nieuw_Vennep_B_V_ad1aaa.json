@@ -1,0 +1,507 @@
+{
+ "name": "Kverneland Group Nieuw-Vennep B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T08:19:05.952759+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Kverneland Group Nieuw-Vennep B.V. | LinkedIn — Kverneland Group Nieuw-Vennep B.V. | 639 followers on LinkedIn. Kverneland Group Nieuw-Vennep B.V. is a machinery company based out of Hoofdweg 1278, NIEUW-VENNEP, Netherlands.",
+    "url": "https://www.linkedin.com/company/kverneland-group-nieuw-vennep-b.v.",
+    "pass": 3
+   },
+   {
+    "quote": "Kverneland Group Nieuw-Vennep B.V. Company Profile ... — Kverneland Group Nieuw-Vennep B.V. is a publicly-traded company that operates in the commercial products & office supplies industry. Kverneland Group Nieuw-Vennep B.V. was founded in 1966. Kverneland Group Nieuw-Vennep B.V. headquarters are located in Nieuw-Vennep, Netherlands.",
+    "url": "https://system.privco.com/company/kverneland-group-nieuw-vennep-bv",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Kverneland Group Nieuw-Vennep B.V. Company Profile: Financials, Valuation, and Growth | PrivCo",
+    "url": "https://system.privco.com/company/kverneland-group-nieuw-vennep-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Kverneland Group Nieuw-Vennep B.V. is a publicly-traded company that operates in the commercial products & office supplies industry. Kverneland Group Nieuw-Vennep B.V. was founded in 1966. Kverneland Group Nieuw-Vennep B.V. headquarters are located in Nieuw-Vennep, Netherlands.",
+    "url": "https://system.privco.com/company/kverneland-group-nieuw-vennep-bv",
+    "pass": 3
+   },
+   {
+    "quote": "No AI Training or Automated Data Extraction.",
+    "url": "https://system.privco.com/company/kverneland-group-nieuw-vennep-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Use of this page or any content or data made available by PrivCo for scraping, crawling, indexing, caching, extracting, copying, reproducing, storing, or for training or developing any artificial intelligence or machine learning system is strictly prohibited without prior written consent. All access to and use of this page and PrivCo's services are subject to the PrivCo Terms of Use:",
+    "url": "https://system.privco.com/company/kverneland-group-nieuw-vennep-bv",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.privco.com/terms-of-use",
+    "url": "https://system.privco.com/company/kverneland-group-nieuw-vennep-bv",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kverneland | Klepp Stasjon - FacebookKverneland Group Nieuw Vennep B.V. - Facebookkverneland group nieuw-vennep - FacebookKverneland Mechatronics B.V. | Nieuw-Vennep - FacebookKverneland Group is een... - BollenstreekseBanen - FacebookKverneland Benelux | Dronten - FacebookKverneland - Kverneland Group Nieuw-Vennep BV is looking ... Nov 17, 2026 · Correctly adjusted skimmers make the ploughing. Kv",
+    "url": "https://www.facebook.com/KvernelandGroup/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nl.kvernelandgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kubota.com/sustainability/environment/report/2019/data/19_07_KVG-NieuwVennep.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nl.kvernelandgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kverneland-group-nieuw-vennep-b.v.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.kvernelandgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.kvernelandgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kverneland_CP_EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.vpnresellers.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.purevpn.com/vpn-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ongraph.com/white-label-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.purevpn.com/vpn-reseller/top-white-label-reseller-programs-for-entrepreneurs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kverneland_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://system.privco.com/company/kverneland-group-nieuw-vennep-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ien.kvernelandgroup.com/about-us/kverneland-group-in-brief/History2/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/KvernelandGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V.",
+   "results": [
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv/contact",
+    "https://nl.kverneland.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Kverneland Group Nieuw-Vennep B.V.",
+   "results": [
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://uk.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv/contact",
+    "https://www.dnb.com/business-directory/company-profiles.kverneland_group_mechatronics_bv.e03147288c0279e0f1a5c5f838e1d376.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. 株式会社",
+   "results": [
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://www.linkedin.com/company/kverneland-group-nieuw-vennep-b.v.",
+    "https://www.dnb.com/business-directory/company-profiles.kverneland_group_mechatronics_bv.e03147288c0279e0f1a5c5f838e1d376.html",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｋｖｅｒｎｅｌａｎｄ　Ｇｒｏｕｐ　Ｎｉｅｕｗ－Ｖｅｎｎｅｐ　Ｂ．Ｖ．",
+   "results": [
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://nl.kverneland.com/",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KvernelandGroupNieuw-VennepB.V.",
+   "results": [
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://nl.kvernelandgroup.com/",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://www.linkedin.com/company/kverneland-group-nieuw-vennep-b.v.",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "https://nl.kverneland.com/",
+    "https://www.info-clipper.com/en/company/netherlands/kverneland-group-nieuw-vennep-bv.nld6nfg8s.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. Japan",
+   "results": [
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://www.dnb.com/business-directory/company-profiles.kverneland_group_mechatronics_bv.e03147288c0279e0f1a5c5f838e1d376.html",
+    "https://www.kubota-group.eu/kubota-celebrates-the-opening-of-new-european-headquarters/",
+    "https://investinholland.com/news/kubota-opens-new-european-headquarters-in-the-netherlands/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/クバンランドグループ",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://www.kubota-group.eu/kubota-celebrates-the-opening-of-new-european-headquarters/",
+    "https://investinholland.com/news/kubota-opens-new-european-headquarters-in-the-netherlands/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. K.K.",
+   "results": [
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://ien.kvernelandgroup.com/",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://www.werkenbijkvernelandgroup.nl/",
+    "https://www.kvernelandgroup.de/ueber-uns/unsere-standorte/kverneland-group-nieuw-vennep-niederlande2",
+    "https://nl.kverneland.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. 日本 導入",
+   "results": [
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://ien.kvernelandgroup.com/?lang=ja",
+    "https://www.kubota.com/sustainability/environment/report/2019/data/19_07_KVG-NieuwVennep.pdf",
+    "https://www.kubota.com/sustainability/environment/report/2021/data/21_07_KVG-NieuwVennep.pdf",
+    "https://stedenbouw.nl/en/innovation-technology/modular-construction/a-future-proof-headquarters-with-a-japanese-touch/",
+    "https://investinholland.com/news/kubota-opens-new-european-headquarters-in-the-netherlands/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "https://www.linkedin.com/company/kverneland-group-nieuw-vennep-b.v.",
+    "https://panjiva.com/Kverneland-Group-Nieuw-Vennep-B-V/1534582",
+    "https://www.dnb.com/business-directory/company-profiles.kverneland_group_mechatronics_bv.e03147288c0279e0f1a5c5f838e1d376.html",
+    "https://investinholland.com/news/kubota-opens-new-european-headquarters-in-the-netherlands/",
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.kuehne-nagel.com/jp/company/local-contacts",
+    "https://www.jotun.com/ww-en/contact-us"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. Japan",
+   "results": [
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://www.dnb.com/business-directory/company-profiles.kverneland_group_mechatronics_bv.e03147288c0279e0f1a5c5f838e1d376.html",
+    "https://www.kubota-group.eu/kubota-celebrates-the-opening-of-new-european-headquarters/",
+    "https://investinholland.com/news/kubota-opens-new-european-headquarters-in-the-netherlands/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. manufacturing customer case study",
+   "results": [
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-mechatronics",
+    "https://ien.kvernelandgroup.com/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kverneland_CP_EN.pdf",
+    "https://www.kubota.com/sustainability/environment/report/2020/data/20_07_KVG-NieuwVennep.pdf",
+    "https://www.kubota.com/sustainability/environment/report/2021/data/21_07_KVG-NieuwVennep.pdf",
+    "https://www.kubota-group.eu/kubota-celebrates-the-opening-of-new-european-headquarters/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.vpnresellers.com/",
+    "https://www.purevpn.com/vpn-reseller/",
+    "https://www.ongraph.com/white-label-software/",
+    "https://www.purevpn.com/vpn-reseller/top-white-label-reseller-programs-for-entrepreneurs/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://canonical.com/partners/find-a-partner",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Kverneland_Group",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://system.privco.com/company/kverneland-group-nieuw-vennep-bv",
+    "https://ien.kvernelandgroup.com/about-us/kverneland-group-in-brief/History2/history",
+    "https://pitchbook.com/profiles/company/111001-33",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://es.kvernelandgroup.com/sobre-nosotros/presencia-global/kverneland-group-nieuw-vennep"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Kverneland Group Nieuw-Vennep B.V.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/sabori_man_/n/nf40d43db37e5",
+    "https://note.com/rapid_swan6330/n/n9cd39b4ba3b5",
+    "https://note.com/taguchid/n/nf4267f86f0aa",
+    "https://note.com/eichan_sh/n/n1b36e28bd36f",
+    "https://note.com/sekasu/n/n77bc6c5189d1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kverneland Group Nieuw-Vennep B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Kverneland Group Nieuw-Vennep B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Kverneland Group Nieuw-Vennep B.V.",
+   "results": [
+    "https://www.facebook.com/KvernelandGroup/",
+    "https://www.facebook.com/Kverneland-Group-Nieuw-Vennep-BV-158294834370940/",
+    "https://www.facebook.com/kverneland-group-nieuw-vennep-514661835293469/",
+    "https://www.facebook.com/people/Kverneland-Mechatronics-BV/100063598642825/",
+    "https://www.facebook.com/100067635231261/posts/kverneland-group-is-een-toonaangevend-internationaal-bedrijf-dat-landbouwmachine/593355366262299/",
+    "https://www.facebook.com/KvernelandBenelux/",
+    "https://www.facebook.com/KvernelandGroup/posts/kverneland-group-nieuw-vennep-bv-is-looking-for-a-qualified-hr-business-partner-/1070267443076257/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. note 社長",
+   "results": [
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://ien.kvernelandgroup.com/about-us/management",
+    "https://nl.kvernelandgroup.com/",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://nl.linkedin.com/company/kverneland-group-nieuw-vennep-b.v.",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv/historie",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kverneland Group Nieuw-Vennep B.V. X 投稿",
+   "results": [
+    "https://nl.kvernelandgroup.com/",
+    "https://ien.kvernelandgroup.com/about-us/manufacturing-competence-global-presence/kverneland-group-nieuw-vennep",
+    "https://ien.kvernelandgroup.com/",
+    "https://nl.kvernelandgroup.com/over-ons/wereldwijde-aanwezigheid/kverneland-group-nieuw-vennep",
+    "https://www.kubota.com/sustainability/environment/report/2019/data/19_07_KVG-NieuwVennep.pdf",
+    "https://www.werkenbijkvernelandgroup.nl/kverneland-group-nieuw-vennep-bv/afdelingen",
+    "https://nl.kverneland.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

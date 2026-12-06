@@ -1,0 +1,453 @@
+{
+ "name": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T07:19:03.170844+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. — Perpa Makina, with headquarters in Istanbul, provides leading technology solutions and applications for the cnc machine tool industry. As one of the leading local dealer in machine tool industry in its region, they have developed many innovative applications and turn key solutions over the decades for their customers in metal machining industry.",
+    "url": "https://www.maktekfuari.com/en/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. — Perpa Makina, with headquarters in Istanbul, provides leading technology solutions and applications for the cnc machine tool industry. As one of the leading local dealer in machine tool industry in its region, they have developed many innovative applications and turn key solutions over the decades for their customers in metal machining industry.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/perpa-makina-endustri-sanayi-ve-ticltdsti-109761-2768",
+    "pass": 3
+   },
+   {
+    "quote": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. — As one of the leading local dealer in machine tool industry in its region, they have developed many innovative applications and turn key solutions over the decades for their customers in metal machining industry.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/perpa-makina-endustri-sanayi-ve-ticltdsti-109761-2768",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://laserts.com/aboutus",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.marsainc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://perpamakina.com/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://perpamakina.com/iletisim/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "http://perpamakina.makinaalsat.com/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/perpamakina/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://perpamakina.com/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/perpa-makina-endustri-sanayi-ve-ticltdsti-109761-2768",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://perpamakina.com/teknik-dokumanlar/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.petra.com/help/marketplace-reseller-faq",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://open.spotify.com/intl-ja/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://maps.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rocketreach.co/perpa-makina-profile_b5f77a2ff42e88c0",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/perpa-makina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datanyze.com/companies/perpa-makina/358871288",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.clodura.ai/directory/company/perpa-makina",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://perpamakina.com/",
+    "https://www.maktekfuari.com/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://www.makinaturkiye.com/perpamakina/hakkimizda",
+    "https://www.facebook.com/perpamakina/",
+    "https://tr.linkedin.com/company/perpa-makina",
+    "https://www.turkishexporter.com.tr/tr/firmalar/perpa-makina-endsanticltdsti-7115/",
+    "https://perpamakina.com/iletisim/",
+    "https://perpamakina.com/hakkimizda/",
+    "https://perpamakina.com/magaza/",
+    "https://perpamakina.com/urun-katalogu/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.maktekfuari.com/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://www.machinetools.com/zh-TW/companies/102880-perpa-makina-endustri-sanc-ve-tic-dot-ltd-sti",
+    "https://perpamakina.com/teknik-dokumanlar/",
+    "https://tr.linkedin.com/company/perpa-makina",
+    "https://www.perpa.com.tr/company",
+    "http://www.perpamakine.com/referans.htm",
+    "https://www.instagram.com/perpamakina/",
+    "https://perpahirdavat.com/kategori/makina-metal-sanayi",
+    "https://beyazexpo.com/en/projects/perpa-makina/",
+    "https://perpamakina.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://perpamakina.com/teknik-dokumanlar/",
+    "https://www.maktekfuari.com/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://tr.linkedin.com/company/perpa-makina",
+    "https://www.perpa.com.tr/company",
+    "https://www.perpahaber.com/makine-hirdavat-firmalari/",
+    "http://www.perpamakine.com/referans.htm",
+    "https://www.instagram.com/perpamakina/",
+    "https://www.mercury.com.tr/iletisim/",
+    "https://www.facebook.com/perpamakina/",
+    "https://perpamakina.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ＰＥＲＰＡ　ＭＡＫİＮＡ　ＥＮＤÜＳＴＲİ　ＳＡＮＡＹİ　ＶＥ　ＴİＣ．ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://perpamakina.com/",
+    "https://perpamakina.com/iletisim/",
+    "https://www.maktekfuari.com/en/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://www.maktekfuari.com/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://www.perpa.com.tr/",
+    "https://www.perpa.com/",
+    "https://www.machinetools.com/en/companies/102880-perpa-makina-endustri-sanc-ve-tic-dot-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPAMAKİNAENDÜSTRİSANAYİVETİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://perpamakina.com/",
+    "https://perpamakina.com/iletisim/",
+    "http://perpamakina.makinaalsat.com/en/about-us",
+    "https://www.makinaturkiye.com/perpamakina/hakkimizda",
+    "https://www.maktekfuari.com/en/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://www.machinetools.com/en/companies/102880-perpa-makina-endustri-sanc-ve-tic-dot-ltd-sti",
+    "https://www.perpa.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. 日本",
+   "results": [
+    "https://perpamakina.com/",
+    "https://perpamakina.com/iletisim/",
+    "http://perpamakina.makinaalsat.com/en/about-us",
+    "https://www.maktekfuari.com/en/katilimci-listesi/perpa-makina-endustri-sanayi-ve-ticltdsti-109761-2768",
+    "https://www.makinaturkiye.com/perpamakina/hakkimizda",
+    "https://www.machinetools.com/en/companies/102880-perpa-makina-endustri-sanc-ve-tic-dot-ltd-sti",
+    "https://www.perpa.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. K.K.",
+   "results": [
+    "https://perpamakina.com/",
+    "https://perpamakina.com/iletisim/",
+    "https://www.makinaturkiye.com/en/perpamakina/hakkimizda",
+    "http://perpamakina.makinaalsat.com/en/about-us",
+    "https://www.makinaturkiye.com/perpamakina",
+    "https://www.perpa.com.tr/",
+    "https://www.bulurum.com/details/5ccb4h5_4k343f65aj4b3haj676h4iak"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://ja.wikipedia.org/wiki/日本法人",
+    "https://laserts.com/aboutus",
+    "https://www.marsainc.co.jp/",
+    "https://www.maktekfuari.com/en/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.pega.com/ja/about/locations/japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://perpamakina.com/",
+    "https://perpamakina.com/iletisim/",
+    "http://perpamakina.makinaalsat.com/en/about-us",
+    "https://www.makinaturkiye.com/perpamakina/hakkimizda",
+    "https://www.maktekfuari.com/en/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://www.machinetools.com/en/companies/102880-perpa-makina-endustri-sanc-ve-tic-dot-ltd-sti",
+    "https://www.perpa.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://perpamakina.com/",
+    "https://www.maktekfuari.com/en/katilimci-listesi/perpa-makina-endustri-sanayi-ve-ticltdsti-109761-2768",
+    "https://www.maktekfuari.com/en/product-detail/brand/perpa-makina-endustri-sanayi-ve-ticltdsti",
+    "https://perpamakina.com/teknik-dokumanlar/",
+    "https://www.linkedin.com/company/perpa-makina",
+    "https://www.yenibiris.com/firma/perpa-makina/10168",
+    "https://gb.kompass.com/en/c/perpa-makine-endustri-sanayi-ve-ticaret-ltd-sti/tr036029/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.petra.com/help/marketplace-reseller-faq",
+    "https://open.spotify.com/",
+    "https://maps.google.com/",
+    "https://wa.me/",
+    "https://translate.google.com/",
+    "https://www.kroger.com/signin"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/perpa-makina-profile_b5f77a2ff42e88c0",
+    "https://www.crunchbase.com/organization/perpa-makina",
+    "https://www.datanyze.com/companies/perpa-makina/358871288",
+    "https://www.clodura.ai/directory/company/perpa-makina",
+    "https://www.signalhire.com/companies/perpa-makina",
+    "https://craft.co/perpa-makina",
+    "https://gb.kompass.com/en/c/perpa-makine-endustri-sanayi-ve-ticaret-ltd-sti/tr036029/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/tag/きのこ書店",
+    "https://note.com/higahiga12502/n/n2244fdd1b007",
+    "https://note.com/e_ai/n/n7efa57e53249",
+    "https://note.com/yufidi88/n/n8c75f82cf2d3",
+    "https://note.com/ibuki201/n/nec3855da2ccd",
+    "https://note.com/akira_sakai/n/n356977f6f08d",
+    "https://note.com/gahlink/n/nd6f537b73aba"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/perpatm",
+    "https://jf.x.com/images/media-preview/2100970902162969052",
+    "https://x.com/BerkaMakina",
+    "https://x.com/ozka_makina",
+    "https://x.com/CrommacG",
+    "https://x.com/istanbulsozlugu/status/2103372781853245786",
+    "https://x.com/mekadmix"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/perpamakina/",
+    "https://www.facebook.com/perpacom/",
+    "https://www.facebook.com/perpaticaretmerkezi/",
+    "https://www.facebook.com/pektasltd/",
+    "https://www.facebook.com/perpaotomasyon/",
+    "https://www.facebook.com/perpamakina/posts/işinize-uygun-en-doğru-cnc-çözümleriyle-maktek-2026da-yeni-yerimizde-salon-7-sta/1696145625844803/",
+    "https://www.facebook.com/perpamakina/posts/4918042871590891/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://perpamakina.com/",
+    "https://perpamakina.com/iletisim/",
+    "http://perpamakina.makinaalsat.com/en/about-us",
+    "https://www.makinaturkiye.com/en/perpamakina/hakkimizda",
+    "https://www.makinaturkiye.com/perpamakina",
+    "https://www.perpa.com/home",
+    "https://www.maktekfuari.com/en/katilimci-listesi/perpa-makina-endustri-sanayi-ve-ticltdsti-109761-2768"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

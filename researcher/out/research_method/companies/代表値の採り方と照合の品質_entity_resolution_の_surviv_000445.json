@@ -8,225 +8,45 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-12-03T10:40:59.114709+00:00",
+ "researched_at": "2026-12-06T07:11:48.687773+00:00",
  "evidence": {
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Megha Sharma - AI Product Manager | B2B SaaS ... - LinkedInPiyush Kumar - Product @zomato || Ex TCS || Ex bettercoach ...Senior Product Manager, Data at CertifyOS — Bengaluru ...The Quiet Violence of Survivorship Rules - LinkedIn 🔍 GOLDEN ENTITY RESOLUTION Architected a production Golden Entity Resolution engine applying deterministic + probabilistic matching to canonicalize master records across ",
-    "url": "https://ca.linkedin.com/in/megha-sharma-21713080",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Megha Sharma - AI Product Manager | B2B SaaS ... - LinkedInPiyush Kumar - Product @zomato || Ex TCS || Ex bettercoach ...What Are Survivorship Rules and Why Do They Matter? A Real ...The Quiet Violence of Survivorship Rules - LinkedIn 🔍 GOLDEN ENTITY RESOLUTION Architected a production Golden Entity Resolution engine applying deterministic + probabilistic matching to canonicalize master records ac",
-    "url": "https://ca.linkedin.com/in/megha-sharma-21713080",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "#informaticamdm #goldenrecord #datasurvivorship # ... 🔍 Mastering Survivorship Rules in Informatica MDM: How a Golden Record Is Created Step by Step One of the most powerful features of Informatica MDM is its ability to apply intelligent Survivorship Rules to consolidate conflicting data from multiple sources into a single, trusted Golden Record. 📊 In the example in the below image, records from M",
-    "url": "https://pe.linkedin.com/posts/alisherif98_informaticamdm-goldenrecord-datasurvivorship-activity-7312932733381492739-Glrp",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What Are Survivorship Rules and Why Do They Matter? A Real ... Jul 16, 2026 · What Are Survivorship Rules? Survivorship Rules are business-defined policies that determine which attribute value becomes part of the Golden Record when multiple source systems provide different ...",
-    "url": "https://www.linkedin.com/pulse/what-survivorship-rules-why-do-matter-real-world-guide-reltio-422bf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What Are Survivorship Rules and Why Do They Matter? A Real ... Jul 16, 2026 · Survivorship Rules are business-defined policies that determine which attribute value becomes part of the Golden Record when multiple source systems provide different values.",
-    "url": "https://www.linkedin.com/pulse/what-survivorship-rules-why-do-matter-real-world-guide-reltio-422bf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "#informaticamdm #goldenrecord #datasurvivorship # ... To determine the most accurate values, Informatica MDM applies survivorship rules in a defined sequence.",
-    "url": "https://pe.linkedin.com/posts/alisherif98_informaticamdm-goldenrecord-datasurvivorship-activity-7312932733381492739-Glrp",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Megha Sharma - AI Product Manager | B2B SaaS ... - LinkedInPiyush Kumar - Product @zomato || Ex TCS || Ex bettercoach ...Giriraj Gupta - Grade A Officer at NABARD (Govt of India ...Entity Resolution with Clear Survivorship Rules and ... 🔍 GOLDEN ENTITY RESOLUTION Architected a production Golden Entity Resolution engine applying deterministic + probabilistic matching to canonicalize master records ",
-    "url": "https://ca.linkedin.com/in/megha-sharma-21713080",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "DataMatch Enterprise combines data profiling, cleansing,",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Data Profiling Integration",
-    "url": "https://matchdatapro.com/entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "identifies null rates, format inconsistencies, and value distributions before standardisation runs. Teams that skip profiling consistently see 15–25% lower recall because unstandardised fields produce artificially low similarity scores.",
-    "url": "https://matchdatapro.com/entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Match Data Pro is a cloud SaaS platform with no long-term contract. The full pipeline covers data profiling, cleansing, standardisation, AI-powered fuzzy matching, Senzing-powered entity resolution, survivorship and golden record creation, CASS address verification, and job automation — in one configurable platform.",
-    "url": "https://matchdatapro.com/entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Deployment is immediate. Connect your data sources via import connectors, configure your matching rules and thresholds, run a profiling pass, and execute your first job. Most teams complete their initial entity resolution run within 48 hours of signing up.",
-    "url": "https://matchdatapro.com/entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "With a cloud SaaS platform like Match Data Pro, initial setup takes 24–48 hours: connect your data source, run a profiling pass to understand field quality, configure matching rules and thresholds, and execute your first job. Fine-tuning thresholds based on initial results typically takes another 1–2 days.",
-    "url": "https://matchdatapro.com/entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Never write a field from a source that only identifies something adjacent. An address on a trademark filing is the address the filer had when they filed, not the company's registered address, and folding it in silently competes against a register whose job is to be current.",
-    "url": "https://entitybind.com/guides/survivorship-and-golden-records",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2. Data Profiling and Standardization",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Matching records across heterogeneous datasets (e.g., SQL and NoSQL databases, spreadsheets, PDFs) can be exceptionally difficult due to different types of entities, encoding, formatting, languages, and schemas. Converting all this different type of data into a pre-defined schema through schema-matching and data exchange is a risky process and can result in the loss of valuable information.",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, a government institution performing ER to identify (and prevent) fraudulent tax filings would find manual ER approaches and algorithms severely restricting and overwhelming. The sheer volume of the data in government databases (they have millions, if not trillions, of records) and the complexity of blocking techniques would make the efforts futile.",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2. Scalable Data Profiling and Cleansing",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "3. Linking and profiling",
-    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "PDF and DOCX manifestations of one document;",
-    "url": "https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A repository contains five identical copies of a PDF and one later corrected edition. Checksums collapse the exact copies into one storage identity, while the corrected edition remains a distinct version linked to the same logical document.",
-    "url": "https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Combines profiling, cleansing, matching, deduplication and golden-record creation in a code-free workflow",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Principled, interpretable, can estimate without labels",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "For each field, estimate two probabilities:",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "You rarely have a labelled answer key, and Pew found the same in healthcare. Estimate precision by reviewing a random sample of declared matches, and estimate recall by sampling across score bands or seeding known duplicates.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "techniques to compare attributes and estimate whether records belong to the same entity.",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Assigns weights to agreements and disagreements across multiple attributes to estimate whether records refer to the same entity. It is useful when no single reliable identifier is available.",
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For records with incomplete or inconsistent data, use similarity scoring, fuzzy algorithms, or ML models to estimate match likelihood.",
-    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Probabilistic methods combine several pieces of evidence and estimate how strongly a pair resembles a true match versus a non-match.",
-    "url": "https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "9. Estimate implementation and maintenance effort",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
+   {
+    "quote": "A Simple Example of Entity Resolution",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Survivorship rules choose the preferred value when records disagree. For example, a verified customer profile may outrank an old marketing list. Strong systems preserve source lineage, timestamps, match reasons, audit logs, and a human review queue. Reviewer feedback should improve rules and models, especially when a",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Learns patterns from labeled match and non-match examples.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Large, changing datasets with enough reviewed examples.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Common Entity Resolution Use Cases",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Public-sector case management for permitted records about the same person or household.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "DataMatch Enterprise can profile, cleanse, standardize, and match these records using configurable multi-field rules and thresholds. Teams must define what constitutes a household for their specific use case and route ambiguous relationships for review. A shared address or telephone number should be treated as relationship evidence rather than proof of a duplicate identity. Learn more about",
     "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
@@ -1082,27 +902,31 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "One mistake in the matching criteria can hide many true matches.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Conflating them is the commonest architectural mistake in this area, and it produces bugs that are very hard to diagnose because they present as matching errors.",
-    "url": "https://entitybind.com/guides/survivorship-and-golden-records",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "High-consequence identity systems should generally bias toward review when evidence is ambiguous.",
-    "url": "https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "Entity Resolution: Definition, Methods, Uses and Applications",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Entity Resolution Methods: Deterministic, Probabilistic, and Machine Learning",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Different methods fit different data quality levels and risks. Many systems combine them.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "How to Evaluate and Improve Entity Resolution Quality",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching",
     "url": "https://dataladder.com/best-entity-resolution-software/",
@@ -1679,41 +1503,271 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "DataMatch Enterprise combines data profiling, cleansing,",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Data Profiling Integration",
+    "url": "https://matchdatapro.com/entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "identifies null rates, format inconsistencies, and value distributions before standardisation runs. Teams that skip profiling consistently see 15–25% lower recall because unstandardised fields produce artificially low similarity scores.",
+    "url": "https://matchdatapro.com/entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Match Data Pro is a cloud SaaS platform with no long-term contract. The full pipeline covers data profiling, cleansing, standardisation, AI-powered fuzzy matching, Senzing-powered entity resolution, survivorship and golden record creation, CASS address verification, and job automation — in one configurable platform.",
+    "url": "https://matchdatapro.com/entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Deployment is immediate. Connect your data sources via import connectors, configure your matching rules and thresholds, run a profiling pass, and execute your first job. Most teams complete their initial entity resolution run within 48 hours of signing up.",
+    "url": "https://matchdatapro.com/entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "With a cloud SaaS platform like Match Data Pro, initial setup takes 24–48 hours: connect your data source, run a profiling pass to understand field quality, configure matching rules and thresholds, and execute your first job. Fine-tuning thresholds based on initial results typically takes another 1–2 days.",
+    "url": "https://matchdatapro.com/entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.",
+    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Never write a field from a source that only identifies something adjacent. An address on a trademark filing is the address the filer had when they filed, not the company's registered address, and folding it in silently competes against a register whose job is to be current.",
+    "url": "https://entitybind.com/guides/survivorship-and-golden-records",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2. Data Profiling and Standardization",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Matching records across heterogeneous datasets (e.g., SQL and NoSQL databases, spreadsheets, PDFs) can be exceptionally difficult due to different types of entities, encoding, formatting, languages, and schemas. Converting all this different type of data into a pre-defined schema through schema-matching and data exchange is a risky process and can result in the loss of valuable information.",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, a government institution performing ER to identify (and prevent) fraudulent tax filings would find manual ER approaches and algorithms severely restricting and overwhelming. The sheer volume of the data in government databases (they have millions, if not trillions, of records) and the complexity of blocking techniques would make the efforts futile.",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2. Scalable Data Profiling and Cleansing",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "3. Linking and profiling",
+    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "PDF and DOCX manifestations of one document;",
+    "url": "https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A repository contains five identical copies of a PDF and one later corrected edition. Checksums collapse the exact copies into one storage identity, while the corrected edition remains a distinct version linked to the same logical document.",
+    "url": "https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Combines profiling, cleansing, matching, deduplication and golden-record creation in a code-free workflow",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Practical Limits and Common Pitfalls",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Common names, stale data, and biased historical data can create uneven results across groups.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "One mistake in the matching criteria can hide many true matches.",
+    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Conflating them is the commonest architectural mistake in this area, and it produces bugs that are very hard to diagnose because they present as matching errors.",
+    "url": "https://entitybind.com/guides/survivorship-and-golden-records",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "High-consequence identity systems should generally bias toward review when evidence is ambiguous.",
+    "url": "https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Apply exact rules, weighted scores, or models to estimate whether pairs match.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Uses documents, credentials, or checks. Entity resolution estimates whether records refer to the same entity. See",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Principled, interpretable, can estimate without labels",
+    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "For each field, estimate two probabilities:",
+    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "You rarely have a labelled answer key, and Pew found the same in healthcare. Estimate precision by reviewing a random sample of declared matches, and estimate recall by sampling across score bands or seeding known duplicates.",
+    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "techniques to compare attributes and estimate whether records belong to the same entity.",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Assigns weights to agreements and disagreements across multiple attributes to estimate whether records refer to the same entity. It is useful when no single reliable identifier is available.",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For records with incomplete or inconsistent data, use similarity scoring, fuzzy algorithms, or ML models to estimate match likelihood.",
+    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Probabilistic methods combine several pieces of evidence and estimate how strongly a pair resembles a true match versus a non-match.",
+    "url": "https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "9. Estimate implementation and maintenance effort",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Megha Sharma - AI Product Manager | B2B SaaS ... - LinkedInPiyush Kumar - Product @zomato || Ex TCS || Ex bettercoach ...Senior Product Manager, Data at CertifyOS — Bengaluru ...The Quiet Violence of Survivorship Rules - LinkedIn 🔍 GOLDEN ENTITY RESOLUTION Architected a production Golden Entity Resolution engine applying deterministic + probabilistic matching to canonicalize master records across ",
+    "url": "https://ca.linkedin.com/in/megha-sharma-21713080",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Megha Sharma - AI Product Manager | B2B SaaS ... - LinkedInPiyush Kumar - Product @zomato || Ex TCS || Ex bettercoach ...What Are Survivorship Rules and Why Do They Matter? A Real ...The Quiet Violence of Survivorship Rules - LinkedIn 🔍 GOLDEN ENTITY RESOLUTION Architected a production Golden Entity Resolution engine applying deterministic + probabilistic matching to canonicalize master records ac",
+    "url": "https://ca.linkedin.com/in/megha-sharma-21713080",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "#informaticamdm #goldenrecord #datasurvivorship # ... 🔍 Mastering Survivorship Rules in Informatica MDM: How a Golden Record Is Created Step by Step One of the most powerful features of Informatica MDM is its ability to apply intelligent Survivorship Rules to consolidate conflicting data from multiple sources into a single, trusted Golden Record. 📊 In the example in the below image, records from M",
+    "url": "https://pe.linkedin.com/posts/alisherif98_informaticamdm-goldenrecord-datasurvivorship-activity-7312932733381492739-Glrp",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What Are Survivorship Rules and Why Do They Matter? A Real ... Jul 16, 2026 · What Are Survivorship Rules? Survivorship Rules are business-defined policies that determine which attribute value becomes part of the Golden Record when multiple source systems provide different ...",
+    "url": "https://www.linkedin.com/pulse/what-survivorship-rules-why-do-matter-real-world-guide-reltio-422bf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What Are Survivorship Rules and Why Do They Matter? A Real ... Jul 16, 2026 · Survivorship Rules are business-defined policies that determine which attribute value becomes part of the Golden Record when multiple source systems provide different values.",
+    "url": "https://www.linkedin.com/pulse/what-survivorship-rules-why-do-matter-real-world-guide-reltio-422bf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "#informaticamdm #goldenrecord #datasurvivorship # ... To determine the most accurate values, Informatica MDM applies survivorship rules in a defined sequence.",
+    "url": "https://pe.linkedin.com/posts/alisherif98_informaticamdm-goldenrecord-datasurvivorship-activity-7312932733381492739-Glrp",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Megha Sharma - AI Product Manager | B2B SaaS ... - LinkedInPiyush Kumar - Product @zomato || Ex TCS || Ex bettercoach ...Giriraj Gupta - Grade A Officer at NABARD (Govt of India ...Entity Resolution with Clear Survivorship Rules and ... 🔍 GOLDEN ENTITY RESOLUTION Architected a production Golden Entity Resolution engine applying deterministic + probabilistic matching to canonicalize master records ",
+    "url": "https://ca.linkedin.com/in/megha-sharma-21713080",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
-   {
-    "url": "https://katakura-koumuten.jp/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://katakura-koumuten.jp/work7/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "http://katakura-koumuten.jp/works2/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://katakura-koumuten.jp/company/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://katakura-koumuten.jp/concept/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://katakura-koumuten.jp/work/",
-    "status": "ok",
-    "method": "http"
-   },
    {
     "url": "https://since2020.jp/media/f1-precision-recall/",
     "status": "ok",
@@ -1735,24 +1789,19 @@
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/nakashimay/presentations/55368062",
+    "url": "https://marketing-ai.biz/2026/05/30/ml-evaluation-methods/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://repository.dl.itc.u-tokyo.ac.jp/records/2014536",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.mql5.com/ja/publish/1/1/43376866",
+    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E962botkR3H5xYw03sK8BBHG-DUpAwk9sjTH5V38sf1XRhy1ZpiJd",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E961D7YQEGMXd3cIcs1tHjGtPQx4BxAxwOf4moYziq5PQXRT9hCC8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://repos.env.go.jp/web/dat/report/r03-01/r03-01_chpt3_Part2.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "method": "browser"
    },
    {
     "url": "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
@@ -1765,7 +1814,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kikaben/n/nc457443773b7",
+    "url": "https://cryptul.co.jp/insights/articles/236-precision-recall-threshold-design",
     "status": "ok",
     "method": "http"
    },
@@ -1775,29 +1824,19 @@
     "method": "http"
    },
    {
-    "url": "https://hybrid-analysis.com/sample/e78e101cdd61fa900c7693366fa75bd9c223c3ff87fd029f2371aaef6b983913/684b089428e44b5ad902690e",
+    "url": "https://note.com/kikaben/n/nc457443773b7",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://synapsesocial.com/ja/papers/698ebedd85a1ff6a93016336",
+    "url": "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://aist.repo.nii.ac.jp/records/2003489",
     "status": "ok",
     "method": "browser"
-   },
-   {
-    "url": "https://jissen.repo.nii.ac.jp/records/2000234",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/c46ad207-dfe3-4a06-b6d6-93292fecd881/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7400236/1376764.url",
-    "status": "robots_disallowed",
-    "method": ""
    },
    {
     "url": "https://www.jiu.ac.jp/files/user/books/pdf/jbrv_no2.pdf",
@@ -1805,22 +1844,32 @@
     "method": "pdf"
    },
    {
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "url": "https://kouseikyoku.mhlw.go.jp/kyushu/iryo_shido/000300542.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://oist.repo.nii.ac.jp/records/2645",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hukuhuku.co.jp/glossary",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
+    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
     "status": "ok",
     "method": "http"
    },
@@ -1833,25 +1882,20 @@
     "url": "https://matchdatapro.com/entity-resolution-software/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
  "search_log": [
   {
    "query": "代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率） site:note.com",
-   "results": [
-    "https://katakura-koumuten.jp/",
-    "https://katakura-koumuten.jp/work7/",
-    "http://katakura-koumuten.jp/works2/",
-    "https://katakura-koumuten.jp/company/",
-    "https://katakura-koumuten.jp/concept/",
-    "https://katakura-koumuten.jp/work/",
-    "https://katakura-koumuten.jp/works1/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率） note",
@@ -1860,196 +1904,144 @@
     "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
     "https://lab.ludashi.com/evaluation/article/54",
     "https://hybrid-analysis.com/sample/a98e70f287490f577213127ef4c8d25efa22815d71a637af0183551ccf11bc0c/59b6046f7ca3e17bbf2fa276",
-    "https://researchmap.jp/nakashimay/presentations/55368062",
-    "https://www.mql5.com/ja/publish/1/1/43376866",
     "https://marketing-ai.biz/2026/05/30/ml-evaluation-methods/",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401875/1378403.url",
-    "https://nittaidai.repo.nii.ac.jp/records/2000002",
-    "https://katakura-koumuten.jp/"
+    "https://repository.dl.itc.u-tokyo.ac.jp/records/2014536",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/f2277de0-4e6d-40af-b0d2-1352d0806fc4/",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7400236/1376764.url",
+    "https://nittaidai.repo.nii.ac.jp/records/2000002"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率） やり方",
    "results": [
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E961D7YQEGMXd3cIcs1tHjGtPQx4BxAxwOf4moYziq5PQXRT9hCC8",
-    "https://repos.env.go.jp/web/dat/report/r03-01/r03-01_chpt3_Part2.pdf",
+    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E962botkR3H5xYw03sK8BBHG-DUpAwk9sjTH5V38sf1XRhy1ZpiJd",
     "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
     "https://kobesoft.co.jp/mikata/words/ai-ml/precision-recall-f1/",
-    "https://note.com/kikaben/n/nc457443773b7",
+    "https://cryptul.co.jp/insights/articles/236-precision-recall-threshold-design",
     "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
+    "https://note.com/kikaben/n/nc457443773b7",
+    "https://otsumu.co.jp/knowledge/glossary/terms/precision-recall.html",
     "https://since2020.jp/media/f1-precision-recall/",
-    "https://zenn.dev/spring_mt/articles/758bc273d3c811",
-    "https://lab.ludashi.com/evaluation/article/54",
-    "https://katakura-koumuten.jp/"
+    "https://tech-blog.optim.co.jp/entry/2021/05/31/100000"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率） 事例",
    "results": [
-    "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
-    "https://hybrid-analysis.com/sample/e78e101cdd61fa900c7693366fa75bd9c223c3ff87fd029f2371aaef6b983913/684b089428e44b5ad902690e",
-    "https://researchmap.jp/nakashimay/presentations/55368062",
-    "https://synapsesocial.com/ja/papers/698ebedd85a1ff6a93016336",
-    "https://jissen.repo.nii.ac.jp/records/2000234",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/c46ad207-dfe3-4a06-b6d6-93292fecd881/",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7400236/1376764.url",
+    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "https://aist.repo.nii.ac.jp/records/2003489",
     "https://www.jiu.ac.jp/files/user/books/pdf/jbrv_no2.pdf",
-    "https://litlas.ai/ja/papers/PRR4924Z0BFQ",
-    "https://katakura-koumuten.jp/"
+    "https://kouseikyoku.mhlw.go.jp/kyushu/iryo_shido/000300542.pdf",
+    "https://oist.repo.nii.ac.jp/records/2645",
+    "https://hukuhuku.co.jp/glossary",
+    "https://agi.repo.nii.ac.jp/records/2000193",
+    "https://osu.repo.nii.ac.jp/records/2000159",
+    "https://sucra.repo.nii.ac.jp/records/19256"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "entity resolution survivorship rules precision recall human review",
    "results": [
-    "https://dataladder.com/best-entity-resolution-software/",
-    "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "https://www.rudderstack.com/blog/what-is-entity-resolution/",
+    "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
     "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "https://www.rudderstack.com/blog/what-is-entity-resolution/",
     "https://arxiv.org/html/2607.26298v1",
     "https://matchdatapro.com/entity-resolution-software/",
     "https://emergent.sh/glossary/entity-resolution",
     "https://www.dataiku.com/blog/accelerating-entity-resolution",
-    "https://community.databricks.com/t5/get-started-discussions/blueprint-entity-resolution-dedup-amp-golden-records-on/td-p/150885",
-    "https://en.m.wikipedia.org/wiki/Entity"
+    "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
+    "https://www.puppygraph.com/learn/best-entity-resolution-software"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 9
   },
   {
    "query": "site:note.com 代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率）",
-   "results": [
-    "https://katakura-koumuten.jp/",
-    "https://katakura-koumuten.jp/work7/",
-    "http://katakura-koumuten.jp/works2/",
-    "https://katakura-koumuten.jp/company/",
-    "https://katakura-koumuten.jp/concept/",
-    "https://katakura-koumuten.jp/work/",
-    "https://katakura-koumuten.jp/works1/"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:x.com 代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率）",
-   "results": [
-    "https://katakura-koumuten.jp/",
-    "https://katakura-koumuten.jp/work7/",
-    "http://katakura-koumuten.jp/works2/",
-    "https://katakura-koumuten.jp/company/",
-    "https://katakura-koumuten.jp/concept/",
-    "https://katakura-koumuten.jp/work/",
-    "https://katakura-koumuten.jp/works1/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率）",
-   "results": [
-    "https://katakura-koumuten.jp/",
-    "https://katakura-koumuten.jp/work7/",
-    "http://katakura-koumuten.jp/works2/",
-    "https://katakura-koumuten.jp/company/",
-    "https://katakura-koumuten.jp/concept/",
-    "https://katakura-koumuten.jp/work/",
-    "https://katakura-koumuten.jp/works1/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率）",
-   "results": [
-    "https://katakura-koumuten.jp/",
-    "https://katakura-koumuten.jp/work7/",
-    "http://katakura-koumuten.jp/works2/",
-    "https://katakura-koumuten.jp/company/",
-    "https://katakura-koumuten.jp/concept/",
-    "https://katakura-koumuten.jp/work/",
-    "https://katakura-koumuten.jp/works1/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率） note 社長",
    "results": [
-    "https://since2020.jp/media/f1-precision-recall/",
-    "https://lab.ludashi.com/evaluation/article/54",
-    "https://zenn.dev/newvillage/articles/061c95599f2717",
-    "https://hybrid-analysis.com/sample/a98e70f287490f577213127ef4c8d25efa22815d71a637af0183551ccf11bc0c/59b6046f7ca3e17bbf2fa276",
-    "https://researchmap.jp/nakashimay/presentations/55368062",
-    "https://note.com/zono_data/n/n620b48d2b49f",
-    "https://note.com/nash_efp",
-    "https://www.mql5.com/ja/publish/1/1/43376348",
-    "https://hokuriku.repo.nii.ac.jp/records/2000294",
-    "https://katakura-koumuten.jp/"
+    "https://note.com/sfcertlab/archives",
+    "https://researchmap.jp/tadashifujioka/presentations/44407488/attachment_file.pdf",
+    "https://app.amanote.com/note-taking/document/eI941HMBKQvf0Bhio7L4",
+    "https://oist.repo.nii.ac.jp/records/852",
+    "https://qiita.com/kooohei",
+    "https://www.macnica.co.jp/business/ai/blog/142047/",
+    "https://www.rd.ntt/cds/ai-constellation/ai_constellation_blueprint_ja.pdf",
+    "https://www3.cuc.ac.jp/~takako/about/paperlist.html",
+    "https://note.com/catshun_/n/n99a8efd883c5"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率） X 投稿",
    "results": [
-    "https://zenn.dev/data_and_ai/articles/2f6fffbd6ab45d",
-    "https://lab.ludashi.com/evaluation/article/59",
-    "https://hybrid-analysis.com/sample/796cd308d3134d021356c0db1831c089db73d03aac07d28cbe77958163c79d57/5a4ff9777ca3e1202016fbf3",
-    "https://researchmap.jp/nakashimay/presentations/55368062",
-    "https://synapsesocial.com/ja/papers/698ebedd85a1ff6a93016336",
-    "https://www.mql5.com/ja/publish/1/1/43152409",
-    "https://hokuriku.repo.nii.ac.jp/records/2000294",
-    "https://litlas.ai/ja/papers/PRR4924Z0BFQ",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/9eb131ae-bcae-48b7-8654-e2e94f608d2d/",
-    "https://katakura-koumuten.jp/"
+    "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "https://note.com/a7_data/n/n9a0ff4e6a643",
+    "https://github.com/hiroyukiyamamoto/doc/tree/main/msinfo",
+    "https://x.com/myamada0",
+    "https://pages.layerx.co.jp/2edcdd370bae80ef9df1f598d267d1a1",
+    "https://emerada.co.jp/img/emerada-research-paper-ja-v9.pdf",
+    "https://researchmap.jp/sakao.taro/presentations/49515194",
+    "https://jina.ai/ja/news/what-we-learned-at-iclr2025/",
+    "https://cryptul.co.jp/insights/articles/154-x-algorithm-analysis"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "entity resolution survivorship rules precision recall human review site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/ai-driven-deduplication-master-data-management-agentic-banerjee-yaxkf",
-    "https://www.linkedin.com/jobs/view/master-data-management-engineer-at-agilyti-4496655432",
-    "https://www.linkedin.com/in/subbu-manchiraju-3806494",
-    "https://www.linkedin.com/pulse/top-10-scenario-based-mdm-interview-questions-answer-tips-hjggc",
-    "https://ca.linkedin.com/in/megha-sharma-21713080",
-    "https://in.linkedin.com/jobs/view/senior-product-manager-data-at-certifyos-4486980155",
-    "https://in.linkedin.com/in/saranya-data-engineer",
-    "https://www.linkedin.com/jobs/view/salesforce-business-transformation-director-at-partssource-inc-4454928324",
-    "https://www.linkedin.com/in/arulalwar",
-    "https://in.linkedin.com/in/tofile-r-279b6a29b"
+    "https://www.linkedin.com/posts/modern-data-101_%F0%9D%91%83%F0%9D%91%9C%F0%9D%91%9C%F0%9D%91%9F-%F0%9D%91%91%F0%9D%91%8E%F0%9D%91%A1%F0%9D%91%8E-%F0%9D%91%9E%F0%9D%91%A2%F0%9D%91%8E%F0%9D%91%99%F0%9D%91%96%F0%9D%91%A1%F0%9D%91%A6-%F0%9D%91%9A%F0%9D%91%8E%F0%9D%91%9B%F0%9D%91%96%F0%9D%91%93%F0%9D%91%92%F0%9D%91%A0%F0%9D%91%A1%F0%9D%91%A0-activity-7475836368569651200-0buj",
+    "https://www.linkedin.com/pulse/what-entity-resolution-how-works-why-matter-midhun-mathew-iuulc",
+    "https://www.linkedin.com/posts/ramrajaraman_entity-resolution-vs-record-to-record-matching-activity-7454506425663537152-uc-T",
+    "https://www.linkedin.com/posts/tamrinc_entityresolution-masterdatamanagement-activity-7505320014460153856-LDxt",
+    "https://www.linkedin.com/pulse/entity-resolution-scale-probabilistic-matching-techniques-reddy-g934c",
+    "https://www.linkedin.com/pulse/entity-resolution-your-data-has-been-trying-tell-you-something-3nhme",
+    "https://www.linkedin.com/posts/msvinaysimha_a-ceo-recently-told-me-his-company-lost-42-activity-7404531588425822210-l-fP",
+    "https://www.linkedin.com/pulse/how-master-complex-data-relationships-entity-resolution-infotrellis-fpp8c",
+    "https://www.linkedin.com/posts/ceteri_ive-had-to-field-this-question-multiple-activity-7356427257302708224-pysF",
+    "https://www.linkedin.com/jobs/view/principal-product-manager-person-data-at-zoominfo-4490040850"
    ],
    "engines": [
     "yahoo_jp"
@@ -2059,27 +2051,99 @@
  ],
  "missing": {},
  "new_this_run": {
+  "実例": [
+   {
+    "quote": "A Simple Example of Entity Resolution",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Survivorship rules choose the preferred value when records disagree. For example, a verified customer profile may outrank an old marketing list. Strong systems preserve source lineage, timestamps, match reasons, audit logs, and a human review queue. Reviewer feedback should improve rules and models, especially when a",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Learns patterns from labeled match and non-match examples.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Large, changing datasets with enough reviewed examples.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Common Entity Resolution Use Cases",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Public-sector case management for permitted records about the same person or household.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
   "手順・やり方": [
    {
-    "quote": "How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "quote": "Entity Resolution: Definition, Methods, Uses and Applications",
+    "url": "https://emergent.sh/glossary/entity-resolution",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "CRM Data Cleansing: How to Audit, Clean, and Maintain Customer Records",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "quote": "Entity Resolution Methods: Deterministic, Probabilistic, and Machine Learning",
+    "url": "https://emergent.sh/glossary/entity-resolution",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
    },
    {
-    "quote": "How to Detect Duplicate Invoices Using Fuzzy and Numeric Matching",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "quote": "Different methods fit different data quality levels and risks. Many systems combine them.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "How to Evaluate and Improve Entity Resolution Quality",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Practical Limits and Common Pitfalls",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Common names, stale data, and biased historical data can create uneven results across groups.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Apply exact rules, weighted scores, or models to estimate whether pairs match.",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Uses documents, credentials, or checks. Entity resolution estimates whether records refer to the same entity. See",
+    "url": "https://emergent.sh/glossary/entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-06"
    }
   ]
  },
- "runs": 27,
+ "runs": 28,
  "first_researched_at": "2026-11-05T04:44:48.784753+00:00"
 }

@@ -1,0 +1,865 @@
+{
+ "name": "ZF Friedrichshafen",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-06T07:40:22.355949+00:00",
+ "official_url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：20 August 1915 ; 111 years ago ( 1915-08-20 )",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Friedrichshafen , Baden-Württemberg , Germany",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "€ 38.8 billion (2025) [ 1 ]",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Click on (+) to learn more about our products and technologies",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Hotspot 2 Products",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "We supply mobility systems for passenger cars, commercial vehicles and industrial technology. ZF offers comprehensive product and software solutions for established vehicle manufacturers and newly emerging transport and mobility service providers.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Our product portfolio",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Our aftermarket product portfolio",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "ZF offers a wide range of solutions for propulsion, electrification, chassis and passive safety. Alongside the automotive sector – passenger cars and commercial vehicles – ZF also serves market segments such as construction and agricultural machinery, wind power, marine propulsion, rail drives and test systems, and has a broad portfolio of aftermarket products and services.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "With approximately 153,000 employees worldwide, ZF reported sales of €38.8 billion in 2025. The company operates 162 production locations in 29 countries.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Use our Press Center to find press releases as well as photos and videos from all areas and on all topics within ZF Group.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Dive deeper into ZF Group and learn more about its global activities. Our stories provide new insights.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "We develop technical solutions that can make journeys in a passenger car safer, more comfortable, and more enjoyable. Through our innovations, we improve and simplify everyday mobility for millions of people around the world. Discover here a wide range of passenger car products from various fields that are transforming driving into a whole new experience.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "As freight traffic on roads around the world continues to grow, the decarbonization of heavy-duty trucks is becoming increasingly important. With the TraXon 2 Hybrid, ZF is developing a driveline solution that reduces greenhouse gas emissions while meeting upcoming, more stringent emissions standards.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Used as a strategic tool, artificial intelligence optimizes processes and enhances products. Torsten Gollewski, Executive Vice President R&D Innovation & Technology at ZF, discusses the growing importance.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "ZF and its partner BASF successfully completed a circular economy pilot project in record time. It proves that recycled plastic can be used even in the production of high-stress components.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Software-defined vehicles require modern diagnostics. Eclipse OpenSOVD provides a standardized, service-oriented approach. ZF contributes its diagnostics and SDV expertise to the open ecosystem.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Products for Passenger Cars",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Product World Passenger Cars",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Products for Commercial Vehicles",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Product World Commercial Vehicles",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Products for Industrial Technology",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "With its drive and gear technology, ZF also provides mobility for off-road applications.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "All Product Worlds Industrial Technology",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "162 production locations in 29 countries (2025)",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": ". Specializing in engineering, it is primarily known for its design, research and development, and manufacturing activities in the",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "technology for cars and commercial vehicles, along with specialized plant equipment such as construction equipment. It is also involved in the rail, marine, defense and aviation industries, as well as general industrial applications. ZF has 162 production locations in 29 countries with approximately 153,000 (2025) employees.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "and embarked on a company-wide restructure that shut down unprofitable locations, particularly outside Germany, the total number of employees was reduced from 63,000 to 59,000 worldwide.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "sensors for self-driving vehicles, into production.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1919: ZF entered the automobile market, a move prompted by heavy restrictions on aircraft manufacturing imposed by the",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1929: A thriving auto industry warrants the series production of the innovative helical ZF Aphon transmission for cars and commercial vehicles.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1932: Launch of steering systems production under license by ZF Lenksysteme GmbH.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "engine production and the",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "for passenger cars. With series production beginning in 1969, and later proving highly popular, the 3HP20 is built to be swappable with the company's",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1977: Start of volume production for automatic transmissions for commercial vehicles. Worldwide subsidiaries and factories were opened in the 1970s, and the company moved into",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1986: Start of U.S. transmission production in",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1999: World premiere for the first automatic 6-speed transmission. Series production begins in 2001, with the",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "as the first client. Today, ZF produces around one million six-speed automatic transmissions annually.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2002: Presentation of the world's first 4-point link – a newly developed chassis module for trucks and buses.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2004: Ford starts volume production of the",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2006: ZF produces the 10-millionth passenger car automatic transmission.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "boasted to achieve an 11% improvement in fuel economy in comparison with standard 6-speed automatic transmissions.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "Production began in 2009.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2011: World premiere for the first automatic 9-speed transmission.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "transmission is designed for transverse applications, and is one of the most efficient and technically advanced transmissions ever used in a production vehicle. Land Rover is the lead partner with ZF on this project.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2019: ZF to provide the entire electric powertrain of",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "ZF supplies components, systems and software for road vehicles and industrial equipment. Its products include:",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "steering and braking systems, control arms, ball joints and tie rods, and suspension products such as the electronically controlled Continuous Damping Control (CDC) system. ZF also supplies steer-by-wire systems and cubiX software, which coordinates steering, braking and damping functions.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We supply mobility systems for passenger cars, commercial vehicles and industrial technology. ZF offers comprehensive product and software solutions for established vehicle manufacturers and newly emerging transport and mobility service providers.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "ZF offers a wide range of solutions for propulsion, electrification, chassis and passive safety. Alongside the automotive sector – passenger cars and commercial vehicles – ZF also serves market segments such as construction and agricultural machinery, wind power, marine propulsion, rail drives and test systems, and has a broad portfolio of aftermarket products and services.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Products for Industrial Technology",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "All Product Worlds Industrial Technology",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Technology",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": ", is a German technology manufacturing company that supplies systems for passenger cars, commercial vehicles and industrial technology. It is headquartered in",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": ". Specializing in engineering, it is primarily known for its design, research and development, and manufacturing activities in the",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "and is one of the largest automotive suppliers in the world.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "technology for cars and commercial vehicles, along with specialized plant equipment such as construction equipment. It is also involved in the rail, marine, defense and aviation industries, as well as general industrial applications. ZF has 162 production locations in 29 countries with approximately 153,000 (2025) employees.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "translates to 'gear factory' or",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "TRW Automotive Holdings",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "for $13.5 billion. The acquisition would create the world's second largest automotive parts concern, ranked just behind",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "ZF Lenksysteme GmbH has now been renamed as Robert Bosch Automotive Steering GmbH.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1919: ZF entered the automobile market, a move prompted by heavy restrictions on aircraft manufacturing imposed by the",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1977: Start of volume production for automatic transmissions for commercial vehicles. Worldwide subsidiaries and factories were opened in the 1970s, and the company moved into",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2008: Acquisition of keyboard manufacturers",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2014: American auto parts manufacturer",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "industrial gears and wind turbine gearbox unit (formerly Lohmann & Stolterfoht).",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2019: ZF acquires auto part manufacturer",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "\") announced a 50-50 partnership in passenger car chassis systems, a key move aimed at accelerating and expanding automotive and supply chain opportunities with top-tier customers. Foxconn will acquire a 50-percent stake in ZF Chassis Modules GmbH.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "ZF supplies components, systems and software for road vehicles and industrial equipment. Its products include:",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial equipment:",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "Replacement parts, maintenance, remanufacturing and services for workshops and vehicle fleets",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "\"Details Bosch Automotive Steering\"",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "\"ZF Opens Passenger Car Transmission Plant in the U.S.\"",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "\"Acquisition perfect: ZF acquires industrial gears and wind turbine gearbox segment from Bosch Rexroth\"",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "World, Automotive (23 December 2025).",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "World, Automotive (6 January 2026).",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive industry in Germany",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "With approximately 153,000 employees worldwide, ZF reported sales of €38.8 billion in 2025. The company operates 162 production locations in 29 countries.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "The Code of Conduct sets out clear standards that regulate how all employees conduct themselves with integrity in line with compliance rules.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "ZF Trustline is ZF Friedrichshafen AG's electronic notification system. It is available to all employees and business partners.",
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "pass": 1
+   },
+   {
+    "quote": "technology for cars and commercial vehicles, along with specialized plant equipment such as construction equipment. It is also involved in the rail, marine, defense and aviation industries, as well as general industrial applications. ZF has 162 production locations in 29 countries with approximately 153,000 (2025) employees.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "and embarked on a company-wide restructure that shut down unprofitable locations, particularly outside Germany, the total number of employees was reduced from 63,000 to 59,000 worldwide.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "for $13.5 billion. The acquisition would create the world's second largest automotive parts concern, ranked just behind",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "1929: A thriving auto industry warrants the series production of the innovative helical ZF Aphon transmission for cars and commercial vehicles.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2001: Acquisition of Mannesmann Sachs AG, renamed",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2008: Acquisition of keyboard manufacturers",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "acquired for $13.5 billion.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2015: Acquired the",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2020: ZF completes acquisition of WABCO, which will be integrated into ZF as its Commercial Vehicle Control Systems Division.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "—the auto-component and audio subsidiary of",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "—for €1.5 billion as part of a strategic realignment. The divestment covered driver assistance hardware and software activities, while ZF retained chassis electronics, passive safety technologies, and ADAS development for commercial vehicles.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "2026: ZF acquired a 6% stake in Stradvision, a South Korean developer of perception software for autonomous driving systems. The investment was intended to support ZF's development of advanced driver assistance and higher-level automated driving technologies, with financial terms of the transaction not disclosed.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "\"Acquisition perfect: ZF acquires industrial gears and wind turbine gearbox segment from Bosch Rexroth\"",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "\"ZF Completes WABCO Acquisition\"",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "1984: Majority shareholding gained in Lemförder Metallwaren AG, rebranded as ZF Lemförder GmbH.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ZF Friedrichshafen - Wikipedia — ZF Friedrichshafen AG, also known as ZF Group, originally Zahnradfabrik Friedrichshafen (lit. ' Friedrichshafen Gear Factory'), and commonly abbreviated to ZF, is a German technology manufacturing company that supplies systems for passenger cars, commercial vehicles and industrial technology.",
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "pass": 3
+   },
+   {
+    "quote": "List of ZF transmissions - Wikipedia — ZF Friedrichshafen AG is a German technology manufacturing company that supplies systems, in particular transmissions for all kind of passenger cars and SUVs, light commercial vehicles such as vans and light trucks, as well as all types of heavy and special vehicles like trucks and buses.",
+    "url": "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage ZF Friedrichshafen AG - ZF — ZF is a global technology company supplying highly advanced dynamic systems for passenger cars, commercial vehicles and industrial technology.",
+    "url": "https://www.zf.com/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zf.com/mobile/en/homepage/homepage.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://aftermarket.zf.com/en/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://aftermarket.zf.com/en/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://aftermarket.zf.com/en/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zf.com/site/locations/en/home/locations_worldwide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://aftermarket.zf.com/en/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://aftermarket.zf.com/en/catalog/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ZF Friedrichshafen 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://zf-usa.com/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ZF Friedrichshafen 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://zf-usa.com/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ZF Friedrichshafen Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://zf-usa.com/",
+    "https://www.zf.se/en/industries/",
+    "https://www.zf.com/usa_canada/en/home/home.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ZF Friedrichshafen manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "http://locations.zf.com/",
+    "https://www.zf.se/en/industries/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://zf-usa.com/",
+    "https://jobs.zf.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ZF Friedrichshafen white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://zf-usa.com/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ZF Friedrichshafen founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://zf-usa.com/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com ZF Friedrichshafen",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://de.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://www.zf.com/",
+    "https://jobs.zf.com/",
+    "https://press.zf.com/press/en/quick_facts/quick_facts.html",
+    "https://www.wikiwand.com/en/ZF_Friedrichshafen",
+    "https://aftermarket.zf.com/",
+    "https://www.zf.com/usa_canada/en/home/home.html",
+    "https://www.zf.se/en/about-zf/",
+    "https://aftermarket.zf.com/en/aftermarket-portal/our-portfolio/remanufacturing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com ZF Friedrichshafen",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://zf-usa.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com ZF Friedrichshafen",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://zf-usa.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ZF Friedrichshafen",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://zf-usa.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ZF Friedrichshafen note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://zf-usa.com/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ZF Friedrichshafen X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/ZF_Friedrichshafen",
+    "https://en.wikipedia.org/wiki/List_of_ZF_transmissions",
+    "https://www.zf.com/",
+    "https://aftermarket.zf.com/en/catalog/prod",
+    "https://aftermarket.zf.com/",
+    "http://locations.zf.com/",
+    "https://www.zf.se/en/about-zf/",
+    "https://zf-usa.com/",
+    "https://jobs.zf.com/",
+    "https://www.zf.se/en/industries/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

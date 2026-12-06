@@ -1,0 +1,533 @@
+{
+ "name": "Vestas Benelux B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T07:33:08.735305+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Vestas South America Service and Training (excluding Brazil)",
+    "url": "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "pass": 3
+   },
+   {
+    "quote": "Service and Training Center",
+    "url": "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "pass": 3
+   },
+   {
+    "quote": "Vestas Benelux B.V. Company Profile: Financials, Valuation, and Growth | PrivCo",
+    "url": "https://system.privco.com/company/vestas-benelux-bv",
+    "pass": 3
+   },
+   {
+    "quote": "No AI Training or Automated Data Extraction.",
+    "url": "https://system.privco.com/company/vestas-benelux-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Use of this page or any content or data made available by PrivCo for scraping, crawling, indexing, caching, extracting, copying, reproducing, storing, or for training or developing any artificial intelligence or machine learning system is strictly prohibited without prior written consent. All access to and use of this page and PrivCo's services are subject to the PrivCo Terms of Use:",
+    "url": "https://system.privco.com/company/vestas-benelux-bv",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.privco.com/terms-of-use",
+    "url": "https://system.privco.com/company/vestas-benelux-bv",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "107-0062 Tokyo",
+    "url": "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "WA3 6XG Warrington",
+    "url": "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "pass": 3
+   },
+   {
+    "quote": "Pasaje Paseo De Las Carretas 2580, Piso 4",
+    "url": "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "pass": 3
+   },
+   {
+    "quote": "Oficina 404, Edificio Punta Carretas Tower",
+    "url": "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Vestas Benelux BV - Company Profile and News - Bloomberg MarketsSales and Service - VestasGlobal Leader in Sustainable Energy | VestasVestas | 洋上風力タービンVestas Japan: Distributor in Japan · BizDirect AsiaVestas Benelux B.V. - FME — Sep 23, 1998 · Company profile page for Vestas Benelux BV including stock price, company news, executives, board members, and contact information Discover Vestas' global ",
+    "url": "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "pass": 3
+   },
+   {
+    "quote": "Vestas Benelux B.V. - FME — Adres Vestas Benelux B.V. Rijksweg-West 2 6842 BD Arnhem Nederland Postadres Postbus 208 6800 AE Arnhem Nederland Bezoek de website",
+    "url": "https://www.fme.nl/onze-leden/vestas-benelux-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Vestas Benelux B.V. Company Profile: Financials, Valuation ... — Vestas Benelux B.V. is a publicly-traded company that operates in the industrial machinery industry. Vestas Benelux B.V. was founded in 1998. Vestas Benelux B.V. headquarters are located in Arnhem, Netherlands.",
+    "url": "https://system.privco.com/company/vestas-benelux-bv",
+    "pass": 3
+   },
+   {
+    "quote": "Vestas Revenue, Funding & ValuationReports - VestasVestas Benelux BV - Company Profile and News - Bloomberg MarketsVestas Benelux Bv 30151792 - Dato CapitalVestas Benelux B.V. | Company.info — Vestas has revenue of $18,875,300,000, estimated valuation of $60,400,900,000, $487,200,000 in total funding. Find contacts and company information on Prospeo. Vestas publishes its results four times a year ",
+    "url": "https://prospeo.io/c/vestas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Vestas Benelux BV - Company Profile and News - Bloomberg MarketsVestas Benelux Bv 30151792 - Dato CapitalVestas Benelux B.V. | Company.info — Sep 23, 1998 · Company profile page for Vestas Benelux BV including stock price, company news, executives, board members, and contact information Jul 17, 2020 · Reports, financial statements, director data and filing documents of Vestas Benelux BV, in delta ",
+    "url": "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Vestas Benelux B.V. is a publicly-traded company that operates in the industrial machinery industry. Vestas Benelux B.V. was founded in 1998. Vestas Benelux B.V. headquarters are located in Arnhem, Netherlands.",
+    "url": "https://system.privco.com/company/vestas-benelux-bv",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://research.nicoxz.com/articles/vestas-japan-offshore-wind-factory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enehub.jp/news/vestas2029%E5%B9%B4%E5%BA%A6%E3%81%BE%E3%81%A7%E3%81%AB%E3%83%8A%E3%82%BB%E3%83%AB%E3%81%AE%E6%9C%80%E7%B5%82%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E6%8B%A0%E7%82%B9%E3%82%92%E8%A8%AD%E7%AB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enehub.jp/news/vestas%E9%A2%A8%E5%8A%9B%E3%82%BF%E3%83%BC%E3%83%93%E3%83%B3%E9%83%A8%E5%93%81%E3%81%AE%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%BC%B7%E5%8C%96/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vestas.co.jp/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vestas.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizdirectasia.com/company/vestas-japan-vestas-co-jp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/baud/case-study/vestas-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/innologic/case-study/vestas-customer-case-study-2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.video.vestas.com/channel/8906902/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/netherlands/documents/2026/02/40b5fee2-3f7f-0010-bca6-c68f7e60039b.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vestas.com/content/dam/vestas-com/global/en/investor/reports-and-presentations/financial/2025/fy-2025/Vestas+Annual+Report+2025.pdf.coredownload.inline.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://system.privco.com/company/vestas-benelux-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/vestas-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vestas.com/en/investor/reports-and-presentations/vestas-reporting",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Vestas Benelux B.V.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.vestas.com/en",
+    "https://www.fme.nl/onze-leden/vestas-benelux-bv",
+    "https://b2bhint.com/en/company/be/vestas-benelux-bv--0479.673.017",
+    "https://companyinfo.nl/organisatieprofiel/projectontwikkeling/vestas-benelux-b-v-arnhem-30151792-000018284256",
+    "https://www.zeeuwsevacaturebank.nl/bedrijf/2590",
+    "https://www.dunsguide.com/company/b01ef0c15cd47ced02980ed00dd96668/vestas-benelux-bv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Vestas Benelux B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Vestas Benelux B.V. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Ｖｅｓｔａｓ　Ｂｅｎｅｌｕｘ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.vestas.com/en",
+    "https://www.fme.nl/onze-leden/vestas-benelux-bv",
+    "https://b2bhint.com/en/company/be/vestas-benelux-bv--0479.673.017",
+    "https://b2bhint.com/en/company/be/vestas-benelux-bv--0885.025.624",
+    "https://be.welipro.com/c/vestas-benelux-bv-826461255",
+    "https://www.creditsafe.com/business-index/en-gb/company/vestas-benelux-bv-nl01700952"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VestasBeneluxB.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Vestas Benelux B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "https://www.vestas.com/en",
+    "https://bizdirectasia.com/company/vestas-japan-vestas-co-jp",
+    "https://www.fme.nl/onze-leden/vestas-benelux-bv",
+    "https://www.vestas.co.jp/ja-jp",
+    "https://www.vestas.co.jp/ja-jp/energy-solutions/offshore-wind-turbines"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. 日本",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.vestas.com/en",
+    "https://www.fme.nl/onze-leden/vestas-benelux-bv",
+    "https://www.dunsguide.com/company/b01ef0c15cd47ced02980ed00dd96668/vestas-benelux-bv",
+    "https://jp.kompass.com/ja/c/vestas-benelux-b-v/nl297177/",
+    "https://www.vestas.co.jp/ja-jp",
+    "https://www.vestas.co.jp/ja-jp/news"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. K.K.",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.fme.nl/onze-leden/vestas-benelux-bv",
+    "https://www.vestas.com/en",
+    "https://companyinfo.nl/organisatieprofiel/projectontwikkeling/vestas-benelux-b-v-arnhem-30151792-000018284256",
+    "https://www.info-clipper.com/en/company/netherlands/vestas-benelux-bv.nld93gx6j.html",
+    "https://www.matilogistics.com/companies/vestas-benelux-bv",
+    "https://www.datocapital.nl/companies/Vestas-Benelux-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. 日本 導入",
+   "results": [
+    "https://research.nicoxz.com/articles/vestas-japan-offshore-wind-factory",
+    "https://enehub.jp/news/vestas2029年度までにナセルの最終組み立て拠点を設立/",
+    "https://enehub.jp/news/vestas風力タービン部品のサプライチェーン強化/",
+    "https://www.vestas.co.jp/ja-jp",
+    "https://www.vestas.co.jp/ja-jp/energy-solutions/offshore-wind-turbines",
+    "https://www.reuters.com/jp/markets/japan/PSSUKNNCDFIFHD5CKQRNL34R2I-2026-03-09/",
+    "https://research.nicoxz.com/articles/vestas-wind-turbine-factory-japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://ja.wikipedia.org/wiki/日本法人",
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "https://www.se.com/jp/ja/work/support/locator/map/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.mhi.com/jp/group/mvj/",
+    "https://ja.wikipedia.org/wiki/HYBE_JAPAN",
+    "https://www.jetro.go.jp/invest/newsroom/2019/b0f8fe37f62f6faf.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Vestas Benelux B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "https://www.vestas.com/en",
+    "https://bizdirectasia.com/company/vestas-japan-vestas-co-jp",
+    "https://www.fme.nl/onze-leden/vestas-benelux-bv",
+    "https://www.vestas.co.jp/ja-jp",
+    "https://www.vestas.co.jp/ja-jp/energy-solutions/offshore-wind-turbines"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/baud/case-study/vestas-customer-case-study",
+    "https://www.casestudies.com/company/innologic/case-study/vestas-customer-case-study-2",
+    "https://www.video.vestas.com/channel/8906902/case-studies",
+    "https://www.sap.com/netherlands/documents/2026/02/40b5fee2-3f7f-0010-bca6-c68f7e60039b.html",
+    "https://www.tristar.com/wp-content/uploads/2019/09/Vestas-Case-Study.pdf",
+    "https://markforged.com/resources/case-studies/vestas",
+    "https://europeanenergyaffairs.eu/wp-content/uploads/2020/02/Renewable-strategies.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. founded funding employees revenue",
+   "results": [
+    "https://www.vestas.com/content/dam/vestas-com/global/en/investor/reports-and-presentations/financial/2025/fy-2025/Vestas+Annual+Report+2025.pdf.coredownload.inline.pdf",
+    "https://system.privco.com/company/vestas-benelux-bv",
+    "https://prospeo.io/c/vestas-revenue",
+    "https://www.vestas.com/en/investor/reports-and-presentations/vestas-reporting",
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.datocapital.nl/companies/Vestas-Benelux-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/projectontwikkeling/vestas-benelux-b-v-arnhem-30151792-000018284256"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Vestas Benelux B.V.",
+   "results": [
+    "https://note.com/muratamika2021",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/mounting_p/n/nf67b085fd09c",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/narumi/n/n5fa598e40140"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Vestas Benelux B.V.",
+   "results": [
+    "https://x.com/vestas",
+    "https://x.com/ems_benelux",
+    "https://x.com/c0mpl3x1ty1/status/2090105331615686718",
+    "https://x.com/KWS_Benelux",
+    "https://x.com/Herve_Morin/status/2111367730666303981",
+    "https://x.com/ZBerm/status/2126046060791345432",
+    "https://x.com/timecaptales/status/2127906199655903318"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Vestas Benelux B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/vestas",
+    "https://www.linkedin.com/company/vestas",
+    "https://nl.linkedin.com/in/leen-schroten-47673128",
+    "https://www.linkedin.com/company/vestel-benelux-b.v./",
+    "https://it.linkedin.com/company/vestas",
+    "https://de.linkedin.com/company/vestas",
+    "https://es.linkedin.com/company/vestas"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Vestas Benelux B.V.",
+   "results": [
+    "https://www.facebook.com/public/Vestas-Benelux-B-V/",
+    "https://www.facebook.com/Vestas-Benelux-113965118466146/",
+    "https://www.facebook.com/Vestas-Benelux-BV-107153945984048/",
+    "https://www.facebook.com/vestas/",
+    "https://www.facebook.com/Vestas-Benelux-in-Arnhem-233361100409812/",
+    "https://www.facebook.com/BetaBeneluxBV/",
+    "https://www.facebook.com/pages/Vestas/112129665469330/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://www.vestas.com/en/about/our-governance/our-management",
+    "https://be.welipro.com/c/vestas-benelux-bv-826461255",
+    "https://companyinfo.nl/organisatieprofiel/projectontwikkeling/vestas-benelux-b-v-arnhem-30151792-000018284256",
+    "https://www.datocapital.nl/companies/Vestas-Benelux-Bv.html",
+    "https://b2bhint.com/en/company/be/vestas-benelux-bv--0479.673.017",
+    "https://www.fme.nl/onze-leden/vestas-benelux-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vestas Benelux B.V. X 投稿",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5520613Z:NA",
+    "https://x.com/vestas",
+    "https://www.vestas.com/en",
+    "https://b2bhint.com/en/company/be/vestas-benelux-bv--0479.673.017",
+    "https://companyinfo.nl/organisatieprofiel/projectontwikkeling/vestas-benelux-b-v-arnhem-30151792-000018284256",
+    "https://www.fme.nl/onze-leden/vestas-benelux-bv",
+    "https://my.arubachamber.com/register/zoeken/HANDELSREGISTER/39123/0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

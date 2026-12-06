@@ -1,0 +1,486 @@
+{
+ "name": "Ami B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T07:21:31.775637+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ami B.V. - Facebook Ami B.V.",
+    "url": "https://www.facebook.com/Ami-BV-250677158984269/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.citroen.jp/citroen-brand/concept-cars/ami-one.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://riomeo.com/citroen-ami-info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ami.inc/en/mission/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tech-t.jp/mini-bev_ami2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/4010401118386",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amiparis.com/ja-jp/pages/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://houjin.jp/c/4010401118386",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaisharesearch.com/company/detail/4010401118386/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amiparis.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ami.inc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishielectric.com/eig/energysystems/ami-solutions/whoweare/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ami.inc/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/futurism-dimensions/case-study/dimensions-ami-chatbot-helping-us-based-manufacturing-giant-in-customer-services",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://athenaintl.com/wp-content/uploads/2025/09/AMI-Case-Studies.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/ami-global",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ami-ltd.com/case-studies/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://botpenguin.com/blogs/white-label-reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/ami",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ami-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ami-bv/466443261",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ami-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Ami-BV-250677158984269/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ami B.V.",
+   "results": [
+    "https://www.ami.nl/",
+    "https://www.ami.nl/nl/home",
+    "https://nl.linkedin.com/company/ami-bv",
+    "https://www.dnb.com/business-directory/company-profiles.ami_consultancy_bv.2f914cf1fd92f32340d1ce8cfc04f133.html",
+    "https://www.dnb.com/business-directory/company-profiles.ami_franchise_bv.52f1a5aa1a9ff912435ab73a7145aa31.html",
+    "https://www.bloomberg.com/profile/company/2375410D:NA",
+    "https://xk.kompass.com/en/c/ami-b-v/nl101184/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Ami B.V.",
+   "results": [
+    "https://www.ami-int.jp/ホーム",
+    "https://www.eternal-cast.com/ami/",
+    "https://ami.bz/",
+    "https://ami.inc/",
+    "https://www.ami.nl/nl/home",
+    "https://www.bloomberg.com/profile/company/2375410D:NA",
+    "https://www.ami.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. 株式会社",
+   "results": [
+    "https://ami.inc/",
+    "https://www.ami-kk.com/",
+    "https://ami.inc/member/",
+    "https://www.ami.nl/",
+    "https://www.ami.nl/nl/home",
+    "https://www.ami-int.jp/",
+    "https://www.eternal-cast.com/ami/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ａｍｉ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.ami.nl/",
+    "https://www.ami.nl/nl/home",
+    "https://www.youtube.com/shorts/RTlElP-B-SE",
+    "https://www.zoominfo.com/c/ami-bv/466443261",
+    "https://www.bloomberg.com/profile/company/2375410D:NA",
+    "https://www.ami.com/",
+    "https://nl.linkedin.com/company/ami-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AmiB.V.",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Amiibo",
+    "https://www.amib.net/",
+    "https://www.amib.net/about-amib/",
+    "https://www.dnb.com/business-directory/company-profiles.amib_bv.6a845ded580e6792cbf7bb9c8624b1c3.html",
+    "https://amib.org.br/",
+    "https://amib.us/",
+    "https://amib.com.mx/",
+    "https://www.youtube.com/amib"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Ami B.V. Japan",
+   "results": [
+    "https://www.amiparis.com/ja-jp",
+    "https://ami.inc/",
+    "https://www.mitsubishielectric.com/eig/energysystems/ami-solutions/whoweare/",
+    "https://ami.inc/en/",
+    "http://www.ami.co.jp/profile/",
+    "https://www.ami.com/about/",
+    "https://www.bloomberg.com/profile/company/2375410D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. 日本",
+   "results": [
+    "https://www.ami.nl/nl/home",
+    "https://ami.inc/en/",
+    "https://www.amiparis.com/ja-jp",
+    "https://ami.inc/en/mission/",
+    "https://www.ami.nl/",
+    "http://www.ami.co.jp/profile/history.htm",
+    "https://amixj.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. K.K.",
+   "results": [
+    "https://www.ami.nl/nl/home",
+    "https://www.ami.nl/",
+    "https://www.bloomberg.com/profile/company/2375410D:NA",
+    "https://www.crunchbase.com/organization/ami-bv",
+    "https://nl.linkedin.com/company/ami-bv",
+    "https://www.dnb.com/business-directory/company-profiles.ami_kk.4b77ef2dae80d642beef967a67af4bb5.html",
+    "https://xk.kompass.com/en/c/ami-b-v/nl101184/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. 日本 導入",
+   "results": [
+    "https://www.citroen.jp/citroen-brand/concept-cars/ami-one.html",
+    "https://riomeo.com/citroen-ami-info/",
+    "https://ami.inc/en/mission/",
+    "https://www.tech-t.jp/mini-bev_ami2/",
+    "https://car-premium.net/magazine/5655/",
+    "https://note.com/worldcar_lab/n/ne44829e2bc4a",
+    "https://www.today-jp.com/news/citroen-ami-micro-ev-japan-license-free-mobility-future"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://compalyze.co.jp/company/4010401118386",
+    "https://www.amiparis.com/ja-jp/pages/contact-us",
+    "https://houjin.jp/c/4010401118386",
+    "https://kaisharesearch.com/company/detail/4010401118386/",
+    "https://jp.linkedin.com/company/ami-paris-japan",
+    "https://baseconnect.in/companies/df28af40-d5c2-446f-97ab-3566f4baa022",
+    "https://www.akamai.com/ja/newsroom/press-release/new-akamai-tokyo-office-open"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. Japan",
+   "results": [
+    "https://www.amiparis.com/ja-jp",
+    "https://ami.inc/",
+    "https://www.mitsubishielectric.com/eig/energysystems/ami-solutions/whoweare/",
+    "https://ami.inc/en/",
+    "http://www.ami.co.jp/profile/",
+    "https://www.ami.com/about/",
+    "https://www.bloomberg.com/profile/company/2375410D:NA"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/futurism-dimensions/case-study/dimensions-ami-chatbot-helping-us-based-manufacturing-giant-in-customer-services",
+    "https://athenaintl.com/wp-content/uploads/2025/09/AMI-Case-Studies.pdf",
+    "https://www.casestudies.com/customer/ami-global",
+    "https://ami-ltd.com/case-studies/",
+    "https://americanmeetings.com/wp-content/uploads/AMI-Case-Study-Template-2025-1.pdf",
+    "https://equipmentcontrols.com/ami_casestudy/",
+    "https://www.motoman.com/en-us/about/media-center/case-studies/ami"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://botpenguin.com/blogs/white-label-reseller-program",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://aws.amazon.com/partners/programs/",
+    "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "https://aws.amazon.com/partners/programs/distribution-resellers/",
+    "https://www.personizely.net/blog/white-label-saas"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/ami",
+    "https://prospeo.io/c/ami-revenue",
+    "https://www.zoominfo.com/c/ami-bv/466443261",
+    "https://prospeo.io/c/ami-group-revenue",
+    "https://compworth.com/company/ami",
+    "https://growjo.com/company/AMI",
+    "https://getlatka.com/companies/mon-ami"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ami B.V.",
+   "results": [
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/muratamika2021",
+    "https://note.com/seigo77",
+    "https://note.com/cgu000/n/nf2b890eda3ea?hl=en",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ami B.V.",
+   "results": [
+    "https://x.com/ami_bv",
+    "https://x.com/ami_bv/with_replies",
+    "https://x.com/ami_bv/reposts",
+    "https://x.com/AMI_PR",
+    "https://x.com/hazirai_ami",
+    "https://x.com/ami__t1010",
+    "https://x.com/VtuberAmi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ami B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/ami-bv",
+    "https://www.linkedin.com/company/ami/",
+    "https://www.linkedin.com/company/ami-ads/",
+    "https://in.linkedin.com/company/ami",
+    "https://tw.linkedin.com/company/ami",
+    "https://nl.linkedin.com/company/ami-interim-knowhow",
+    "https://de.linkedin.com/company/ami"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ami B.V.",
+   "results": [
+    "https://www.facebook.com/Ami-Bv-103756492232925/",
+    "https://www.facebook.com/AMI-BV-1109824405803481/",
+    "https://www.facebook.com/Ami-BV-250677158984269/",
+    "https://www.facebook.com/p/AMI-BV-100091919404324/",
+    "https://www.facebook.com/ami.bv.9/",
+    "https://www.facebook.com/amibv.bvl/",
+    "https://business.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=AMI+BV+revenue+2024&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ami.inc/member/",
+    "https://hospital-marketing.jp/summit2020/shinpei_ogawa/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "http://www.ami.co.jp/profile/officer.htm"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ami B.V. X 投稿",
+   "results": [
+    "https://search.yahoo.co.jp/realtime/search/ami/",
+    "https://x.com/amis2ninja/status/2111014285132616063",
+    "https://x.com/ami_bv",
+    "https://x.com/kozdq/status/2129106426677363026",
+    "https://x.com/ami_bv/with_replies",
+    "https://x.com/hun_ami/status/2129048516412805441",
+    "https://myfanswiki.com/performer/ami"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

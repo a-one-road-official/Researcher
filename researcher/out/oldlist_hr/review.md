@@ -4055,11 +4055,21 @@
 - 「日本国外の現地通貨における実勢価格は、引換証発行時のBSR(銀行売値)等により換算されます」（https://japanrailpass.net/purchase/price/）
 - 「日本へ来る前に下記の提携オフィスで引換証をお求めください」（https://japanrailpass.net/purchase/overseas/）
 
+## PCE Instruments（https://www.industrial-needs.com/）
+- 「North America (U.S, Canada, Mexico), Europe (Germany, United Kingdom, France), Asia-Pacific (China, Japan, South Korea, India), Middle-East (Saudi Arabia, UAE, Kuwait, Qatar).」（https://www.verifiedmarketreports.com/ja/product/measuring-instruments-market/）
+- 「PCE INSTRUMENTS | Japan」（https://jp.raptorsupplies.com/b/pce-instruments?srsltid=AY6E962YnDef8vzoGOe6thWPtrkAW2wGpUEwKO1QPYbQWjstv3vNCzua）
+
 ## Peacock（https://www.peacocktv.com/）
 - 「Peacockを日本から見る方法【VPNでアメリカサーバーに繋げば見れる】 | VPN LIFE」（https://vpn-life.com/unblock/peacock/）
 - 「Peacockを日本から見る方法！VPNでアメリカサーバーに繋げば見れる」（https://vpn-life.com/unblock/peacock/）
 - 「日本からPeacockを見るには、」（https://vpn-life.com/unblock/peacock/）
 - 「Subsidiary of Comcast」（https://playshople.com/brands/peacock）
+
+## PUNCH INDUSTRY（https://punch-us.com/）
+- 「Turnkey service and Japanese mold production standards ensure the highest quality mold parts and customer satisfaction.」（https://punch-us.com/）
+- 「PUNCH INDUSTRY GROUP factories adhere to Japanese manufacturing criteria and production in other countries. From our complete productions systems and state-of-the-art manufacturing processes, PUNCH INDUSTRY GROUP factories are fully equipped to meet your strict demands. To ensure precise production 」（https://punch-us.com/factories.html）
+- 「PUNCH INDUSTRY CO., LTD. (Tokyo, Japan)」（https://punch-us.com/about-us.html）
+- 「supplies high quality standard and custom mold & die components, such as pins, punches, dies and accessories to our customers in the Americas. Customers include mold & die makers, plastic injection molding companies and metal stampers in industries including medical, consumer and automotive. Establi」（https://punch-us.com/about-us.html）
 
 ## QUASER MACHINE TOOLS（https://www.quaser.com/）
 - 「QUASER MACHINE TOOLS, INC.ON BEHALF(日本) 海关进出口数据 - 贸找找」（https://www.mzhaozhao.com/a/company/58fe19b03d8a5efc6a10f5eae5a838f2）
@@ -4463,6 +4473,16 @@
 - 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402）
 - 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/kme-netherlands-bv-nl02885402）
 - 「has been part of the KME Group since 1 August 2022 and is based in Zutphen. More than 200 employees work in Zutphen, where we focus on producing semi-finished brass and copper coils. The semi-finished brass and copper products we manufacture are used in applications including the automotive, electri」（https://www.kme.com/en/copper-products/rolled-products/thin-rolled-strips/kme-netherlands-bv）
+
+## SUSS MicroTec Netherlands B.V.（）
+- 「. In Vermont, the company subsequently went into volume production with the wafer bonder. In 1983, an Asian subsidiary was established in Thailand, followed by sales offices in Japan, China, and Taiwan. In addition, the company made a foray into the very specialized field of X-ray stepper」（https://en.wikipedia.org/wiki/SUSS_MicroTec）
+- 「Sales subsidiaries of Suss Microtec exist in Thailand, Japan, Taiwan, China, and Korea, among others.」（https://en.wikipedia.org/wiki/SUSS_MicroTec）
+- 「その1年後、新たに設立された子会社SUSS MicroOpticsは、リソグラフィのポートフォリオを拡大した」（https://www.suss.com/jp/company/）
+
+## Ventura Systems B.V.（）
+- 「Ventura Systems Japan」（https://www.venturasystems.com/）
+- 「Ventura Systems expands with new sales and service office in Japan – Ventura Systems | Innovative door systems」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/）
+- 「Ventura Systems Japan」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

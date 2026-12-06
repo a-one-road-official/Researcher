@@ -8,7 +8,7 @@
  ],
  "context": "改訂",
  "kind": "market",
- "researched_at": "2026-12-03T11:00:14.479881+00:00",
+ "researched_at": "2026-12-06T07:27:19.347203+00:00",
  "evidence": {
   "実例": [
    {
@@ -900,6 +900,128 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "inflow of new data extracted from primary sources w ith vintages identification procedures. It",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "databases usually cover only subsets of variables available in primary sources (key indicators), on",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Analysis for Sub-Annual Economic Statistics (http://www.oecd.org/dataoecd/44/39/40309491.pdf).",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "(http://www.oecd.org/dataoecd/44/37/40309451.pdf).",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "http://www.statistics.gov.uk/about/national_statistics/cop/downloads/revisions.pdf",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "• ESS Code of Practice; http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/EN.pdf",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Revisions in quarterly GDP of OECD and key partner countries update (PDF, 5.2MB)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/44/36/40308976.pdf?contentId=40308977",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/20/26/34350524.pdf.",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2005, Paris http://www.oecd.org/dataoecd/55/17/35010765.pdf.",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Paris. http://www.oecd.org/dataoecd/13/49/35440080.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/44/38/40309461.pdf?contentId=40309462",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/45/29/36561675.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "http://www.cirano.qc.ca/fin/Real-timeData/2007/McKenzie.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "http://www.oecd.org/dataoecd/47/15/40315408.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ONS, UK. http://www.oecd.org/dataoecd/43/62/33779647.pdf",
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above",
@@ -1658,124 +1780,502 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N",
+    "quote": "properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,",
     "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
+    "quote": "This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "initial announcement is biased in terms of size and then subsequently reduced in following releases for",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "rates, then clearly policy mistakes could be made if the central bank does not account for data",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "biased and inefficient based on ex-post tests, while Aruoba (2008) found the same result for U.S.",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "To some extent, the findings that initial data releases are biased and inefficient relative to",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "papers that were actually able to do so. In part, that may be because bias that is observed after the",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "and led to biased forecasts. Trivellato-Rettore (1986) showed that data errors (using Italian data)",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
     "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
     "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
+    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
     "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "inflow of new data extracted from primary sources w ith vintages identification procedures. It",
+    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "In those studies where the potential pitfalls of relying on current-vintage data have been",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "assumption holds, unbiased estimates of the parameters linking true GDP growth to the real-time-",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "to Equation 3 yields an unbiased and consistent estimate of \". Less obviously, var(T(t)) # var(w(t)),",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "forecast that is unbiased, conditional on the restricted information set. Swanson (1996) and",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "government at time t, applying least squares to Equation 3' will yield an unbiased estimate of \".",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "inconsistent estimate of \" and a biased forecast of y(T).",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "will be unbiased. We argued that in many cases one can expect to obtain more precise coefficient",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "on the right-hand side. This approach yields unbiased coefficient estimates if, and only if, revisions",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "vintage data (x(t)t)–are unbiased if revisions to the left-hand-side variable are uncorrelated with",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Ehrbeck, Tilman and Robert Waldmann (1996) “Why Are Professional Forecasters Biased?",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Laster, David, Paul Bennett, and In Sun Geoum (1999) “Rational Bias in Economic Forecasts,”",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "y(t) = x(t)\" + w(t), although both strategies yield unbiased estimates of \".",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimate the forecasting model of interest yield unbiased parameter estimates (West and",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "McCracken, Assumption 2). The unbiasedness condition is typically be violated by Strategy 3,",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Improving Biased Forecasts in Real Time",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "been found to be biased in-sample, and I illustrate the ideas with",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ers. Even when bias is clear in-sample, it is often difficult to",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Keywords: real-time data, forecast bias, forecast improvement",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "with the theory. A number of the tests of unbiasedness in the 1970s and 1980s",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "no bias over a longer sample. In a related vein of work, forecasts may be biased",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "over some periods, with offsetting bias in other periods, but the bias may last long",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "is: Could a researcher use results from the bias tests to improve the forecasts in",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "To test for bias requires data on the realized value of the variable being forecast.",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "what if data appear biased using one concept, but not biased using others? What",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "sion. After that, for analyzing forecast bias, most of the literature used real-time",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "forecasts with that approach only when thep-value of the bias test was less than",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "be unbiased for some period of time, but a structural shift might occur that",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "pirically implement a finding of bias. As Elliott and Timmermann (2008) note,",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "a finding of bias suggests “that improved forecasts are possible given the avail-",
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
     "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "databases usually cover only subsets of variables available in primary sources (key indicators), on",
+    "quote": "communication of the mistake should be frank and th e revised data should be published at the",
     "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Analysis for Sub-Annual Economic Statistics (http://www.oecd.org/dataoecd/44/39/40309491.pdf).",
+    "quote": "Bias or unusual behaviour in the revision process of preliminary data might reveal some problems",
     "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "(http://www.oecd.org/dataoecd/44/37/40309451.pdf).",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
+    "quote": "(rationality tests), i.e. revisions should not be biased and therefore present a zero mean, revisions should be small",
+    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "http://www.statistics.gov.uk/about/national_statistics/cop/downloads/revisions.pdf",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "• ESS Code of Practice; http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/EN.pdf",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Revisions in quarterly GDP of OECD and key partner countries update (PDF, 5.2MB)",
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "quote": "In those studies where the potential pitfalls of relying on current-vintage data have been",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "http://www.oecd.org/dataoecd/44/36/40308976.pdf?contentId=40308977",
+    "quote": "assumption holds, unbiased estimates of the parameters linking true GDP growth to the real-time-",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "to Equation 3 yields an unbiased and consistent estimate of \". Less obviously, var(T(t)) # var(w(t)),",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "forecast that is unbiased, conditional on the restricted information set. Swanson (1996) and",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "government at time t, applying least squares to Equation 3' will yield an unbiased estimate of \".",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "inconsistent estimate of \" and a biased forecast of y(T).",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "will be unbiased. We argued that in many cases one can expect to obtain more precise coefficient",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "on the right-hand side. This approach yields unbiased coefficient estimates if, and only if, revisions",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "vintage data (x(t)t)–are unbiased if revisions to the left-hand-side variable are uncorrelated with",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Ehrbeck, Tilman and Robert Waldmann (1996) “Why Are Professional Forecasters Biased?",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Laster, David, Paul Bennett, and In Sun Geoum (1999) “Rational Bias in Economic Forecasts,”",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "y(t) = x(t)\" + w(t), although both strategies yield unbiased estimates of \".",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "estimate the forecasting model of interest yield unbiased parameter estimates (West and",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "McCracken, Assumption 2). The unbiasedness condition is typically be violated by Strategy 3,",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In those studies where the pitfalls of relying on current-",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "unbiased estimates of the parameters linking true GDP",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "IV . Strategy-3 Bias",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "stances. The exact formula for its bias depends on the nature",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "coef/bullet5 cient bias when right-side variables are subject to",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1) will yield an unbiased estimate of the coef /bullet5 cient vector",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "an unbiased estimate of a provided that x(t)t and y(t) 2",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "guarantee the unbiasedness of strategy-1 estimation.",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "x(t)a 1 w(t), although both strategies yield unbiased estimates of a.",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "on the right. Strategy 1 yields unbiased coef /bullet5 cient estimates",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "estimation methodology yield unbiased parameter estimates. The unbi-",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "casters Biased? Agency versus Behavioral Explanations, ” Quar-",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Laster, David, Paul Bennett, and In Sun Geoum, “Rational Bias in",
+    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "revisions are more in one direction than another, suggesting possible bias in the earlier",
     "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "http://www.oecd.org/dataoecd/20/26/34350524.pdf.",
+    "quote": "the average size of the revisions, but it cannot provide an indication of directional bias",
     "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "2005, Paris http://www.oecd.org/dataoecd/55/17/35010765.pdf.",
+    "quote": "be of limited use (also called “average bias”).",
     "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Paris. http://www.oecd.org/dataoecd/13/49/35440080.pdf",
+    "quote": "revision is statistically different from zero which may give an insight of whether a bias 7",
     "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "http://www.oecd.org/dataoecd/44/38/40309461.pdf?contentId=40309462",
+    "quote": "7 One should be wary of concluding a bias exists for the earlier published estimate if the mean revision is",
     "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "http://www.oecd.org/dataoecd/45/29/36561675.pdf",
+    "quote": "Root mean square revision: it essentially combines the degree of bias (i.e. mean revision)",
     "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "http://www.cirano.qc.ca/fin/Real-timeData/2007/McKenzie.pdf",
+    "quote": "Quartile deviation: if the bias is measured by the m edian, the quartile deviation is the fit",
     "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "http://www.oecd.org/dataoecd/47/15/40315408.pdf",
+    "quote": "considering whether there is bias in the revision process (i.e. there may be some degree of",
     "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "ONS, UK. http://www.oecd.org/dataoecd/43/62/33779647.pdf",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "quote": "statistically significant positive bias to revisions for GDP growth.",
+    "url": "https://www.centralbank.ie/docs/default-source/publications/quarterly-bulletins/quarterly-bulletin-signed-articles/data-revisions-in-the-quarterly-national-acc.pdf?sfvrsn=8",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "however, is whether this apparent bias is statistically significant",
+    "url": "https://www.centralbank.ie/docs/default-source/publications/quarterly-bulletins/quarterly-bulletin-signed-articles/data-revisions-in-the-quarterly-national-acc.pdf?sfvrsn=8",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
@@ -2783,538 +3283,38 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,",
-    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at",
-    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "initial announcement is biased in terms of size and then subsequently reduced in following releases for",
-    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "rates, then clearly policy mistakes could be made if the central bank does not account for data",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "biased and inefficient based on ex-post tests, while Aruoba (2008) found the same result for U.S.",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "To some extent, the findings that initial data releases are biased and inefficient relative to",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "papers that were actually able to do so. In part, that may be because bias that is observed after the",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "and led to biased forecasts. Trivellato-Rettore (1986) showed that data errors (using Italian data)",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "In those studies where the potential pitfalls of relying on current-vintage data have been",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "assumption holds, unbiased estimates of the parameters linking true GDP growth to the real-time-",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "to Equation 3 yields an unbiased and consistent estimate of \". Less obviously, var(T(t)) # var(w(t)),",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "forecast that is unbiased, conditional on the restricted information set. Swanson (1996) and",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "government at time t, applying least squares to Equation 3' will yield an unbiased estimate of \".",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "inconsistent estimate of \" and a biased forecast of y(T).",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "will be unbiased. We argued that in many cases one can expect to obtain more precise coefficient",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "on the right-hand side. This approach yields unbiased coefficient estimates if, and only if, revisions",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "vintage data (x(t)t)–are unbiased if revisions to the left-hand-side variable are uncorrelated with",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Ehrbeck, Tilman and Robert Waldmann (1996) “Why Are Professional Forecasters Biased?",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Laster, David, Paul Bennett, and In Sun Geoum (1999) “Rational Bias in Economic Forecasts,”",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "y(t) = x(t)\" + w(t), although both strategies yield unbiased estimates of \".",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "estimate the forecasting model of interest yield unbiased parameter estimates (West and",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "McCracken, Assumption 2). The unbiasedness condition is typically be violated by Strategy 3,",
-    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Improving Biased Forecasts in Real Time",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "been found to be biased in-sample, and I illustrate the ideas with",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ers. Even when bias is clear in-sample, it is often difficult to",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Keywords: real-time data, forecast bias, forecast improvement",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "with the theory. A number of the tests of unbiasedness in the 1970s and 1980s",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "no bias over a longer sample. In a related vein of work, forecasts may be biased",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "over some periods, with offsetting bias in other periods, but the bias may last long",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "is: Could a researcher use results from the bias tests to improve the forecasts in",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "To test for bias requires data on the realized value of the variable being forecast.",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "what if data appear biased using one concept, but not biased using others? What",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "sion. After that, for analyzing forecast bias, most of the literature used real-time",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "forecasts with that approach only when thep-value of the bias test was less than",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "be unbiased for some period of time, but a structural shift might occur that",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "pirically implement a finding of bias. As Elliott and Timmermann (2008) note,",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "a finding of bias suggests “that improved forecasts are possible given the avail-",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "communication of the mistake should be frank and th e revised data should be published at the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Bias or unusual behaviour in the revision process of preliminary data might reveal some problems",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "(rationality tests), i.e. revisions should not be biased and therefore present a zero mean, revisions should be small",
-    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "In those studies where the potential pitfalls of relying on current-vintage data have been",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "assumption holds, unbiased estimates of the parameters linking true GDP growth to the real-time-",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "to Equation 3 yields an unbiased and consistent estimate of \". Less obviously, var(T(t)) # var(w(t)),",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "forecast that is unbiased, conditional on the restricted information set. Swanson (1996) and",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "government at time t, applying least squares to Equation 3' will yield an unbiased estimate of \".",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "inconsistent estimate of \" and a biased forecast of y(T).",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "will be unbiased. We argued that in many cases one can expect to obtain more precise coefficient",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "on the right-hand side. This approach yields unbiased coefficient estimates if, and only if, revisions",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "vintage data (x(t)t)–are unbiased if revisions to the left-hand-side variable are uncorrelated with",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Ehrbeck, Tilman and Robert Waldmann (1996) “Why Are Professional Forecasters Biased?",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Laster, David, Paul Bennett, and In Sun Geoum (1999) “Rational Bias in Economic Forecasts,”",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "y(t) = x(t)\" + w(t), although both strategies yield unbiased estimates of \".",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "estimate the forecasting model of interest yield unbiased parameter estimates (West and",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "McCracken, Assumption 2). The unbiasedness condition is typically be violated by Strategy 3,",
-    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In those studies where the pitfalls of relying on current-",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "unbiased estimates of the parameters linking true GDP",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "IV . Strategy-3 Bias",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "stances. The exact formula for its bias depends on the nature",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "coef/bullet5 cient bias when right-side variables are subject to",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1) will yield an unbiased estimate of the coef /bullet5 cient vector",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "an unbiased estimate of a provided that x(t)t and y(t) 2",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "guarantee the unbiasedness of strategy-1 estimation.",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "x(t)a 1 w(t), although both strategies yield unbiased estimates of a.",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "on the right. Strategy 1 yields unbiased coef /bullet5 cient estimates",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "estimation methodology yield unbiased parameter estimates. The unbi-",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "casters Biased? Agency versus Behavioral Explanations, ” Quar-",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Laster, David, Paul Bennett, and In Sun Geoum, “Rational Bias in",
-    "url": "https://jeremypiger.com/assets/files/KDP_2003_RESTAT.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "revisions are more in one direction than another, suggesting possible bias in the earlier",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the average size of the revisions, but it cannot provide an indication of directional bias",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "be of limited use (also called “average bias”).",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "revision is statistically different from zero which may give an insight of whether a bias 7",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "7 One should be wary of concluding a bias exists for the earlier published estimate if the mean revision is",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Root mean square revision: it essentially combines the degree of bias (i.e. mean revision)",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Quartile deviation: if the bias is measured by the m edian, the quartile deviation is the fit",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "considering whether there is bias in the revision process (i.e. there may be some degree of",
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "statistically significant positive bias to revisions for GDP growth.",
-    "url": "https://www.centralbank.ie/docs/default-source/publications/quarterly-bulletins/quarterly-bulletin-signed-articles/data-revisions-in-the-quarterly-national-acc.pdf?sfvrsn=8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "however, is whether this apparent bias is statistically significant",
-    "url": "https://www.centralbank.ie/docs/default-source/publications/quarterly-bulletins/quarterly-bulletin-signed-articles/data-revisions-in-the-quarterly-national-acc.pdf?sfvrsn=8",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/kagawatomo/n/n5cbaf70a8af2",
+    "url": "https://note.com/ichi_twnovel/n/n882ed4255064",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/vast_cosmos500/n/n18123aba930e",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kouzoukaikaku/n/n61492d0a1a63",
+    "url": "https://note.com/loyal_ivy9071/n/n5450ac776ba2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/jdex/n/n944c34672656",
+    "url": "https://note.com/bearcapital/n/n4f3d135558b3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "url": "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/lsic/n/n1fea64e472f0",
+    "url": "https://note.com/nobuto545/n/n73ca08300a18",
     "status": "ok",
     "method": "http"
    },
@@ -3324,7 +3324,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.icr.co.jp/service/infocom-ict/download/discussion-paper/pdf/2016/DP_05_201605.pdf",
+    "url": "https://www.jcer.or.jp/jcer_download_log.php?post_id=53818&file_post_id=53813",
     "status": "ok",
     "method": "pdf"
    },
@@ -3349,39 +3349,74 @@
     "method": "http"
    },
    {
-    "url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
+    "url": "https://nagisacorporation.com/column/279/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
+    "url": "https://kotsukotsu-shacho.com/world/gdp-real-nominal/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "url": "https://www.dlri.co.jp/report/macro/2019/naga20191216gdp.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/yamasawa1962/published_papers/16946040/attachment_file.pdf",
-    "status": "http_403",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/pdf/180117_houkokusho.pdf",
+    "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.nikkei.com/article/DGXZZO76056900T20C14A8000058/",
+    "url": "https://www.boj.or.jp/research/brp/ron_2019/data/ron190320a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/training/2kenkyu/pdf/rn/rn007b00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "http://www.jamstec.go.jp/jamstec-e/maritec/donet/project/measurment.html",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.world-economic-review.jp/impact/article4135.html",
+    "url": "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.customs.go.jp/toukei/sankou/teisei/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000333.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
@@ -3394,24 +3429,14 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
+    "url": "https://www.bea.gov/sites/default/files/papers/P2004-8.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.jstor.org/stable/3211700",
-    "status": "ok",
-    "method": "http"
    }
   ]
  },
@@ -3419,19 +3444,19 @@
   {
    "query": "統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値） site:note.com",
    "results": [
-    "https://note.com/kagawatomo/n/n5cbaf70a8af2",
-    "https://note.com/vast_cosmos500/n/n18123aba930e",
-    "https://note.com/kouzoukaikaku/n/n61492d0a1a63",
-    "https://note.com/jdex/n/n944c34672656",
-    "https://note.com/everprogress/n/nc066813442e3",
-    "https://note.com/lsic/n/n1fea64e472f0",
-    "https://note.com/mmiya/n/nbc20f5e66490",
     "https://note.com/ichi_twnovel/n/n882ed4255064",
-    "https://note.com/kagawatomo/n/n01fac79cb116",
-    "https://note.com/hr_sol_evangel/n/n55f519df39ed"
+    "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "https://note.com/loyal_ivy9071/n/n5450ac776ba2",
+    "https://note.com/bearcapital/n/n4f3d135558b3",
+    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
+    "https://note.com/nobuto545/n/n73ca08300a18",
+    "https://note.com/konkon4192/n/nc04b0ed3a10f",
+    "https://note.com/ocaml/n/n27b7431b0b5e",
+    "https://note.com/ichi_twnovel/n/n52d8be583fcb",
+    "https://note.com/ocaml/n/n7d712123cbea"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -3440,123 +3465,123 @@
    "query": "統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値） note",
    "results": [
     "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
-    "https://www.icr.co.jp/service/infocom-ict/download/discussion-paper/pdf/2016/DP_05_201605.pdf",
+    "https://www.jcer.or.jp/jcer_download_log.php?post_id=53818&file_post_id=53813",
     "https://www.tkfd.or.jp/research/detail.php?id=4396",
     "https://www.soumu.go.jp/main_content/000808714.pdf",
     "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
     "https://digitalkodomo.jp/kids-study/tanoshii/toukei/c/h-revision.html",
     "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
     "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.nikkei.com/article/DGKKZO06754130R00C16A9KE8000/"
+    "https://note.com/seikahaibun/n/n0ca31dda1956",
+    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 15
   },
   {
    "query": "統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値） やり方",
    "results": [
-    "https://www.esri.cao.go.jp/jp/sna/menu.html",
+    "https://nagisacorporation.com/column/279/",
     "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://researchmap.jp/yamasawa1962/published_papers/16946040/attachment_file.pdf",
-    "https://www.nikkei.com/article/DGXZZO76056900T20C14A8000058/",
-    "http://www.jamstec.go.jp/jamstec-e/maritec/donet/project/measurment.html"
+    "https://kotsukotsu-shacho.com/world/gdp-real-nominal/",
+    "https://www.dlri.co.jp/report/macro/2019/naga20191216gdp.html",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/pdf/180117_houkokusho.pdf",
+    "https://www.boj.or.jp/research/brp/ron_2019/data/ron190320a.pdf",
+    "https://www.stat.go.jp/training/2kenkyu/pdf/rn/rn007b00.pdf",
+    "https://www.soumu.go.jp/main_content/000476197.pdf",
+    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   },
   {
    "query": "統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値） 事例",
    "results": [
-    "https://www.icr.co.jp/service/infocom-ict/download/discussion-paper/pdf/2016/DP_05_201605.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
     "https://digitalkodomo.jp/kids-study/tanoshii/toukei/c/h-revision.html",
-    "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.world-economic-review.jp/impact/article4135.html"
+    "https://nagisacorporation.com/column/279/",
+    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/contents/pdf/180117_houkokusho.pdf",
+    "https://kotsukotsu-shacho.com/world/gdp-real-nominal/",
+    "https://www.stat.go.jp/training/2kenkyu/pdf/rn/rn007b00.pdf",
+    "https://www.boj.or.jp/research/brp/ron_2019/data/ron190320a.pdf",
+    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
+    "https://www.soumu.go.jp/main_content/000808714.pdf"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   },
   {
    "query": "statistical data revisions analysis real-time vintages revision size bias preliminary final",
    "results": [
+    "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
     "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
     "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
-    "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "https://www.jstor.org/stable/3211700",
-    "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/revisions-to-official-data-on-u.s.-gnp-a-multivariate-assessment-of-different-vintages.pdf",
-    "https://link.springer.com/article/10.1007/s00181-021-02065-9",
-    "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
+    "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "https://www.bea.gov/sites/default/files/papers/P2004-8.pdf",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/obes.12677",
+    "https://fraser.stlouisfed.org/files/docs/publications/frbphil_wp/frbphi_wp_2008-27.pdf",
+    "https://centaur.reading.ac.uk/78512/1/encyc_final.pdf",
     "https://ropensci.org/blog/2026/04/13/reviser/"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "site:note.com 統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値）",
    "results": [
-    "https://note.com/umaki11/n/n2fbaf94d111f",
-    "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "https://note.com/black_knight999/n/n54e8ff533543",
-    "https://note.com/t_kawa_awak/n/n2029f55d09bc",
-    "https://note.com/loyal_ivy9071/n/n0b50824d612c",
-    "https://note.com/kamokita/n/n27fafe5c680e",
     "https://note.com/good_poppy696/n/n5a548ce40e91",
+    "https://note.com/kamokita/n/n27fafe5c680e",
     "https://note.com/mitarashi_info/n/n226acbc9d3cc",
-    "https://note.com/cat_eye/n/n5140b758937e",
-    "https://note.com/data_pn/n/n3a33a9120a47"
+    "https://note.com/data_pn/n/n3a33a9120a47",
+    "https://note.com/brave_yucca4780/n/n32aae27aad78",
+    "https://note.com/eng_ai_note/n/nb6cb81b0182e",
+    "https://note.com/cat_eye/n/n5140b758937e"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 12
+   "n_hits": 7
   },
   {
    "query": "site:x.com 統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値）",
    "results": [
-    "https://x.com/Netabito/status/2126653368240116148",
     "https://x.com/wlbcoltd1214/status/2092253564533911971",
+    "https://x.com/iwaoshumpei/status/2070672331379540140",
     "https://x.com/yuyawatase/status/2081070485648101771",
     "https://x.com/genkuroki/status/2118338683359392035",
-    "https://x.com/iwaoshumpei/status/2070672331379540140",
-    "https://x.com/kanawakakasuga/status/2119266156166992305",
+    "https://x.com/genkuroki/status/1754421797343428629",
     "https://x.com/smo_yutohisano/status/2075165578747342927",
-    "https://x.com/genkuroki/status/1838792403240837475"
+    "https://x.com/kanawakakasuga/status/2119266156166992305"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 8
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値）",
    "results": [
-    "https://jp.linkedin.com/posts/晃徳-髙田-4126ba3b0_サンプルサイズは何個あれば十分ですか-統計解析で意外と見落とされがちなのが-activity-7492013747591434240-h2X3",
+    "https://in.linkedin.com/in/nooha-sajeev-5761232b4",
+    "https://www.linkedin.com/pulse/ai-apps-undressing-women-without-consent-its-problem-bernard-marr-n4ere/",
     "https://jp.linkedin.com/learning/g-certificate-cert-prep-overview-and-structural-map-of-the-test/28688046",
-    "https://www.linkedin.com/jobs/corporate-safety-manager-jobs",
     "https://jp.linkedin.com/posts/glg_効果的な定量調査を行うための完全ガイド-activity-6995604115120635904-5ca4",
+    "https://www.linkedin.com/jobs/view/environmental-research-graduates-ai-training-san-diego-us-at-prolific-4408095339?pageNum=0",
     "https://jp.linkedin.com/learning/statistics-foundations-3-using-data-sets-19861761/3372084",
-    "https://jp.linkedin.com/pulse/有意差の光と影偶然ではない差と実臨床のギャップ-michio-okazaki-jcygc",
     "https://jp.linkedin.com/pulse/statistical-significance-tests-way-compare-data-populations?tl=ja"
    ],
    "engines": [
@@ -3567,12 +3592,12 @@
   {
    "query": "site:facebook.com 統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値）",
    "results": [
-    "https://www.facebook.com/maffjapan/posts/統計情報2025年農林業センサス結果の概要概数値令和7年2月1日現在を公表しましたので概要をお知らせします1-農林業経営体全国の農林業経営体数は83万9千経営体/1299391365560406/",
     "https://www.facebook.com/stat.japan/posts/9月29日総務省統計局からお知らせします令和7年国勢調査-人口等基本集計結果-2025年令和7年10月1日現在の我が国の人口は1億2297万3千人2020年に比/1530830449080978/",
-    "https://www.facebook.com/koichiro.nishikawa.16/photos/静岡産業大学で岩本武範先生のデータの読み解き方がわかるはじめての統計思考と調査設計を受講しました①なぜ今データなのか②調査とは現実の要約である③実例で学ぶ心の測/25158718173788758/",
     "https://www.facebook.com/jati.jp/photos/オンラインセミナーのご案内だれにでもできる実践報告のための最新統計処理p値を使わずにトレーニング効果の大きさを正しく推量するための効果量とその信頼区間の意義と求/1522197867988371/",
-    "https://www.facebook.com/nogyokeiei/photos/令和７年地球温暖化影響調査レポート確報を公表しました農林水産省は令和８年８月28日金に令和７年地球温暖化影響調査レポート確報を公表しました-今回の確報版は令和８/1556020133225647/",
+    "https://www.facebook.com/koichiro.nishikawa.16/photos/静岡産業大学で岩本武範先生のデータの読み解き方がわかるはじめての統計思考と調査設計を受講しました①なぜ今データなのか②調査とは現実の要約である③実例で学ぶ心の測/25158718173788758/",
     "https://www.facebook.com/kinpodo.pub/posts/改訂版情報超入門-すべての医療従事者のためのrstudioではじめる医療統計第2版著笹渕裕介東京大学リアルワールドエビデンス講座特任准教授大野幸子東京大学大学院/1026972052761609/",
+    "https://www.facebook.com/nogyokeiei/photos/令和７年地球温暖化影響調査レポート確報を公表しました農林水産省は令和８年８月28日金に令和７年地球温暖化影響調査レポート確報を公表しました-今回の確報版は令和８/1556020133225647/",
+    "https://www.facebook.com/office.oshima/posts/人口動態統計速報令和７年７月分-速報全体版を見たい場合は印刷用資料のpdfファイルをご覧ください-httpswwwmhlwgojptoukeisaikinhwj/1209752114526797/",
     "https://www.facebook.com/JissoNews/posts/統計情報2月27日に経済産業省が2026年1月分生産動態統計速報を公表今回から形式が確報と同じような機械判読可能-machine-readable-形式となる詳/1356989049563145/"
    ],
    "engines": [
@@ -3583,17 +3608,18 @@
   {
    "query": "統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値） note 社長",
    "results": [
-    "https://www.icr.co.jp/service/infocom-ict/download/discussion-paper/pdf/2016/DP_05_201605.pdf",
-    "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://note.com/todobuono/n/naf2649438752",
-    "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://note.com/todobuono/n/ncc6d343ac186",
-    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198106.htm",
-    "https://www.nikkei.com/article/DGKKZO06754130R00C16A9KE8000/"
+    "https://www.nikkei.com/article/DGXKASDF18H14_Y5A211C1NN1000/",
+    "https://nagisacorporation.com/column/279/",
+    "https://kotsukotsu-shacho.com/world/gdp-real-nominal/",
+    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html",
+    "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
+    "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "https://www.customs.go.jp/toukei/sankou/teisei/index.htm",
+    "https://www.mlit.go.jp/statistics/details/t-other-2_tk_000333.html"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 9
@@ -3601,195 +3627,45 @@
   {
    "query": "統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値） X 投稿",
    "results": [
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
-    "https://www.icr.co.jp/service/infocom-ict/download/discussion-paper/pdf/2016/DP_05_201605.pdf",
-    "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
     "https://digitalkodomo.jp/kids-study/tanoshii/toukei/c/h-revision.html",
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.digital.go.jp/resources/japandashboard/gdp-introduction",
-    "https://www.jcer.or.jp/angle/index4727.html",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf"
+    "https://www.nikkei.com/article/DGXKASDF18H14_Y5A211C1NN1000/",
+    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
+    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20JP%20Prospectus_amended_June,%208%201.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/linkdata/r08_02_houkoku.pdf",
+    "https://www.moneypost.jp/34478",
+    "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/dl/maikin-sokukakukeikou.pdf",
+    "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 14
   },
   {
    "query": "statistical data revisions analysis real-time vintages revision size bias preliminary final site:linkedin.com",
    "results": [
-    "https://ca.linkedin.com/in/simon-van-norden",
-    "https://www.linkedin.com/in/alilashgari",
-    "https://www.linkedin.com/in/andreamurgarcia",
-    "https://www.linkedin.com/in/reza-mahmoudi",
     "https://www.linkedin.com/in/shitaldhakal",
     "https://in.linkedin.com/in/aditya-rahul-joshi-a51a9336b",
     "https://www.linkedin.com/posts/philipp-wegmueller_reviser-analyzing-revisions-in-real-time-activity-7444298545873997824-JzXd",
+    "https://www.linkedin.com/advice/0/youre-faced-real-time-data-analysis-decisions-how-can-3lvnc",
     "https://www.linkedin.com/pulse/why-economic-data-revisions-hurt-us-alland-how-stop-them-jim-kaffen-rtbzc",
     "https://www.linkedin.com/posts/volascope_reasons-for-major-revisions-in-government-activity-7377009307021705216-bZiD",
-    "https://www.linkedin.com/advice/0/youre-faced-real-time-data-analysis-decisions-how-can-3lvnc"
+    "https://www.linkedin.com/top-content/workplace-trends/job-market-trends-insights/how-benchmark-revisions-impact-job-growth-data/",
+    "https://www.linkedin.com/advice/3/youre-analyzing-data-potential-bias-how-can-you-pghvf",
+    "https://www.linkedin.com/pulse/upcoming-population-growth-revisions-bias-lfs-statistics-7hbqc"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 9
   }
  ],
  "missing": {},
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "methodology. For example, before 1996, macroeconomic forecasters all based",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "pre-benchmark release, containing fixed-weighted GDP. As another example, it is",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "In this case, it would be optimal for forecasters to use the latest-available data at",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "the data-generating process. For example, suppose a forecaster in the SPF is",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "variable. In that case, theY ∗ vector might look like:",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "forecasts must deal with structural instability. Suppose, for example, that a",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "cases, the researchers used only the Vintage-Specific Approach. No global stylized",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "be the case for studying the forecasts for a particular short quarterly horizon.",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "values. The results of this exercise are shown in Table 1. In each case, I show",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "some cases the researcher might consider alternative measures of realized values,",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "figure shows numerous cases in which the FR test value exceeds the critical value,",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "in G7 countries and show that the in-sample bias estimate can be used to forecast",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Improving Upon a Biased F orecast.If a forecast is biased, we can estimate",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "time. Of course, as we roll over time, the estimated coefficient in Equation (2)",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "to 1975Q4, estimate the bias using Equation (2), and make an improved forecast",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "forecaster estimates a forecasting model based on the equation:",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "of bias estimates over time because the past realized values will differ, and in",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "bias in numerous sub-samples, I estimate the bias in rolling samples, then create",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "forecasts based on the estimated bias each period. In both cases, the forecasts",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Table 3—RRM SF EsandP-values for Forecast Improvement Exercises Based on Estimates",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "ment is that we are trying to use the estimated bias even in periods when the bias",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "One final possibility is to recognize that the bias is estimated with error, so it",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Table 4—RRM SF EsandP-values for Forecast Improvement Exercises Based on Estimates",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Table 5—RRM SF EsandP-values for Forecast Improvement Exercises Based on Estimates",
-    "url": "https://facultystaff.richmond.edu/~dcrousho/docs/Improving_Biased_Forecasts_in_Real_Time.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ]
- },
- "runs": 20,
+ "new_this_run": {},
+ "runs": 21,
  "first_researched_at": "2026-11-05T17:50:43.722749+00:00"
 }

@@ -1,0 +1,556 @@
+{
+ "name": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T07:15:05.601104+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Machines and Automation Systems Production",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sw-machines.com/us/company/sw-international/asia/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mermecgroup.com/japan/pageview.php?i=61",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sw-machines.com/us/company/sw-international/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sw-machines.com/tr/sirket/sw-uluslararasi/sw-turkiye/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autogrip-machinery.com/ja/sales-network",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.interpack.com/cgi-bin/md_interpack/lib/pub/object/downloadfile.cgi/Aussteller_interpack2026_EN_25082025.pdf?oid=89363&lang=2&ticket=g_u_e_s_t",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sw-machines.com/us/company/sw-international/asia/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sw-machines.com/us/blog/cooperation-schwaebische-werkzeugmaschinen-enshu/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962oIxtQb6JbRe-NsXofWsYP_L9lInQyKDXsVVa0GcT5KNftRN3t",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/software-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skkynet.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makeitapp.com/en/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.getinge.com/dam/corporate/documents/investors/annual-reports/english/getinge_annual_report_2025-115632-en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sisecam.com/en/s-investor-relations/Documents/Annual%20Reports/SCAM_FRAE_2025_UYG_uyg_11.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/2087162/000149315226009409/formf-1.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wistron.com/file/a6671bae-c07b-4336-8ac7-bf4ff1f25c88/2022_WistronAnnualReport_EN.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://sw-machines.com/us/company/sw-international/sw-turkey/",
+    "https://sw-machines.com/tr/sirket/sw-uluslararasi/sw-turkiye/",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://www.swturkiye.com/",
+    "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "http://swtr.com/en/INDUSTRIES",
+    "https://www.machinetools.com/tr/brands/sw",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "株式会社SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://sw-machines.com/en/company/",
+    "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "http://swtr.com/en/INDUSTRIES",
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://www.swturkiye.com/",
+    "https://www.turkishexporter.com.tr/en/companies/mak-san-makina-sanve-ticas-1261/",
+    "https://www.developmentaid.org/organizations/view/656895/tsm-global-turkey-makina-san-ve-tic-a",
+    "https://www.elektro-mak.com.tr/en/our_partner.html",
+    "https://ja.m.wikipedia.org/wiki/株式会社"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://sw-machines.com/us/company/",
+    "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "http://swtr.com/en/INDUSTRIES",
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://www.telmaksan.com/tms-sw",
+    "https://www.developmentaid.org/organizations/view/656895/tsm-global-turkey-makina-san-ve-tic-a",
+    "https://www.turkishexporter.com.tr/en/companies/mak-san-makina-sanve-ticas-1261/",
+    "https://www.sinto.co.jp/company/group/",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "ＳＷ　ＭＡＫİＮＥ　ＴÜＲＫİＹＥ　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://sw-machines.com/us/company/sw-international/sw-turkey/",
+    "https://sw-machines.com/tr/sirket/sw-uluslararasi/sw-turkiye/",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://www.swturkiye.com/",
+    "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "http://swtr.com/en/INDUSTRIES",
+    "https://www.machinetools.com/tr/brands/sw",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SWMAKİNETÜRKİYETİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://sw-machines.com/tr/sirket/sw-uluslararasi/sw-turkiye/",
+    "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "http://swmric.com/Default.htm",
+    "https://apac.sumitomodrive.com/en-035/facility/sm-cyclo-turkey-istanbul",
+    "https://swmktg.com/suppliers/",
+    "https://london.swagelok.com/en/about-us/swagelok-turkiye",
+    "https://www.dscconsumables.com/contact-us/turkey/",
+    "https://sekmanci.com/en-us/AboutUs.aspx",
+    "https://www.calculateme.com/math/calculate-a-percent/what-percent-of-200/50"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://www.smwautoblok.com/cn/en/company/smw-autoblok-worldwide/",
+    "https://sw-machines.com/us/",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "https://www.dscconsumables.com/contact-us/turkey/",
+    "https://www.putzmeister.com/web/european-union",
+    "https://itpo-tokyo.unido.org/files/17eb7efd99a821ec71469c5450a61df3.pdf",
+    "https://www.zf.com/products/en/marine/zf_marine_worldwide/zf_marine_worldwide.html",
+    "https://www.bismakmakina.com/en/",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://www.j-eng.co.jp/en/afterservice/ara/turkey.html",
+    "https://sw-machines.com/us/",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "https://www.smwautoblok.com/cn/en/company/smw-autoblok-worldwide/",
+    "https://www.machinetools.com/tr/brands/sw",
+    "https://svsmachinery.com/en/",
+    "https://www.sarmakina.com.tr/",
+    "https://www.mitsubishielectric.co.jp/fa/service-support/global/turkey/index_01.html",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://sw-machines.com/tr/sirket/sw-uluslararasi/sw-turkiye/",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "https://www.youtube.com/watch?v=3-F38sceuA4",
+    "https://www.youtube.com/watch?v=WB40zKhLTRc",
+    "http://swtr.com/en/INDUSTRIES",
+    "https://www.machinetools.com/tr/brands/sw",
+    "https://www.youtube.com/watch?v=YiBPGaeho3Y",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "https://www.mermecgroup.com/japan/pageview.php?i=61",
+    "https://sw-machines.com/us/company/sw-international/",
+    "https://www.swturkiye.com/",
+    "https://www.youtube.com/watch?v=NjR99EUMJfs",
+    "https://www.developmentaid.org/organizations/view/656895/tsm-global-turkey-makina-san-ve-tic-a",
+    "https://www.smcworld.com/page.jsp?id=8791&version=enjp",
+    "https://www.shi.co.jp/company/base/overseas/index.html",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://sw-machines.com/tr/sirket/sw-uluslararasi/sw-turkiye/",
+    "https://www.autogrip-machinery.com/ja/sales-network",
+    "https://www.interpack.com/cgi-bin/md_interpack/lib/pub/object/downloadfile.cgi/Aussteller_interpack2026_EN_25082025.pdf?oid=89363&lang=2&ticket=g_u_e_s_t",
+    "https://www.fujitool.co.jp/distributor/",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://www.putzmeister.com/web/european-union",
+    "https://www.hashima.co.jp/license/",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://sw-machines.com/us/company/sw-international/asia/",
+    "https://www.maktekfuari.com/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://sw-machines.com/us/blog/cooperation-schwaebische-werkzeugmaschinen-enshu/",
+    "https://tr.linkedin.com/company/sw-machines-t%C3%BCrkiye",
+    "http://swtr.com/en/INDUSTRIES",
+    "https://swsons-japan.com/company.html",
+    "https://akdagmakina.com/en/index.html",
+    "https://hexagon.com/",
+    "https://www.turkishexporter.com.tr/en/companies/mak-san-makina-sanve-ticas-1261/",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962oIxtQb6JbRe-NsXofWsYP_L9lInQyKDXsVVa0GcT5KNftRN3t",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.siemens.com/en-us/company/software-case-studies/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.okuma.co.jp/english/case/",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti",
+    "https://skkynet.com/partners/",
+    "https://www.makeitapp.com/en/reseller",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://wisemelon.ai/pages/partners/page",
+    "https://partnersmak.com/",
+    "https://www.tradewheel.com/republic-of-turkey/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://partner2b.com/directory?type=OEM%20or%20white%20label",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.getinge.com/dam/corporate/documents/investors/annual-reports/english/getinge_annual_report_2025-115632-en.pdf",
+    "https://www.sisecam.com/en/s-investor-relations/Documents/Annual%20Reports/SCAM_FRAE_2025_UYG_uyg_11.pdf",
+    "https://www.sec.gov/Archives/edgar/data/2087162/000149315226009409/formf-1.htm",
+    "https://www.wistron.com/file/a6671bae-c07b-4336-8ac7-bf4ff1f25c88/2022_WistronAnnualReport_EN.pdf",
+    "https://cdn.aselsan.com/aselsanweb-prod/documents/investor-relations/reports/faaliyet/en/report-faaliyet-2025-aselsan-annual-report-2025-en.pdf",
+    "https://reports.wacker.com/2023/annual-report/_assets/downloads/entire-wacker-ar23.pdf",
+    "https://www.straumann.com/content/dam/media-center/group/en/documents/annual-report/2023/Straumann_AR23.pdf",
+    "https://www.uscis.gov/sites/default/files/document/data/h-1b-fy09%20counts-employers.csv",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/11/corporate-tax-statistics-2023_068828ca/f1f07219-en.pdf",
+    "https://en.wikipedia.org/wiki/SW"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://en.wikipedia.org/wiki/SW",
+    "https://en.wikipedia.org/wiki/Southwest_Washington",
+    "https://www.southwest.com/",
+    "https://www.acronymfinder.com/SW.html",
+    "https://link.swa.info/e/flightoptions",
+    "https://www.southwest.com/air/booking/",
+    "https://acronyms.thefreedictionary.com/SW",
+    "https://www.sherwin-williams.com/",
+    "https://www.smith-wesson.com/",
+    "https://swuhealth.gov/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/EkinEndustriyel",
+    "https://en.wikipedia.org/wiki/SW",
+    "https://en.wikipedia.org/wiki/Southwest_Washington",
+    "https://www.southwest.com/",
+    "https://www.acronymfinder.com/SW.html",
+    "https://link.swa.info/e/flightoptions",
+    "https://www.southwest.com/air/booking/",
+    "https://acronyms.thefreedictionary.com/SW",
+    "https://www.sherwin-williams.com/",
+    "https://www.smith-wesson.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://en.wikipedia.org/wiki/SW",
+    "https://en.wikipedia.org/wiki/Southwest_Washington",
+    "https://www.southwest.com/",
+    "https://www.acronymfinder.com/SW.html",
+    "https://link.swa.info/e/flightoptions",
+    "https://www.southwest.com/air/booking/",
+    "https://acronyms.thefreedictionary.com/SW",
+    "https://www.sherwin-williams.com/",
+    "https://www.smith-wesson.com/",
+    "https://swuhealth.gov/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/SW",
+    "https://en.wikipedia.org/wiki/Southwest_Washington",
+    "https://www.southwest.com/",
+    "https://www.southwest.com/air/booking/",
+    "https://acronyms.thefreedictionary.com/SW",
+    "https://www.sherwin-williams.com/",
+    "https://www.acronymfinder.com/SW.html",
+    "https://link.swa.info/e/flightoptions",
+    "https://www.smith-wesson.com/",
+    "https://swuhealth.gov/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/SW",
+    "https://en.wikipedia.org/wiki/Southwest_Washington",
+    "https://www.southwest.com/",
+    "https://www.southwest.com/air/booking/",
+    "https://acronyms.thefreedictionary.com/SW",
+    "https://www.sherwin-williams.com/",
+    "https://www.acronymfinder.com/SW.html",
+    "https://link.swa.info/e/flightoptions",
+    "https://www.smith-wesson.com/",
+    "https://swuhealth.gov/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

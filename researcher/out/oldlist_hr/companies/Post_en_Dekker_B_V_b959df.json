@@ -1,0 +1,451 @@
+{
+ "name": "Post en Dekker B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T07:28:59.663373+00:00",
+ "official_url": "https://www.postendekker.nl",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Post en Dekker creëert nieuwe business voor de maakindustrie door flexibele, slimme en innovatieve productfamilies te ontwikkelen en te borgen.",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Post en Dekker onderscheidt zich als system developer voor OEM organisaties uit de maakindustrie met een integrale aanpak. Onze klanten zijn OEM’ers die uiteenlopende markten bedienen, op uitdagende omstandigheden moeten inspelen en product- en ketenrisico’s willen beheersen. Wij overbruggen voor hen de verschillende – soms conflicterende – behoeftes.",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Feeding cardboard easier on a smaller footprint",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Daardoor houden we meer engineering-capaciteit vrij voor productinnovatie.",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Dankzij een substantiële reductie van de integrale kostprijs kunnen we de klant goedkoper offreren en tegelijk werkbare marges realiseren.”",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Bekijk meer projecten",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Concurrentievoordeel met modulaire productfamilies",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Het creëren van een smart en flexibel productportfolio",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "De paradox van klantspecifiek bouwen: hoe je grip houdt op je supply chain bij extreme productvariatie",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Creating new business for OEM",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Post en Dekker onderscheidt zich als system developer voor OEM organisaties uit de maakindustrie met een integrale aanpak. Onze klanten zijn OEM’ers die uiteenlopende markten bedienen, op uitdagende omstandigheden moeten inspelen en product- en ketenrisico’s willen beheersen. Wij overbruggen voor hen de verschillende – soms conflicterende – behoeftes.",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Emily Mouthaan over strategisch partnerschap in de OEM-markt",
+    "url": "https://www.postendekker.nl/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.postendekker.nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.post.japanpost.jp/index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nysingh.nl/transacties/aalberts-breidt-engineeringcapaciteit-uit-met-overname-van-post-en-dekker/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newsroom.fedex.com/fedex-expands-collaboration-with-japan-post-to-enhance-global-shipping-options-for-customers-in-japan_jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dupont.smartcode.lrn.com/%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AE%E4%BC%9A%E7%A4%BE/?lang=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.takeda-eng.jp/trademark1.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compalyze.co.jp/api/company/9130001038290/export",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://member.nichibenren.or.jp/general_search/corporate/770",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.plugandplaytechcenter.com/partner/japan-post",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/company/ingenieursbureau-post-en-dekker",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.wernersobek.com/projects/japan-post-office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japan_Post_Holdings",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://caddi.com/en-us/case-studies/amerequip/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indx.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e2msolutions.com/book-a-growth-call/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dspcrm.com/features/white-label/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/863227-36",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mainsights.io/ma-news/netherlands-based-aalberts-advanced-mechatronics-acquires-engineering-firm-post-en-dekker",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://filings.xbrl.org/724500PZHSQTJODTGY09/2020-12-31/ESEF/NL/0/724500PZHSQTJODTGY09-2020-12-31/reports/724500PZHSQTJODTGY09-2020-12-31.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Post en Dekker B.V. 日本 導入",
+   "results": [
+    "https://www.postendekker.nl/en/mission-vision/",
+    "https://www.post.japanpost.jp/index_en.html",
+    "https://www.nysingh.nl/transacties/aalberts-breidt-engineeringcapaciteit-uit-met-overname-van-post-en-dekker/",
+    "https://newsroom.fedex.com/fedex-expands-collaboration-with-japan-post-to-enhance-global-shipping-options-for-customers-in-japan_jp",
+    "https://www.facebook.com/dekkerearthmovingequipment/posts/1570741561229584/",
+    "https://www.youtube.com/watch?v=U-ayoyLHTyY",
+    "https://www.postendekker.nl/",
+    "https://aitrack.com/carriers/japan-domestic/",
+    "https://event.regacy-innovation.com/jp-logitech/",
+    "https://www.postendekker.nl/en/homepage/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Post en Dekker B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dupont.smartcode.lrn.com/%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AE%E4%BC%9A%E7%A4%BE/?lang=ja",
+    "https://www.takeda-eng.jp/trademark1.html",
+    "https://compalyze.co.jp/api/company/9130001038290/export",
+    "https://member.nichibenren.or.jp/general_search/corporate/770",
+    "https://www.bizreach.jp/static/articles/company-3053/",
+    "https://haken.en-japan.com/r_84904/",
+    "https://p.dxup.jp/k5435/company/",
+    "https://www.hi.u-tokyo.ac.jp/publication/kiyo/26/kiyo0026-13.pdf",
+    "https://benest.umidanuki.co.jp/company/item/PL-008",
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Post en Dekker B.V. Japan",
+   "results": [
+    "https://www.plugandplaytechcenter.com/partner/japan-post",
+    "https://nl.linkedin.com/company/ingenieursbureau-post-en-dekker",
+    "https://www.wernersobek.com/projects/japan-post-office/",
+    "https://en.wikipedia.org/wiki/Japan_Post_Holdings",
+    "https://www.japanpost.jp/en/sustainability/environment/resources/",
+    "https://carriers.aftership.com/nl/japan-post",
+    "https://www.jp-capital.jp/en/company/",
+    "https://www.postendekker.nl/en/team/",
+    "https://lithub.com/mail-between-heaven-and-earth-on-japans-post-office-for-letters-to-the-dead/",
+    "https://www.postendekker.nl/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Post en Dekker B.V. manufacturing customer case study",
+   "results": [
+    "https://caddi.com/en-us/case-studies/amerequip/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://indx.com/case-studies",
+    "https://appliedmfg.com/case-studies/",
+    "https://cadtalk.com/cadtalk-case-studies-for-manufacturers/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "https://www.hcltech.com/case-study/manufacturing-redesign-drives-flexible-product-delivery-for-automotive-oem",
+    "https://www.intechopen.com/chapters/87328",
+    "https://www.postendekker.nl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Post en Dekker B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.e2msolutions.com/book-a-growth-call/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://dspcrm.com/features/white-label/",
+    "https://www.tradedoubler.com/pvn",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://novelknett.com/partners/white-label",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Post en Dekker B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/863227-36",
+    "https://www.mainsights.io/ma-news/netherlands-based-aalberts-advanced-mechatronics-acquires-engineering-firm-post-en-dekker",
+    "https://www.postendekker.nl/en/mission-vision/",
+    "https://filings.xbrl.org/724500PZHSQTJODTGY09/2020-12-31/ESEF/NL/0/724500PZHSQTJODTGY09-2020-12-31/reports/724500PZHSQTJODTGY09-2020-12-31.html",
+    "https://nl.linkedin.com/in/jordy-dekker",
+    "https://www.sciencedirect.com/science/article/pii/S2666954422000084",
+    "https://www.ncbi.nlm.nih.gov/books/NBK596400/",
+    "https://www.eeas.europa.eu/sites/default/files/documents/EU-TZ-INVESTMENT-REPORT.pdf",
+    "https://prospeo.io/c/ingenieursbureau-post-en-dekker-revenue",
+    "https://www.zoominfo.com/c/post-en-dekker-bv/372781918"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Post en Dekker B.V.",
+   "results": [
+    "https://note.com/nn1112/n/neca9ba47f06e",
+    "https://note.com/nn1112/n/n8ecff8d790bf",
+    "https://note.com/nn1112/n/n828d94ae97a2",
+    "https://note.com/nn1112/n/n01862da50fd3",
+    "https://note.com/scenario_video/all",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/as_joekun/n/n1685b6d5df77",
+    "https://note.com/petitsozaiya/n/n5e97c3a29a46"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com Post en Dekker B.V.",
+   "results": [
+    "https://x.com/postendekker",
+    "https://x.com/EraContour_Adam/status/664433530085109760",
+    "https://x.com/EraContour_Adam/status/655048687756906496",
+    "https://x.com/SanderDekker",
+    "https://x.com/ellesvanark",
+    "https://x.com/M_vdvelde",
+    "https://x.com/HuubBellemakers/status/2128143185394192576",
+    "https://x.com/JoepLindeman",
+    "https://x.com/SpectrumReclame/status/784155577576554496",
+    "https://x.com/ArieDekker"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Post en Dekker B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/ingenieursbureau-post-en-dekker",
+    "https://nl.linkedin.com/posts/ingenieursbureau-post-en-dekker_postendekker-teamwork-engineering-activity-7524425880148955136-jg66",
+    "https://nl.linkedin.com/posts/ingenieursbureau-post-en-dekker_postendekker-werkenbijpostendekker-engineering-activity-7478419435431735296-IHHC",
+    "https://nl.linkedin.com/posts/ingenieursbureau-post-en-dekker_postendekker-welkom-juniorengineer-activity-7482758420811599872-nsDH",
+    "https://nl.linkedin.com/posts/ingenieursbureau-post-en-dekker_werken-bij-post-en-dekker-activity-7313470417636052993-3Vws",
+    "https://nl.linkedin.com/posts/ingenieursbureau-post-en-dekker_vmodel-postendekker-maakindustrie-activity-7493569641332674560-vmkN",
+    "https://nl.linkedin.com/posts/ingenieursbureau-post-en-dekker_engineering-cocreatie-activity-7506675921324736514-PSQu",
+    "https://nl.linkedin.com/in/garvinroelans",
+    "https://nl.linkedin.com/in/nicoline-marselis-1bb72457",
+    "https://nl.linkedin.com/in/syll-van-boheemen"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Post en Dekker B.V.",
+   "results": [
+    "https://www.facebook.com/DekkerChrysanten/posts/face-of-the-family-at-dekker-chrysanten-in-hensbroek-we-work-with-more-than-170/886601740142089/",
+    "https://www.facebook.com/DekkerChrysanten/posts/face-of-the-family-at-dekker-chrysanten-in-hensbroek-we-work-with-more-than-170/615672020568397/",
+    "https://www.facebook.com/dekkerearthmovingequipment/posts/1570741561229584/",
+    "https://www.facebook.com/DekkerChrysanten/posts/throwback-to-1989-at-the-opening-of-dekker-kooymeer-a-new-logo-is-also-revealed/2659934010717887/",
+    "https://www.facebook.com/dekkerearthmovingequipment/posts/and-honestly-it-could-not-be-more-perfect-for-us-that-message-from-customers-is/1454230052880736/",
+    "https://www.facebook.com/DekkerChrysanten/posts/our-colleague-ralf-overtoom-international-sales-manager-in-the-spotlightpeople-r/2603847486326540/",
+    "https://www.facebook.com/DekkerChrysanten/videos/%F0%9D%91%AA%F0%9D%92%90%F0%9D%92%93%F0%9D%92%8F%F0%9D%92%86%F0%9D%92%8D%F0%9D%92%8A%F0%9D%92%94%F0%9D%91%B1%F0%9D%92%82%F0%9D%92%8F-%F0%9D%91%AD%F0%9D%92%8D%F0%9D%92%90%F0%9D%92%98%F0%9D%92%86%F0%9D%92%93%F0%9D%92%94-%F0%9D%92%8A%F0%9D%92%8F-%F0%9D%92%95%F0%9D%92%89%F0%9D%92%86-%F0%9D%92%91%F0%9D%92%8A%F0%9D%92%84%F0%9D%92%95%F0%9D%92%96%F0%9D%92%93%F0%9D%92%86this-season-were-putting-their-brand-new-green/1279278973773242/",
+    "https://www.facebook.com/papierindustrieadriaandekkerbv/videos/printing-machine-with-flying-splice-adriaan-dekker-bv/385986575396224/",
+    "https://www.facebook.com/100011329308765/videos/in-our-range-chrysanthemum/3113443992187910/",
+    "https://www.facebook.com/p/Den-Dekker-bv-100063468642196/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Post en Dekker B.V. note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Post-it_note",
+    "https://www.post-it.com/3M/en_US/post-it/contact-us/about-us/",
+    "https://www.postendekker.nl/en/homepage/",
+    "https://pitchbook.com/profiles/company/863227-36",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/shorts/MDEhoZzI0Q8",
+    "https://post-it.3m.co.uk/3M/en_GB/post-it-notes/contact-us/about-us/",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://www.mainsights.io/ma-news/netherlands-based-aalberts-advanced-mechatronics-acquires-engineering-firm-post-en-dekker",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Post en Dekker B.V. X 投稿",
+   "results": [
+    "https://www.postendekker.nl/en/homepage/",
+    "https://pitchbook.com/profiles/company/863227-36",
+    "https://nl.linkedin.com/company/ingenieursbureau-post-en-dekker",
+    "https://www.mainsights.io/ma-news/netherlands-based-aalberts-advanced-mechatronics-acquires-engineering-firm-post-en-dekker",
+    "https://www.postendekker.nl/",
+    "https://www.nysingh.nl/transacties/aalberts-breidt-engineeringcapaciteit-uit-met-overname-van-post-en-dekker/",
+    "https://www.fme.nl/onze-leden/post-en-dekker-bv",
+    "https://www.youtube.com/watch?v=HildSFbnmGQ",
+    "https://linkmagazine.nl/aalberts-versterkt-semicon-engineering-met-overname-post-en-dekker/",
+    "https://x.com/postendekker"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

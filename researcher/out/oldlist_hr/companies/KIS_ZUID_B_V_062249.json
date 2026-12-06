@@ -1,0 +1,202 @@
+{
+ "name": "KIS ZUID B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T07:36:04.637094+00:00",
+ "official_url": "https://kisgroup.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Primoteq Dienstverlening",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Al meer dan 35 jaar is KIS Group de toonaangevende speler in de hijs- en heftechniek. Met een team van meer dan 200 specialisten leveren wij maatwerkoplossingen die niet alleen voldoen aan de strengste veiligheidseisen, maar ook zorgen voor een efficiënte en betrouwbare productie.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Bij KIS Group draait het om het creëren van waarde. Wij weten dat een onvoorziene stilstand of een inefficiënt onderhoudsproces niet alleen leidt tot hogere kosten, maar ook uw concurrentiepositie kan verzwakken.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Bij KIS draait alles om rendement. We voorkomen uitval, voorspellen onderhoud en zorgen dat uw productie altijd blijft draaien.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Geen one-size-fits-all. Wij analyseren uw proces en bouwen pas dan de oplossing die blijft werken.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Direct resultaat? Geen probleem.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Naast maatwerk leveren we beproefde standaardoplossingen die direct inzetbaar zijn.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Wij ontwerpen, bouwen en moderniseren kranen die perfect aansluiten bij uw bedrijfsprocessen.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimale prestaties en minimale stilstand dankzij slimme onderhoudsstrategieën en specialistische machinekennis.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Kraanbouw Project Case EEW",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "De grootste uitdaging was het installeren van de nieuwe kraanliggers zonder de productie stil te leggen.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Kraanbouw Project Case SIF",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Blijf op de hoogte van de nieuwste ontwikkelingen, innovaties en projecten binnen KISGroup. In onze nieuwssectie leest u over recente cases, technologische doorbraken en relevante marktontwikkelingen.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Neem vandaag nog contact met ons op voor een vrijblijvend gesprek.",
+    "url": "https://kisgroup.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Primoteq Dienstverlening",
+    "url": "https://kisgroup.nl/news/partnerschap-tussen-kis-kraanbouw-en-siemens/",
+    "pass": 1
+   },
+   {
+    "quote": "Geavanceerde Technologie voor Optimale Prestaties",
+    "url": "https://kisgroup.nl/news/partnerschap-tussen-kis-kraanbouw-en-siemens/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kisgroup.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kisgroup.nl/news/partnerschap-tussen-kis-kraanbouw-en-siemens/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kisgroup.nl/wp-content/uploads/generated-images/5416/Partnerschap-Kis-Kraanbouw-Siemens-425x0.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "KIS ZUID B.V. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KIS ZUID B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KIS ZUID B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KIS ZUID B.V. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KIS ZUID B.V. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KIS ZUID B.V. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com KIS ZUID B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com KIS ZUID B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com KIS ZUID B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com KIS ZUID B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KIS ZUID B.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KIS ZUID B.V. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）"
+ }
+}

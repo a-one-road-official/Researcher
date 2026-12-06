@@ -1,0 +1,1559 @@
+{
+ "name": "Rexroth",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-06T07:23:18.122402+00:00",
+ "official_url": "https://www.boschrexroth.com/de/de/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒224-8601　神奈川県横浜市都筑区中川中央1丁目9番32号",
+    "url": "https://www.jfpa.biz/member/bosch.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "424名",
+    "url": "https://www.jfpa.biz/member/bosch.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Springen Sie zum Hauptinhalt",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erfahren Sie, wie Bosch Rexroth mit hochpräzisen Frontend-Lösungen und modularer Reinraumtechnik den Wandel hin zu schnellerer Wafer-Verarbeitung unterstützt und mechatronische Subsysteme für maximale Effizienz nutzt.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Trainingstermine für das neue Jahr sichern!",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bringen Sie das technische Know-how Ihrer Mannschaft mit den Technologietrainings der Bosch Rexroth Academy in Bestform!",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Jan Kazmaier spricht in unserem Tech-Podcast darüber, wie intelligente Automatisierung, das „Copy Exact“-Prinzip und ein schwebendes Vakuum-Transportsystem die Halbleiter-Fabriken von morgen revolutionieren.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Benutzerorientiert, übersichtlich und lückenlos: Bosch Rexroth bietet eine Reihe von Tools an, die dabei helfen, geeignete Produktlösungen zu finden und zu konfigurieren.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erfahren Sie mehr über die neuesten Trends und Technologien in der Bosch Rexroth Welt und lassen Sie sich von interessanten Anwendungsfällen, Entwicklungsberichten und Experteninterviews inspirieren.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Als führender Spezialist für Antriebs- und Steuerungstechnik verfügt Bosch Rexroth über ein einzigartiges technologisches Know-how, das in die Entwicklung von Trainingskursen, Trainingssystemen und Lernwerkzeugen einfließt.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erleben Sie die neuesten Produkt-Updates und Innovationen von Bosch Rexroth auf einer der führenden Veranstaltungen. Wir sehen uns dort!",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bosch Rexroth is a leading provider of automation solutions for industrial and mobile applications. Our innovative products and services enable our customers to move everything that needs to be moved with ease and efficiency, helping them to win in their respective industries.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "■ Production site: Ibaraki (Tsuchiura)",
+    "url": "https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "VIMANA Maintain – Predictive Maintenance for Manufacturing",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth and VIMANA provide a solution to a large power generation equipment company. This company manufactures essential parts, the turbine blades and foils. The company mills these turbine blades with the Liechti TurboMill machines with Rexroth CNC controllers.",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Improve utilization, productivity, and cost-efficiency of 70+ Liechti milling machines with Bosch Rexroth’s IndraMotion MTX CNC controllers.",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth and VIMANA provided a total Industry 4.0 solution, harnessing real-time data for analysis that improved asset performance and productivity. As a result the manufacturer:",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Improved problem-solving reaction time and skills.",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Enhanced their ability to determine maintenance and productivity issues proactively.",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "We specialize in capturing, analyzing, and visualizing data to help manufacturers increase productivity and profitability.",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "marketing@goVIMANA.com",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated Invoice Processing",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Sales Order Processing",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Cloud and on-premises deployment",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Intelligent Document Processing",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise content management",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Process Incoming Invoices",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Automate Common Processes",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "To meet the extensive documentation requirements of the metal processing industry, alfred rexroth GmbH & Co. KG archives several hundred thousand documents annually in a tamper-free and audit-proof manner. A seamless integration with their ERP system optimizes workflows.",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "alfred rexroth is a company with a long tradition in the metal industry. Based in Berlin, the company produces intricate parts for customers from a wide range of industries, but predominantly the medical and manufacturing plant engineering sectors. The documentation requirements are particularly high in this field.",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "No invoice stays unprocessed",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "By using the DMS, we were able to streamline, accelerate and make more secure a great number of administrative processes. Thanks to digitization, we've been able to navigate the Corona crisis and enable a large portion of our administrative staff to work flexibly from home.",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Get your free, zero-commitment, personalized demo of DocuWare and discover how cloud document management and process automation can help drive digital transformation for your organization.",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Platform and products",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "PRODUCTION DEVELOPMENT AND MANAGEMENT",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "subject area Production Development and Management. The thesis work is a part of",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Master of Science program Production System. The authors take full responsibility for",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "opinions, conclusions and findings presented.",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "cost reduction in production operations. Material Hand ling Systems (MHS) is the place to",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "accomplish this goal, since they have a direct impact on production. Therefore, the aim of",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "this study was to design an in -house MHS that could be efficient for the production it",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "study, the information gathered through various sources; interviews , observations and",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "theoretical framework, which includes design principles and physical elem ents,",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "By analyzing the findings from literature review and empirical study, first problems and",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "MHS design problems from one -dimensional equipment selection processes and enriches",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "We would like to take a moment to express our gratitude to those who were supported",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "have been accomplished. Secondly, we would like to express our deepest gratitude to",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "as it is today. Furthermore, we want to express our genuine gratefulness to all the people",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in Newlog project group and Bosch Rex roth Japan for their support and remarkable",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1.2 Problem Formulation ......................................................................................................................... 2",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2.2 Problems and Challenges related to Material Handling Systems ................................... 9",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2.2.1 Design Principles and Physical Elements ............................................................................... 15",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3.1 Research Process .............................................................................................................................. 25",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3.2 Research Approach .......................................................................................................................... 25",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3.4.1 Primary Data Collection ......................................................................................................................... 26",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4. Case Description and Design Process ........................................................................... 32",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4.1.1 Current MHS and Related Problems and Challenges ................................................................. 32",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4.3 Preparation Phase ............................................................................................................................ 35",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5.1 Problems in the Current System ................................................................................................. 39",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Neugart joins Bosch Rexroth Supplier Partnering Program 2026–2028 | Neugart",
+    "url": "https://www.neugart.com/en/knowledge-news/news/detail/bosch-rexroth-supplier-partnering-program",
+    "pass": 3
+   },
+   {
+    "quote": "Neugart joins the Bosch Rexroth Supplier Partnering Program 2026–2028",
+    "url": "https://www.neugart.com/en/knowledge-news/news/detail/bosch-rexroth-supplier-partnering-program",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Supplier Partnering Program for the period 2026 to 2028",
+    "url": "https://www.neugart.com/en/knowledge-news/news/detail/bosch-rexroth-supplier-partnering-program",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ungeplante Stillstände auf der Schiene?",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bosch Rexroth is a leading provider of automation solutions for industrial and mobile applications. Our innovative products and services enable our customers to move everything that needs to be moved with ease and efficiency, helping them to win in their respective industries.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Assembly Technology, Electric Drives and Controls, Industrial Hydraulics, Linear Motion Technology, Mobile Hydraulics, Electronics and IoT, Gear Technology, Moulding and Casting Technology, Tightening Technology, Resistance Welding, Mobile Robotics, Hägglunds drive systems.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Bosch Rexroth and VIMANA Solution.",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial IoT Platform – VIMANA Vision",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "VIMANA Elevate – Smart Manufacturing Analytics",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "VIMANA Maintain – Predictive Maintenance for Manufacturing",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "IoT Solutions for Smart Manufacturing",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY- Bosch Rexroth Controllers and VIMANA Software Delivers Industry 4.0 Solution",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "VIMANA's IoT Solution for Smart Manufacturing:",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Steam Turbine Manufacturer Selects VIMANA’s Industrial Analytics Software",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth and VIMANA provided a total Industry 4.0 solution, harnessing real-time data for analysis that improved asset performance and productivity. As a result the manufacturer:",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "We specialize in capturing, analyzing, and visualizing data to help manufacturers increase productivity and profitability.",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: alfred rexroth GmbH & Co. KG",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Download PDF of case study",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "alfred rexroth is a company with a long tradition in the metal industry. Based in Berlin, the company produces intricate parts for customers from a wide range of industries, but predominantly the medical and manufacturing plant engineering sectors. The documentation requirements are particularly high in this field.",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "3.3.1 Case Study .................................................................................................................................................... 26",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "6.3.1 Case Study .................................................................................................................................................... 62",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 1.4: Sales shares of Tsuchiura plant --------------------------------------------------------------5",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 5.1 Root-Cause Analysis of Production Line Stops ------------------------------------------40",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 5.4: A generic hybrid push/pull manufacturing system -----------------------------------46",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 5.8: Pictures from P/D station signs and placement on the shop floor ---------------55",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "levels at retailers and warehouses, while in company-scale it is lowering buffer levels by",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "eliminate/decrease unnecessary buffers within the shop floor. Nevertheless, material and",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "areas, is not an easy job. In manufacturing plants, assembly areas usually contain storages",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "keeping buffer levels low on the shop floor. Allred (1996) argued that when workstations",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "dramatically and it is commonly the largest single cause of factory inefficiency.",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "or low buffer levels on the shop floor (Lins, 1998).",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Therefore, similar to other Bosch Rexroth plants around the world, BRJP started a",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the plant through continuous material flow. Several additional targets are attaining storage",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "three main categories; non-fixed assembly schedule caused by suppliers’ low delivery",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manual transportation on the shop floor , and lack of information link between material",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "even more critical since, Tsuchiura plant is al ready suffering from lack of space on the",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "issues by designing a new material supply system for the plant, which as a result can bring",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "is operating in the technological fields such as industrial machinery, factory automation,",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "under the name of Uchida Manufacturing. There are over 900 employees, both blue an d",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "white col or, working in Tsuch iura Plant. The production in BRJP is mainly focused in",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "piston pump, piston motor and valve but the company is also the manufacturer of power",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Figure: 1.4 Sales shares of Tsuchiura Plant (Bosch Rexroth Group, 2012)",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "models A6VM, which contained all steps in material supply from warehouses to testing,",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "factory inefficiency. In addition, it is argued that how to overcome this dilemma is largely",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The company states that it can provide value in terms of improved performance and reduced operating costs to both machine manufacturers and end users. The exhibition booth is located in Hall 11, Stand D08.",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the Bosch Group, it is responsible for drive and control technology. It provides hydraulics, electric drives and controls, gears, linear motion, and assembly technology in the fields of mobile and industrial applications and factory automation. It has locations in over 80 countries worldwide and approximately 31,900 employees. Sales in 2025 were 6.5 billion euros.",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Bosch Rexroth Corporation / ボッシュ・レックスロス株式会社",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社は、ボッシュグループ内の産業機器テクノロジー事業の日本マーケットを担い、油圧機器・システム、サーボモータ、インバータ、タイトニングシステム、溶接機コントローラ、FA関連機器等の製造・販売・サービスを展開しています",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "■ Branch offices/Sales offices: Kanagawa (Yokohama), Aichi (Nagoya), Osaka, Fukuoka",
+    "url": "https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区芝公園3丁目5番8号",
+    "url": "https://www.jfpa.biz/member/bosch.html",
+    "pass": 3
+   },
+   {
+    "quote": "A Case-Study in Bosch Rexroth Japan",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "With this intention, a case-study has been conducted in Bosch Rexroth Japan. During the",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "supervisor Lars Brinkmann at Bosch Rexroth Japan for giving us this gr eat opportunity.",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in Newlog project group and Bosch Rex roth Japan for their support and remarkable",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Rexroth Japan, has been selected and it will be presented in the following section.",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth (BRJP) located in Tsuchiura, Japan is currently suffering from fluctuations",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Corporation in Japan established first in 2005 but the company was operating since 1934",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The project was carried out from February to July 2012 in Bosch Rexroth Japan (BRJP) as",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "constrains of the case company and the country where the factory was located, Japan. The",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "since in Japan employee salaries are extremely high. Another factor related to forklift cost",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ボッシュ・レックスロス - Bosch Rexroth — ボッシュ・レックスロス - Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > ...",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本 では主にボッシュ… | Bosch Rexroth - LinkedIn — 日本 では主にボッシュ… | Bosch Rexroth - LinkedIn LinkedIn https://www.linkedin.com > posts > bosch-rexroth_ボッシ...",
+    "url": "https://www.linkedin.com/posts/bosch-rexroth_%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5-%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AD%E3%82%B9%E3%81%AF%E6%97%A5%E6%9C%AC%E3%81%A7%E3%82%82%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%88%B6%E5%BA%A6%E3%82%92%E5%B1%95%E9%96%8B%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%88%B6%E5%BA%A6%E3%81%AF-activity-7123568585246932993-FHB9",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Corporation / ボッシュ・レックスロス株式会社 — Bosch Rexroth Corporation / ボッシュ・レックスロス株式会社 AHK Japan https://japan.ahk.de > bosch-rexroth-corporation",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "製品のご購入 - Bosch Rexroth — 製品のご購入 - Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > ... > サービスとサポート",
+    "url": "https://www.boschrexroth.com/ja/jp/service-and-support/buy/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth 代理店 - RSコンポーネンツ — Bosch Rexroth 代理店 - RSコンポーネンツ RS-online.com https://jp.rs-online.com > web > bosch-rexroth",
+    "url": "https://jp.rs-online.com/web/b/bosch-rexroth/?srsltid=AY6E963HLGvYwmoG2KmD5upKjo9vQf5efGXQ-4cn3E8den5CpAiWv_Z6",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Corporation - AHK Japan — Bosch Rexroth Corporation - AHK Japan AHK Japan https://japan.ahk.de > membership",
+    "url": "https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth — Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > ...",
+    "url": "https://www.boschrexroth.com/en/dc/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer references - Bosch Rexroth — Customer references - Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > case...",
+    "url": "https://www.boschrexroth.com/en/hu/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Bosch Rexroth and VIMANA Solution. — Case Study - Bosch Rexroth and VIMANA Solution. govimana.com https://govimana.com > case-study-bo...",
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study : alfred rexroth GmbH & Co. KG - DocuWare — Case Study : alfred rexroth GmbH & Co. KG - DocuWare DocuWare https://start.docuware.com > alfred-re...",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "new logistics center for Bosch Rexroth - SCIO Automation — new logistics center for Bosch Rexroth - SCIO Automation SCIO Automation https://www.scio-automation.com > c...",
+    "url": "https://www.scio-automation.com/update/de/update/case-study-bosch-rexroth-automate",
+    "pass": 3
+   },
+   {
+    "quote": "Become a Sales Partner - Bosch Rexroth — Become a Sales Partner - Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > beco...",
+    "url": "https://www.boschrexroth.com/en/de/company/sales-partner-network/become-a-sales-partner/",
+    "pass": 3
+   },
+   {
+    "quote": "Neugart joins Bosch Rexroth Supplier Partnering Program ... — Neugart joins Bosch Rexroth Supplier Partnering Program ... Neugart https://www.neugart.com > detail > b...",
+    "url": "https://www.neugart.com/en/knowledge-news/news/detail/bosch-rexroth-supplier-partnering-program",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Sales Partner Program - YouTube — Bosch Rexroth Sales Partner Program - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=bYwFtanJdPY",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth - Wikipedia — Bosch Rexroth - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Bosc...",
+    "url": "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth - 2026 Company Profile & Team - Tracxn — Bosch Rexroth - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/bosch-rexroth/__t5_0eqKYc_468NIw3GeMBp3E9nd3SkC50EL2yFOsDh0",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth looks ahead after challenging 2024 financial ... — Bosch Rexroth looks ahead after challenging 2024 financial ... Bosch Rexroth https://www.boschrexroth.com > press",
+    "url": "https://www.boschrexroth.com/en/th/company/press/bosch-rexroth-looks-ahead-after-challenging-2024-financial-year-30336.html",
+    "pass": 3
+   },
+   {
+    "quote": "BOSCH REXROTH AG Profile - BCC Research — BOSCH REXROTH AG Profile - BCC Research BCC Research https://www.bccresearch.com > profile",
+    "url": "https://www.bccresearch.com/company-index/profile/bosch-rexroth-ag?srsltid=AY6E962QxpoGx3bGdnjGgFMO4TE7nXqqUVnz4sjHqhu-Wb2cG6dA09u6",
+    "pass": 3
+   },
+   {
+    "quote": "History of Bosch Rexroth — History of Bosch Rexroth Bosch Global https://www.bosch.com > stories > the...",
+    "url": "https://www.bosch.com/stories/the-history-of-bosch-rexroth/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Generic email integration",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us for a free demo",
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "This thesis work has been carried out at the School of Engineering in Jönköping in the",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "subject area Production Development and Management. The thesis work is a part of",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "monetary. According to Harrison and Hoek (2011), material flow is the transportation of",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "chain (Goldsby & Martichenko, 2005; Harrison & Hoek, 2011). Further, Golds by and",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Harrison and Hoek (2011) focused on logistics wastes from lean point of view such as",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to customers, an d this thesis work is carried out in co -operation with one of the sub -",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth as it also can be observed in the Figure 1.3 is a part of Bosch Group and",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "under the name of Uchida Manufacturing. There are over 900 employees, both blue an d",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "narrowed down to decrease its complexity. Hence, design of the new material supply",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " Reuse of the load-carrying surface and also material identification at any time",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "it can be a revenue enhancer rather than a cost contributor.",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "that it can enhance revenue rather than be a cost contributor",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "These design parameters can be listed as:",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "be listed as following:",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "delivery performance, which means they arrive exactly when they are supposed to arrive.",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The term hu man refers to employees who will operate the system; while on the other",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The success of implementing a new concept without involving related employees is",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "transportation management and employees. However, employee involvement and needs",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The project was carried out from February to July 2012 in Bosch Rexroth Japan (BRJP) as",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "a mandatory part of Production Development and Management master program in the",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "research findings were carried out (Williamson, 2002). In order to fulfill this purpose, and",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "were using mil krun and AGV as a part of their in -house MHS. In addition to students’",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "employees also contributed with their ideas and suggestions during the design process.",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "While carrying out the project, multiple data collection techniques were used in ord er to",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "structured, and non-structured. While carrying the interviews, students tried to hold semi -",
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "For Neugart, being part of the program confirms the long-standing and trust-based partnership with Bosch Rexroth. At the same time, it highlights a shared commitment to developing this collaboration in a future-oriented and sustainable way.",
+    "url": "https://www.neugart.com/en/knowledge-news/news/detail/bosch-rexroth-supplier-partnering-program",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the Bosch Group, it is responsible for drive and control technology. It provides hydraulics, electric drives and controls, gears, linear motion, and assembly technology in the fields of mobile and industrial applications and factory automation. It has locations in over 80 countries worldwide and approximately 31,900 employees. Sales in 2025 were 6.5 billion euros.",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Bosch Group has approximately 413,000 employees (as of December 31, 2025) and 2025 sales of 91 billion euros. It consists of Robert Bosch GmbH and approximately 500 subsidiaries and regional companies, with about 82,000 people engaged in research and development.",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth Integrates Agentic AI into ctrlX AUTOMATION Bosch Rexroth Integrates Agentic AI into ctrlX AUTOMATION note https://note.com > コンピュータ・IT > AI",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Expands Ball Screw Assemblies for High ... - note Bosch Rexroth Expands Ball Screw Assemblies for High ... - note note https://note.com > ... > ビジネス全般",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth and Kawasaki Heavy Industries Strengthen ... Bosch Rexroth and Kawasaki Heavy Industries Strengthen ... note https://note.com > ビジネス > 戦略・組織論",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Expands Hydraulic Power Unit Lineup for ... Bosch Rexroth Expands Hydraulic Power Unit Lineup for ... note https://note.com > ... > 機械・工学",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Bosch Rexroth Integrates Agentic AI into ctrlX AUTOMATION｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Integrates Agentic AI into ctrlX AUTOMATION",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "• Implements AI agents at the platform level, supporting everything from engineering to operations",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "• Supports third-party agents, arbitrary AI models, and local/cloud inference",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "• Official release scheduled for early 2027",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth AG: September 30, 2026",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On September 30, Bosch Rexroth announced the integration of agentic AI at the platform level into its automation platform, ctrlX AUTOMATION. The system works by having a central AI agent access automation knowledge, data, and functions, utilizing necessary skills and tools according to the objective; once the user specifies a goal, the agent executes the required tasks. This realizes a transition ",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Steffen Winkler, Senior Vice President of Sales for the Automation & Electrification Solutions business unit, commented, \"We are not aiming to develop the next copilot for PLC programming, but rather to enable AI to understand automation and actively collaborate. We have taken a decisive step from assisted AI to agentic AI.\"",
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Expands Ball Screw Assemblies for High-Dynamic Applications, New Nut Increases Service Life by Up to 50%｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Expands Ball Screw Assemblies for High-Dynamic Applications, New Nut Increases Service Life by Up to 50%",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lohr am Main, Germany (",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lohr am Main, Germany",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ")—Bosch Rexroth has expanded its \"Performance Line\" of ball screw assemblies for high-speed, high-precision linear motion applications, announcing new products designed for vertical transport and high-dynamic linear motion tasks. With the newly developed flanged single nut \"FEH-E-B,\" the dynamic load rating is increased by up to 14% compared to previous models, and product service life is extended",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The new products were developed for machine tools, various processing machines, and automation equipment that require high dynamic characteristics, precision, energy efficiency, and repeatability. By adopting a segmented ball chain and reducing the number of ball circulation cycles, running performance is optimized, achieving smooth and stable feed motion. This enhances the process quality and dur",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "They are particularly suitable for applications involving the continuous transport of large masses at high speeds and frequencies, and are expected to improve quality, productivity, and reliability in a wide range of fields, including machine tools, processing machines, and automation equipment.",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The new \"Performance Nut (Shape B)\" is available in 8 sizes with nominal diameters from 32 to 63 mm and leads from 5 to 20 mm. Connection dimensions comply with DIN 69051 Part 5.",
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth and Kawasaki Heavy Industries Strengthen Technical Collaboration in Off-Highway Machinery and Hydrogen Sectors｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth and Kawasaki Heavy Industries Strengthen Technical Collaboration in Off-Highway Machinery and Hydrogen Sectors",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth AG: September 24, 2026",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth AG and Kawasaki Heavy Industries, Ltd. have announced an agreement on technical collaboration in the off-highway machinery sector, including construction and agricultural machinery. The two companies signed a framework agreement in Stuttgart, Germany, on September 22, 2026. Aiming to combine innovation with sustainability, they will deepen their cooperation in off-highway machinery a",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Combining Strengths to Target Autonomous Driving and Enhanced Safety",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Through this partnership, the companies aim to provide new value to customers by combining Bosch Rexroth's system design capabilities, advanced electronics and software technology, and broad portfolio of electrification products with Kawasaki Heavy Industries' expertise in precision hydraulic equipment and systems for hydraulic excavators. Specifically, the goal is to accelerate responses to criti",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Steffen Haack, Chief Technology Officer (CTO) of Bosch Rexroth, commented, \"The off-highway industry is currently in the midst of a major transformation. By combining our respective strengths, we are creating new opportunities for OEMs to seamlessly integrate advanced hydraulic technology, electrification, and software solutions. By focusing on open systems and interfaces, we will enable new techn",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Meanwhile, Yoshimoto Matsuda, President of the Precision Machinery & Robot Company at Kawasaki Heavy Industries, stated, \"Through our collaboration with Bosch Rexroth, we will further enhance the value we provide to customers in the precision hydraulics field and respond to rapidly changing market needs. We look forward to creating synergies in a wide range of areas, including digitalization, elec",
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Expands Hydraulic Power Unit Lineup for Press Brakes｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Expands Hydraulic Power Unit Lineup for Press Brakes",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "• Introducing double-unit specifications, high-output single-unit specifications, and cylinder manifolds",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth: October 5, 2026",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth is showcasing an expanded lineup of solutions for press brakes at EuroBLECH, the European sheet metal working technology exhibition.",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company is exhibiting its new ABKAG series double power units, higher-output single power units, and functionally integrated cylinder manifolds, highlighting improvements in machine space-saving, bending precision, and energy efficiency.",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Consolidating two units into a single tank",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth announced the new products on October 5 from Lohr am Main, Germany. At EuroBLECH, it is introducing three solutions for press brakes.",
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth (@boschrexroth) / X Bosch Rexroth (@boschrexroth) / X X https://x.com > boschrexroth",
+    "url": "https://x.com/boschrexroth",
+    "pass": 3
+   },
+   {
+    "quote": "Dave Rexroth (@rexroth7wxyz) / X Dave Rexroth (@rexroth7wxyz) / X X https://x.com > rexroth7wxyz",
+    "url": "https://x.com/rexroth7wxyz",
+    "pass": 3
+   },
+   {
+    "quote": "Jaxon Rexroth (@jaxon_rexroth) / X Jaxon Rexroth (@jaxon_rexroth) / X X https://x.com > jaxon_rexroth",
+    "url": "https://x.com/jaxon_rexroth",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth (@boschrexroth) on X Bosch Rexroth (@boschrexroth) on X X https://x.com > @boschrexroth",
+    "url": "https://x.com/boschrexroth/status/2089638713563222209",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth | LinkedIn Bosch Rexroth | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bosch-rexroth",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth USA - LinkedIn Bosch Rexroth USA - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bosch-rexroth-us",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth India - LinkedIn Bosch Rexroth India - LinkedIn LinkedIn India https://in.linkedin.com > company",
+    "url": "https://in.linkedin.com/company/bosch-rexroth-india",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth's Post - LinkedIn Bosch Rexroth's Post - LinkedIn LinkedIn https://www.linkedin.com > posts > bosch-rexroth_はじめ...",
+    "url": "https://www.linkedin.com/posts/bosch-rexroth_%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AD%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%99-%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8Alinkdin%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92-activity-7115595327654502400-_ZZ9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth (@BoschRexroth) - Facebook Bosch Rexroth (@BoschRexroth) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/BoschRexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Dave Rexroth (@daverexroth) - Facebook Dave Rexroth (@daverexroth) - Facebook Facebook https://www.facebook.com > ... > News personality",
+    "url": "https://www.facebook.com/daverexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth (@BoschRexroth) - Photos - Facebook Bosch Rexroth (@BoschRexroth) - Photos - Facebook Facebook https://www.facebook.com > ... > Bosch Rexroth",
+    "url": "https://www.facebook.com/BoschRexroth/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth | Charlotte NC - Facebook Bosch Rexroth | Charlotte NC - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/BoschRexrothUS/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.boschrexroth.com/de/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.linkedin.com/posts/bosch-rexroth_%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5-%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AD%E3%82%B9%E3%81%AF%E6%97%A5%E6%9C%AC%E3%81%A7%E3%82%82%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%88%B6%E5%BA%A6%E3%82%92%E5%B1%95%E9%96%8B%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%88%B6%E5%BA%A6%E3%81%AF-activity-7123568585246932993-FHB9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.bosch.co.jp/our-company/bosch-in-japan/tsuchiura-bosch-rexroth-corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/20084/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=6114",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.matsui-corp.co.jp/maker/bosch.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.bosch.co.jp/our-company/bosch-in-japan/tsuchiura-bosch-rexroth-corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jfpa.biz/member/bosch.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://govimana.com/case-study-bosch-rexroth/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.neugart.com/en/knowledge-news/news/detail/bosch-rexroth-supplier-partnering-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/bosch-rexroth/__t5_0eqKYc_468NIw3GeMBp3E9nd3SkC50EL2yFOsDh0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bccresearch.com/company-index/profile/bosch-rexroth-ag?srsltid=AY6E962QxpoGx3bGdnjGgFMO4TE7nXqqUVnz4sjHqhu-Wb2cG6dA09u6",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/boschrexroth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rexroth7wxyz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/jaxon_rexroth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boschrexroth/status/2089638713563222209",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bosch-rexroth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bosch-rexroth-us",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/bosch-rexroth-india",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BoschRexroth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/daverexroth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BoschRexroth/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BoschRexrothUS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boschrexroth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bosch-rexroth_%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AD%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%99-%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8Alinkdin%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92-activity-7115595327654502400-_ZZ9",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Rexroth 日本 導入",
+   "results": [
+    "https://www.boschrexroth.com/ja/jp/",
+    "https://www.linkedin.com/posts/bosch-rexroth_%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5-%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AD%E3%82%B9%E3%81%AF%E6%97%A5%E6%9C%AC%E3%81%A7%E3%82%82%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%88%B6%E5%BA%A6%E3%82%92%E5%B1%95%E9%96%8B%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%88%B6%E5%BA%A6%E3%81%AF-activity-7123568585246932993-FHB9",
+    "https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation",
+    "https://corporate.bosch.co.jp/our-company/bosch-in-japan/tsuchiura-bosch-rexroth-corporation/",
+    "https://www.jfpa.biz/member/bosch.html",
+    "https://metoree.com/companies/20084/distributors/",
+    "https://www.youtube.com/watch?v=9RU2eRck4Ss",
+    "https://www.signavio.com/jp/success-stories/bosch-rexroth/",
+    "https://www.lantek.com/ja/blog/newsroom-2/bosch-rexroth-integrates-lantek-expert-inside-into-its-cnc-system-mtx-4938",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Rexroth 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/20084/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=6114",
+    "https://www.boschrexroth.com/ja/jp/service-and-support/buy/",
+    "https://www.matsui-corp.co.jp/maker/bosch.html",
+    "https://jp.rs-online.com/web/b/bosch-rexroth/?srsltid=AY6E963HLGvYwmoG2KmD5upKjo9vQf5efGXQ-4cn3E8den5CpAiWv_Z6",
+    "https://www.boschrexroth.com/ja/jp/",
+    "https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation",
+    "https://metoree.com/companies/20084/distributors/aichi/",
+    "https://www.jfpa.biz/member/bosch.html",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Rexroth Japan",
+   "results": [
+    "https://www.boschrexroth.com/ja/jp/",
+    "https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation",
+    "https://corporate.bosch.co.jp/our-company/bosch-in-japan/tsuchiura-bosch-rexroth-corporation/",
+    "https://www.jfpa.biz/member/bosch.html",
+    "https://www.boschrexroth.com/en/dc/",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "https://www.boschrexroth.com/en/us/",
+    "https://buyrexroth.com/",
+    "https://rexroth-parts.com/",
+    "https://dc-mkt-prod.cloud.bosch.tech/xc/en/index"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Rexroth manufacturing customer case study",
+   "results": [
+    "https://www.boschrexroth.com/en/hu/c/case-studies/",
+    "https://govimana.com/case-study-bosch-rexroth/",
+    "https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg",
+    "https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf",
+    "https://www.scio-automation.com/update/de/update/case-study-bosch-rexroth-automate",
+    "https://www.splunk.com/en_us/customers/success-stories/bosch-rexroth.html",
+    "https://dc-mkt-prod.cloud.bosch.tech/us/media/industries/civil_engineering/resources/ush00316_2022-06_panamacanal_case_study_media.pdf",
+    "https://www.tradecloud1.com/en/bosch/",
+    "https://www.elumatec.com/en/success-story/successful-pilot-project-with-bosch-rexroth-ag-elumatec-ag-enables-lean-and-fast-processes-in-automated-production"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Rexroth white label OR reseller OR partner program",
+   "results": [
+    "https://www.boschrexroth.com/en/de/company/sales-partner-network/become-a-sales-partner/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.neugart.com/en/knowledge-news/news/detail/bosch-rexroth-supplier-partnering-program",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.youtube.com/watch?v=bYwFtanJdPY",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Rexroth founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "https://tracxn.com/d/companies/bosch-rexroth/__t5_0eqKYc_468NIw3GeMBp3E9nd3SkC50EL2yFOsDh0",
+    "https://www.boschrexroth.com/en/th/company/press/bosch-rexroth-looks-ahead-after-challenging-2024-financial-year-30336.html",
+    "https://www.bccresearch.com/company-index/profile/bosch-rexroth-ag?srsltid=AY6E962QxpoGx3bGdnjGgFMO4TE7nXqqUVnz4sjHqhu-Wb2cG6dA09u6",
+    "https://www.bosch.com/stories/the-history-of-bosch-rexroth/",
+    "https://www.reveliolabs.com/companies/bosch-rexroth/employees",
+    "https://www.foundry-planet.com/d/bosch-rexroth-celebrates-225th-anniversary/",
+    "https://pitchbook.com/profiles/company/99763-84",
+    "https://us.bosch-press.com/pressportal/us/en/press-release-546.html",
+    "https://www.boschrexroth.com/en/us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:note.com Rexroth",
+   "results": [
+    "https://note.com/sankituushin/n/n83503e48b431?hl=en",
+    "https://note.com/sankituushin/n/n59266508c0e6?hl=en",
+    "https://note.com/sankituushin/n/n216f5b711724?hl=en",
+    "https://note.com/sankituushin/n/ndf57e01f41e8?hl=en",
+    "https://note.com/sankituushin/n/n24ca24a31bb7?hl=en",
+    "https://note.com/sankituushin/n/n1af314cca1af?hl=en",
+    "https://note.com/sankituushin/n/nb1bbc4fabcfe?hl=en",
+    "https://note.com/sankituushin/n/na08961a6d017?hl=en",
+    "https://note.com/sankituushin/n/ndb5a4a6991e3?hl=en",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:x.com Rexroth",
+   "results": [
+    "https://x.com/boschrexroth",
+    "https://x.com/rexroth7wxyz",
+    "https://x.com/jaxon_rexroth",
+    "https://x.com/boschrexroth/status/2089638713563222209",
+    "https://x.com/boschrexroth/status/2128127257596035515",
+    "https://x.com/BoschRexrothUK/status/1494311188401950730",
+    "https://x.com/RexrothDACH",
+    "https://x.com/boschrexroth/status/2070419320727802157",
+    "https://x.com/boschrexroth/status/2092154009201107156",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com Rexroth",
+   "results": [
+    "https://www.linkedin.com/company/bosch-rexroth",
+    "https://www.linkedin.com/company/bosch-rexroth-us",
+    "https://in.linkedin.com/company/bosch-rexroth-india",
+    "https://www.linkedin.com/in/erwin-wieckowski-p-eng-244a9570",
+    "https://au.linkedin.com/company/bosch-rexroth-australia",
+    "https://id.linkedin.com/company/boschrexrothindonesia",
+    "https://www.linkedin.com/company/bosch-rexroth-thailand/",
+    "https://uk.linkedin.com/company/bosch-rexroth-uk",
+    "https://bn.linkedin.com/company/bosch-rexroth?trk=products_details_guest_organization_name",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:facebook.com Rexroth",
+   "results": [
+    "https://www.facebook.com/BoschRexroth/",
+    "https://www.facebook.com/daverexroth/",
+    "https://www.facebook.com/BoschRexroth/photos/",
+    "https://www.facebook.com/BoschRexrothUS/",
+    "https://www.facebook.com/fb-answers/rexroth-company-overview/",
+    "https://www.facebook.com/BoschRexrothANZ/",
+    "https://www.facebook.com/BoschRexrothMY/posts/how-did-the-bosch-rexroth-logo-come-to-be-the-look-may-have-evolved-over-the-yea/1490502763084550/",
+    "https://www.facebook.com/100077175205142/posts/exhibitor-spotlight-shanghai-bosch-rexroth-hydraulics-automation-co-ltd-autonomy/1114763157772847/",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "https://www.boschrexroth.com/en/us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Rexroth note 社長",
+   "results": [
+    "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "https://www.boschrexroth.com/ja/jp/company/press/bosch-rexroth-corporation-notice-of-president-and-representative-director-2560.html",
+    "https://note.com/sankituushin/n/n08d40b816d73",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.boschrexroth.com/en/cz/company/executive-board/",
+    "https://www.linkedin.com/posts/bosch-rexroth_%E7%AC%AC12%E5%9B%9Ejfps%E5%9B%BD%E9%9A%9B%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E5%BA%83%E5%B3%B6%E3%81%ABdrhaack%E3%81%8C%E7%99%BB%E5%A3%87%E3%81%97%E3%81%BE%E3%81%99-%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5-%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AD%E3%82%B9-activity-7252823978203926529-o6jN",
+    "https://note.com/sankituushin/n/n7c28ca85c624",
+    "https://www.boschrexroth.com/en/ch/company/press/dr-jochen-peter-new-chief-executive-officer-of-bosch-rexroth-on-march-2026-37376.html",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "https://www.boschrexroth.com/en/us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Rexroth X 投稿",
+   "results": [
+    "https://x.com/boschrexroth",
+    "https://community.boschrexroth.com/ctrlx-os-store-apps-oc2pqqwn/post/ctrlx-os---plc-aOZcdG2bmV0fNRE",
+    "https://www.linkedin.com/posts/bosch-rexroth_%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AD%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%99-%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8Alinkdin%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92-activity-7115595327654502400-_ZZ9",
+    "https://www.reddit.com/r/PLC/comments/14jmefs/boschs_ctrlx_worth_it/?tl=ja",
+    "https://www.boschrexroth.com/ja/jp/",
+    "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "https://www.facebook.com/global.kawasaki/posts/bosch-rexroth-and-kawasaki-plan-profound-collaboration-to-power-next-generation/1323076736524407/",
+    "https://listen.style/p/faradio/wbafs2kb",
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "https://www.boschrexroth.com/en/us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

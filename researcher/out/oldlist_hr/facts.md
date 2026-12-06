@@ -1,4 +1,4 @@
-# 旧営業リスト全社 採用・広告・現場研修のサービス×製造業の実績×日本の担い手×再販条件（事実のみ・5286社）
+# 旧営業リスト全社 採用・広告・現場研修のサービス×製造業の実績×日本の担い手×再販条件（事実のみ・5351社）
 
 ## 1000Kelvin
 - 公式URL：https://www.1000kelvin.com（given）
@@ -12312,6 +12312,50 @@
 - 所在地：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部33頁・検索12回）
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部33頁・検索12回）
 
+## A.P. van den Berg Fabricage B.V.
+- 公式URL：https://www.apvandenberg.com/（given）
+- 採用・広告の製品：
+  - 「A.P. van den Berg – Probe the Future」（https://www.apvandenberg.com/・1回目）
+  - 「Since the 1980s, A.P. van den Berg has been developing high-quality Cone Penetration Testing equipment for offshore geotechnical soil investigation. Our WISON-APB wireline and ROSON seabed CPT systems are used in civil engineering projects, oil & gas developments and the construction of offshore wind farms.」（https://www.apvandenberg.com/・1回目）
+  - 「Cone Penetration Testing with our Icone data measurement system is a smart choice for detailed and highly accurate soil information. Our plug & play system can be easily expanded with various innovative modules, such as Seismic, Magneto, Conductivity and Vane, providing additional insights into soil conditions.」（https://www.apvandenberg.com/・1回目）
+  - 「With over 55 years of experience in CPT technology, we support projects around the world.」（https://www.apvandenberg.com/・1回目）
+  - 「Efficient CPT operations start with reliable support. At A.P. van den Berg, we provide expert assistance with malfunctions and technical questions regarding your CPT data system and the associated Ifield CPT software.」（https://www.apvandenberg.com/・1回目）
+  - 「Does your CPT system require maintenance or an inspection outside the service plan? No problem. At A.P. van den Berg, you can always rely on us for a one-off maintenance service or inspection whenever this is necessary or desirable for you.」（https://www.apvandenberg.com/・1回目）
+  - 「Maximum benefit with minimal downtime. With A.P. van den Berg’s three-year service plan, you are assured of periodic maintenance for your CPT system at an attractive fixed annual rate. You receive a clearly defined maintenance package that helps prevent downtime and extends the lifespan of your equipment.」（https://www.apvandenberg.com/・1回目）
+  - 「If you send systems or parts to us for inspection, overhaul, or repair, always include the completed service form to ensure fast and accurate processing.」（https://www.apvandenberg.com/・1回目）
+  - 「A.P. van den Berg has launched the world’s first 100% electric Track-Truck for CPT. Designed for sustainable site investigations, it delivers silent, emission-free operation while maintaining the reliable performance the Track-Truck is known for. Perfect for urban environments, nature reserves, and projects with ambitious sustainability targets.」（https://www.apvandenberg.com/・1回目）
+  - 「We offer innovative solutions for onshore, nearshore and offshore projects. Our team of experts will be happy to advise you on the best choice for your situation. Schedule a no-obligation consultation and discover how our CPT systems can take your project to the next level. Contact us today!」（https://www.apvandenberg.com/・1回目）
+  - 「Professional and industry associations」（https://www.apvandenberg.com/our-partnerships/・1回目）
+  - 「We offer innovative solutions for onshore, nearshore and offshore projects. Our team of experts will be happy to advise you on the best choice for your situation. Schedule a no-obligation consultation and discover how our CPT systems can take your project to the next level. Contact us today!」（https://www.apvandenberg.com/our-partnerships/・1回目）
+- 製造業の実績：
+  - 「Since the 1980s, A.P. van den Berg has been developing and manufacturing high-quality Cone Penetration Testing (CPT) systems for offshore geotechnical soil investigations. Our technology supports a broad range of applications, including civil engineering works, oil and gas developments, and the construction of offshore wind farms worldwide.」（https://www.apvandenberg.com/nearshore-offshore-cone-penetration-testing-cpt/・1回目）
+  - 「Tms Turnkey Manufacturing Solutions GmbH」（https://www.creditsafe.com/business-index/en-gb/company/ap-van-den-berg-fabricage-bv-nl00007148・3回目）
+  - 「Tms Turnkey Manufacturing Solutions GmbH」（https://www.creditsafe.com/business-index/en-us/company/ap-van-den-berg-fabricage-bv-nl00007148・3回目）
+- 規模・親会社：
+  - 「Icone data acquisition system」（https://www.apvandenberg.com/・1回目）
+  - 「From our base in Heerenveen, The Netherlands, around 70 employees work every day to develop innovative solutions for onshore, offshore, and nearshore applications. All our CPT products are designed and manufactured in-house, ensuring the highest levels of quality and reliability.」（https://www.apvandenberg.com/about-us/・1回目）
+  - 「An important part of our service is the use of a UMTS router, which allows our service engineers to remotely:」（https://www.apvandenberg.com/service-cpt-equipment-technical-support/・1回目）
+  - 「In most cases, issues can be fully resolved without the need for an on-site visit. If a physical visit is required, our service engineer will arrive fully informed, ensuring fast and targeted recovery.」（https://www.apvandenberg.com/service-cpt-equipment-technical-support/・1回目）
+  - 「Carrying out additional repairs (based on post-calculation)」（https://www.apvandenberg.com/service-maintenance-with-service-plan/・1回目）
+  - 「CPT data acquisition system」（https://www.apvandenberg.com/nearshore-offshore-cone-penetration-testing-cpt/・1回目）
+- 連絡先：
+  - 「We offer innovative solutions for onshore, nearshore and offshore projects. Our team of experts will be happy to advise you on the best choice for your situation. Schedule a no-obligation consultation and discover how our CPT systems can take your project to the next level. Contact us today!」（https://www.apvandenberg.com/・1回目）
+  - 「E: studentinfo@nhlstenden.com」（https://www.apvandenberg.com/our-partnerships/・1回目）
+  - 「E: info@maritimeoffshore.nl」（https://www.apvandenberg.com/our-partnerships/・1回目）
+  - 「We offer innovative solutions for onshore, nearshore and offshore projects. Our team of experts will be happy to advise you on the best choice for your situation. Schedule a no-obligation consultation and discover how our CPT systems can take your project to the next level. Contact us today!」（https://www.apvandenberg.com/our-partnerships/・1回目）
+  - 「We offer innovative solutions for onshore, nearshore and offshore projects. Our team of experts will be happy to advise you on the best choice for your situation. Schedule a no-obligation consultation and discover how our CPT systems can take your project to the next level. Contact us today!」（https://www.apvandenberg.com/about-us/・1回目）
+- 検索結果の抜粋：
+  - 「A.p. Van Den Berg Fabricage B.V. full company profile on ... — A.p. Van Den Berg Fabricage B.V. operates within the Production of other types of machines, devices and tools for specific purposes industry. It was incorporated in 1983. Its headquarters are located at Komeet 34, 8448 CG, Heerenveen. The company number for A.p. Van Den Berg Fabricage B.V. is 1049638, with a safe number NL00007148.」（https://www.creditsafe.com/business-index/en-gb/company/ap-van-den-berg-fabricage-bv-nl00007148・3回目）
+  - 「A.p. Van Den Berg Fabricage B.V. Credit Report — A.p. Van Den Berg Fabricage B.V. Opera nel Manufacture of other specific purpose machinery and equipment (Remainder) industry. It was incorporated in 1983. Its headquarters are located at Komeet 34, 8448 CG, Heerenveen. The company number for A.p. Van Den Berg Fabricage B.V. is 1049638, with a safe number NL00007148.」（https://www.creditsafe.com/business-index/en-us/company/ap-van-den-berg-fabricage-bv-nl00007148・3回目）
+- 創業年度：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索12回）
+- 株主：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索12回）
+- 料金：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部19頁・検索12回）
+
 ## A-RYUNG
 - 公式URL：https://ryung.com（given）
 - 採用・広告の製品：
@@ -15543,6 +15587,37 @@
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+
+## Adverio Waste Systems B.V.
+- 公式URL：https://www.adveriowastesystems.nl/（given）
+- 採用・広告の製品：
+  - 「Turn manure into a source of renewable energy and recovered nitrogen. We connect mono-manure digestion, biogas use and digestate processing in one practical system.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「PROJECT NEWS · 2 NOVEMBER 2026」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Adverio Waste Systems (AWS) is working on a new project for the biological drying of waste. The installation comprises nine tunnels, each 6 metres wide and 20 metres long, combined with two biofilters for process air treatment.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Adverio Waste Systems’s activities will continue from Meurs Technisch Ingenieursbureau in Lochem. Bringing knowledge and practical expertise together marks a major step for biogas and sustainable technology.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「An integrated approach for livestock farms and manure processing projects. First recover energy; then evaluate how to separate and recover valuable nutrients.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Produce biogas using animal manure as the feedstock. We develop the process around your daily supply, manure characteristics, available space and desired use of the gas.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Integration with digestate processing.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Discuss your digestion project ↗」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Membrane treatment where appropriate.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Product quality, sampling and process monitoring.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Digestion recovers energy; nitrogen remains largely in the digestate. Nitrogen recovery is a further processing step. The selected technology and product analyses determine whether the recovered fertiliser meets RENURE requirements.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「RENURE production requires a registered producer, consistent product quality, sampling and records. We include these requirements when defining the process.」（https://www.adveriowastesystems.nl/・1回目）
+- 製造業の実績：
+  - 「Prepare organic waste, sludge, biomass and industrial by-products for the next step. Combine mixing and moisture reduction with the available heat and downstream process.」（https://www.adveriowastesystems.nl/・1回目）
+  - 「Food waste · manure · sludge · biomass · industrial by-products」（https://www.adveriowastesystems.nl/・1回目）
+- 規模・親会社：
+  - 「Adverio Waste Systems (AWS) develops solutions for waste treatment, renewable energy and the recovery of raw materials. We connect technologies and expertise to help industries, municipalities and project developers make better use of their waste streams. The activities are being integrated into Meurs Technisch Ingenieursbureau and carried out from Meurs in Lochem.」（https://www.adveriowastesystems.nl/・1回目）
+- 連絡先：
+  - 「info@adveriowastesystems.nl ↗」（https://www.adveriowastesystems.nl/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
 
 ## Adverity
 - 公式URL：https://www.adverity.com（given）
@@ -20616,6 +20691,38 @@
 - 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 
+## Aludyne Netherlands B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Lightweighting solutions expert, Aludyne, is one of the world’s leading providers of chassis, subframe, EV, powertrain, and structural components for the mobility industry. Serving a global portfolio of automotive OEMs, their motto is “Less Mass Starts with a Better Cast”.」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「And at Aludyne Netherlands b.v., home to one of their major European HPDC facilities, they believe a “better cast” starts with StrikoMelter. Having relied on their melting furnace for almost three decades, they asked us to propose updates that would boost the performance and prolong the life of their favorite furnace.」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「A clear plan for powerful improvements.」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「I was impressed with the process. Everything was clearly presented so that we could see the benefits each proposed update would deliver. It was seamless」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「To increase the operational safety and efficiency of the melting furnace, boost melting capacity, and optimize charging cycles, we suggested an overhaul of charging unit, and adopting technology to automate the charging process for maximum energy and process efficiency. This is achieved using our shaft filling laser."」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「Laser precision for energy efficient filling.」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「The laser continuously monitors the level of charge material in the shaft, automating the charging process accordingly. This ensures the furnace is fed with the right amount of material at exactly the right time to optimize energy recovery and productivity. Savings of up to 10% are achievable.」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「From start to finish the Strikowestofen team communicated clearly, worked efficiently, and collaborated closely with our experts. We love our StrikoWestofen furnaces, and having seen how successful this project has been I look forward to working with them on future modernizations」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「Proven StrikoMelter shaft technology with dedicated chip pocket for melting and recycling aluminum.」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「This site is protected by reCAPTCHA and the Google」（https://www.aludyne.com/suppliers・3回目）
+  - 「Navigation Opened. Press tab to navigate the menu.」（https://www.aludyne.com/suppliers・3回目）
+- 製造業の実績：
+  - 「Lightweighting solutions expert, Aludyne, is one of the world’s leading providers of chassis, subframe, EV, powertrain, and structural components for the mobility industry. Serving a global portfolio of automotive OEMs, their motto is “Less Mass Starts with a Better Cast”.」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+  - 「Aludyne Automotive Mexico City」（https://www.aludyne.com/suppliers・3回目）
+  - 「DMI (Suzhou) Automotive Components Co., LTD」（https://www.aludyne.com/suppliers・3回目）
+  - 「SMW Automotive Parts (Wuhan) Co., LTD」（https://www.aludyne.com/suppliers・3回目）
+  - 「Suzhou Alutech Automotive Parts Co., Ltd.」（https://www.aludyne.com/suppliers・3回目）
+- 再販・ホワイトラベル：
+  - 「Lightweighting solutions expert, Aludyne, is one of the world’s leading providers of chassis, subframe, EV, powertrain, and structural components for the mobility industry. Serving a global portfolio of automotive OEMs, their motto is “Less Mass Starts with a Better Cast”.」（https://www.strikowestofen.com/ja/news/aludyne/・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
 ## Alumentry LTD
 - 公式URL：特定できず（not_found）
 - 検索結果の抜粋：
@@ -21438,6 +21545,21 @@
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+
+## Ami B.V.
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
 
 ## Amnovis
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -34896,6 +35018,21 @@ GINZA SIX 13F（https://prtimes.jp/main/html/rd/p/000000004.000118969.html・3�
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+
+## Baumüller
+- 公式URL：http://ww19.baumuller.de（given）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
 
 ## Bausch+Ströbel
 - 公式URL：https://simplify.jobs/c/Bausch-Stroebel（given）
@@ -50857,6 +50994,58 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）
+
+## Cavotec
+- 公式URL：https://www.cavotec.com/（given）
+- 採用・広告の製品：
+  - 「Cavotec is a global engineering leader providing innovative connection and electrification solutions to enable the decarbonisation of ports, maritime and industrial applications.​」（https://www.cavotec.com/・1回目）
+  - 「By partnering closely with our customers and continuously innovating, we deliver solutions that improve safety, sustainability, and efficiency. This focus on real operational impact is what drives our growth and creates long-term value for all our stakeholders」（https://www.cavotec.com/・1回目）
+  - 「We empower our customers by delivering innovative engineered solutions that enhance safety, reliability and performance across ports, maritime, mining, tunnelling, construction and other industrial applications. Our technologies help them meet today’s challenges while preparing for a cleaner, more connected future.」（https://www.cavotec.com/・1回目）
+  - 「Cavotec is more than a solutions provider. We are a long-term partner enabling the transition to safer, smarter and more sustainable operations. With decades of engineering excellence, global reach and a deep commitment to innovation, we help ports, maritime, and industrial sectors meet tomorrow’s demands today.」（https://www.cavotec.com/・1回目）
+  - 「Apr 13, 2027 - Apr 14, 2027」（https://www.cavotec.com/・1回目）
+  - 「Apr 26, 2027 - Apr 30, 2027」（https://www.cavotec.com/・1回目）
+  - 「Cavotec helps industrial operators increase productivity, improve safety, and cut operating costs.」（https://www.cavotec.com/industry・1回目）
+  - 「Cavotec develops technologies that drive productivity and contribute to customers’ operational efficiency and safety.」（https://www.cavotec.com/industry・1回目）
+  - 「Cavotec supports construction operations with a comprehensive portfolio of automation and electrification solutions that improve safety, efficiency, and sustainability across worksites worldwide.」（https://www.cavotec.com/industry・1回目）
+  - 「The growing global focus on sustainability — and especially the urgent need for decarbonisation — drives everything we do. We embed sustainability into our daily operations, across Engineering, Procurement, Operations, HR, and Finance.」（https://www.cavotec.com/about/sustainability・1回目）
+  - 「Reducing the climate impact of Cavotec’s operations by lowering greenhouse gas emissions in line with the GHG Protocol Standard.」（https://www.cavotec.com/about/sustainability・1回目）
+  - 「Adapting to foreseeable physical climate risks such as heatwaves, floods, storms, heat stress, coastal erosion, and changing precipitation patterns.」（https://www.cavotec.com/about/sustainability・1回目）
+- 製造業の実績：
+  - 「Cavotec is a global engineering leader providing innovative connection and electrification solutions to enable the decarbonisation of ports, maritime and industrial applications.​」（https://www.cavotec.com/・1回目）
+  - 「Trusted by industry leaders」（https://www.cavotec.com/・1回目）
+  - 「We empower our customers by delivering innovative engineered solutions that enhance safety, reliability and performance across ports, maritime, mining, tunnelling, construction and other industrial applications. Our technologies help them meet today’s challenges while preparing for a cleaner, more connected future.」（https://www.cavotec.com/・1回目）
+  - 「Cavotec is more than a solutions provider. We are a long-term partner enabling the transition to safer, smarter and more sustainable operations. With decades of engineering excellence, global reach and a deep commitment to innovation, we help ports, maritime, and industrial sectors meet tomorrow’s demands today.」（https://www.cavotec.com/・1回目）
+  - 「We enable cleaner, safer, and more efficient operations by driving the electrification and decarbonization of ports, maritime, and industrial applications.」（https://www.cavotec.com/・1回目）
+  - 「Cavotec develops and manufactures innovative automation and electrification technologies for the global ports, maritime, and industrial sectors.」（https://www.cavotec.com/industry・1回目）
+  - 「Cavotec partners with leading original equipment manufacturers (OEMs) in the ports and maritime industry to deliver integrated automation and electrification solutions.」（https://www.cavotec.com/industry・1回目）
+  - 「Cavotec helps industrial operators increase productivity, improve safety, and cut operating costs.」（https://www.cavotec.com/industry・1回目）
+  - 「By combining deep industry knowledge with forward-looking research, Cavotec continues to pioneer solutions that advance automation and electrification across ports, terminals, and industrial applications worldwide.」（https://www.cavotec.com/about/innovation-rnd・1回目）
+  - 「, we design and deliver innovative solutions that enable the automation and decarbonisation of ports and industrial operations worldwide.」（https://www.cavotec.com/careers・1回目）
+  - 「industrial automation」（https://www.cavotec.com/careers・1回目）
+  - 「Cavotec is a leading engineering company with 50 years of heritage in innovation, design, and delivery of advanced connection and electrification solutions. Our technologies enable the automation and decarbonisation of ports, mining, and industrial applications worldwide.」（https://www.cavotec.com/about・1回目）
+- 再販・ホワイトラベル：
+  - 「Ports & Maritime OEMs」（https://www.cavotec.com/industry・1回目）
+  - 「Cavotec partners with leading original equipment manufacturers (OEMs) in the ports and maritime industry to deliver integrated automation and electrification solutions.」（https://www.cavotec.com/industry・1回目）
+  - 「Ports & Maritime OEMs | Cavotec」（https://www.cavotec.com/industry/port-maritime-oems・1回目）
+  - 「Solutions for Ports & Maritime OEMs」（https://www.cavotec.com/industry/port-maritime-oems・1回目）
+  - 「Seamless integration for world leading OEMs」（https://www.cavotec.com/industry/port-maritime-oems・1回目）
+  - 「Cavotec partners with leading original equipment manufacturers (OEMs) in the ports and maritime industry to deliver integrated automation and electrification solutions.」（https://www.cavotec.com/industry/port-maritime-oems・1回目）
+  - 「With decades of experience and a broad portfolio, Cavotec provides OEMs with reliable, cost-effective systems that seamlessly integrate into their solutions.」（https://www.cavotec.com/industry/port-maritime-oems・1回目）
+  - 「By working closely with our OEM partners worldwide, we help bring advanced, future-ready technologies to ports and terminals, supporting safer, cleaner, and more efficient global trade.」（https://www.cavotec.com/industry/port-maritime-oems・1回目）
+- 規模・親会社：
+  - 「With employees all around the world, we combine global expertise with local support. Our customers trust us not only for what we deliver, but also for how we work — with responsibility, innovation, and a strong commitment to sustainability.」（https://www.cavotec.com/about/innovation-rnd・1回目）
+  - 「Joining Cavotec means becoming part of a global team that thrives on collaboration, creativity, and shared goals.」（https://www.cavotec.com/careers・1回目）
+- 連絡先：
+  - 「Have a question about sustainability at Cavotec? We’d be happy to hear from you. Contact us at sustainability@cavotec.com.」（https://www.cavotec.com/about/sustainability・1回目）
+  - 「Contact us / Get a quote」（https://www.cavotec.com/service・1回目）
+  - 「Have a look at the service levels we offer and click on your preferred option to learn more or contact us for further information.」（https://www.cavotec.com/service・1回目）
+- 創業年度：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）
+- 株主：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）
 
 ## Cbthera
 - 公式URL：https://www.cbthera.com（given）
@@ -66989,6 +67178,25 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
 
+## De Voogt Naval Architects B.V.
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「de Voogt Naval Architects BV - Company Profile and News — De Voogt Naval Architects B.V. design motor yachts. The Company offers engineering and marine installations, shipbuilding, construction, and interior services.」（https://www.bloomberg.com/profile/company/9436194Z:NA・3回目）
+  - 「De Voogt Naval Architects: Contact Details and Business ProfileDe Voogt Naval Architects - LinkedInDe Voogt Naval Architects - Company Profile ... - ContactOutDe Voogt Naval Architects | Nautical Directoryde Voogt Naval Architects BV - Company Profile and NewsDe Voogt Naval Architects Management Team | Org ChartDe Voogt Naval Architects - Wikipedia — De Voogt Naval Architects is a Shipbuilding, Ya」（https://rocketreach.co/de-voogt-naval-architects-profile_b5c9fb2df42e3129・3回目）
+  - 「De Voogt Naval Architects - Company Profile ... - ContactOutDe Voogt Naval Architects | Nautical Directoryde Voogt Naval Architects BV - Company Profile and NewsDe Voogt Naval Architects Management Team | Org ChartDe Voogt Naval Architects - Wikipedia — De Voogt Naval Architects is a Shipbuilding company located in Capellalaan 21 - 37,Hoofddorp,North,NL with 135 employees. Access De Voogt Naval Ar」（https://contactout.com/company/De-Voogt-Naval-Architects-9201・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+
 ## Dealcode AI
 - 公式URL：https://www.dealcode.ai（given）
 - 採用・広告の製品：
@@ -68554,6 +68762,36 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）
+
+## Deutsche Bank AG Verbände und Institutionen
+- 公式URL：https://www.deutsche-bank.de/pk/service-und-kontakt/services.html（given）
+- 採用・広告の製品：
+  - 「Sie haben ein Anliegen oder Fragen zu Produkten und Services? Hier finden Sie alle Kontaktmöglichkeiten und digitalen Services.」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Sie benötigen schnell Hilfe zu Produkten oder Services?」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Konditionen und Preise」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Wir gehen offen und transparent mit unserer Preisgestaltung um. Alle aktuellen Konditionen und Preise für Deutsche Bank Privatkunden haben wir übersichtlich zusammengefasst.」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Konditionen und Preise ansehen」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Ihre Zufriedenheit ist unser Ziel. Wir sind offen für jede Beschwerde und Anregung. Nur so können wir uns verbessern und unsere Produkte und Services an Ihre Bedürfnisse anpassen.」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Nutzen Sie die Möglichkeit einer persönlichen Beratung per Telefon oder Video. Ganz gleich, ob Sie Fragen zu Ihren privaten oder geschäftlichen Finanzen haben: Unsere Beraterinnen und Berater sind für Sie da.」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Unter nachfolgenden Rufnummern erreichen Sie uns in Notfällen, rund um die Uhr und in deutscher Sprache. Bei einer Anwahl aus dem Ausland wählen Sie bitte die jeweils gültige Vorwahl für Deutschland vor (+49).」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Falls Sie sich im Ausland befinden und Ihre Mastercard oder VISA sperren wollen, steht Ihnen der englischsprachige internationale Service der jeweiligen Kartenorganisationen rund um die Uhr zusätzlich zur Verfügung:」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Sofern Sie eine Versicherungsleistung über Ihre Kreditkarte in Anspruch nehmen wollen, steht Ihnen rund um die Uhr ein Ansprechpartner zur Verfügung.」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Das nachfolgende Informationsblatt „Ihre Zufriedenheit im Fokus“ beschreibt unseren Prozess im Umgang mit Ihrer Beschwerde bzw. Ihrem Feedback:」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「Sie sind nicht verpflichtet, sich bei der Erstellung eines Berichts zu identifizieren. Alle Berichte werden vertraulich von unserer zentralen Meldestelle und, falls angemessen, von entsprechenden Ermittlungsteams für geeignete Maßnahmen, behandelt.」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+- 連絡先：
+  - 「Sollten Sie feststellen, dass unsere Mitarbeiter oder Einzelpersonen, die im Namen der Deutschen Bank handeln, Verfehlungen wie Verstöße gegen Gesetze, Vorschriften oder Verhaltenskodizes der Branche begehen, können Sie uns helfen, indem Sie uns Ihre Bedenken per E-Mail melden an:」（https://www.deutsche-bank.de/pk/service-und-kontakt/services.html・1回目）
+  - 「* Das Vorliegen einer Einwilligung zur werblichen Ansprache per Email, per Brief und Telefon des Kunden ist für den Erhalt der exklusiven Fan-Vorteile bindend. Im Falle des Widerrufs kann der Karteninhaber nicht mehr an den Begünstigungen teilhaben.」（https://www.deutsche-bank.de/pk/service-und-kontakt/kooperationen/eintracht-frankfurt.html・1回目）
+  - 「Das Vorliegen einer Einwilligung zur werblichen Ansprache per Email, Brief und Telefon des Kunden ist für die Teilnahme an den Gewinnspielen und Verlosungen bindend. Auch Minderjährige können dieses Angebot wahrnehmen und werden bei den Vorteilen, die die Adler-Fan-Karte bietet, berücksichtigt. Jedoch ist das Einholen einer Einwilligung zur werblichen Ansprache bei Minderjährigen nicht zulässig.」（https://www.deutsche-bank.de/pk/service-und-kontakt/kooperationen/eintracht-frankfurt.html・1回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部0頁・検索12回）
 
 ## Device Authority
 - 公式URL：https://deviceauthority.com/（given）
@@ -78108,6 +78346,45 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部30頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部30頁・検索12回）
 
+## Electro Calorique Systems B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「46432 - Groothandel in elektrische huishoudelijke apparatuur (geen witgoed, audio en video)」（https://companyinfo.nl/organisatieprofiel/groothandel-in-machines-en-apparaten-voor-de-warmte-koel-en-vriestechniek-voor-industrieel-gebruik/electro-calorique-systems-b-v-breda-08183484-000018277551・3回目）
+  - 「Handelsregister producten」（https://companyinfo.nl/organisatieprofiel/groothandel-in-machines-en-apparaten-voor-de-warmte-koel-en-vriestechniek-voor-industrieel-gebruik/electro-calorique-systems-b-v-breda-08183484-000018277551・3回目）
+  - 「Voor meer nieuws, start een proefabonnement.」（https://companyinfo.nl/organisatieprofiel/groothandel-in-machines-en-apparaten-voor-de-warmte-koel-en-vriestechniek-voor-industrieel-gebruik/electro-calorique-systems-b-v-breda-08183484-000018277551・3回目）
+  - 「https://www.kvk.nl/english/report-a-change/protecting-your-data-with-the-non-mailing-indicator/」（https://opencorporates.com/companies/nl/08183484・3回目）
+  - 「* While we strive to keep this information correct and up-to-date, it is not the primary source, and the company registry should always be referred to for definitive information」（https://opencorporates.com/companies/nl/08183484・3回目）
+  - 「Electro Calorique Systems B.V. full company profile on Creditsafe」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「Private Limited Liability Company (Bv) With Ordinary Structure」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「Pre-Tax Profit (Total Profit):」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「Adverse payment profiles」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「Previous Directors / Secretaries」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「Protect your business when trading in less familiar locations with comprehensive international reports.」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+- 製造業の実績：
+  - 「operates within the Wholesale of electrical equipment for industrial installations industry.」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「46642, Wholesale of electrical equipment for industrial installations」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「Electro Calorique Systems B.V. is in the industry of Wholesale of electrical equipment for industrial installations.」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+- 規模・親会社：
+  - 「Standaard jaarrekeningen」（https://companyinfo.nl/organisatieprofiel/groothandel-in-machines-en-apparaten-voor-de-warmte-koel-en-vriestechniek-voor-industrieel-gebruik/electro-calorique-systems-b-v-breda-08183484-000018277551・3回目）
+- 検索結果の抜粋：
+  - 「Electro Calorique Systems B.V. Company Profile | Unknown ... — Find company research, competitor information, contact details & financial data for Electro Calorique Systems B.V. of Unknown. Get the latest business insights from Dun & Bradstreet.」（https://www.dnb.com/business-directory/company-profiles.electro_calorique_systems_bv.6aab5e9627f2d7bd5c50a2caf1ab685f.html・3回目）
+  - 「Electro Calorique Systems B.V. :: Netherlands :: OpenCorporates — Free and open company data on Netherlands company Electro Calorique Systems B.V. (company number 08183484), Goeseelsstraat 1, Breda, 4817MV」（https://opencorporates.com/companies/nl/08183484・3回目）
+  - 「Electro Calorique Systems B.V. | Company.info — Bekijk bedrijfsinformatie over Electro Calorique Systems B.V. (08183484-000018277551) in Breda, sector 46642 - Groothandel in machines en apparaten voor de warmte-, koel- en vriestechniek, voor industrieel gebruik.」（https://companyinfo.nl/organisatieprofiel/groothandel-in-machines-en-apparaten-voor-de-warmte-koel-en-vriestechniek-voor-industrieel-gebruik/electro-calorique-systems-b-v-breda-08183484-000018277551・3回目）
+  - 「Electro Calorique Systems B.v. - Breda 4817 MV ... - Kompass — Location - Electro Calorique Systems B.V. Goeseelsstraat 1-4817 MVBreda-Netherlands」（https://gb.kompass.com/c/electro-calorique-systems-b-v/nl341393/・3回目）
+  - 「Electro Calorique Systems B.V. full company profile on Creditsafe — This is a Credit Report for Electro Calorique Systems B.V.. It was incorporated in 2018. Its headquarters are located at 1 Goeseelsstraat Breda 4817. The company number for Electro Calorique Systems B.V. is 0692.521.602, with a safe number BE05516053.」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-be05516053・3回目）
+  - 「Electro Calorique Systems B.V. full company profile on Creditsafe — Electro Calorique Systems B.V. operates within the Wholesale of electrical equipment for industrial installations industry. It was incorporated in 2008. Its headquarters are located at Goeseelsstraat 1, 4817 MV, Breda. The company number for Electro Calorique Systems B.V. is 8183484, with a safe number NL00379210.」（https://www.creditsafe.com/business-index/en-gb/company/electro-calorique-systems-bv-nl00379210・3回目）
+  - 「Electro Calorique Systems B.V. (0692.521.602) : Omzet ... — Aug 4, 2026 · Electro Calorique Systems B.V. in () : Winsten, verliezen, balansen, statuten, bestuurders, aandeelhouders, personeel..」（https://www.pappers.be/nl/company/electro-calorique-systems-bv-0692521602・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
 ## Electroimpact
 - 公式URL：https://www.electroimpact.com/（search:yahoo_jp:Electroimpact）
 - 所在地：Nagoya city, Minato ward, Meiko 1-8-9（https://www.japanaerospace.jp/en/exhibitor/192・3回目）
@@ -81266,6 +81543,21 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 連絡先：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）
+
+## Ernst Grob
+- 公式URL：https://www.ernst-grob.com/（given）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
 
 ## Erudifi
 - 公式URL：https://www.erudifi.com（given）
@@ -85357,6 +85649,21 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）
 
+## FMI Medisch B.V.
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+
 ## FNS Co.,Ltd.
 - 公式URL：https://policies.ncdhhs.gov/（search:yahoo_jp:FNS）
 - 採用・広告の製品：
@@ -86455,6 +86762,33 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+
+## Fabbro Invest B.V.
+- 公式URL：特定できず（not_found）
+- 連絡先：
+  - 「info@coopsnieborg.com」（https://www.fme.nl/onze-leden/fabbro-invest-bv・3回目）
+- 検索結果の抜粋：
+  - 「Fabbro Invest B.v. - to Westerbroek, Netherlands | KompassFabbro Invest B.v. - to Westerbroek, Netherlands | KompassFabbro Invest Bv 73312274 - datocapital.nl当社について - Investcorp株式会社Fabbro (宮城県仙台市太白区)の企業情報|カイシャリサーチ「ブルームバーグ・インベスト」、12月に日本初開催 国内外のリーダー...Fabbro Invest B.v. - Management services to Westerbroek ... — Fabbro Invest B.V. (Management services, Westerbroek) Service • View the Kompass profile」（https://gb.kompass.com/c/fabbro-invest-b-v/nln3795288/・3回目）
+  - 「Fabbro Invest B.v. - to Westerbroek, Netherlands | Kompass — View the Kompass profile for Fabbro Invest B.V. to find its business activities, information, and contact details.」（https://us.kompass.com/c/fabbro-invest-b-v/nln3795288/・3回目）
+  - 「Fabbro Invest B.v. - Management services to Westerbroek ... — Activities - Fabbro Invest B.V. Producer Distributor Service providers View all detailed activities for Fabbro Invest B.V.」（https://hk.kompass.com/c/fabbro-invest-b-v/nln3795288/・3回目）
+  - 「Fabbro Invest Bv 73312274 - datocapital.nl — Oct 23, 2026 · Visits Fabbro Invest B.V. (Netherlands) Page visits ©2026 https://en.datocapital.com 2021-7 2025-1 2025-3 2025-5 0 1 2 3 4」（https://www.datocapital.nl/companies/Fabbro-Invest-Bv.html・3回目）
+  - 「Fabbro Invest B.v. - to Westerbroek, Netherlands | Kompass — View the Kompass profile for Fabbro Invest B.V. to find its business activities, information, and contact details.」（https://lb.kompass.com/en/c/fabbro-invest-b-v/nln3795288/・3回目）
+  - 「Fabbro Invest B.v. - to Westerbroek, Netherlands | KompassFabbro Invest B.V. | FMEAlles over Fabbro Invest B.V. Scheepswervenweg op Drimble.nlFabbro Invest B.v. - Westerbroek 9608 PD (Hoogezand ... - KompassFabbro Invest B.V. Westerbroek - Oozo.nl — Fabbro Invest B.V. (Management services, Westerbroek) Service • 9608 PD Westerbroek - Netherlands • Actief in Scheepsbouw Adres Fabbro Invest B.V. Sch」（https://gb.kompass.com/c/fabbro-invest-b-v/nln3795288/・3回目）
+  - 「Fabbro Invest B.V. | FME — Actief in Scheepsbouw Adres Fabbro Invest B.V. Scheepswervenweg 7 a 9 9608 PD Westerbroek Nederland Postadres Postbus 226 9600 AE Hoogezand Nederland Bezoek de website」（https://www.fme.nl/onze-leden/fabbro-invest-bv・3回目）
+  - 「Alles over Fabbro Invest B.V. Scheepswervenweg op Drimble.nl — Fabbro Invest B.V. is actief in de branche Concerndiensten binnen eigen concern. De onderneming is gevestigd op Scheepswervenweg te Westerbroek. Het bedrijf staat bij de kamer van koophandel ingeschreven onder kvk nummer 73312274. Fabbro Invest B.V. is gevestigd in Westerbroek Industriegebied in gemeente Midden-Groningen.」（https://drimble.nl/bedrijf/westerbroek/41364147/fabbro-invest-bv.html・3回目）
+  - 「Fabbro Invest B.v. - to Westerbroek, Netherlands | KompassCopywriting Case Studies | Krista Fabbro Copywriting — Krista ...10 Manufacturing Case Studies [Detailed Review] [2026] — Fabbro Invest B.V. (Management services, Westerbroek) Service • Dig into our detailed copywriting case studies that feature strategy, process, and measurable outcomes for founder-led D2C brands. Explore essential Manufac」（https://gb.kompass.com/c/fabbro-invest-b-v/nln3795288/・3回目）
+  - 「Fabbro Invest B.v. - to Westerbroek, Netherlands | KompassFabbro - Products, Competitors, Financials, Employees ...Fabbro Invest B.v. - to Westerbroek, Netherlands | KompassFabbro and Partners SA - FLD – Industry Ranking & Company Valu… — Fabbro Invest B.V. (Management services, Westerbroek) Service • About Fabbro Fabbro provides food, facility, and energy management services. It offers services s」（https://gb.kompass.com/c/fabbro-invest-b-v/nln3795288/・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## Fabheads Automation Private Limited
 - 公式URL：https://fabheads.com/（given）
@@ -118099,6 +118433,35 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）
 
+## Holland Innovative B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Premium plans starting from」（https://www.northdata.com/Holland+Innovative+B%C2%B7V%C2%B7,+Eindhoven/KVK+17187452・3回目）
+  - 「A dossier provides comprehensive company details as a PDF, together」（https://www.northdata.com/Holland+Innovative+B%C2%B7V%C2%B7,+Eindhoven/KVK+17187452・3回目）
+  - 「Initiating, participating, realizing and developing projects related to product, process and means of production development, the project management of these projects, as well as consultancy in the field of product, process, business, innovation and commercial development. The company may have as a secondary activity the occasional lending of personnel」（https://www.northdata.com/Holland+Innovative+B%C2%B7V%C2%B7,+Eindhoven/KVK+17187452・3回目）
+  - 「8 Apr 2024」（https://www.northdata.com/Holland+Innovative+B%C2%B7V%C2%B7,+Eindhoven/KVK+17187452・3回目）
+  - 「have errors, and is provided on an "as is" basis with no guarantees of」（https://www.northdata.com/Holland+Innovative+B%C2%B7V%C2%B7,+Eindhoven/KVK+17187452・3回目）
+  - 「Printing is only available to North Data premium service」（https://www.northdata.com/Holland+Innovative+B%C2%B7V%C2%B7,+Eindhoven/KVK+17187452・3回目）
+- 連絡先：
+  - 「Email notifications for new publications, people, addresses」（https://www.northdata.com/Holland+Innovative+B%C2%B7V%C2%B7,+Eindhoven/KVK+17187452・3回目）
+- 検索結果の抜粋：
+  - 「Holland Innovative B.V. Company Profile | Eindhoven, Noord ...Home - Hi Sportswww.hollandinnovative.nlHolland Innovative B.V. Company Profile | Enschede ... — Find company research, competitor information, contact details & financial data for Holland Innovative B.V. of Eindhoven, Noord-Brabant. Get the latest business insights from Dun & Bradstreet. Holland Innovative, the company behind Hi Sports」（https://www.dnb.com/business-directory/company-profiles.holland_innovative_bv.8cad329c101ddb1ef7f190a6a4e7659f.html・3回目）
+  - 「Holland Innovative B.V. Company Profile | Enschede ... — Find company research, competitor information, contact details & financial data for Holland Innovative B.V. of Enschede, Overijssel. Get the latest business insights from Dun & Bradstreet.」（https://www.dnb.com/business-directory/company-profiles.holland_innovative_bv.7df53d7ce69dcf27e24eed8fe75d8833.html・3回目）
+  - 「Holland Innovative B.V. Company Profile | Eindhoven, Noord ...About us - Holland InnovativeMeet the Team - Holland InnovativeHolland Innovative B.V. Company Profile | Enschede ...Why HI - Holland Innovative — Find company research, competitor information, contact details & financial data for Holland Innovative B.V. of Eindhoven, Noord-Brabant. Get the latest business insights from Dun & Bradstreet」（https://www.dnb.com/business-directory/company-profiles.holland_innovative_bv.8cad329c101ddb1ef7f190a6a4e7659f.html・3回目）
+  - 「Holland Innovative Information - RocketReachHolland Innovative B.V., Eindhoven, Netherlands, Kamer van ...Holland Innovative - Crunchbase Company Profile & FundingHolland Innovative Stock Price, Funding, Valuation, Revenue ...Holland Innovative B.V. Company Profile | Eindhoven, Noord ...Holland Innovative Bv 17187452 - datocapital.nl — Holland Innovative is a Business Consulting and Services, Educ」（https://rocketreach.co/holland-innovative-profile_b5cd5b1af42e0b37・3回目）
+  - 「Holland Innovative B.V., Eindhoven, Netherlands, Kamer van ... — Holland Innovative B.V., Eindhoven, Netherlands, Kamer van Koophandel 17187452: Financial information Corporate purpose Initiating, participating, realizing and developing projects related to product, process and means of production development, the project management of these projects, as well as consultancy in the field of product,」（https://www.northdata.com/Holland+Innovative+B·V·,+Eindhoven/KVK+17187452・3回目）
+  - 「Holland Innovative - Crunchbase Company Profile & FundingHolland Innovative Stock Price, Funding, Valuation, Revenue ...Holland Innovative B.V. Company Profile | Eindhoven, Noord ...Holland Innovative Bv 17187452 - datocapital.nl — Holland Innovative provides consulting services for project and business management. It offers a learning academy for professionals and entrepreneurs who wants to devel」（https://www.crunchbase.com/organization/holland-innovative・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+
 ## Homebreeze
 - 公式URL：https://www.homebreeze.ai/（given）
 - 採用・広告の製品：
@@ -125706,6 +126069,23 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
+
+## Industrieverband Härtetechnik – IHT
+- 公式URL：https://www.haertetechnik.org（given）
+- 採用・広告の製品：
+  - 「Energiepreise senken!」（https://haertetechnik.org/・1回目）
+- 連絡先：
+  - 「info@haertetechnik.org」（https://haertetechnik.org/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
 
 ## Indxo AI
 - 公式URL：https://indxo.ai/（given）
@@ -134785,6 +135165,33 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索13回）
 
+## KIS ZUID B.V.
+- 公式URL：https://kisgroup.nl/（given）
+- 採用・広告の製品：
+  - 「Primoteq Dienstverlening」（https://kisgroup.nl/・1回目）
+  - 「Al meer dan 35 jaar is KIS Group de toonaangevende speler in de hijs- en heftechniek. Met een team van meer dan 200 specialisten leveren wij maatwerkoplossingen die niet alleen voldoen aan de strengste veiligheidseisen, maar ook zorgen voor een efficiënte en betrouwbare productie.」（https://kisgroup.nl/・1回目）
+  - 「Bij KIS Group draait het om het creëren van waarde. Wij weten dat een onvoorziene stilstand of een inefficiënt onderhoudsproces niet alleen leidt tot hogere kosten, maar ook uw concurrentiepositie kan verzwakken.」（https://kisgroup.nl/・1回目）
+  - 「Bij KIS draait alles om rendement. We voorkomen uitval, voorspellen onderhoud en zorgen dat uw productie altijd blijft draaien.」（https://kisgroup.nl/・1回目）
+  - 「Geen one-size-fits-all. Wij analyseren uw proces en bouwen pas dan de oplossing die blijft werken.」（https://kisgroup.nl/・1回目）
+  - 「Direct resultaat? Geen probleem.」（https://kisgroup.nl/・1回目）
+  - 「Naast maatwerk leveren we beproefde standaardoplossingen die direct inzetbaar zijn.」（https://kisgroup.nl/・1回目）
+  - 「Wij ontwerpen, bouwen en moderniseren kranen die perfect aansluiten bij uw bedrijfsprocessen.」（https://kisgroup.nl/・1回目）
+  - 「Optimale prestaties en minimale stilstand dankzij slimme onderhoudsstrategieën en specialistische machinekennis.」（https://kisgroup.nl/・1回目）
+  - 「Kraanbouw Project Case EEW」（https://kisgroup.nl/・1回目）
+  - 「De grootste uitdaging was het installeren van de nieuwe kraanliggers zonder de productie stil te leggen.」（https://kisgroup.nl/・1回目）
+  - 「Kraanbouw Project Case SIF」（https://kisgroup.nl/・1回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）
+
 ## KITAGAWA EUROPE
 - 公式URL：https://kitagawa.global/（search:ddgs:yahoo:KITAGAWA EUROPE）
 - 採用・広告の製品：
@@ -135780,6 +136187,93 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）
+
+## KSC B.V.
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+
+## KS Project Logistics B.V.
+- 公式URL：https://www.ksindustries.com/（given）
+- 採用・広告の製品：
+  - 「KS Industries is een familiebedrijf dat bestaat uit een groep gespecialiseerde ondernemingen met bedenkers, makers, regelaars en bouwers. Van ontwerp en productie van stalen bouwdelen tot het uit handen nemen van volledige bouwprojecten: opdrachtgevers met ideeën en ambitieuze plannen helpen wij graag verder.」（https://www.ksindustries.com/・1回目）
+  - 「De mensen van KS denken en doen mee en realiseren samen met de klant de mooiste projecten en meest optimale bouwsystemen. Als familiebedrijf met ruim 50 jaar ervaring in hoogwaardige productietechniek, staalconstructie en systeembouw bundelen wij onze krachten, betrouwbaar en klantgericht:」（https://www.ksindustries.com/・1回目）
+  - 「Tailored products you really want.」（https://www.ksindustries.com/・1回目）
+  - 「Specialistisch maatwerk voor uw project, en」（https://www.ksindustries.com/・1回目）
+  - 「: dat is waar wij goed in zijn bij KS Parts and Components. Wij hebben uitgebreide kennis van constructies, toepassingsopties, materiaal-technische kennis en productietechnische mogelijkheden. U kunt altijd op ons rekenen.」（https://www.ksindustries.com/・1回目）
+  - 「Profiles you really want.」（https://www.ksindustries.com/・1回目）
+  - 「Stalen profielen maken die precies aansluiten bij uw wensen, én snel leveren: daar zijn wij erg goed in bij KS Profile. Van een standaard profiel in grote volumes tot een serie complexe profielen: wij ontwerpen, maken en leveren volledig volgens uw wensen. Snel, flexibel en voor de juiste prijs.」（https://www.ksindustries.com/・1回目）
+  - 「Bij KS Project Logistics bieden we naast transport en logistiek een goede planning en organisatie. En we denken met de klant mee voor een goede vracht en aflevering. Een eerlijke prijs en projectcontinuïteit staan bij ons altijd voorop. Wij verzorgen en ontzorgen op een slimme manier, van fabriek tot bouwplaats - wereldwijd.」（https://www.ksindustries.com/・1回目）
+  - 「KS Works is het recruitmentbureau waar talent en werk elkaar vinden. We werven en selecteren technisch, operationeel en commercieel talent. Wij zorgen dat de juiste matches worden gemaakt tussen de kandidaat, de functie en de organisatie. Via ons kan talent zich optimaal ontwikkelen.」（https://www.ksindustries.com/・1回目）
+  - 「Ethiopian Steel Profiling & Building Company (ESPBC) produceert koudgevormde profielen en ontwerpt en vervaardigt bouwsystemen en andere staalconstructies. ESPBC is sinds april 2024 onderdeel van KS Industries, en levert producten en diensten aan de Afrikaanse en Europese markt.」（https://www.ksindustries.com/・1回目）
+  - 「, die efficiëntie en opbrengst in agrivoltaïsche systemen maximaliseert. Het bedrijf produceert en installeert innovatieve montagesystemen voor zonneparken die optimaal gebruik van landbouwgrond mogelijk maken.」（https://www.ksindustries.com/・1回目）
+  - 「Transport en logistiek is onze business, maar bij ons is dat meer dan het vervoeren van producten van A naar B.」（https://www.ksprojectlogistics.com/・3回目）
+- 製造業の実績：
+  - 「. Met een scherpe focus op warehouses, solar industry en de construction industry. We verzorgen innovatieve en hoogwaardige systemen en constructies.」（https://www.ksindustries.com/・1回目）
+  - 「Specialistische gereedschappen, machine-ontwerp en machinebouw op maat gemaakt. Bij KS Manufacturing Technology kunnen we u uitstekend helpen met uw fabricage vraagstuk. Van research & development en engineering tot realisatie in ons hightech machinepark, tot aan de bouw van een volledige machine bij u op locatie.」（https://www.ksindustries.com/・1回目）
+- 連絡先：
+  - 「info@ksprojectlogistics.com」（https://www.ksprojectlogistics.com/・3回目）
+  - 「Email notifications for new publications, people, addresses」（https://www.northdata.com/KS+Project+Logistics+B%C2%B7V%C2%B7,+Moerdijk/KVK+20143052・3回目）
+- 検索結果の抜粋：
+  - 「KS Project Logistics — Contact KS Project Logistics B.V. Graanweg 17 4782 PP Moerdijk 31 (0)85 0830 700 info@ksprojectlogistics.com」（https://www.ksprojectlogistics.com/・3回目）
+  - 「Ks Project Logistics B.V. full company profile on Creditsafe — Ks Project Logistics B.V. operates within the Storage in distribution centres and other storage (not in tanks, cold stores, etc.) industry. It was incorporated in 2022. Its headquarters are located at Graanweg 17, 4782 PP, Moerdijk. The company number for Ks Project Logistics B.V. is 201430520002, with a safe number NL06056943.」（https://www.creditsafe.com/business-index/en-gb/company/ks-project-logistics-bv-nl06056943・3回目）
+  - 「KS Project Logistics B.V., Moerdijk, Netherlands - North Data — KS Project Logistics B.V., Moerdijk, Netherlands, Kamer van Koophandel 20143052: Network, Financial information The data on this page is generated by a fully automated algorithm. It may have errors, and is provided on an "as is" basis with no guarantees of completeness, accuracy, usefulness or timeliness.」（https://www.northdata.com/KS+Project+Logistics+B·V·,+Moerdijk/KVK+20143052・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+
+## KS Service Center B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Netherlands Company Registry : Registration number, adress, legal representatives and executives, filings ans records, proceedings and suits,...」（https://www.info-clipper.com/en/company/netherlands/ks-service-center-bv.nld6p8v10.html・3回目）
+  - 「You are currently viewing a placeholder content from」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「. To access the actual content, click the button below. Please note that doing so will share data with third-party providers.」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「Accept required service and unblock content」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「Productoffer - Sheets」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「KS Service Center introduces its latest product innovations in sustainable steel processing: low-CO₂ slit coil and high-quality steel sheets, tailored for modern industry needs.」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「Our steel products are ideal for use in solar energy projects, sustainable construction, and environmentally」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「Information on data processing can be found in our」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「You must load the content of」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「to submit the form. Please note that data will be exchanged with third-party providers.」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「Exclusive news about exhibitors, exhibition program, special shows and much more.」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「You must load the content」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+- 製造業の実績：
+  - 「Your appointment request will be sent to the manufacturer with your name and e-mail address. You will receive your appointment confirmation by e-mail from KS Service Center B.V..」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+- 規模・親会社：
+  - 「This business is part of a corporate group.」（https://www.info-clipper.com/en/company/netherlands/ks-service-center-bv.nld6p8v10.html・3回目）
+  - 「Hall plans, arrival & parking」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+- 連絡先：
+  - 「Your appointment request will be sent to the manufacturer with your name and e-mail address. You will receive your appointment confirmation by e-mail from KS Service Center B.V..」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+  - 「contact@ksservicecenter.com」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+- 検索結果の抜粋：
+  - 「KS Service Center BV - Company Profile and News - Bloomberg ... — Ks Service Center B.V. was founded in 2007. The company's line of business includes the marketing of semi-finished metal products.」（https://www.bloomberg.com/profile/company/2376267D:NA・3回目）
+  - 「KS Service Center B.V. Netherlands, Moerdijk | Info-clipper.com — Obtain information about KS Service Center B.V. : Get Dutch Registry information, check legal status, identify shareholders and directors, assess financial performance. Start here KYC, compliance and Due Diligence processes.」（https://www.info-clipper.com/en/company/netherlands/ks-service-center-bv.nld6p8v10.html・3回目）
+  - 「Ks Service Center B.v. - to Moerdijk, Netherlands | Kompass — KS Service Center B.V. (Antimony compounds, Moerdijk) Manufacturer Distributor • Importer Exporter 4782 SB Moerdijk - Netherlands •」（https://xk.kompass.com/c/ks-service-center-b-v/nl122320/・3回目）
+  - 「Exhibitor details of: KS Service Center B.V. — Jul 24, 2025 · At KS Service Center, sustainability is more than a trend – it's a responsibility. We supply low-CO₂ steel solutions that help our customers meet growing environmental standards and market demands.」（https://www.blechexpo-messe.de/en/Exhibitor-Index/79228-ks-service-center-b-v/・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## KTA SPINDLE TOOLING
 - 公式URL：https://www.ktaspindletoolings.com/（search:ddgs:google:KTA SPINDLE TOOLING）
@@ -136876,6 +137370,27 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部31頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部31頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部31頁・検索13回）
+
+## Kanon Loading Equipment B.V.
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「Kanon Loading Equipment B.v. Company Profile | UTLANDET ... — Find company research, competitor information, contact details & financial data for Kanon Loading Equipment B.v. of UTLANDET. Get the latest business insights from Dun & Bradstreet.」（https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html・3回目）
+  - 「Kanon Loading Equipment B.V. - LinkedIn — KANON Loading Equipment BV is a Netherlands-based first-class supplier on the international market for Marine, Rail and Road liquid transfer systems. KANON distinguishes itself by designing ...」（https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl・3回目）
+  - 「Kanon Loading Equipment B.V. Information - RocketReachKANON Loading Equipment - Overview, News & Similar companies ...Kanon Loading Equipment - Crunchbase Company Profile & FundingKanon Loading Equipment B.v. Company Profile | UTLANDET ...Kanon Liquid Handling Revenue, Funding & ValuationKanon Loading Equipment - 2026 Company Profile | The Company ...KANON LOADING EQUIPMENT BV : Chiffre d'affaires」（https://rocketreach.co/kanon-loading-equipment-bv-profile_b5d13692f42e4294・3回目）
+  - 「Kanon Loading Equipment - Crunchbase Company Profile & Funding — Kanon Loading Equipment B.V. specializes in the manufacturing of loading equipment such as Marine Loading Arms and bunkering solutions. The company caters to the oil and gas industry, providing equipment for marine, rail, and road liquid transfer companies. Their product range includes Marine Loading Arms, which offer a significant i」（https://www.crunchbase.com/organization/kanon-loading-equipment・3回目）
+  - 「Kanon Liquid Handling Revenue, Funding & Valuation — Kanon Liquid Handling Ltd supply, install and maintain liquid transfer systems for the process manufacturing industry. We are a sister company of Kanon Loading Equipment B.V. and a Main Distributor For Mann Tek Couplings.」（https://prospeo.io/c/kanon-liquid-handling-revenue・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
 
 ## Karl Schüssler GmbH & Co. KG
 - 公式URL：https://www.k-schuessler.de/（search:ddgs:google:Karl Schüssler GmbH & Co. KG）
@@ -139263,6 +139778,53 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部36頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像0件／外部36頁・検索12回）
 
+## Kompaflex
+- 公式URL：https://kompaflex.cz/（search:yahoo_jp:Ｋｏｍｐａｆｌｅｘ）
+- 採用・広告の製品：
+  - 「Odvádíme precizní práci」（https://kompaflex.cz/・1回目）
+  - 「Two gimbal multi-ply expansion joints DN 3200 and two lateral expansion joints DN 2235. One corner relief multi-ply expansion joint DN 3200, segmented version without T-piece. We provided the pipework constructor with the design drawings of the T-piece and the assembly plans to ensure that the end customer receives a tailored and complete module on site.」（https://kompaflex.cz/・1回目）
+  - 「Delivery of over 100 multi-ply expansion joints for a cryogenic magnet in Europe. Design, production, cleaning, testing and documentation of the expansion joints with DN 50 - DN 109.」（https://kompaflex.cz/・1回目）
+  - 「Pressure balanced / corner relief expansion joints」（https://kompaflex.cz/・1回目）
+  - 「Four multi-ply pressure balanced / corner relief expansion joints for a European provider of nitrogen-based products in the fertilizer and industrial chemical market.」（https://kompaflex.cz/・1回目）
+  - 「Single-ply axial expansion joints DN 100 - DN 129. The bellows are used for Ultra high vacuum environment. The bellows have been specially designed for low spring rates with ply thicknesses of 0.15 and 0.2mm, welded and tested at kompaflex in a dedicated clean area.」（https://kompaflex.cz/・1回目）
+  - 「We perform precision work」（https://kompaflex.com/en/・3回目）
+  - 「The Swiss company kompaflex, founded in 1981, specialized in the engineering and manufacture of expansion joints for a wide range of applications. Our solutions are characterized by precision and high-quality standards.」（https://kompaflex.com/en/・3回目）
+  - 「Precisely scheduled and delivered to perfectly match the turnaround timeline. Just three weeks after leaving our factory in Switzerland, the expansion joint was on the crane at the construction site in Germany and installed right on schedule.」（https://kompaflex.com/en/・3回目）
+  - 「Pressure-relieved exhaust steam expansion joint DN 1200」（https://kompaflex.com/en/・3回目）
+  - 「We have manufactured a tailor-made pressure relieved exhaust steam expansion joint with an integrated guiding tube and a weight of 2.7 ton for a European customer in the steam turbines and steam turbosets industry.」（https://kompaflex.com/en/・3回目）
+  - 「After another supplier delivered a rectangular expansion joint that developed defects shortly after installation, we provided a reliable solution for a steel plant in Europe. We supplied them with a high-quality, multi-ply rectangular expansion joint.」（https://kompaflex.com/en/・3回目）
+- 製造業の実績：
+  - 「Multi-ply axial expansion joint DN 600 for a manufacturer of pharmaceuticals based in Northern Europe.」（https://kompaflex.cz/・1回目）
+  - 「Four multi-ply pressure balanced / corner relief expansion joints for a European provider of nitrogen-based products in the fertilizer and industrial chemical market.」（https://kompaflex.cz/・1回目）
+  - 「Precisely scheduled and delivered to perfectly match the turnaround timeline. Just three weeks after leaving our factory in Switzerland, the expansion joint was on the crane at the construction site in Germany and installed right on schedule.」（https://kompaflex.com/en/・3回目）
+  - 「After another supplier delivered a rectangular expansion joint that developed defects shortly after installation, we provided a reliable solution for a steel plant in Europe. We supplied them with a high-quality, multi-ply rectangular expansion joint.」（https://kompaflex.com/en/・3回目）
+  - 「Expansion joints for a leading manufacturer in the wood-based materials industry. The expansion joints are used in the turbine exhaust steam piping system. The exhaust steam piping for a turbine was planned by a reputable engineering company. This collaboration guarantees that the system meets the highest standards of safety and efficiency.」（https://kompaflex.com/en/・3回目）
+  - 「Kompaflex Metallic Bellows Manufacturer | JRE」（https://www.jreltd.com/bellows.html・3回目）
+  - 「the leading specialized Metallic Bellows manufacturer in the world.」（https://www.jreltd.com/bellows.html・3回目）
+  - 「As the leading bellows manufacturer, Kompaflex ag’s approach is to provide a reliable and satisfactory customer service. Our innovative approach and expertise enable us to manufacture customised expansion joints, thus meeting our customers’ most stringent needs whatever the given pressure, temperature and media.」（https://www.jreltd.com/bellows.html・3回目）
+  - 「Kompaflex ag is one of the rare bellows manufacturers to be capable of offering unique designs.」（https://www.jreltd.com/bellows.html・3回目）
+  - 「Kompaflex is the only manufacturer able to master such technique.」（https://www.jreltd.com/bellows.html・3回目）
+  - 「A number of manufacturers offer large scale equipment’s to increase the production and yields. Kompaflex has understood this constant search for performance by manufacturing metallic expansion joints with up to 12 meter diameter.」（https://www.jreltd.com/bellows.html・3回目）
+  - 「Exakt terminiert und geliefert, damit die Kompensatoren in den Terminplan des geplanten Stillstandes passen. Nur drei Wochen nach der Abholung in unserem Werk in der Schweiz hing der Kompensator am Kran auf der Baustelle in Deutschland und wurde planmässig eingebaut.」（https://kompaflex.com/・3回目）
+- 規模・親会社：
+  - 「Acquisition of office and production property in Steinebrunn, Switzerland」（https://kompaflex.com/en/about-us/history/・3回目）
+- 検索結果の抜粋：
+  - 「kompaflex — kompaflex kompaflex https://kompaflex.com > ...」（https://kompaflex.com/en/・3回目）
+  - 「kompaflex Expansion Joints - LinkedIn — kompaflex Expansion Joints - LinkedIn LinkedIn Schweiz https://ch.linkedin.com > kompaflex-ag」（https://ch.linkedin.com/company/kompaflex-ag・3回目）
+  - 「Kompaflex Metallic Bellows Manufacturer - JRE Private Limited — Kompaflex Metallic Bellows Manufacturer - JRE Private Limited JRE Private Limited https://www.jreltd.com > bellows」（https://www.jreltd.com/bellows.html・3回目）
+  - 「kompaflex — kompaflex kompaflex https://kompaflex.com」（https://kompaflex.com/・3回目）
+  - 「Contact - kompaflex — Contact - kompaflex kompaflex https://kompaflex.com > contact」（https://kompaflex.com/en/contact/・3回目）
+  - 「History - kompaflex — History - kompaflex kompaflex https://kompaflex.com > history」（https://kompaflex.com/en/about-us/history/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索16回）
+
 ## Konfuzio
 - 公式URL：https://konfuzio.com（given）
 - 採用・広告の製品：
@@ -139306,6 +139868,28 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+
+## Koninklijke De Vries Scheepsbouw B.V.
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「Koninklijke de Vries Scheepsbouw BV - Company Profile and ... — Koninklijke de Vries Scheepsbouw B.V. was founded in 2007. The company's line of business includes building and repairing boats.」（https://www.bloomberg.com/profile/company/2377835D:NA・3回目）
+  - 「Koninklijke De Vries Scheepsbouw B.v. - to Aalsmeer ... - KompassKoninklijke De Vries Scheepsbouw B.V. | 0297 388 900 | AalsmeerSLOB | Welding for mega yachts - Fronius International — Koninklijke De Vries Scheepsbouw B.V. (Yachts and pleasure boats, Aalsmeer) Manufacturer • 1432 AC Aalsmeer - Netherlands • Meyers is het primaire contact bij Koninklijke De Vries Scheepsbouw B.V.. The Dutch shipyar」（https://gb.kompass.com/c/koninklijke-de-vries-scheepsbouw-b-v/nl130232/・3回目）
+  - 「Koninklijke De Vries Scheepsbouw B.V. | 0297 388 900 | Aalsmeer — Meyers is het primaire contact bij Koninklijke De Vries Scheepsbouw B.V..」（https://www.allebiz.nl/koninklijke-de-vries-scheepsbouw-b-v_1N-0297-388-900・3回目）
+  - 「Koninklijke De Vries Scheepsbouw Bv 34046776 - datocapital.nlhenk de vries - Koninklijke De Vries Scheepsbouw | LinkedInKoninklijke De Vries Scheepsbouw B.v. - to Aalsmeer ... - KompassSuperyacht Intelligence ConsultancyKoninklijke de Vries Scheepsbouw BV - Company Profile and ...Koninklijke De Vries Scheepsbouw - Superyacht GuideFeadship - De Vries Scheepsbouw Aalsmeer - Superyacht News — Koninkl」（https://www.datocapital.nl/companies/Koninklijke-De-Vries-Scheepsbouw-Bv.html・3回目）
+  - 「henk de vries - Koninklijke De Vries Scheepsbouw | LinkedInKoninklijke De Vries Scheepsbouw B.v. - to Aalsmeer ... - KompassSuperyacht Intelligence ConsultancyKoninklijke de Vries Scheepsbouw BV - Company Profile and ...Koninklijke De Vries Scheepsbouw - Superyacht GuideFeadship - De Vries Scheepsbouw Aalsmeer - Superyacht News — Ervaring: Koninklijke De Vries Scheepsbouw · Opleiding: Vrije Univer」（https://nl.linkedin.com/in/henk-de-vries-43154012・3回目）
+  - 「Koninklijke De Vries Scheepsbouw B.v. - to Aalsmeer ... - KompassSuperyacht Intelligence ConsultancyKoninklijke de Vries Scheepsbouw BV - Company Profile and ...Koninklijke De Vries Scheepsbouw - Superyacht GuideFeadship - De Vries Scheepsbouw Aalsmeer - Superyacht News — Koninklijke De Vries Scheepsbouw B.V. (Yachts and pleasure boats, Aalsmeer) Manufacturer • 1432 AC Aalsmeer - Netherlands • De 」（https://gb.kompass.com/c/koninklijke-de-vries-scheepsbouw-b-v/nl130232/・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）
 
 ## Koninklijke Gazelle N.V.
 - 公式URL：特定できず（not_found）
@@ -140265,6 +140849,29 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+
+## Kverneland Group Nieuw-Vennep B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Kverneland Group Nieuw-Vennep B.V. Company Profile: Financials, Valuation, and Growth | PrivCo」（https://system.privco.com/company/kverneland-group-nieuw-vennep-bv・3回目）
+  - 「Kverneland Group Nieuw-Vennep B.V. is a publicly-traded company that operates in the commercial products & office supplies industry. Kverneland Group Nieuw-Vennep B.V. was founded in 1966. Kverneland Group Nieuw-Vennep B.V. headquarters are located in Nieuw-Vennep, Netherlands.」（https://system.privco.com/company/kverneland-group-nieuw-vennep-bv・3回目）
+  - 「No AI Training or Automated Data Extraction.」（https://system.privco.com/company/kverneland-group-nieuw-vennep-bv・3回目）
+  - 「Use of this page or any content or data made available by PrivCo for scraping, crawling, indexing, caching, extracting, copying, reproducing, storing, or for training or developing any artificial intelligence or machine learning system is strictly prohibited without prior written consent. All access to and use of this page and PrivCo's services are subject to the PrivCo Terms of Use:」（https://system.privco.com/company/kverneland-group-nieuw-vennep-bv・3回目）
+  - 「https://www.privco.com/terms-of-use」（https://system.privco.com/company/kverneland-group-nieuw-vennep-bv・3回目）
+- 検索結果の抜粋：
+  - 「Kverneland Group Nieuw-Vennep B.V. | LinkedIn — Kverneland Group Nieuw-Vennep B.V. | 639 followers on LinkedIn. Kverneland Group Nieuw-Vennep B.V. is a machinery company based out of Hoofdweg 1278, NIEUW-VENNEP, Netherlands.」（https://www.linkedin.com/company/kverneland-group-nieuw-vennep-b.v.・3回目）
+  - 「Kverneland Group Nieuw-Vennep B.V. Company Profile ... — Kverneland Group Nieuw-Vennep B.V. is a publicly-traded company that operates in the commercial products & office supplies industry. Kverneland Group Nieuw-Vennep B.V. was founded in 1966. Kverneland Group Nieuw-Vennep B.V. headquarters are located in Nieuw-Vennep, Netherlands.」（https://system.privco.com/company/kverneland-group-nieuw-vennep-bv・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
 
 ## Kyrall GmbH
 - 公式URL：https://www.kyrall.com（given）
@@ -150677,6 +151284,44 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）
 
+## Lödige Benelux B.V.
+- 公式URL：https://www.lodige.nl（given）
+- 採用・広告の製品：
+  - 「Heeft u vragen over onze diensten, producten of ons bedrijf, aarzel dan niet om」（https://www.lodige.nl/・1回目）
+  - 「Breng je bestaande liften naar betrouwbare prestaties」（https://www.lodige.nl/・1回目）
+  - 「Former UK sales lead now responsible for the business in Great Britain and Ireland – predecessor Michael Baul takes on a new role within the group」（https://www.lodige.nl/・1回目）
+  - 「Bij Lödige Industries draait het niet alleen om projecten, maar ook om hoe we samenwerken – en wat we samen bereiken.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Elke dag brengt nieuwe uitdagingen met zich mee. Maar dat is precies wat het werk zo boeiend maakt. Werk moet prettig aanvoelen – als een plek waar je een bijdrage kunt leveren, nieuwe dingen kunt leren en samen oplossingen kunt vinden. We vieren successen samen en gaan uitdagingen samen aan.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Carrièremogelijkheden voor professionals」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Wanneer kwaliteit onze hoogste prioriteit is.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Wanneer expertise en voortdurende professionele ontwikkeling de basis vormen.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Wij vertrouwen op expertise, ervaring en voortdurende professionele ontwikkeling. Bij Lödige Industries werk je aan uitdagende projecten en ontwikkel je je zowel professioneel als persoonlijk.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「De nieuwe Lödige Campus in Paderborn belichaamt precies dat: een werkomgeving waar innovatie elke dag in de praktijk wordt gebracht. Hier worden nieuwe technologieën ontwikkeld, ideeën verfijnd en samen brengen we ze tot leven.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Maar voor ons betekent innovatie nog meer: oplossingen ontwikkelen die onze klanten echt helpen. Duurzamer nadenken over productie. En internationaal aanwezig zijn waar onze klanten ons nodig hebben – waar ter wereld dan ook.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Van innovatieve producten tot een moderne werkomgeving en duurzame productie – ontdek meer over de onderwerpen die bij u passen.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+- 規模・親会社：
+  - 「Carrièremogelijkheden」（https://www.lodige.nl/・1回目）
+  - 「Carrière bij Lödige Industries」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「CARRIÈRE BIJ LÖDIGE INDUSTRIES.」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Carrièremogelijkheden voor professionals」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「Carrière voor starters」（https://www.lodige.nl/bedrijf/over-ons/carriere/・1回目）
+  - 「For customers, partners and employees, the existing company structure remains in place. Both companies will continue to trade under their current names, and locations and contacts remain unchanged. Northern Elevator Limited has been part of Lödige (United Kingdom) Limited since 2022. Together, the companies serve their customers from Staines-upon-Thames, Leeds, Newcastle and Dublin.」（https://www.lodige.nl/bedrijf/over-ons/nieuws/newsdetail/dave-welford-takes-over-as-managing-director-of-loedige-industries-uk-companies/・1回目）
+  - 「Carrière bij Lödige Industries」（https://www.lodige.nl/bedrijf/over-ons/carrieres-old/verhalen-van-medewerkers-bij-loedige-industries/・1回目）
+  - 「Standaard jaarrekeningen」（https://companyinfo.nl/organisatieprofiel/vervaardiging-van-hijs-hef-en-transportwerktuigen/lodige-benelux-b-v-s-hertogenbosch-16040530-000017924103・3回目）
+- 連絡先：
+  - 「of stuur een e-mail naar:」（https://www.lodige.nl/・1回目）
+- 検索結果の抜粋：
+  - 「Lödige Benelux B.V. | Company.info — Bekijk bedrijfsinformatie over Lödige Benelux B.V. (16040530-000017924103) in 's-Hertogenbosch, sector 28220 - Vervaardiging van hijs-, hef- en transportwerktuigen.」（https://companyinfo.nl/organisatieprofiel/vervaardiging-van-hijs-hef-en-transportwerktuigen/lodige-benelux-b-v-s-hertogenbosch-16040530-000017924103・3回目）
+- 創業年度：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+- 株主：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+- 料金：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索12回）
+
 ## LİVMAK MAKİNE MÜHENDİSLİK İTH. İHR. SAN. VE TİC. LTD. ŞTİ.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -156566,6 +157211,42 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+
+## Machinefabriek Dekens B.V.
+- 公式URL：https://www.machinefabriekdekens.nl/（search:ddgs:google:Machinefabriek Dekens B.V.）
+- 連絡先：info@dekensgroep.nl（https://dekensgroep.nl/・3回目）
+- 採用・広告の製品：
+  - 「Specialist in metaalbewerking en CNC-precisie」（https://www.machinefabriekdekens.nl/・1回目）
+  - 「Door de nauwe samenwerking met Dekens Metaalgieterijen B.V. bieden wij een volledig productieproces onder één dak– van ontwerptekening of gietwerk tot en met de volledige nabewerking van onderdelen. Deze integrale aanpak zorgt voor korte lijnen, optimale controle over de kwaliteit en maximale efficiëntie.」（https://www.machinefabriekdekens.nl/・1回目）
+  - 「Wij beschikken over 5-assige simultaanmachines waarmee complexe vormen en toleranties met hoge precisie kunnen worden gerealiseerd. Dankzij onze flexibele productiestructuur kunnen wij zowel enkelstuks als serieproductie efficiënt uitvoeren — altijd met dezelfde hoge kwaliteitsstandaard.」（https://www.machinefabriekdekens.nl/・1回目）
+  - 「Precisiebewerking van staal, RVS, aluminium en non-ferro metalen」（https://www.machinefabriekdekens.nl/・1回目）
+  - 「Een goed gebalanceerd onderdeel is essentieel voor de levensduur en prestaties van machines. Onbalans kan trillingen, geluidsoverlast en voortijdige slijtage veroorzaken. Met onze geavanceerde apparatuur brengen wij roterende onderdelen— zoals assen, waaiers, rotoren en koppelingen — weer perfect in balans.」（https://www.machinefabriekdekens.nl/・1回目）
+  - 「Onze ervaren technici beschikken over de kennis en middelen om zowel kleine precisieonderdelen als grote, zware machinecomponenten nauwkeurig te balanceren.」（https://www.machinefabriekdekens.nl/・1回目）
+  - 「Sinds 2025 draagt Dekens Groep B.V., waar Machinefabriek Dekens B.V. onderdeel van is, met trots het predicaat」（https://www.machinefabriekdekens.nl/・1回目）
+  - 「Of het nu gaat om CNC frezen, draaien, balanceren of complete nabewerkingsprojecten, wij zorgen voor een resultaat dat voldoet aan de hoogste normen.」（https://www.machinefabriekdekens.nl/・1回目）
+  - 「Machinefabriek Dekens B.V. full company profile on Creditsafe」（https://www.creditsafe.com/business-index/en-gb/company/machinefabriek-dekens-bv-nl00071836・3回目）
+  - 「Private Limited Liability Company (Bv) With Ordinary Structure」（https://www.creditsafe.com/business-index/en-gb/company/machinefabriek-dekens-bv-nl00071836・3回目）
+  - 「Pre-Tax Profit (Total Profit):」（https://www.creditsafe.com/business-index/en-gb/company/machinefabriek-dekens-bv-nl00071836・3回目）
+  - 「Adverse payment profiles」（https://www.creditsafe.com/business-index/en-gb/company/machinefabriek-dekens-bv-nl00071836・3回目）
+- 連絡先：
+  - 「Email: info@dekensgroep.nl」（https://dekensgroep.nl/・3回目）
+- 検索結果の抜粋：
+  - 「Machinefabriek Dekens - Home — Welkom bij Machinefabriek Dekens B.V. Specialist in metaalbewerking en CNC-precisie Machinefabriek Dekens B.V.is een jong en dynamisch metaalbewerkingsbedrijf met een sterke focus op kwaliteit en innovatie. Wij zijn ISO 9001:2015-gecertificeerden maken samen met Dekens Metaalgieterijen B.V. deel uit van de Dekens Groep B.V.in Sappemeer. Onze kracht ligt in CNC- en co」（https://www.machinefabriekdekens.nl/・3回目）
+  - 「Machinefabriek Dekens B.V. full company profile on Creditsafe — Machinefabriek Dekens B.V. operates within the Manufacture of various machines for general use industry. It was incorporated in 2008. Its headquarters are located at De Vosholen 101, 9611 TE, Sappemeer. The company number for Machinefabriek Dekens B.V. is 1138616, with a safe number NL00071836.」（https://www.creditsafe.com/business-index/en-gb/company/machinefabriek-dekens-bv-nl00071836・3回目）
+  - 「Machinefabriek Tieskens B.V. Company Profile | Deventer ...Portaal van de Dekens GroepMachinefabriek Dekens B.V. - De Vosholen 101, 9611 TE… - CyboMachinefabriek Dekens B.v. - Sappemeer 9611 TE (Hoogezand ... — Find company research, competitor information, contact details & financial data for Machinefabriek Tieskens B.V. of Deventer, Overijssel. Get the latest business insights from Dun & Bradstr」（https://www.dnb.com/business-directory/company-profiles.machinefabriek_tieskens_bv.54c75ee5d63d471820cdda0ce7da3387.html・3回目）
+  - 「Portaal van de Dekens Groep — Machinefabriek Dekens B.V. de Vosholen 101 9611TE - Sappemeer Tel: 0598 - 38 21 02 Email: info@dekensgroep.nl Website: www.machinefabriekdekens.nl KvK: 01138616 BTW ...」（https://dekensgroep.nl/・3回目）
+  - 「Machinefabriek Dekens B.V. - De Vosholen 101, 9611 TE… - Cybo — Machinefabriek Dekens B.V. Sappemeer postal code 9611 TE. See Google profile, Phone, Email, Website and more for this business. Review on Cybo.」（https://www.cybo.com/NL-biz/machinefabriek-dekens-b-v・3回目）
+  - 「Machinefabriek Dekens - Kwaliteitszorg — Kwaliteitszorg Precisie tot in de kleinste details Bij Machinefabriek Dekens B.V. staat kwaliteit centraal in elk onderdeel van ons werk. Van de eerste bewerking tot de laatste controle geldt één uitgangspunt: alleen producten die volledig voldoen aan de specificaties van onze klanten verlaten onze fabriek. Deze kwaliteitsfilosofie vormt de kern van ons ISO」（https://www.machinefabriekdekens.nl/Kwaliteitszorg・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索13回）
 
 ## Madkudu
 - 公式URL：https://www.madkudu.com（given）
@@ -181308,6 +181989,39 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 従業員数：記載なし（3回確認済み：公式12頁／PDF・画像2件／外部29頁・検索12回）
 - 料金：記載なし（3回確認済み：公式12頁／PDF・画像2件／外部29頁・検索12回）
 
+## Odink & Koenderink Nederland B.V.
+- 公式URL：https://www.odink-koenderink.com（given）
+- 採用・広告の製品：
+  - 「Met Odink & Koenderink houd je tempo in kritische energie- en infraprojecten. Modulaire, prefab laagspanningsoplossingen, die je snel en veilig monteert, met consistente kwaliteit en stabiele levering op schaal.」（https://www.odink-koenderink.com/・1回目）
+  - 「Als netbeheerder, industriële klant of spoorbeheerder wil je snel aansluiten zonder verrassingen. Met onze modulaire prefab laagspanningsoplossingen verkort je montagetijd op locatie en verlaag je personele inzet. Je krijgt een oplossing die veilig is, eenvoudig te installeren en stabiel leverbaar. Ook bij hogere volumes.」（https://www.odink-koenderink.com/・1回目）
+  - 「In samenwerking met alle partijen in de keten vernieuwen we door kennis, kunde en praktijkervaring te delen. Zo creëren we effectieve en veilige oplossingen die snel en eenvoudig zijn te monteren.」（https://www.odink-koenderink.com/・1回目）
+  - 「Elke oplossing doorloopt een vaste test- en vrijgaveprocedure en voldoet aan de relevante normen. Je krijgt traceerbare documentatie en voorspelbare prestaties in omgevingen waar uitval geen optie is.」（https://www.odink-koenderink.com/・1回目）
+  - 「Voor jouw netbeheer-, railinfra- of openbare verlichtingsproject heb je één ding nodig: oplossingen die het gewoon doen. Odink & Koenderink is jouw leverancier en one stop shop-partner voor geteste, prefab en modulaire laagspanningsoplossingen, plug-and-play en eenvoudig te installeren.」（https://www.odink-koenderink.com/・1回目）
+  - 「Ontdek hoe onze modulaire, prefab laagspanningsoplossingen arbeid op locatie verminderen, projecten verslimmen en de uitvoering van energie- en infraprojecten merkbaar versnellen.」（https://www.odink-koenderink.com/・1回目）
+  - 「Bekijk alle projecten」（https://www.odink-koenderink.com/・1回目）
+  - 「Een veiliger en efficiënter spoorwegnet met condensatorbankkasten voor ProRail」（https://www.odink-koenderink.com/・1回目）
+  - 「Bij Odink & Koenderink draait het om eigenaarschap en doen wat je belooft. In nuchtere, multidisciplinaire teams heb je invloed op ontwerp, voorbereiding en oplevering. Samen bedenk je slimme oplossingen en zorg je voor een tijdige realisatie van projecten, volgens de afgesproken kwaliteitsnormen.」（https://www.odink-koenderink.com/・1回目）
+  - 「Je werkt aan kritische infra- en energieprojecten die impact hebben op de continuïteit van de omgeving. Je krijgt vrijheid, vertrouwen en support. Met humor waar het kan en scherpte waar het moet.」（https://www.odink-koenderink.com/・1回目）
+  - 「ABB en de Staka Groep hebben overeenstemming bereikt over de verkoop van een substantieel deel van de productie activiteiten van Odink & Koenderink B.V. in Haaksbergen. De verkoop zal naar verwachting in het eerste kwartaal van 2020 worden afgerond.」（https://staka-schakelkasten.nl/over-ons/blog/staka-groep-koopt-deel-van-abbs-schakelkasten-business-in-haaksbergen・3回目）
+  - 「Koenderink produceert schakelkasten en elektronische componenten voor de elektrische infrastructuur. Vanaf juni 2018 was Odink & Koenderink onderdeel van ABB, een Zweeds-Zwitserse multinational waarvan het hoofdkantoor gevestigd is in Zürich, Zwitserland.」（https://staka-schakelkasten.nl/over-ons/blog/staka-groep-koopt-deel-van-abbs-schakelkasten-business-in-haaksbergen・3回目）
+- 検索結果の抜粋：
+  - 「Ryan Ordelmans - Odink & Koenderink Nederland B.V. — Ryan Ordelmans - Odink & Koenderink Nederland B.V. The Org https://theorg.com > ryan-ordelmans」（https://theorg.com/org/odink-koenderink-nederland-b-v/person/ryan-ordelmans・3回目）
+  - 「Odink & Koenderink Nederland B.V. | Haaksbergen - Facebook — Odink & Koenderink Nederland B.V. | Haaksbergen - Facebook Facebook https://www.facebook.com > ... > Industrial Company」（https://www.facebook.com/odinkkoenderink/・3回目）
+  - 「Odink & Koenderink Nederland B.V. - LinkedIn — Odink & Koenderink Nederland B.V. - LinkedIn LinkedIn https://nl.linkedin.com > company」（https://nl.linkedin.com/company/odink-koenderink・3回目）
+  - 「Odink & Koenderink Nederland B.V. - Stichting OVLNL — Odink & Koenderink Nederland B.V. - Stichting OVLNL OVLNL https://ovlnl.nl > rubrieken > 1085-od...」（https://ovlnl.nl/rubrieken/richtlijnen-en-regelgeving/1085-odink-koenderink-nederland-b-v・3回目）
+  - 「Odink & Koenderink Nederland B.V. - FME — Odink & Koenderink Nederland B.V. - FME fme.nl https://www.fme.nl > Onze leden」（https://www.fme.nl/onze-leden/odink-koenderink-nederland-bv・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
+
 ## Odwen
 - 公式URL：https://odwen.co.in/（given）
 - 創業年度：Founded：2021（https://startupintros.com/orgs/odwen・3回目）
@@ -186758,6 +187472,59 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索13回）
 
+## PCE Instruments
+- 公式URL：https://www.industrial-needs.com/（search:ddgs:google:PCE Instruments）
+- 採用・広告の製品：
+  - 「PCE Instruments is a manufacturer and seller who supplies a full range of test equipment. These are mainly test meters which are developed, produced and sold under our own label "PCE Instruments ®". Customers profit from PCE´s triple competence as developer, manufacturer and sales company.」（https://www.industrial-needs.com/・1回目）
+  - 「PCE also participates in instrument development projects with governmental institutions and private companies for special types of sensors, meters and automation equipment.」（https://www.industrial-needs.com/・1回目）
+  - 「 PCE Iberica S.L. - supports SAGCR (Astronomy and Geo Society of Ciudad Real) through test equipment donations which are appropriate for working conditions in very extreme climates.」（https://www.industrial-needs.com/・1回目）
+  - 「You prefer to order by」（https://www.industrial-needs.com/・1回目）
+  - 「Hampshire, UK」（https://www.industrial-needs.com/・1回目）
+  - 「is represented at various exhibitions.」（https://www.industrial-needs.com/・1回目）
+  - 「PCE Videos show various test equipment,」（https://www.industrial-needs.com/・1回目）
+  - 「laboratory equipment and controls in practical use (for environmental, industrial,」（https://www.industrial-needs.com/・1回目）
+  - 「laboratory measurement and R & D projects) as well as a wide range of scales and balances equipment, do not hesitate to contact us.」（https://www.industrial-needs.com/・1回目）
+  - 「To watch all videos click」（https://www.industrial-needs.com/・1回目）
+  - 「breaking news on products and R&D projects.」（https://www.industrial-needs.com/・1回目）
+  - 「view the industrial catalog: Very easy to navigate. The product line is well organized by product groups.」（https://www.industrial-needs.com/・1回目）
+- 製造業の実績：
+  - 「Test Equipment Manufacturer and Supplier | PCE Instruments」（https://www.industrial-needs.com/・1回目）
+  - 「PCE Instruments is a manufacturer and seller who supplies a full range of test equipment. These are mainly test meters which are developed, produced and sold under our own label "PCE Instruments ®". Customers profit from PCE´s triple competence as developer, manufacturer and sales company.」（https://www.industrial-needs.com/・1回目）
+  - 「laboratory equipment and controls in practical use (for environmental, industrial,」（https://www.industrial-needs.com/・1回目）
+  - 「lots of valuable information, PCE's new industrial test equipment catalog contains decades」（https://www.industrial-needs.com/・1回目）
+  - 「view the industrial catalog: Very easy to navigate. The product line is well organized by product groups.」（https://www.industrial-needs.com/・1回目）
+  - 「Development, manufacturing and sales of test equipment, laboratory equipment, control and weighing equipment mainly for commercial and industrial customers.」（https://www.industrial-needs.com/about.htm・1回目）
+  - 「Education, Industrial, Others」（https://www.verifiedmarketreports.com/ja/product/measuring-instruments-market/・3回目）
+  - 「Positioned as a premium provider, ABB focuses on industrial automation and smart measurement solutions. Its strategic emphasis on digitalization, including IoT-enabled devices, aims to capture Industry 4.0 opportunities. ABB は、次世代のセンサーと制御システムを開発するための研究開発に多額の投資を行っており、技術的リーダーシップと広範なグローバル サービス ネットワークを通じて競争力を維持しています」（https://www.verifiedmarketreports.com/ja/product/measuring-instruments-market/・3回目）
+  - 「- Conversational Commerce for Industrial Parts」（https://jp.raptorsupplies.com/b/pce-instruments?srsltid=AY6E962YnDef8vzoGOe6thWPtrkAW2wGpUEwKO1QPYbQWjstv3vNCzua・3回目）
+- 再販・ホワイトラベル：
+  - 「The most critical regional trend to watch is the increasing involvement of international development agencies and private investors in deploying measurement infrastructure to support sustainable development goals.」（https://www.verifiedmarketreports.com/ja/product/measuring-instruments-market/・3回目）
+- 日本の担い手：
+  - 「North America (U.S, Canada, Mexico), Europe (Germany, United Kingdom, France), Asia-Pacific (China, Japan, South Korea, India), Middle-East (Saudi Arabia, UAE, Kuwait, Qatar).」（https://www.verifiedmarketreports.com/ja/product/measuring-instruments-market/・3回目）
+  - 「PCE INSTRUMENTS | Japan」（https://jp.raptorsupplies.com/b/pce-instruments?srsltid=AY6E962YnDef8vzoGOe6thWPtrkAW2wGpUEwKO1QPYbQWjstv3vNCzua・3回目）
+- 連絡先：
+  - 「laboratory measurement and R & D projects) as well as a wide range of scales and balances equipment, do not hesitate to contact us.」（https://www.industrial-needs.com/・1回目）
+- 検索結果の抜粋：
+  - 「PCE INSTRUMENTS | Japan — PCE INSTRUMENTS | Japan Raptor Supplies Japan https://jp.raptorsupplies.com > 数字 - P」（https://jp.raptorsupplies.com/b/pce-instruments?srsltid=AY6E962YnDef8vzoGOe6thWPtrkAW2wGpUEwKO1QPYbQWjstv3vNCzua・3回目）
+  - 「Industrial Measurement Products and Solutions — Industrial Measurement Products and Solutions PCE Instruments https://www.pce-instruments.com > ...」（https://www.pce-instruments.com/f/t/us/main.htm・3回目）
+  - 「PCE Instruments / PCE Americas, Inc. - LinkedIn — PCE Instruments / PCE Americas, Inc. - LinkedIn LinkedIn https://www.linkedin.com > company」（https://www.linkedin.com/company/pce-americas-inc・3回目）
+  - 「PCE Instruments - Select Science — PCE Instruments - Select Science SelectScience https://www.selectscience.net > pce-in...」（https://www.selectscience.net/company/pce-instruments・3回目）
+  - 「PCE Instruments : Test Equipment Manufacturer and Supplier — PCE Instruments : Test Equipment Manufacturer and Supplier industrial-needs.com https://www.industrial-needs.com」（https://www.industrial-needs.com/・3回目）
+  - 「Sustainability - PCE Instruments — Sustainability - PCE Instruments industrial-needs.com https://www.industrial-needs.com > su...」（https://www.industrial-needs.com/sustainability.htm・3回目）
+  - 「company-presentation- pce - instruments .pdf — company-presentation- pce - instruments .pdf PCE Instruments PDF https://www.pce-instruments.com > english > media」（https://www.pce-instruments.com/f/english/media/company-presentation-pce-instruments.pdf・3回目）
+  - 「PCE Instruments manufactures and supplies laboratory test ... — PCE Instruments manufactures and supplies laboratory test ... Pharmaceutical Technology https://www.pharmaceutical-technology.com > ...」（https://www.pharmaceutical-technology.com/contractors/lab_equip/pce-instruments-uk/・3回目）
+  - 「Corporate Information | PCE Instruments — Corporate Information | PCE Instruments PCE Instruments https://www.pce-instruments.com > br...」（https://www.pce-instruments.com/f/t/us/brand-info.htm・3回目）
+  - 「PCE Instruments - Overview, News & Similar companies — PCE Instruments - Overview, News & Similar companies ZoomInfo https://www.zoominfo.com > pce-inst...」（https://www.zoominfo.com/c/pce-instruments-co/348073590・3回目）
+  - 「PCE Instruments acquires long- established company A & P ... — PCE Instruments acquires long- established company A & P ... pressebox.com https://www.pressebox.com > boxid」（https://www.pressebox.com/pressrelease/pce-deutschland-gmbh/pce-instruments-acquires-long-established-company-a-p-instruments-gmbh/boxid/1234079・3回目）
+  - 「PCE INSTRUMENTS INDIA PRIVATE LIMITED - Tracxn — PCE INSTRUMENTS INDIA PRIVATE LIMITED - Tracxn Tracxn https://tracxn.com > ... > India」（https://tracxn.com/d/legal-entities/india/pce-instruments-india-private-limited/__iKWQIWK1GDt9b2-S_Rj8Lr5N4hXvYnWMLz8wHUf7EF0・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像1件／外部28頁・検索13回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像1件／外部28頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像1件／外部28頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像1件／外部28頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像1件／外部28頁・検索13回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像1件／外部28頁・検索13回）
+- 規模・親会社：記載なし（3回確認済み：公式3頁／PDF・画像1件／外部28頁・検索13回）
+
 ## PEISELER
 - 公式URL：http://www.peiseler.de（given）
 - 採用・広告の製品：
@@ -187090,6 +187857,27 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部29頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部29頁・検索13回）
 
+## PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/katilimci-listesi/perpa-makina-endustri-sanayi-ve-ticltdsti-109761-2768・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/product-detail/brand/perpa-makina-endustri-sanayi-ve-ticltdsti・3回目）
+- 検索結果の抜粋：
+  - 「PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. — Perpa Makina, with headquarters in Istanbul, provides leading technology solutions and applications for the cnc machine tool industry. As one of the leading local dealer in machine tool industry in its region, they have developed many innovative applications and turn key solutions over the decades for their customers in metal machining industry.」（https://www.maktekfuari.com/en/brand/perpa-makina-endustri-sanayi-ve-ticltdsti・3回目）
+  - 「PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. — Perpa Makina, with headquarters in Istanbul, provides leading technology solutions and applications for the cnc machine tool industry. As one of the leading local dealer in machine tool industry in its region, they have developed many innovative applications and turn key solutions over the decades for their customers in metal machining industry.」（https://www.maktekfuari.com/en/katilimci-listesi/perpa-makina-endustri-sanayi-ve-ticltdsti-109761-2768・3回目）
+  - 「PERPA MAKİNA ENDÜSTRİ SANAYİ VE TİC.LTD.ŞTİ. — As one of the leading local dealer in machine tool industry in its region, they have developed many innovative applications and turn key solutions over the decades for their customers in metal machining industry.」（https://www.maktekfuari.com/en/product-detail/brand/perpa-makina-endustri-sanayi-ve-ticltdsti・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
 ## PERS-GROUP
 - 公式URL：https://www.pers-group.com（given）
 - 検索結果の抜粋：
@@ -187272,6 +188060,56 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+
+## PLATIT AG
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「. Based on our know-how, we use these technologies for different applications and can also integrate them in hybrid processes.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「for coating processes. These complete solutions include all upstream and downstream process steps of hard coating such as」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「. This make our systems ideal for seamless integration into your tool manufacturing and regrinding process.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「, to watch this video.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「Behind the scenes at PLATIT: this video takes you inside PLATIT, showcasing our technology, our global impact with over 650 installed systems, and the vision that keeps us moving forward.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「A special thank you to the Swiss Venture Club for making this video possible as part of the Prix SVC Espace Mittelland.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「. We have a comprehensive understanding of the manufacturing, preparation, and regrinding of tools. We develop optimized solution packages for you that can be seamlessly integrated into your existing manufacturing process.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「Flexibility enables faster response to market demands. That is why both our business model, and our products are flexible.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「. The coating units are suitable for developing customized coatings, allowing you to stand out from competitors in the market and create your own brand image. Our custom coating solutions division provides the necessary flexibility to develop tailor-made PVD units that offer solutions to every individual challenge.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「as well as our partners for upstream and downstream processes. As our customer, you also benefit from the advantages of our network, which brings together supply and demand for tool manufacturers, regrinders and PVD coating centers.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「As a premium provider, we help our customers with customer acquisition. With our know-how, we provide support from sampling to the adaptation of coatings and continuously develop them further. The best part: PLATIT itself does not offer job coating – so we are never in competition with your business model.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「We are proud to serve the best customers」（https://www.platit.com/en/about-us/about-platit/・3回目）
+- 製造業の実績：
+  - 「A leading manufacturer of high-tech PVD and PECVD coating units for your tools and components」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「. This make our systems ideal for seamless integration into your tool manufacturing and regrinding process.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「. We have a comprehensive understanding of the manufacturing, preparation, and regrinding of tools. We develop optimized solution packages for you that can be seamlessly integrated into your existing manufacturing process.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「as well as our partners for upstream and downstream processes. As our customer, you also benefit from the advantages of our network, which brings together supply and demand for tool manufacturers, regrinders and PVD coating centers.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「. Platit is a Swiss company that manufactures coating equipment for the manufacturing cutting tool industry and has 465 installations on 38 countries. PVD coatings are typically applied to cutting tools – such as drills, hobs or end-mills, molds and dies, and machine components.」（https://en.pointr.com/2018/04/customer-showcase-platit-ag/・3回目）
+- 再販・ホワイトラベル：
+  - 「. The coating units are suitable for developing customized coatings, allowing you to stand out from competitors in the market and create your own brand image. Our custom coating solutions division provides the necessary flexibility to develop tailor-made PVD units that offer solutions to every individual challenge.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+- 規模・親会社：
+  - 「A special thank you to the Swiss Venture Club for making this video possible as part of the Prix SVC Espace Mittelland.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「As a premium provider, we help our customers with customer acquisition. With our know-how, we provide support from sampling to the adaptation of coatings and continuously develop them further. The best part: PLATIT itself does not offer job coating – so we are never in competition with your business model.」（https://www.platit.com/en/about-us/about-platit/・3回目）
+  - 「The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.」（https://en.pointr.com/2018/04/customer-showcase-platit-ag/・3回目）
+  - 「The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.」（https://en.pointr.com/2018/04/customer-showcase-platit-ag/・3回目）
+- 検索結果の抜粋：
+  - 「PLATIT - Wikipedia — Platit AG is a Swiss company that manufactures and markets coating equipment for the manufacturing cutting tool industry. Platit was founded by the Blösch group in 1993 .The company’s headquarters are located in Selzach, Switzerland. [1]」（https://en.wikipedia.org/wiki/PLATIT・3回目）
+  - 「PLATIT AG: The Swiss technology leader in PVD coatings — Behind the scenes at PLATIT: this video takes you inside PLATIT, showcasing our technology, our global impact with over 650 installed systems, and the vision that keeps us moving forward.」（https://www.platit.com/en/about-us/・3回目）
+  - 「PLATIT AGのすべてのカタログと技術パンフレット — PLATIT AGのカタログと技術パンフレット内を検索する」（https://pdf.directindustry.com/ja/pdf/platit-ag-37448.html・3回目）
+  - 「PLATIT AG - LinkedIn 日本 — PLATIT has installed over 550 coating systems and maintains close partnerships with its customers. The variety of tool geometries and applications requires manufacturers of coating equipment to...」（https://jp.linkedin.com/company/platit-ag・3回目）
+  - 「PLATIT - Wikipedia — Platit AG is a Swiss company that manufactures and markets coating equipment for the manufacturing cutting tool industry. Platit was founded by the Blösch group in 1993 .The company’s headquarters are located in Selzach, Switzerland. [1] Subsidiaries are located in the Chicago, USA, [2] Shanghai, China, and the Czech Republic. There are 650 installations on 43 countries. [3] P」（https://en.wikipedia.org/wiki/PLATIT・3回目）
+  - 「PLATIT AG - LinkedIn — PLATIT AG is a Swiss company that manufactures and markets coating equipment for tools and machine components. It is one of the leaders in Physical Vapor Deposition coating technology. PLATIT AG ...」（https://www.linkedin.com/company/platit-ag・3回目）
+  - 「PLATIT AG: The Swiss technology leader in PVD coatings — PLATIT offers a wide range of high-tech standard and custom coating solutions for PVD coating, which are characterized by a modular design, high flexibility and maximum user-friendliness.」（https://www.platit.com/en/about-us/・3回目）
+  - 「PLATIT AG | LinkedIn — PLATIT AG is a Swiss company that manufactures and markets coating equipment for tools and machine components. It is one of the leaders in Physical Vapor Deposition coating technology.」（https://jp.linkedin.com/company/platit-ag・3回目）
+  - 「PLATIT AG - LinkedIn — PLATIT AG is a Swiss company that manufactures and markets coating equipment for tools and machine components. It is one of the leaders in Physical Vapor Deposition coating technology.」（https://www.linkedin.com/company/platit-ag・3回目）
+  - 「Customer Showcase: PLATIT AG | POINTR — Platit is a Swiss company that manufactures coating equipment for the manufacturing cutting tool industry and has 465 installations on 38 countries. PVD coatings are typically applied to cutting tools – such as drills, hobs or end-mills, molds and dies, and machine components.」（https://en.pointr.com/2018/04/customer-showcase-platit-ag/・3回目）
+  - 「INTERVIEW WITH PLATIT AG – FineEngineering Magazine — Apr 15, 2021 · This is where a customer can look back to almost three decades of coating experience together with us. By providing this know-how to customers, PLATIT is opening up for long-term relationships. The vision is always to enhance the business of the customer as a partner.」（https://fineeng.eu/interview-with-platit-ag/・3回目）
+  - 「Annual Revenue, Growth & Competitor Analysis Report for ...Annual Report on Platit's Revenue, Growth, SWOT Analysis ...PLATITPLATIT AG - Advanced Coating Systems Information - RocketReachPlatit - Overview, News & Similar companies | ZoomInfo.com — Nov 23, 2026 · A competitive analysis shows these companies are in the same general field as Platit, even though they may not compete head-to-head. Thes」（https://incfact.com/company/platit-schaumburg-il/・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）
 
 ## PLD Space
 - 公式URL：https://www.pldspace.com/（given）
@@ -188131,6 +188969,33 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）
 
+## PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ. — İstanbul | Makine ve Endüstriyel Ekipman | searchin.tr」（https://searchin.tr/tr/companies/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+  - 「Sahiplenilmemiş profil」（https://searchin.tr/tr/companies/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+  - 「PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ.」（https://searchin.tr/tr/companies/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+  - 「Proaktif Teknoloji 10 yılı aşan talaşlı imalat ve sektörel yazılım süreci boyunca sahip olduğu bilgi ve tecrübeyi, siz değerli müşterileri ile paylaşmanın heyecanını duyar. Kurulduğu günden itibaren u...」（https://searchin.tr/tr/companies/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+  - 「PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ. hakkında」（https://searchin.tr/tr/companies/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+- 検索結果の抜粋：
+  - 「PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ. - perpa.com — Proaktif Teknoloji 10 yılı aşan talaşlı imalat ve sektörel yazılım süreci boyunca sahip olduğu bilgi ve tecrübeyi, siz değerli müşterileri ile paylaşmanın heyecanını duyar.」（https://perpa.com/company/view/858/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+  - 「PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ. | Perpa Ticaret ... — Proaktif Teknoloji 10 yılı aşan talaşlı imalat ve sektörel yazılım süreci boyunca sahip olduğu bilgi ve tecrübeyi, siz değerli müşterileri ile paylaşmanın heyecanını duyar.」（https://www.perpa.com.tr/company/view/858/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+  - 「Proakti̇f Yazilim Teknoloji̇leri̇ Ltd.şti̇. — Proaktif Teknoloji 10 yılı aşan talaşlı imalat ve sektörel yazılım süreci boyunca sahip olduğu bilgi ve tecrübeyi, siz değerli müşterileri ile paylaşmanın heyecanını duyar. Kurulduğu günden itibaren uzman kadroya sahip olan şirketimiz; CAD-CAM programların satışı ve teknik destek hizmetleri, sektörel danışmanlık yapmaktadır. Orta ölçekli bir işletme ol」（https://perpa.com/company/view/858/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+  - 「PROAKTİF TEKNOLOJİ - PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ ...Proaktif Yazılım Teknolojileri LTD.ŞTİ. InformationProaktif Yazılım Teknolojileri LTD.ŞTİ. - Company Profile ...PROAKTİF TEKNOLOJİ - PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ.Proaktif Yazılım Teknolojileri LTD.ŞTİ. Management — PROAKTİF TEKNOLOJİ - PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ. , Şişli - Perpa Tic. Mrk. , İstanbul : Şişli - Perp」（https://www.bulurum.com/details/33c6_a5533_j57640k4hd3b33i_hc6ah・3回目）
+  - 「PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ. — İstanbul | Makine ... — Proaktif Teknoloji 10 yılı aşan talaşlı imalat ve sektörel yazılım süreci boyunca sahip olduğu bilgi ve tecrübeyi, siz değerli müşterileri ile paylaşmanın heyecanını duyar.」（https://searchin.tr/tr/companies/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+  - 「PROAKTİF YAZILIM TEKNOLOJİLERİ LTD.ŞTİ. - perpa.com — Proaktif Teknoloji 10 yılı aşan talaşlı imalat ve sektörel yazılım süreci boyunca sahip olduğu bilgi ve tecrübeyi, siz değerli müşterileri ile paylaşmanın heyecanını duyar. CAD-CAM programların satışı ve teknik destek hizmetleri, sektörel danışmanlık yapmaktadır.」（https://perpa.com/company/view/858/proaktif-yazilim-teknolojileri-ltdsti・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
 ## PROART MÜHENDİSLİK A.Ş
 - 公式URL：https://www.proarttech.com（given）
 - 採用・広告の製品：
@@ -188629,6 +189494,85 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部44頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部44頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部44頁・検索12回）
+
+## PUNCH INDUSTRY
+- 公式URL：https://punch-us.com/（search:ddgs:bing:PUNCH INDUSTRY）
+- 採用・広告の製品：
+  - 「Precision Manufacturing」（https://punch-us.com/・1回目）
+  - 「Turnkey service and Japanese mold production standards ensure the highest quality mold parts and customer satisfaction.」（https://punch-us.com/・1回目）
+  - 「Contact us for pricing on standard and custom mold & die components, including pins, punches, dies and accessories.」（https://punch-us.com/・1回目）
+  - 「PUNCH INDUSTRY GROUP factories adhere to Japanese manufacturing criteria and production in other countries. From our complete productions systems and state-of-the-art manufacturing processes, PUNCH INDUSTRY GROUP factories are fully equipped to meet your strict demands. To ensure precise production and expedient processing, our turnkey service includes estimation, production and delivery.」（https://punch-us.com/factories.html・1回目）
+  - 「To meet customer needs, PUNCH INDUSTRY GROUP factories are outfitted with the latest high-tech machinery. Top-of-the-line equipment ensures PUNCH INDUSTRY GROUP products are manufactured to precision standards.」（https://punch-us.com/factories.html・1回目）
+  - 「Our Production System」（https://punch-us.com/factories.html・1回目）
+  - 「Our all-inclusive crafting system performs material procurement, heat treating, machining, surface processing, inspections and measurement in one batch process. This system is designed to provide both the "quality" and "delivery date" that the customer requires.」（https://punch-us.com/factories.html・1回目）
+  - 「Shaping a Prosperous Future for the Next Generation」（https://www.punch.co.jp/english/・3回目）
+  - 「Punch Group in videos」（https://www.punch.co.jp/english/・3回目）
+  - 「Based on our advanced precision processing technology, we deliver a wide variety of mold and die components with high reliability and outstanding responsiveness to customers around the world through our integrated manufacturing system that covers the entire process.」（https://www.punch.co.jp/english/・3回目）
+  - 「We respond to the custom needs of various industries with our extensive processing experience and track record of over 200,000 items per year.」（https://www.punch.co.jp/english/・3回目）
+  - 「We utilize our unique precision processing technology to accurately shape our customers' requests, even for irregularly shaped parts required in various fields of manufacturing.」（https://www.punch.co.jp/english/・3回目）
+- 製造業の実績：
+  - 「Make an IMPACT on your manufacturing with PUNCH.」（https://punch-us.com/・1回目）
+  - 「Serving mold & die makers in the medical, electrical, beverage, machine tool, automotive and aerospace industries.」（https://punch-us.com/・1回目）
+  - 「Precision Manufacturing」（https://punch-us.com/・1回目）
+  - 「Factories | PUNCH INDUSTRY USA INC.」（https://punch-us.com/factories.html・1回目）
+  - 「PUNCH INDUSTRY GROUP factories adhere to Japanese manufacturing criteria and production in other countries. From our complete productions systems and state-of-the-art manufacturing processes, PUNCH INDUSTRY GROUP factories are fully equipped to meet your strict demands. To ensure precise production and expedient processing, our turnkey service includes estimation, production and delivery.」（https://punch-us.com/factories.html・1回目）
+  - 「PUNCH INDUSTRY MANUFACTURING VIETNAM CO. LTD.」（https://punch-us.com/factories.html・1回目）
+  - 「To meet customer needs, PUNCH INDUSTRY GROUP factories are outfitted with the latest high-tech machinery. Top-of-the-line equipment ensures PUNCH INDUSTRY GROUP products are manufactured to precision standards.」（https://punch-us.com/factories.html・1回目）
+  - 「supplies high quality standard and custom mold & die components, such as pins, punches, dies and accessories to our customers in the Americas. Customers include mold & die makers, plastic injection molding companies and metal stampers in industries including medical, consumer and automotive. Established in 2017, PUNCH INDUSTRY USA INC. is a subsidiary of PUNCH INDUSTRY CO., LTD.」（https://punch-us.com/about-us.html・1回目）
+  - 「, is a leading global manufacturer of mold & die components. In addition to our office in the United States, PUNCH INDUSTRY GROUP operates sales offices in Japan, China, India, Singapore, Malaysia, Vietnam and Indonesia. Beyond that, our sales network includes Thailand, Korea, Taiwan, the Philippines, Australia, Turkey, Germany, the UK and Mexico.」（https://punch-us.com/about-us.html・1回目）
+  - 「Machine/Industrial Tooling」（https://punch-us.com/industries.html・1回目）
+  - 「With Trust through Manufacturing,」（https://www.punch.co.jp/english/・3回目）
+  - 「As a leading supplier of custom-made mold and die parts, we support manufacturing around the world.」（https://www.punch.co.jp/english/・3回目）
+- 日本の担い手：
+  - 「Turnkey service and Japanese mold production standards ensure the highest quality mold parts and customer satisfaction.」（https://punch-us.com/・1回目）
+  - 「PUNCH INDUSTRY GROUP factories adhere to Japanese manufacturing criteria and production in other countries. From our complete productions systems and state-of-the-art manufacturing processes, PUNCH INDUSTRY GROUP factories are fully equipped to meet your strict demands. To ensure precise production and expedient processing, our turnkey service includes estimation, production and delivery.」（https://punch-us.com/factories.html・1回目）
+  - 「PUNCH INDUSTRY CO., LTD. (Tokyo, Japan)」（https://punch-us.com/about-us.html・1回目）
+  - 「, is a leading global manufacturer of mold & die components. In addition to our office in the United States, PUNCH INDUSTRY GROUP operates sales offices in Japan, China, India, Singapore, Malaysia, Vietnam and Indonesia. Beyond that, our sales network includes Thailand, Korea, Taiwan, the Philippines, Australia, Turkey, Germany, the UK and Mexico.」（https://punch-us.com/about-us.html・1回目）
+  - 「Omori Bellport E-5F., 6-22-7 Minami-oi, Shinagawa-ku Tokyo, 140-0013 Japan」（https://www.punch.co.jp/english/company/profile/outline.html・3回目）
+  - 「Standard Section of Tokyo Stock Exchange Market (6165)」（https://www.punch.co.jp/english/company/profile/outline.html・3回目）
+  - 「6-22-7 Minami-oi Shinagawa-ku, Tokyo 140-0013」（https://sharedresearch.jp/en/companies/6165・3回目）
+  - 「Shinagawa-Ku, Tokyo, Japan」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「6-22-7 Minami-oi, Omori Bellport E-5F, Shinagawa-ku, Tokyo 140-0013, JP」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「Manufacturing sites: Japan(3) China(6) Malaysia(1) Vietnam(1) Total 6」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「Group sales comapany : Japan, China, India, Singapore, Malaysia, Vietnam, Indonesia」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「Sales network : Japan, China, India, Singapore, Malaysia, Vietnam, Indonesia, Thailand, Korea, Taiwan, Philippines, Austraria, Turkey, Germany, UK, USA, Mexico」（https://prospeo.io/c/punch-industry-revenue・3回目）
+- 規模・親会社：
+  - 「supplies high quality standard and custom mold & die components, such as pins, punches, dies and accessories to our customers in the Americas. Customers include mold & die makers, plastic injection molding companies and metal stampers in industries including medical, consumer and automotive. Established in 2017, PUNCH INDUSTRY USA INC. is a subsidiary of PUNCH INDUSTRY CO., LTD.」（https://punch-us.com/about-us.html・1回目）
+  - 「Certifications Acquired」（https://www.punch.co.jp/english/・3回目）
+  - 「Employees (Consolidated)」（https://www.punch.co.jp/english/company/profile/outline.html・3回目）
+  - 「Certifications Acquired」（https://www.punch.co.jp/english/company/profile/outline.html・3回目）
+  - 「Punch Industry Revenue, Funding & Valuation」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「Punch Industry Revenue」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「View Financials And Employees At Punch Industry」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「What are the revenues of Punch Industry?」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「Punch Industry generates an estimated annual revenue of」（https://prospeo.io/c/punch-industry-revenue・3回目）
+- 連絡先：
+  - 「Contact us for pricing on standard and custom mold & die components, including pins, punches, dies and accessories.」（https://punch-us.com/・1回目）
+  - 「Please feel free to contact us with any inquiries」（https://www.punch.co.jp/english/・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/punch-industry-revenue・3回目）
+- 検索結果の抜粋：
+  - 「パンチ工業 - Wikipedia — PUNCH INDUSTRY SINGAPORE PTE. LTD.（シンガポールパンチ） - パンチ工業及び中国グループ等で製造した製品と協力工場で製造した製品を主としてシンガポール国内へ販売。」（https://ja.wikipedia.org/wiki/パンチ工業・3回目）
+  - 「PUNCH INDUSTRY CO.,LTD. — Official website of Punch Industry Co., Ltd., a manufacturer and distributor of precision mold components.」（https://www.punch.co.jp/english/・3回目）
+  - 「Highest Quality Mold & Die Components | PUNCH INDUSTRY USA INC. — PUNCH Industry USA Inc. offers North American mold and die makers and plastic injection molding companies the highest quality mold & die components.」（https://punch-us.com/・3回目）
+  - 「2020 2021 2022 2023 2024 ANNUAL REPORT 2025 — Disclaimer Regarding Forward-Looking Statements This annual report contains forward-looking statements regarding Punch Industry’s future plans, strategies, and forecasts. Such statements are not based on historical fact, but are expectations, estimates, and forecasts based on information currently available. These expectations, estimates, and forecasts」（https://www.punch.co.jp/english/ir/upload/20250924_annual_report_en.pdf・3回目）
+  - 「Company Profile | PUNCH INDUSTRY CO.,LTD.Standard and Custom Mold & Die Components | PUNCH INDUSTRY ...Punch Industry Co., Ltd. | Business Overview, Investment ...Punch Industry Co., Ltd. | Shared ResearchFactories | PUNCH INDUSTRY USA INC.Punch Industry パンチ工業 (6165): results, shareholders, filings — Official website of Punch Industry Co., Ltd., a manufacturer and distributor of precision mold com」（https://www.punch.co.jp/english/company/profile/outline.html・3回目）
+  - 「Standard and Custom Mold & Die Components | PUNCH INDUSTRY ... — Established in 1975, PUNCH INDUSTRY CO., LTD., is a leading global manufacturer of mold & die components. In addition to our office in the United States, PUNCH INDUSTRY GROUP operates sales offices in Japan, China, India, Singapore, Malaysia, Vietnam and Indonesia.」（https://punch-us.com/about-us.html・3回目）
+  - 「Punch Industry Co., Ltd. | Shared Research — 5 days ago · Punch Industry says it has the top market share for special-order products in both Japan and China, and that there are no other large-scale players in this area.」（https://sharedresearch.jp/en/companies/6165・3回目）
+  - 「Factories | PUNCH INDUSTRY USA INC. — Punch factories adhere to Japanese manufacturing criteria and production in other countries.」（https://punch-us.com/factories.html・3回目）
+  - 「PUNCH INDUSTRY CO.,LTD. — Based on our advanced precision processing technology, we deliver a wide variety of mold and die components with high reliability and outstanding responsiveness to customers around the world through our integrated manufacturing system that covers the entire process.」（https://www.punch.co.jp/english/・3回目）
+  - 「Punch Industry Revenue, Funding & Valuation - prospeo.io — Punch Industry has revenue of $1,368,880, estimated valuation of $4,400,000. Find contacts and company information on Prospeo.」（https://prospeo.io/c/punch-industry-revenue・3回目）
+  - 「Punch Revenue, Funding & ValuationPunch 2026 Company Profile: Valuation, Funding & Investors ...Punch – Funding, Acquisitions & Key Rivals – 2026Investor Relations | PUNCH INDUSTRY CO.,LTD.Punch (Business/Productivity Software) 2026 Company Profile ...Punch Industry Stock Price, Funding, Valuation, Revenue ... — What are the revenues of Punch? Punch generates an estimated annual revenue of $12,747」（https://prospeo.io/c/punch-revenue・3回目）
+  - 「Punch 2026 Company Profile: Valuation, Funding & Investors ...Punch – Funding, Acquisitions & Key Rivals – 2026Investor Relations | PUNCH INDUSTRY CO.,LTD.Punch (Business/Productivity Software) 2026 Company Profile ...Punch Industry Stock Price, Funding, Valuation, Revenue ... — Oct 23, 2026 · Information on valuation, funding, cap tables, investors, and executives for Punch. Use the PitchBook Pla」（https://pitchbook.com/profiles/company/143406-01・3回目）
+- 創業年度：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部33頁・検索13回）
+- 株主：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部33頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部33頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部33頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部33頁・検索13回）
+- 料金：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部33頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部33頁・検索13回）
 
 ## PUSH NINGJIANG MACHINE TOOL CO. LTD.
 - 公式URL：https://www.ningjiang-machine.com/（given）
@@ -191557,6 +192501,24 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 料金：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）
 
+## Pentair Water Process Technology B.V.
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「Pentair Water Process Technology BV - Company Profile and ... — Pentair Water Process Technology B.V. engages in the development and production of membrane technology for water, food, and beverage industries. The Company serves customers worldwide.」（https://www.bloomberg.com/profile/company/1360969D:NA・3回目）
+  - 「Pentair - 2026 Company Profile, Funding, Competitors ... - TracxnAnnual & Other Reports | Pentair plcPentair Water Process Technology BV - Company Profile and ...Pentair – Strategic Position & Company Metrics – 2026COMPANY OVERVIEW - PentairPentair revenue, results and funding - alion.io — Sep 17, 2026 · Pentair is a public company based in Germany, founded in 1966. Pentair has raised an undisclos」（https://tracxn.com/d/companies/pentair/__wxO8sx5elBqmaz_5K_zsbe01-7HFRNjVwDoqJ4TCeHI・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
+
 ## Pentaleap
 - 公式URL：https://www.pentaleap.com（given）
 - 料金：3.0 Modular packs let retailers buy optimization-layer scope instead of forcing full-stack replacement Public materials invite a time-boxed proof test before broader commercial commitment No public list prices, SKUs, or rate cards: commercials are custom-quote only Managed services and demand-share components can obscure total software vs services mix（https://www.rfp.wiki/marketing/retail-media-networks/pentaleap・3回目）
@@ -192931,6 +193893,97 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+
+## Phoenix Contact
+- 公式URL：https://www.reveliolabs.com/companies/phoenix-contact/employees（given）
+- 創業年度：Founded：1923（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+- 所在地：Blomberg, Germany（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+- 料金：Per record or per credit Per seat only Scoped subscription（https://www.reveliolabs.com/pricing・1回目）
+- 採用・広告の製品：
+  - 「, according to Revelio Labs workforce intelligence data.」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Coverage: Global workforce,」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「active job postings in」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「see job openings & hiring trends」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Phoenix Contact's workforce has declined」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「. Its workforce is concentrated most in Western Europe (」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「), and Sales and Marketing (」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Phoenix Contact's active job postings rose」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Sourced from Revelio Labs workforce data.」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Unlock hiring rate, attrition rate, and 12 additional workforce metrics for」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Phoenix Contact's total workforce has grown from」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Western Europe accounts for the largest share of Phoenix Contact's global workforce with approximately」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+- 製造業の実績：
+  - 「Phoenix Contact Gmbh & Co. KG is an Electronics Manufacturing company that employs」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Electronics Manufacturing」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Trusted by industry leaders」（https://www.reveliolabs.com/company・1回目）
+  - 「Trusted by leading publications for workforce and labor market insights.」（https://www.reveliolabs.com/company・1回目）
+  - 「Fill niche roles across industries, from healthcare professionals to skilled trades and technical experts.」（https://www.reveliolabs.com/solutions/talent-acquisition・1回目）
+  - 「Trusted by leading organizations」（https://www.reveliolabs.com/pricing・1回目）
+  - 「Teams loading workforce data into their own warehouse, models, or products.」（https://www.reveliolabs.com/pricing・1回目）
+  - 「Roaming HMI gives Lucky Peak technicians data when and where they need it」（https://www.phoenixcontact.com/en-us/service-and-support/resources/case-studies・3回目）
+  - 「As part of a larger digitalization project, Lucky Peak worked with Phoenix Contact to develop a secure wireless network for their roaming human-machine interface (HMI) system. With the roaming HMI solution, the Lucky Peak staff has real-time visibility into all remote assets, ultimately making the plant more efficient, collaborative, and safe.」（https://www.phoenixcontact.com/en-us/service-and-support/resources/case-studies・3回目）
+  - 「Schweitzer Engineering Laboratories (SEL) has committed to keeping production close to its North American customer base. Like SEL, Phoenix Contact also prioritizes local manufacturing to better serve customers and improve sustainability. Through this trusting partnership,Phoenix Contact will develop new connector technologies to help SEL enhance grid resilience.」（https://www.phoenixcontact.com/en-us/service-and-support/resources/case-studies・3回目）
+  - 「Anomaly detection at automotive press shop: Efficient and resource-saving production」（https://www.phoenixcontact.com/en-us/service-and-support/resources/case-studies・3回目）
+  - 「An international auto manufacturer used the Phoenix Contact Digital Factory now strategy to detect errors early in its pressing process. This approach minimizes downtime and ensures consistent product quality.」（https://www.phoenixcontact.com/en-us/service-and-support/resources/case-studies・3回目）
+- 再販・ホワイトラベル：
+  - 「Here, you can learn more about our partner program, find your nearest distributor, or log into our supplier portal.」（https://www.phoenixcontact.com/en-us/company/partners-distributors-suppliers・3回目）
+  - 「Channel Partners, Distributors & Industrial Wholesalers, System Integrators」（https://www.phoenixcontact.com/en-nz/company/channel-partners-distributors-and-industrial-wholesalers-system-integrators・3回目）
+  - 「> Find Channel Partners」（https://www.phoenixcontact.com/en-nz/company/channel-partners-distributors-and-industrial-wholesalers-system-integrators・3回目）
+- 日本の担い手：
+  - 「フエニックス・コンタクト株式会社のプレスリリース｜PR TIMES」（https://prtimes.jp/main/html/searchrlp/company_id/28451・3回目）
+  - 「費用対効果の高いリモートアクセス用クラウド「mGuard Secure Cloud」日本でのサービス提供開始」（https://prtimes.jp/main/html/searchrlp/company_id/28451・3回目）
+  - 「制御盤DXの最前線をマンガ化『次世代配線伝道師 ネクストワイヤリスト～三共電機株式会社編～』公開」（https://prtimes.jp/main/html/searchrlp/company_id/28451・3回目）
+  - 「マンガでわかる！Push-X端子台が変える盤製造の未来『次世代配線伝道師 ネクストワイヤリスト 001話 ～株式会社 別川製作所編～』公開」（https://prtimes.jp/main/html/searchrlp/company_id/28451・3回目）
+  - 「フエニックス・コンタクトは2023年本社創設100周年、日本法人設立35周年を迎えます」（https://prtimes.jp/main/html/searchrlp/company_id/28451・3回目）
+  - 「日本の高等専門学校から２チームが「xplore（エクスプロア）」100チームに選出！」（https://prtimes.jp/main/html/searchrlp/company_id/28451・3回目）
+  - 「Push-inユーザーと産業テクノロジをたずねるコラボ漫画を発表「府江瑠々のPush-inロード～オリエンタルモーター株式会社編」」（https://prtimes.jp/main/html/searchrlp/company_id/28451・3回目）
+  - 「Phoenix Contact K.K. / フエニックス・コンタクト株式会社」（https://japan.ahk.de/ja/membership/member-directory/phoenix-contact-k.k・3回目）
+  - 「■ 支店：埼玉（さいたま市）、東京（港区）、石川（金沢市）、愛知（名古屋市）、京都（京都市）、大阪（大阪市）、広島（広島市）、福岡（福岡市）」（https://japan.ahk.de/ja/membership/member-directory/phoenix-contact-k.k・3回目）
+  - 「ご覧いただいている内容は、日本に合わせて調整されています」（https://www.phoenixcontact.com/ja-jp/company/distributors-partners-suppliers/distributors・3回目）
+  - 「今永電機産業株式会社 （本社：大阪府大阪市）」（https://www.phoenixcontact.com/ja-jp/company/distributors-partners-suppliers/distributors・3回目）
+  - 「株式会社 カナデン （本社：東京都中央区）」（https://www.phoenixcontact.com/ja-jp/company/distributors-partners-suppliers/distributors・3回目）
+- 規模・親会社：
+  - 「Phoenix Contact Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「How many employees does」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「total employees worldwide as of」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「from 14,136 employees in 2023 to 14,053 in 2026」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「of total employees, followed by South Asia and Eastern Europe.」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Phoenix Contact employees by region」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Phoenix Contact employees by department」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「globally. Employees in North America receive the highest compensation, with median pay approximately」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Arrow Electronics, Inc.」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「employees, up from」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Where are Phoenix Contact employees located?」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+  - 「Most Phoenix Contact employees are based in Western Europe (」（https://www.reveliolabs.com/companies/phoenix-contact/employees・1回目）
+- 連絡先：
+  - 「Contact individuals through verified information: URL, email, and phone number」（https://www.reveliolabs.com/solutions/company-discovery・1回目）
+  - 「Campus-wide access through Wharton Research Data Services. Ask your library or email」（https://www.reveliolabs.com/solutions/academic・1回目）
+  - 「Yes. Universities can license it through Wharton Research Data Services. Email」（https://www.reveliolabs.com/solutions/academic・1回目）
+  - 「info@phoenixcontact.co.jp」（https://www.pushin-phoenixcontact.jp/apply/・3回目）
+  - 「jp-info@phoenixcontact.co.jp」（https://japan.ahk.de/ja/membership/member-directory/phoenix-contact-k.k・3回目）
+  - 「How did Phoenix Contact use Salesforce to enable global collaboration across all entities? The answer, including detailed background and key learnings, is also available in a document.」（https://www.salesfive.com/en/customer-stories/phoenix-contact/・3回目）
+  - 「Free with your company email. Get all results, customer quotes and the original source for every case study.」（https://financecasestudies.com/case-studies/board/phoenix-contact・3回目）
+  - 「Please log in to read the full case study. New here? Sign up free with your company email.」（https://financecasestudies.com/case-studies/board/phoenix-contact・3回目）
+  - 「Phoenix Contact USA: Revenue, Competitors, Alternatives」（https://growjo.com/company/Phoenix_Contact_USA・3回目）
+  - 「A 961 kW solar array on the rooftop of Phoenix Contact's U.S. ... in the long term, says Jack Nehlig, president of Phoenix Contact USA.」（https://growjo.com/company/Phoenix_Contact_USA・3回目）
+  - 「In celebration of Earth Day, Jack Nehlig, president of Phoenix Contact USA, will join company and local officials to unveil the photovoltaic...」（https://growjo.com/company/Phoenix_Contact_USA・3回目）
+  - 「Phoenix Contact USA President Jack Nehlig, second from right, joins in giving a thumbs-up as photo of the group is taken by a drone.」（https://growjo.com/company/Phoenix_Contact_USA・3回目）
+- 検索結果の抜粋：
+  - 「フエニックス・コンタクト株式会社 - Phoenix Contact — フエニックス・コンタクト株式会社 - Phoenix Contact Phoenix Contact https://www.phoenixcontact.com > ja-jp」（https://www.phoenixcontact.com/ja-jp/・3回目）
+  - 「請求フォーム | Push-in 導入 のススメ - PHOENIX CONTACT — 請求フォーム | Push-in 導入 のススメ - PHOENIX CONTACT pushin-phoenixcontact.jp https://www.pushin-phoenixcontact.jp > apply」（https://www.pushin-phoenixcontact.jp/apply/・3回目）
+  - 「Phoenix Contact K.K. / フエニックス・コンタクト株式会社 — Phoenix Contact K.K. / フエニックス・コンタクト株式会社 AHK Japan https://japan.ahk.de > membership > phoenix-contact-k」（https://japan.ahk.de/ja/membership/member-directory/phoenix-contact-k.k・3回目）
+  - 「フエニックス・コンタクト ( Phoenix Contact ) の正規販売代理店 — フエニックス・コンタクト ( Phoenix Contact ) の正規販売代理店 mouser.jp https://www.mouser.jp > manufacturer > phoenix-contact」（https://www.mouser.jp/ja/manufacturer/phoenix-contact/?srsltid=AY6E960Zs2wHw09gpfM9Hvsj23L8JZx-n9KNhZTwiCSiPCp79VbAWZUP・3回目）
+  - 「国内特約店 | Phoenix Contact — 国内特約店 | Phoenix Contact Phoenix Contact https://www.phoenixcontact.com > company > distributors」（https://www.phoenixcontact.com/ja-jp/company/distributors-partners-suppliers/distributors・3回目）
+  - 「フエニックス・コンタクト 日本法人 - Phoenix Contact — フエニックス・コンタクト 日本法人 - Phoenix Contact Phoenix Contact https://www.phoenixcontact.com > Home > 会社概要」（https://www.phoenixcontact.com/ja-jp/company/about-japan・3回目）
+  - 「フエニックス・コンタクト ( Phoenix Contact ) の正規販売 代理店 — フエニックス・コンタクト ( Phoenix Contact ) の正規販売 代理店 mouser.jp https://www.mouser.jp > manufacturer > phoenix-contact」（https://www.mouser.jp/ja/manufacturer/phoenix-contact/?srsltid=AY6E962xKeerXSNcQLa2bDQKQSw4IcX3Woz5vpvIIMeMlaBBU8MDXt0c・3回目）
+  - 「フエニックス・コンタクト 日本 法人 - Phoenix Contact — フエニックス・コンタクト 日本 法人 - Phoenix Contact Phoenix Contact https://www.phoenixcontact.com > Home > 会社概要」（https://www.phoenixcontact.com/ja-jp/company/about-japan・3回目）
+  - 「Phoenix Contact Japan - YouTube — Phoenix Contact Japan - YouTube YouTube https://www.youtube.com > playlist」（https://www.youtube.com/playlist?list=PL9PpVy4avE5HLj5BrjElYFjUO_cbvy71F・3回目）
+  - 「フエニックス・コンタクト ( Phoenix Contact ) の正規販売代理店 — フエニックス・コンタクト ( Phoenix Contact ) の正規販売代理店 mouser.jp https://www.mouser.jp > manufacturer > phoenix-contact」（https://www.mouser.jp/ja/manufacturer/phoenix-contact/?srsltid=AY6E960Vz4T0LkmT9rKKsINHG765wRMbR10_SEAAV0V0WmNZuonS4qaL・3回目）
+  - 「Case Studies | Phoenix Contact — Case Studies | Phoenix Contact Phoenix Contact https://www.phoenixcontact.com > ca...」（https://www.phoenixcontact.com/en-us/service-and-support/resources/case-studies・3回目）
+  - 「Phoenix Contact Customer Case Study — Phoenix Contact Customer Case Study TTI, Inc. PDF https://www.tti.com > phoenix-contact > Resources」（https://www.tti.com/content/dam/ttiinc/manufacturers/phoenix-contact/Resources/phoenix-contact-customer-case-study.pdf?srsltid=AY6E963Fy2QBsSaB7LWr_YzVPjsvbxGwpI1tYNuUBSg33fcsIy5oxnQr・3回目）
+- 株主：記載なし（3回確認済み：公式19頁／PDF・画像4件／外部35頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式19頁／PDF・画像4件／外部35頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式19頁／PDF・画像4件／外部35頁・検索12回）
 
 ## Phoenix Scientific Industries
 - 公式URL：https://www.psiltd.co.uk/（given）
@@ -195563,6 +196616,36 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）
 
+## Pneutec B.V.
+- 公式URL：https://www.pneutec.nl（given）
+- 採用・広告の製品：
+  - 「Assemblage & productie」（https://www.pneutec.nl/・1回目）
+  - 「we ontwerpen samen uw applicatie en verbeter daarmee uw productielijn of machine」（https://www.pneutec.nl/・1回目）
+  - 「Assemblage & Productie」（https://www.pneutec.nl/・1回目）
+  - 「assemblage & productie van systemen en sub-modules」（https://www.pneutec.nl/・1回目）
+  - 「advies voor complexe uitdagingen en snelle levering van producten」（https://www.pneutec.nl/・1回目）
+  - 「optimaliseer uw productielijn met vacuüm conveying」（https://www.pneutec.nl/・1回目）
+  - 「voor elk product een specifieke gripping & handling oplossing」（https://www.pneutec.nl/・1回目）
+  - 「harder wordende concurrentiepositie. De productiviteit moet omhoog, de kosten naar beneden en de kwaliteit moet beter.」（https://www.pneutec.nl/・1回目）
+  - 「Uw systemen leveren daarin een belangrijke bijdrage. Aan systemen, zoals machines of productieprocessen, worden continu nieuwe, hogere eisen gesteld. Wij kunnen u helpen bij deze uitdaging.」（https://www.pneutec.nl/・1回目）
+  - 「om u de beste oplossing te kunnen bieden werken we met premium merken」（https://www.pneutec.nl/・1回目）
+  - 「Foamgrippers als oplossing voor producten die nooit hetzelfde zijn」（https://www.pneutec.nl/・1回目）
+  - 「het is waar we voor staan en wat we in de praktijk brengen en leveren」（https://www.pneutec.nl/・1回目）
+- 製造業の実績：
+  - 「In de Automotive industrie tref je onze klem-, grijp- en lockingsystemen en ook vacuümtechniek aan. In Building zitten onze onderdelen in luchtconditioneringssystemen en worden ze toegepast bij de producten van wandpanelen. In de energietransitie spelen wij een kleine rol door oplossingen te produceren voor het efficiënter produceren van zonnepanelen.」（https://www.pneutec.nl/markten/・1回目）
+- 再販・ホワイトラベル：
+  - 「Het ontwerpen van machines en equipment voor de voedingsmiddelenindustrie en de drankenindustrie is voor u als OEMer een interessante uitdaging. Enerzijds wilt u machines ontwerpen die functioneel, bedrijfszeker en economisch efficiënt zijn voor uw klanten, anderzijds dient u te voldoen aan de fundamentele veiligheidseisen en gezondheidseisen die voor deze categorie machines gelden.」（https://www.pneutec.nl/markten/・1回目）
+- 規模・親会社：
+  - 「“Pneutec’s expertise op het gebied van vacuümtechniek helpt ons om verschillende Material Handling vraagstukken op te lossen. Daarbij fungeren zij als sparringpartner voor onze engineers.”」（https://www.pneutec.nl/・1回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+
 ## Poclain Hydraulics
 - 公式URL：https://poclain.com/（search:yahoo_jp:Poclain Hydraulics）
 - 採用・広告の製品：
@@ -197242,6 +198325,33 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 従業員数：記載なし（3回確認済み：公式15頁／PDF・画像6件／外部29頁・検索12回）
 - 売上高：記載なし（3回確認済み：公式15頁／PDF・画像6件／外部29頁・検索12回）
 - 料金：記載なし（3回確認済み：公式15頁／PDF・画像6件／外部29頁・検索12回）
+
+## Post en Dekker B.V.
+- 公式URL：https://www.postendekker.nl（given）
+- 採用・広告の製品：
+  - 「Post en Dekker creëert nieuwe business voor de maakindustrie door flexibele, slimme en innovatieve productfamilies te ontwikkelen en te borgen.」（https://www.postendekker.nl/・1回目）
+  - 「Post en Dekker onderscheidt zich als system developer voor OEM organisaties uit de maakindustrie met een integrale aanpak. Onze klanten zijn OEM’ers die uiteenlopende markten bedienen, op uitdagende omstandigheden moeten inspelen en product- en ketenrisico’s willen beheersen. Wij overbruggen voor hen de verschillende – soms conflicterende – behoeftes.」（https://www.postendekker.nl/・1回目）
+  - 「Feeding cardboard easier on a smaller footprint」（https://www.postendekker.nl/・1回目）
+  - 「Daardoor houden we meer engineering-capaciteit vrij voor productinnovatie.」（https://www.postendekker.nl/・1回目）
+  - 「Dankzij een substantiële reductie van de integrale kostprijs kunnen we de klant goedkoper offreren en tegelijk werkbare marges realiseren.”」（https://www.postendekker.nl/・1回目）
+  - 「Bekijk meer projecten」（https://www.postendekker.nl/・1回目）
+  - 「Concurrentievoordeel met modulaire productfamilies」（https://www.postendekker.nl/・1回目）
+  - 「Het creëren van een smart en flexibel productportfolio」（https://www.postendekker.nl/・1回目）
+  - 「De paradox van klantspecifiek bouwen: hoe je grip houdt op je supply chain bij extreme productvariatie」（https://www.postendekker.nl/・1回目）
+- 再販・ホワイトラベル：
+  - 「Creating new business for OEM」（https://www.postendekker.nl/・1回目）
+  - 「Post en Dekker onderscheidt zich als system developer voor OEM organisaties uit de maakindustrie met een integrale aanpak. Onze klanten zijn OEM’ers die uiteenlopende markten bedienen, op uitdagende omstandigheden moeten inspelen en product- en ketenrisico’s willen beheersen. Wij overbruggen voor hen de verschillende – soms conflicterende – behoeftes.」（https://www.postendekker.nl/・1回目）
+  - 「Emily Mouthaan over strategisch partnerschap in de OEM-markt」（https://www.postendekker.nl/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
 
 ## Postera
 - 公式URL：https://postera.ai/（given）
@@ -203713,6 +204823,35 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
 
+## REEGAO Intelligent Equipment CO.,LTD
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Exhibitors & Products」（https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「Representative Company」（https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「Go to Company Profile」（https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「Protection of Personal Data」（https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「HOSTECH by TUSİD İSTANBUL, Hotel, Restaurant, Cafe, Gastronomy, Bakery Products and Technologies Fair」（https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「Exhibitors & Products」（https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「Representative Company」（https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「Go to Company Profile」（https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「Protection of Personal Data」（https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+- 検索結果の抜粋：
+  - 「REEGAO Intelligent Equipment CO.,LTD - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.」（https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+  - 「REEGAO Intelligent Equipment CO.,LTD Representative Company — Affiliated Company ATLAS CNC MAKİNA TİCARET AŞ Go to Company Profile Location Hall: 12 Booth: 1231 Contact +8613220570318 HEBEİ https://www.reegao.cn/ Return to Participant List」（https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
 ## REGG INSPECTION
 - 公式URL：https://regg-inspection.com（given）
 - 採用・広告の製品：
@@ -204171,6 +205310,21 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
+## RESATO HPT
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
@@ -204910,6 +206064,72 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）
 
+## ROMAI ROBERT MAIER GMBH
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「ROMAI is synonymous with precision.」（https://www.romai.de/en/company・3回目）
+  - 「At the foot of picturesque vineyards, transmission gearboxes are produced that are valued all over the world. For medical technology, automotive, wind power, aerospace, household appliances, solar energy, tool and machine construction.」（https://www.romai.de/en/company・3回目）
+  - 「In 2012, the BORMASTER® brand was acquired, whose multi-spindle and turret drill heads as well as turret drills are internationally renowned for technical excellence.」（https://www.romai.de/en/company・3回目）
+  - 「The KÜMA brand was acquired in 2014 - its special solutions complement the product range.」（https://www.romai.de/en/company・3回目）
+  - 「To this day, ROMAI is family-owned. More than 80 employees work meticulously day after day to provide high quality standards with excellent value for money and in a reasonable time.」（https://www.romai.de/en/company・3回目）
+  - 「With years of experience and in a supportive working environment, our close-knit team manufactures the highest-quality products.」（https://www.romai.de/en/company・3回目）
+  - 「ROMAI stands for the highest quality and reliability in tool heads.」（https://www.romai.de/en/company・3回目）
+  - 「Spiral bevel gears with new gear geometries and surface treatments to provide 30-50% more torque」（https://www.romai.de/en/company・3回目）
+  - 「Internal and/or external coolant supply with pressures of up to 70 bar (up to 140 bar depending on the application, more on request)」（https://www.romai.de/en/company・3回目）
+  - 「Supplier & Product Research」（https://en.industryarena.com/romai・3回目）
+  - 「Search Among 500,000 Products」（https://en.industryarena.com/romai・3回目）
+  - 「Podcasts, Interviews & Success Stories」（https://en.industryarena.com/romai・3回目）
+- 製造業の実績：
+  - 「At the foot of picturesque vineyards, transmission gearboxes are produced that are valued all over the world. For medical technology, automotive, wind power, aerospace, household appliances, solar energy, tool and machine construction.」（https://www.romai.de/en/company・3回目）
+  - 「Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry」（https://en.industryarena.com/romai・3回目）
+  - 「At the foot of picturesque vineyards transmission gears are made, which are highly-esteemed throughout the whole world. For medical technology, automotive, wind energy, aerospace industry, household appliances, solar energy, tool and machine building.」（https://en.industryarena.com/romai・3回目）
+  - 「Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry」（https://en.industryarena.com/romai/locations・3回目）
+  - 「Am Fuße von malerischen Weinbergen entstehen Vorsatzgetriebe, die auf der ganzen Welt geschätzt werden. Für Medizintechnik, Automotive, Windkraft, Luft- und Raumfahrt, Haushaltsgeräte, Solarenergie, Werkzeug- und Maschinenbau.」（https://www.romai.de/index.php/unternehmen・3回目）
+  - 「Machine Components and Contract Manufacturing」（https://futuretechnologies.biz/partner-details.php?ID=8・3回目）
+  - 「Development and production of components, as well as high-quality contract manufacturing by ROMAI」（https://futuretechnologies.biz/partner-details.php?ID=8・3回目）
+  - 「Machinery Manufacturing」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「ROMAI Robert Maier GmbH is a manufacturer of angle heads, mutli spindle heads and live tools. We are specialized on projects and customized products according to our customers needs. We tune your machine tool or machining process.」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+- 規模・親会社：
+  - 「In 2012, the BORMASTER® brand was acquired, whose multi-spindle and turret drill heads as well as turret drills are internationally renowned for technical excellence.」（https://www.romai.de/en/company・3回目）
+  - 「The KÜMA brand was acquired in 2014 - its special solutions complement the product range.」（https://www.romai.de/en/company・3回目）
+  - 「To this day, ROMAI is family-owned. More than 80 employees work meticulously day after day to provide high quality standards with excellent value for money and in a reasonable time.」（https://www.romai.de/en/company・3回目）
+  - 「For more than 50 years, ambitious construction and real net output ratio (> 80 %) belong to the quality guarantees of ROMAI. The company is still family property. More than 80 employees work meticulously every day to offer the high quality requirements at an excellent value at an appropriate time.」（https://en.industryarena.com/romai・3回目）
+  - 「ROMAI Robert Maier Revenue, Funding & Valuation」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「ROMAI Robert Maier Revenue」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「View Financials And Employees At ROMAI Robert Maier」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「What are the revenues of ROMAI Robert Maier?」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「ROMAI Robert Maier generates an estimated annual revenue of」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+- 連絡先：
+  - 「{{ errors.first('email') }}」（https://en.industryarena.com/romai・3回目）
+  - 「{{ errors.first('email') }}」（https://en.industryarena.com/romai/locations・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/romai-robert-maier-revenue・3回目）
+  - 「AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.」（https://app.implisense.com/en/companies/romai-robert-maier-gmbh-vaihingen-an-der-enz--DEG2RCTWRX36・3回目）
+  - 「The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.」（https://app.implisense.com/en/companies/romai-robert-maier-gmbh-vaihingen-an-der-enz--DEG2RCTWRX36・3回目）
+- 検索結果の抜粋：
+  - 「ROMAI Robert Maier GmbH — ROMAI is synonymous with precision. At the foot of picturesque vineyards, transmission gearboxes are produced that are valued all over the world. For medical technology, automotive, wind power, aerospace, household appliances, solar energy, tool and machine construction.」（https://www.romai.de/en/company・3回目）
+  - 「Home - ROMAI Robert Maier GmbH — For more than 50 years, ambitious construction and real net output ratio (> 80 %) belong to the quality guarantees of ROMAI. The company is still family property. More than 80 employees work meticulously every day to offer the high quality requirements at an excellent value at an appropriate time.」（https://en.industryarena.com/romai・3回目）
+  - 「ROMAI Robert Maier GmbH — ROMAI is synonymous with precision. At the foot of picturesque vineyards, transmission gearboxes are produced that are valued all over the world. For medical technology, automotive, wind power, aerospace, household appliances, solar energy, tool and machine construction. For more than 50 years, ambitious design and a unique vertical range of manufacture (> 80 %) have been」（https://www.romai.de/en/company・3回目）
+  - 「Home - ROMAI Robert Maier GmbH — ROMAI Robert Maier GmbH Home - Manufacturer of transmission gears, standard- and special versions, angular heads, multi-spindle heads, driven tools, high-speed spind...」（https://en.industryarena.com/romai・3回目）
+  - 「ROMAI Robert Maier GmbH - LinkedIn — ROMAI Robert Maier GmbH is a manufacturer of angle heads, mutli spindle heads and live tools. We are specialized on projects and customized products according to our customers needs. We tune your ...」（https://www.linkedin.com/company/romai・3回目）
+  - 「Locations - ROMAI Robert Maier GmbH — ROMAI Robert Maier GmbH Locations - Manufacturer of transmission gears, standard- and special versions, angular heads, multi-spindle heads, driven tools, high-speed...」（https://en.industryarena.com/romai/locations・3回目）
+  - 「ROMAI Robert Maier GmbH - MachineTools.com — ROMAI Robert Maier GmbH. Florianstr. 22, Vaihingen/Enz-Horrheim, Baden-Württemberg 71665, Germany」（https://www.machinetools.com/en/companies/57646-romai-robert-maier-gmbh・3回目）
+  - 「ROMAI Robert Maier GmbH — Bis heute befindet sich das Unternehmen ROMAI in Familienbesitz. Mehr als 80 Mitarbeiter arbeiten akribisch Tag für Tag daran, den hohen Qualitätsanspruch zu einem hervorragenden Preis-/Leistungsverhältnis in angemessener Zeit zu bieten.」（https://www.romai.de/index.php/unternehmen・3回目）
+  - 「ROMAI Robert Maier GmbH - LinkedIn — ROMAI Robert Maier GmbH is a manufacturer of angle heads, mutli spindle heads and live tools. We are specialized on projects and customized products according to our customers needs.」（https://www.linkedin.com/company/romai・3回目）
+  - 「ROMAI Robert Maier GmbH - Future Tech — Years of experience, high technical expertise and short delivery times make the company ROMAI one of the most sought after tool-gear provider in all areas of machining - from automotive to aerospace to wind turbines.」（http://futuretechnologies.biz/partner-details.php?ID=8・3回目）
+  - 「ROMAI Robert Maier GmbH — Transmission gears in all dimensions and of the highest quality – that’s what we stand for. ROMAI is synonymous with precision. At the foot of picturesque vineyards, transmission gearboxes are produced that are valued all over the world.」（https://www.romai.de/en/company・3回目）
+  - 「ROMAI Robert Maier GmbH - Future Tech — ROMAI is synonymous with precision, develops, designs and manufactures customized precision gearhead for machine tools for over 50 years. The production of multi-spindle heads, angle heads, power tools and machine components represents the core competence of ROMAI Robert Maier GmbH.」（http://futuretechnologies.biz/partner-details.php?ID=8・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+
 ## ROOT MÜHENDİSLİK ROBOTİK OTOMASYON ELK.MAK.SAN.TİC.LTD.ŞTİ
 - 公式URL：特定できず（not_found）
 - 検索結果の抜粋：
@@ -205426,6 +206646,21 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部22頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部22頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像3件／外部22頁・検索12回）
+
+## R.W.T
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索19回）
 
 ## Rabbet
 - 公式URL：https://www.rabbet.com（given）
@@ -211112,6 +212347,84 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 従業員数：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部24頁・検索12回）
 - 料金：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部24頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部24頁・検索12回）
+
+## Rexroth
+- 公式URL：https://www.boschrexroth.com/de/de/（given）
+- 従業員数：424名（https://www.jfpa.biz/member/bosch.html・3回目）
+- 所在地：〒224-8601　神奈川県横浜市都筑区中川中央1丁目9番32号（https://www.jfpa.biz/member/bosch.html・3回目）
+- 採用・広告の製品：
+  - 「Springen Sie zum Hauptinhalt」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Erfahren Sie, wie Bosch Rexroth mit hochpräzisen Frontend-Lösungen und modularer Reinraumtechnik den Wandel hin zu schnellerer Wafer-Verarbeitung unterstützt und mechatronische Subsysteme für maximale Effizienz nutzt.」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Trainingstermine für das neue Jahr sichern!」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Bringen Sie das technische Know-how Ihrer Mannschaft mit den Technologietrainings der Bosch Rexroth Academy in Bestform!」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Jan Kazmaier spricht in unserem Tech-Podcast darüber, wie intelligente Automatisierung, das „Copy Exact“-Prinzip und ein schwebendes Vakuum-Transportsystem die Halbleiter-Fabriken von morgen revolutionieren.」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Benutzerorientiert, übersichtlich und lückenlos: Bosch Rexroth bietet eine Reihe von Tools an, die dabei helfen, geeignete Produktlösungen zu finden und zu konfigurieren.」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Erfahren Sie mehr über die neuesten Trends und Technologien in der Bosch Rexroth Welt und lassen Sie sich von interessanten Anwendungsfällen, Entwicklungsberichten und Experteninterviews inspirieren.」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Als führender Spezialist für Antriebs- und Steuerungstechnik verfügt Bosch Rexroth über ein einzigartiges technologisches Know-how, das in die Entwicklung von Trainingskursen, Trainingssystemen und Lernwerkzeugen einfließt.」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Erleben Sie die neuesten Produkt-Updates und Innovationen von Bosch Rexroth auf einer der führenden Veranstaltungen. Wir sehen uns dort!」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Bosch Rexroth is a leading provider of automation solutions for industrial and mobile applications. Our innovative products and services enable our customers to move everything that needs to be moved with ease and efficiency, helping them to win in their respective industries.」（https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「■ Production site: Ibaraki (Tsuchiura)」（https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「VIMANA Maintain – Predictive Maintenance for Manufacturing」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+- 製造業の実績：
+  - 「Ungeplante Stillstände auf der Schiene?」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Industrial Automation」（https://www.boschrexroth.com/de/de/・1回目）
+  - 「Bosch Rexroth is a leading provider of automation solutions for industrial and mobile applications. Our innovative products and services enable our customers to move everything that needs to be moved with ease and efficiency, helping them to win in their respective industries.」（https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「Assembly Technology, Electric Drives and Controls, Industrial Hydraulics, Linear Motion Technology, Mobile Hydraulics, Electronics and IoT, Gear Technology, Moulding and Casting Technology, Tightening Technology, Resistance Welding, Mobile Robotics, Hägglunds drive systems.」（https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「Case Study - Bosch Rexroth and VIMANA Solution.」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+  - 「Industrial IoT Platform – VIMANA Vision」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+  - 「VIMANA Elevate – Smart Manufacturing Analytics」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+  - 「VIMANA Maintain – Predictive Maintenance for Manufacturing」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+  - 「IoT Solutions for Smart Manufacturing」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+  - 「CASE STUDY- Bosch Rexroth Controllers and VIMANA Software Delivers Industry 4.0 Solution」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+  - 「VIMANA's IoT Solution for Smart Manufacturing:」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+  - 「Steam Turbine Manufacturer Selects VIMANA’s Industrial Analytics Software」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+- 日本の担い手：
+  - 「Bosch Rexroth Corporation / ボッシュ・レックスロス株式会社」（https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「ボッシュ・レックスロス株式会社は、ボッシュグループ内の産業機器テクノロジー事業の日本マーケットを担い、油圧機器・システム、サーボモータ、インバータ、タイトニングシステム、溶接機コントローラ、FA関連機器等の製造・販売・サービスを展開しています」（https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「■ Branch offices/Sales offices: Kanagawa (Yokohama), Aichi (Nagoya), Osaka, Fukuoka」（https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「東京都港区芝公園3丁目5番8号」（https://www.jfpa.biz/member/bosch.html・3回目）
+  - 「A Case-Study in Bosch Rexroth Japan」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「With this intention, a case-study has been conducted in Bosch Rexroth Japan. During the」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「supervisor Lars Brinkmann at Bosch Rexroth Japan for giving us this gr eat opportunity.」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「in Newlog project group and Bosch Rex roth Japan for their support and remarkable」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「Rexroth Japan, has been selected and it will be presented in the following section.」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「Bosch Rexroth (BRJP) located in Tsuchiura, Japan is currently suffering from fluctuations」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「Corporation in Japan established first in 2005 but the company was operating since 1934」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「The project was carried out from February to July 2012 in Bosch Rexroth Japan (BRJP) as」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+- 規模・親会社：
+  - 「This thesis work has been carried out at the School of Engineering in Jönköping in the」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「subject area Production Development and Management. The thesis work is a part of」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「monetary. According to Harrison and Hoek (2011), material flow is the transportation of」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「chain (Goldsby & Martichenko, 2005; Harrison & Hoek, 2011). Further, Golds by and」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「Harrison and Hoek (2011) focused on logistics wastes from lean point of view such as」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「to customers, an d this thesis work is carried out in co -operation with one of the sub -」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「Bosch Rexroth as it also can be observed in the Figure 1.3 is a part of Bosch Group and」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「under the name of Uchida Manufacturing. There are over 900 employees, both blue an d」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「narrowed down to decrease its complexity. Hence, design of the new material supply」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「 Reuse of the load-carrying surface and also material identification at any time」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「it can be a revenue enhancer rather than a cost contributor.」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+  - 「that it can enhance revenue rather than be a cost contributor」（https://www.diva-portal.org/smash/get/diva2:725566/FULLTEXT01.pdf・3回目）
+- 連絡先：
+  - 「Generic email integration」（https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg・3回目）
+  - 「Contact us for a free demo」（https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg・3回目）
+- 検索結果の抜粋：
+  - 「ボッシュ・レックスロス - Bosch Rexroth — ボッシュ・レックスロス - Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > ...」（https://www.boschrexroth.com/ja/jp/・3回目）
+  - 「日本 では主にボッシュ… | Bosch Rexroth - LinkedIn — 日本 では主にボッシュ… | Bosch Rexroth - LinkedIn LinkedIn https://www.linkedin.com > posts > bosch-rexroth_ボッシ...」（https://www.linkedin.com/posts/bosch-rexroth_%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5-%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AD%E3%82%B9%E3%81%AF%E6%97%A5%E6%9C%AC%E3%81%A7%E3%82%82%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%88%B6%E5%BA%A6%E3%82%92%E5%B1%95%E9%96%8B%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%88%B6%E5%BA%A6%E3%81%AF-activity-7123568585246932993-FHB9・3回目）
+  - 「Bosch Rexroth Corporation / ボッシュ・レックスロス株式会社 — Bosch Rexroth Corporation / ボッシュ・レックスロス株式会社 AHK Japan https://japan.ahk.de > bosch-rexroth-corporation」（https://japan.ahk.de/ja/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「製品のご購入 - Bosch Rexroth — 製品のご購入 - Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > ... > サービスとサポート」（https://www.boschrexroth.com/ja/jp/service-and-support/buy/・3回目）
+  - 「Bosch Rexroth 代理店 - RSコンポーネンツ — Bosch Rexroth 代理店 - RSコンポーネンツ RS-online.com https://jp.rs-online.com > web > bosch-rexroth」（https://jp.rs-online.com/web/b/bosch-rexroth/?srsltid=AY6E963HLGvYwmoG2KmD5upKjo9vQf5efGXQ-4cn3E8den5CpAiWv_Z6・3回目）
+  - 「Bosch Rexroth Corporation - AHK Japan — Bosch Rexroth Corporation - AHK Japan AHK Japan https://japan.ahk.de > membership」（https://japan.ahk.de/en/membership/member-directory/bosch-rexroth-corporation・3回目）
+  - 「Bosch Rexroth — Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > ...」（https://www.boschrexroth.com/en/dc/・3回目）
+  - 「Customer references - Bosch Rexroth — Customer references - Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > case...」（https://www.boschrexroth.com/en/hu/c/case-studies/・3回目）
+  - 「Case Study - Bosch Rexroth and VIMANA Solution. — Case Study - Bosch Rexroth and VIMANA Solution. govimana.com https://govimana.com > case-study-bo...」（https://govimana.com/case-study-bosch-rexroth/・3回目）
+  - 「Case Study : alfred rexroth GmbH & Co. KG - DocuWare — Case Study : alfred rexroth GmbH & Co. KG - DocuWare DocuWare https://start.docuware.com > alfred-re...」（https://start.docuware.com/case-studies/alfred-rexroth-gmbh-co.-kg・3回目）
+  - 「new logistics center for Bosch Rexroth - SCIO Automation — new logistics center for Bosch Rexroth - SCIO Automation SCIO Automation https://www.scio-automation.com > c...」（https://www.scio-automation.com/update/de/update/case-study-bosch-rexroth-automate・3回目）
+  - 「Become a Sales Partner - Bosch Rexroth — Become a Sales Partner - Bosch Rexroth Bosch Rexroth https://www.boschrexroth.com > beco...」（https://www.boschrexroth.com/en/de/company/sales-partner-network/become-a-sales-partner/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
 
 ## Rhebo
 - 公式URL：https://www.rhebo.com/en/home（given）
@@ -220467,6 +221780,50 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）
 
+## SPG Prints B.V.
+- 公式URL：https://www.spgprints.com/（given）
+- 採用・広告の製品：
+  - 「Rotary Screen Textile Printing」（https://www.spgprints.com/・1回目）
+  - 「Digital Textile Printing」（https://www.spgprints.com/・1回目）
+  - 「Learn more about our products in our blogs」（https://www.spgprints.com/・1回目）
+  - 「Textile Printing Solutions」（https://www.spgprints.com/・1回目）
+  - 「Digital Textile Printers」（https://www.spgprints.com/・1回目）
+  - 「Consumables for Digital Textile Printing」（https://www.spgprints.com/・1回目）
+  - 「Rotary Printing Systems」（https://www.spgprints.com/・1回目）
+  - 「Industrial Printing Solutions」（https://www.spgprints.com/・1回目）
+  - 「Rotary Screen Printing Machines」（https://www.spgprints.com/・1回目）
+  - 「Screens for Label Printing」（https://www.spgprints.com/・1回目）
+  - 「Screens for Printed Electronics」（https://www.spgprints.com/・1回目）
+  - 「Screens for Non-Woven Production」（https://www.spgprints.com/・1回目）
+- 製造業の実績：
+  - 「Industrial Printing Solutions」（https://www.spgprints.com/・1回目）
+  - 「Our offering includes total solutions for textile and label printing as well as industrial applications.」（https://www.spgprints.com/・1回目）
+  - 「Special Healthcare and Industrial Applications」（https://www.spgprints.com/・1回目）
+  - 「Custom Made Industrial Rotary Screens Production Lines」（https://www.spgprints.com/・1回目）
+  - 「Read everything about our newest printing solutions, from textile printing to industrial or label printing.」（https://www.spgprints.com/・1回目）
+  - 「Printed Electronics Manufacturing: Opportunities and Chances」（https://www.spgprints.com/・1回目）
+  - 「Industrial Printing Solutions」（https://www.spgprints.com/why-our-customers-0・1回目）
+  - 「Volkan Yavuz – Factory Manager, Lotus Teknik Tekstil A.Ş.」（https://www.spgprints.com/why-our-customers-0・1回目）
+  - 「Süha Artun - Factory Manager Tekboy Tekstil」（https://www.spgprints.com/why-our-customers-0・1回目）
+  - 「Industrial Printing Solutions」（https://www.spgprints.com/spgprints-company・1回目）
+  - 「While still a distinct leader in rotary screen textile printing, we have also become a pioneer and a key player in digital textile printing. In 1991 we were the first in the industry to launch a digital textile printer. Furthermore, we founded our own digital ink factory, developing breakthrough formulated inks from scratch.」（https://www.spgprints.com/spgprints-company・1回目）
+  - 「Gaitjan Bilderbeek and Henk Edens establish a 400m² factory in Boxmeer. Supplying equipment for the dairy industry, the plant alleviated the production shortfall problems of its parent company, the Amsterdam-based Gebr. Stork & Co’s Apparatenfabriek.」（https://www.spgprints.com/spgprints-company・1回目）
+- 規模・親会社：
+  - 「Even though SPGPrints is a global company, we feel like being a part of a big family. The most important thing in customer service is customer satisfaction and providing the best quality service.”」（https://www.spgprints.com/spgprints-company・1回目）
+  - 「I feel like being part of a bigger and unique journey, as SPGPrints inspires to merge my creativity with advance marketing technologies/opportunities in bringing better offerings for customers and also in achieving my professional goals.”」（https://www.spgprints.com/spgprints-company・1回目）
+  - 「Moving beyond safety, we strive towards employee engagement. This is measured by an annual engagement survey. Employee engagement is achieved when our employees score 70% or higher.」（https://www.spgprints.com/sustainability・1回目）
+  - 「Our employees are happy to share their growth and development stories with you. Discover their colourful journey within SPGPrints.」（https://www.spgprints.com/careers・1回目）
+- 連絡先：
+  - 「Whatever your needs, we are here to help. If you have any questions about our products or services, please do not hesitate to contact us.」（https://www.spgprints.com/spgprints-company・1回目）
+- 創業年度：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部16頁・検索12回）
+- 株主：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部16頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部16頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部16頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部16頁・検索12回）
+- 料金：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部16頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部16頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式18頁／PDF・画像4件／外部16頁・検索12回）
+
 ## SPM CO. LTD
 - 公式URL：特定できず（not_found）
 - 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
@@ -221293,6 +222650,65 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
+## SUSS MicroTec Netherlands B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Adeon Technologies - Inkjet Printing」（https://www.suss.com/jp/company/・3回目）
+  - 「stpri.tunisie@gmail.com」（https://www.suss.com/jp/company/・3回目）
+  - 「International Electronic Components Inc. - Inkjet Printing」（https://www.suss.com/jp/company/・3回目）
+  - 「Smart Source Innovation Technology Ltd. - Inkjet Printing」（https://www.suss.com/jp/company/・3回目）
+  - 「Suzhou, Jiang Su province」（https://www.suss.com/jp/company/・3回目）
+  - 「MOS Technology Inc. - Inkjet Printing」（https://www.suss.com/jp/company/・3回目）
+  - 「Gredmann Group - Inkjet Printing」（https://www.suss.com/jp/company/・3回目）
+  - 「SUSS Reports First Nine Months 2026 Results; Record Order Book of €601 Million Provides Strong Visibility」（https://www.suss.com/jp/company/・3回目）
+  - 「SUSS Optimizes Global Production Network to Support Continued Growth and Updates Guidance for Fiscal Year 2026」（https://www.suss.com/jp/company/・3回目）
+  - 「Toggle the table of contents」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「Mask Aligners, Coaters, Wafer Bonders, Inkjet Printers, Projection Scanners, Metrology Systems, Photomask Equipment」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「It offers systems and processes for the」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+- 製造業の実績：
+  - 「Unit 6, 12/F, Harry Industrial Building」（https://www.suss.com/jp/company/・3回目）
+  - 「are used in the manufacturing of」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「of the semiconductor value chain. It serves as a supplier for both industrial high-volume production and institutions in the field of」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「contract manufacturer」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「With the development of the semiconductor industry, Süss began manufacturing diamond scribers and」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「The company, whose name already stood for photolithography in the research and development sector, now also focused on customers from the manufacturing industry. In 1975, the MJB55 became the first mask aligner developed for mass production.」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「, a manufacturer of equipment for photomask processing technology.」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「, the inkjet printing business unit of solar equipment manufacturer」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「whose manufacturers are supplied by Suss Microtec are consumer electronics (consumer electronics, household appliances, cell phones, cameras, etc.), mechanical engineering, control, measurement and regulation technology, processors, laboratory technology, medical technology, automotive, aerospace and security applications.」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「Manufacturing companies of Germany」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「Unit 6, 12/F, Harry Industrial Building」（https://www.suss.com/en/contact・3回目）
+  - 「Through the course of time, this collaboration has led to a significant number of high-tech inkjet printing machines & applications finding their way into different production plants, research institutes and universities. These advanced inkjet printers for functional materials enable high-volume production for a wide range of semiconductor advanced back-end applications.」（https://www.aae.tech/customer-cases/suss-microtec-netherlands・3回目）
+- 日本の担い手：
+  - 「1949年、カール・スースはミュンヘンにエルンスト・ライツ・ヴェッツラーの顕微鏡、カメラ、実験装置の販売代理店を設立」（https://www.suss.com/jp/company/・3回目）
+  - 「. In Vermont, the company subsequently went into volume production with the wafer bonder. In 1983, an Asian subsidiary was established in Thailand, followed by sales offices in Japan, China, and Taiwan. In addition, the company made a foray into the very specialized field of X-ray stepper」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「Sales subsidiaries of Suss Microtec exist in Thailand, Japan, Taiwan, China, and Korea, among others.」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+- 規模・親会社：
+  - 「その1年後、新たに設立された子会社SUSS MicroOpticsは、リソグラフィのポートフォリオを拡大した」（https://www.suss.com/jp/company/・3回目）
+  - 「1980年代には、最初の海外拠点をバーモント州ウォーターベリーに開設し、1983年にはタイに子会社を設立」（https://www.suss.com/jp/company/・3回目）
+  - 「Unit 6, 12/F, Harry Industrial Building」（https://www.suss.com/jp/company/・3回目）
+  - 「1980 to 2010: Internationalisation and IPO」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「With increasing technical expertise, the company evolved from a pure sales company with five employees to a」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「In 1968, the company moved its production and 30 employees to Garching.」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「In 1993, Süss expanded its product range with the acquisition of the French company S.E.T. which produced spin coaters and device bonders. In this context, Süss added」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「This allowed the company to integrate coating systems into its offering. Through the acquisition of Fairchild Technologies, the company entered the upper market segments with coating systems in 2000. In 2001, the acquisition of」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「In 2007, the device bonder product division was discontinued and sold to the French company S.E.T. S.A.S. as part of a management buy-out.」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「The 2010s were marked by fluctuations in the market for semiconductor equipment. In response, the company changed its business strategy and initiated a focus on its core competencies as well as acquisitions. In 2010, Süss Microtec acquired」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「In 2012, Süss Microtec acquired」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+  - 「That same year, production of substrate bonders was relocated from Waterbury to the Sternenfels site acquired from Hamatech APE. From then on, coating systems, bonders, and photomask processing systems were produced in the same facility.」（https://en.wikipedia.org/wiki/SUSS_MicroTec・3回目）
+- 連絡先：
+  - 「sales@coltronics.com.au」（https://www.suss.com/jp/company/・3回目）
+  - 「sales@coltronics.com.au」（https://www.suss.com/en/contact・3回目）
+- 検索結果の抜粋：
+  - 「Contact | SUSS - SÜSS MicroTec — 75447 Sternenfels Germany E-Mail info@suss.com The Netherlands SUSS MicroTec Netherlands B.V. Marinus van Meelweg 2 5657 EN Eindhoven Netherlands France」（https://www.suss.com/en/contact・3回目）
+  - 「SUSS MicroTec Netherlands B.V. - AAE — Read how AAE and SUSS MicroTec Netherlands collaborate on co-development, assembly and platform integration for industrial inkjet printing equipment.」（https://www.aae.tech/customer-cases/suss-microtec-netherlands・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+
 ## SUZHOU CHIRUI MECHANICAL AND ELECTRICAL TECHNOLOGY CO.,LTD.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -221623,6 +223039,25 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索13回）
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索13回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索13回）
+
+## SW MAKİNE TÜRKİYE TİC. LTD. ŞTİ.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Exhibitors & Products」（https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti・3回目）
+  - 「CNC Machines and Automation Systems Production」（https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti・3回目）
+  - 「Protection of Personal Data」（https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/product-detail/brand/sw-makine-turkiye-tic-ltd-sti・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## SYIL
 - 公式URL：https://syil.com/（search:ddgs:bing:SYIL）
@@ -225630,6 +227065,21 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）
 
+## Schleuniger
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部0頁・検索19回）
+
 ## Schmelzmetall Deutschland GmbH
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
 - 採用・広告の製品：
@@ -225958,6 +227408,85 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部28頁・検索12回）
+
+## Schubert
+- 公式URL：https://www.schubert.group/（given）
+- 採用・広告の製品：
+  - 「Erfahren Sie mehr zu den flexiblen, zukunfts­sicheren und nachhaltigen Verpackungs­lösungen von Schubert in unseren Fallstudien! Quer durch unsere Branchen und von kompakten Maschinen in einem Gestell bis zu integrierten Linien von der Primär­verpackung bis zur Palette.」（https://www.schubert.group/・1回目）
+  - 「Auf kleinstem Raum Großes leisten: Die Minderleinsmühle, ein fränkischer Bio-Pionier, suchte nach einer kompakten Lösung für das Verpacken ihrer Müsliriegel. Mit dem KI-gestützten TOG Cobot von Schubert verpackt das Traditionsunternehmen nun bis zu 70 Riegel pro Minute – vollautomatisch und in neun verschiedenen Formaten.」（https://www.schubert.group/・1回目）
+  - 「Die Leidenschaft für Schokolade trieb einst den Gründer der Schokoladenfabrik „Louit“ um. Das Unternehmen, das heute Atlantic Štark heißt, produziert in Belgrad Schokolade, Biscuits und Kekse in beeindruckender Vielfalt – und mit modernster Automatisierungstechnik von Schubert.」（https://www.schubert.group/・1回目）
+  - 「Ritter Sport vertraut seit Jahrzehnten auf moderne Verpackungstechnologie von Schubert. Am Standort Reichenbach sorgen zwei neue TLM-Kartonierer für einen reibungslosen Verpackungsprozess – mit innovativer Kameratechnik, hoher Linienleistung und einer Serialisierungslösung für maximale Produktsicherheit.」（https://www.schubert.group/・1回目）
+  - 「Schokoladenproduzent Tören ist ein regelrechter Wiederholungstäter im positiven Sinn: Das Unternehmen hat bereits viele Verpackungsmaschinen von Schubert im Einsatz. Auf der Suche nach einer weiteren automatisierten und hochflexiblen Lösung für die Verpackung von Waffelkeksen in fünf unterschiedlichen Formaten entschied sich Tören erneut für eine Verpackungsanlage der Crailsheimer.」（https://www.schubert.group/・1回目）
+  - 「Bildverarbeitende Systeme leisten laufend Spitzenarbeit: In Verpackungslinien prüfen sie akribisch entscheidende Qualitätsmerkmale. Dank eines neuen Scanners von Schubert werden die Prozesse nun noch effizienter. Die Neuentwicklung kombiniert 2D- und 3D-Funktionen in einem 600 Millimeter breiten Standardmodul – und erleichtert Inbetriebnahme, Wartung und Montage deutlich.」（https://www.schubert.group/・1回目）
+  - 「Auf kleinstem Raum Großes leisten: Die Minderleinsmühle, ein fränkischer Bio-Pionier, suchte nach einer kompakten Lösung für das Verpacken ihrer M�üsliriegel. Mit dem KI-gestützten TOG Cobot von Schubert verpackt das Traditionsunternehmen nun bis zu 70 Riegel pro Minute – vollautomatisch und in neun verschiedenen Formaten.」（https://www.schubert.group/de/case-studies/・1回目）
+  - 「Die Leidenschaft für Schokolade trieb einst den Gründer der Schokoladenfabrik „Louit“ um. Das Unternehmen, das heute Atlantic Štark heißt, produziert in Belgrad Schokolade, Biscuits und Kekse in beeindruckender Vielfalt – und mit modernster Automatisierungstechnik von Schubert.」（https://www.schubert.group/de/case-studies/・1回目）
+  - 「Ritter Sport vertraut seit Jahrzehnten auf moderne Verpackungstechnologie von Schubert. Am Standort Reichenbach sorgen zwei neue TLM-Kartonierer für einen reibungslosen Verpackungsprozess – mit innovativer Kameratechnik, hoher Linienleistung und einer Serialisierungslösung für maximale Produktsicherheit.」（https://www.schubert.group/de/case-studies/・1回目）
+  - 「Schokoladenproduzent Tören ist ein regelrechter Wiederholungstäter im positiven Sinn: Das Unternehmen hat bereits viele Verpackungsmaschinen von Schubert im Einsatz. Auf der Suche nach einer weiteren automatisierten und hochflexiblen Lösung für die Verpackung von Waffelkeksen in fünf unterschiedlichen Formaten entschied sich Tören erneut für eine Verpackungsanlage der Crailsheimer.」（https://www.schubert.group/de/case-studies/・1回目）
+  - 「Immer mehr Konsumenten greifen zu nährstoffreichen Lebensmitteln ohne Zusatzstoffe. Nutrition & Santé aus Revel intensivierte daher seine Zusammenarbeit mit den Verpackungsspezialisten von Schubert. Mit einer neuen Schlauchbeutelmaschine und einem neuen Kartonierer konnte Nutrition seine Produktionskapazitäten erhöhen.」（https://www.schubert.group/de/case-studies/・1回目）
+  - 「Höhere Durchsätze sind gut fürs Geschäft, erfordern jedoch hochautomatisierte Abläufe, um die Mitarbeitenden zu entlasten. Aus diesem Grund wandte sich Pine Glo an Schubert. Gemeinsam setzten beide Unternehmen eine vorkonfigurierte Lösung um, dank der das Familienunternehmen seine Produkte noch effizienter verpackt.」（https://www.schubert.group/de/case-studies/・1回目）
+- 製造業の実績：
+  - 「Additive manufacturing system provider transforms part supply by designing industrial-grade 3D printer in a few weeks | Siemens」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「Additive manufacturing system provider transforms part supply by designing industrial-grade 3D printer in a few weeks」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「Schubert Additive Solutions provides a solution for decentralized on-demand part production called Partbox. This consists of a part manufacturing data streaming platform, 3D printers and the matching plastic filament. Partbox enables customers to buy custom part designs and print the parts locally in process-reliable quality and with full security.」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「Additive Manufacturing Network Supplier Standard」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「Packaging applications often require complex parts and assemblies in small quantities. Consequently, Schubert was an early adopter of additive manufacturing (AM) technologies. It has been using selective laser sintering (SLS) since 2012 to produce complex parts that can replace assemblies consisting of up to 190 machined parts.」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「from Siemens Digital Industries Software, a complete design-to-manufacturing solution. It helped the firm transform part supply by designing an industrial-grade 3D printer in a few weeks and cut part lead time by 90 percent.」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「Schubert Additive used NX to create the Partbox industrial-grade 3D printer capable of a ±0.1 mm dimensional accuracy. Working with a plastics manufacturer, they also created a filament material to use for optimal results.」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「Designing an industrial-grade 3D printer」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「“Most of the required parts can be made of plastic material with 3D print using fused filament fabrication, a proven technology that has been used for years,” Zanzinger notes. “Schubert Additive was founded to enable customers to receive the digital manufacturing data of the ordered parts and produce them on site using industrial-grade additive manufacturing on a pay-per-use basis.”」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「The Siemens Additive Manufacturing Network is used to receive CAD data for additive re-engineering and is seamlessly integrated into Partbox OS. (image courtesy of Thorsten Hiller)」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「Siemens Additive Manufacturing Network」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+  - 「Using additive manufacturing reduced part complexity of a vacuum gripper for coffee cream portion packs from 192 turned parts, 18 complex milling parts and 1,024 screws to three parts and eight screws, cutting assembly time from one day to 10 minutes.」（https://resources.sw.siemens.com/en-US/case-study-schubert-additive-solutions/・3回目）
+- 再販・ホワイトラベル：
+  - 「Salieri could not understand Schubert's obsession with the poems of Goethe and Schiller, nor his desire to set them to music. To him, they seemed like a series of barbaric words unworthy of composition. He tried to make him compose music for short eight-line Italian poems, but Schubert did not understand Italian well, and therefore could not achieve much success with them.」（https://note.com/spotspot111/n/n40fa38e87d8e?hl=en・3回目）
+  - 「Italian Canzone is an artistic music that uses verse such as eight-line or fourteen-line poems, and is」（https://note.com/spotspot111/n/n40fa38e87d8e?hl=en・3回目）
+  - 「As you know, Schubert elevated the German Lied to the realm of art song, not by using Italian songs with technical passages of wordless "ah-ah-ah" vocalizations, but by using lyrical melodies set to effective accompaniments that included innovative harmonies and sometimes even descriptive expressions of the poem's world.」（https://note.com/spotspot111/n/n40fa38e87d8e?hl=en・3回目）
+  - 「The first and second songs of the "Four Canzoni" are poems by Vittorelli, and the third and fourth are by Metastasio.」（https://note.com/spotspot111/n/n40fa38e87d8e?hl=en・3回目）
+  - 「After all, Schubert lacks an Italian sensibility; he gets as close as possible to the meaning of the poem and tries to turn the emotions hidden behind the words into sound.」（https://note.com/spotspot111/n/n40fa38e87d8e?hl=en・3回目）
+- 日本の担い手：
+  - 「ハインツ・ホリガーの「 シューベルト：交響曲全集」、日本のみSA-CDハイブリッド盤でリリース！ | ハインツ・ホリガー（指揮）バーゼル室内管弦楽団 | ソニーミュージックオフィシャルサイト」（https://www.sonymusic.co.jp/artist/heinzholliger/info/533379・3回目）
+  - 「ハインツ・ホリガーの「 シューベルト：交響曲全集」、日本のみSA-CDハイブリッド盤でリリース！」（https://www.sonymusic.co.jp/artist/heinzholliger/info/533379・3回目）
+  - 「日本盤のみハイブイッドディスクでの発売 日本先行全集発売」（https://www.sonymusic.co.jp/artist/heinzholliger/info/533379・3回目）
+  - 「An die Musik - F. Schubert 音楽に寄せて / シューベルト作曲【日本語訳付き】 - YouTube」（https://www.youtube.com/watch?v=OUB2OE3oLSU・3回目）
+  - 「An die Musik - F. Schubert 音楽に寄せて / シューベルト作曲【日本語訳付き】」（https://www.youtube.com/watch?v=OUB2OE3oLSU・3回目）
+  - 「Erlkönig - F. Schubert / シューベルト作曲『魔王』【日本語字幕付き】」（https://www.youtube.com/watch?v=OUB2OE3oLSU・3回目）
+  - 「In mir klingt ein Lied - F. Chopin 別れの曲 / ショパン作曲【日本語訳付き】」（https://www.youtube.com/watch?v=OUB2OE3oLSU・3回目）
+  - 「東京藝術大学声楽科卒業後に東京藝術大学海外留学支援奨学生としてウィーンへ留学」（https://www.youtube.com/watch?v=OUB2OE3oLSU・3回目）
+  - 「さて、このたび弊社は本年よりGerhard Schubert GmbH社の日本国内での総代理店として、ご奉仕申し上げることになりました」（https://www.winckler.co.jp/%E6%96%B0%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/・3回目）
+  - 「今後、新代理店としてお得意先各位のご要望に応え、より良いサービスを提供させて頂く所存でございます」（https://www.winckler.co.jp/%E6%96%B0%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/・3回目）
+  - 「世界各地に広がる64社の販売代理店・パートナーとのグローバルネットワークを通じて、必要な場所へ、必要なタイミングで、的確かつ迅速にサポートを提供できる体制を整えています」（https://www.isabellenhuette.com/ja/contact/distributors・3回目）
+  - 「東京都中央区銀座6-6-1 銀座風月堂ビル5F」（https://www.isabellenhuette.com/ja/contact/distributors・3回目）
+- 規模・親会社：
+  - 「Stellenangebote & Karriere」（https://www.schubert.group/・1回目）
+  - 「Sicherer Griff statt starrer Ordnung: Schubert zeigt KI-gestützte Verpackungs-automation」（https://www.schubert.group/・1回目）
+  - 「イギリス、アメリカ、中国に支店を持ちIT分野にも子会社を設立しました」（https://www.winckler.co.jp/%E6%96%B0%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/・3回目）
+  - 「ARROW CENTRAL EUROPE GMBH」（https://www.isabellenhuette.com/ja/contact/distributors・3回目）
+  - 「christian.schubert@arrow.com」（https://www.isabellenhuette.com/ja/contact/distributors・3回目）
+  - 「The time was 1822. A 10-year-old Franz Liszt, harboring ambition and passion, arrived in Vienna from the Hungarian countryside with his father. The boy's training began under the famous teachers」（https://note.com/akiranaito/n/n83dc38616c4a?hl=en・3回目）
+  - 「In 1838, several charity performances were planned in Vienna, and Liszt arrived in Vienna for the first time in 15 years. Liszt was a professional with a strong sense of service, and he programmed works by local composers during his tour performances. Incidentally, at his Leipzig performance, he played Schumann's "Carnival" almost at sight (!?), which bewildered the fastidious composer.」（https://note.com/akiranaito/n/n83dc38616c4a?hl=en・3回目）
+  - 「The special program Liszt prepared for these Vienna performances was a collection of Schubert's lieder arranged for piano.」（https://note.com/akiranaito/n/n83dc38616c4a?hl=en・3回目）
+  - 「Antonio Salieri was a social success who acquired the position of court Kapellmeister by mastering excellent social skills and court etiquette, and by utilizing his rare political talent.」（https://note.com/spotspot111/n/n40fa38e87d8e?hl=en・3回目）
+- 連絡先：
+  - 「info@altertechnology.com」（https://www.isabellenhuette.com/ja/contact/distributors・3回目）
+- 検索結果の抜粋：
+  - 「日本 語で味わう シューベルト 歌曲と三大歌曲集｜テノール織田 ... — 日本 語で味わう シューベルト 歌曲と三大歌曲集｜テノール織田 ... グリーントラベル https://www.greentravel.co.jp > orita > schubert」（https://www.greentravel.co.jp/orita/schubert.html・3回目）
+  - 「F. Schubert 音楽に寄せて / シューベルト 作曲【 日本 語訳付き】 — F. Schubert 音楽に寄せて / シューベルト 作曲【 日本 語訳付き】 YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=OUB2OE3oLSU・3回目）
+  - 「Gerhard Schubert GmbH | SOLIDWORKS — Gerhard Schubert GmbH | SOLIDWORKS SolidWorks https://www.solidworks.com > ... > SOLIDWORKS」（https://www.solidworks.com/ja/story/gerhard-schubert-gmbh・3回目）
+  - 「BK Mikro – 工具監視・折損検知システム — BK Mikro – 工具監視・折損検知システム Schubert System Elektronik https://www.schubert-system-elektronik.de > bk-mikro-jp」（https://www.schubert-system-elektronik.de/jp/products/bk-mikro-jp/・3回目）
+  - 「Beyond excited to play four all- Schubert concerts in Japan ... — Beyond excited to play four all- Schubert concerts in Japan ... Facebook https://www.facebook.com > bthvn32 > posts > beyond-e...」（https://www.facebook.com/bthvn32/posts/beyond-excited-to-play-four-all-schubert-concerts-in-japan-with-my-friends-ken-a/10231574642103867/・3回目）
+  - 「Here's what our Schubert group has been up to for the past ... — Here's what our Schubert group has been up to for the past ... Instagram https://www.instagram.com > ...」（https://www.instagram.com/p/DY3ffZ2Go-g/・3回目）
+  - 「Listen to シューベルト ：交響曲第5番 - EP by Franz Schubert — Listen to シューベルト ：交響曲第5番 - EP by Franz Schubert Spotify https://open.spotify.com > album」（https://open.spotify.com/album/3yIaKpHjG61sPtcDPmx9XP・3回目）
+  - 「シューベルト :交響曲全集 / Schubert : The Complete Symphonies — シューベルト :交響曲全集 / Schubert : The Complete Symphonies Warner Music Japan https://wmg.jp > herbertvonkarajan > discography」（https://wmg.jp/herbertvonkarajan/discography/32766・3回目）
+  - 「Case studies from Gerhard Schubert GmbH — Case studies from Gerhard Schubert GmbH Schubert Group https://www.schubert.group > case-stu...」（https://www.schubert.group/en/case-studies/・3回目）
+  - 「Schubert : A digital warehouse for on-demand manufacturing — Schubert : A digital warehouse for on-demand manufacturing UltiMaker https://ultimaker.com > learn > schub...」（https://ultimaker.com/ja/learn/schubert-a-digital-warehouse-for-on-demand-manufacturing/・3回目）
+  - 「Schubert : A digital warehouse for on-demand manufacturing — Schubert : A digital warehouse for on-demand manufacturing YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=ln0xESEnIjw・3回目）
+  - 「How Schubert GmbH Created a Digital Warehouse with 3D ... — How Schubert GmbH Created a Digital Warehouse with 3D ... Additive-X https://www.additive-x.com > Blog」（https://www.additive-x.com/blog/how-schubert-gmbh-created-a-digital-warehouse-with-3d-printing?srsltid=AY6E960-pdyNJeCr5h3DwIlxDCKXaasUh9BezoTO7g5QChlg419hJpKp・3回目）
+- 創業年度：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部41頁・検索12回）
+- 株主：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部41頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部41頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部41頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部41頁・検索12回）
+- 料金：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部41頁・検索12回）
 
 ## Schumacher & Cie SA
 - 公式URL：https://www.schumacher-cie.ch/（search:ddgs:google:Schumacher & Cie SA）
@@ -229924,6 +231453,33 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部32頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部32頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像2件／外部32頁・検索12回）
+
+## Severfield Europe Holding B.V.
+- 公式URL：https://www.severfield.eu/（given）
+- 採用・広告の製品：
+  - 「De staalbouwpartner voor projecten in Nederland en Europa | Severfield Europe - Severfield Europe」（https://www.severfield.eu/・1回目）
+  - 「De staalbouwpartner voor projecten in Nederland en Europa」（https://www.severfield.eu/・1回目）
+  - 「Met onze engineeringexpertise, productiecapaciteit en ervaren projectteams bieden we zekerheid van ontwerp tot montage.」（https://www.severfield.eu/・1回目）
+  - 「Bespreek jouw project」（https://www.severfield.eu/・1回目）
+  - 「Bekijk onze projecten」（https://www.severfield.eu/・1回目）
+  - 「Van utiliteitsbouw en datacenters tot energie, industrie en commerciële bouw. Met onze expertise in engineering, productie, montage en projectmanagement realiseren we staalconstructies die aansluiten op de specifieke eisen en uitdagingen van iedere sector.」（https://www.severfield.eu/・1回目）
+  - 「Severfield Europe combineert specialistische engineeringexpertise, moderne productiefaciliteiten en uitgebreide ervaring in de uitvoering van staalbouwprojecten. Vanuit onze vestigingen in Rijssen, Maassluis en Breda ondersteunen we opdrachtgevers bij projecten in Nederland en Europa.」（https://www.severfield.eu/・1回目）
+  - 「Als onderdeel van Severfield combineren we lokale kennis en betrokkenheid met de capaciteit en expertise van de Severfield Group. Zo bieden we opdrachtgevers een betrouwbare partner voor het volledige traject, van engineering en project management tot productie en montage.」（https://www.severfield.eu/・1回目）
+  - 「Van utiliteitsbouw en datacenters tot energie-infrastructuur: onze projecten laten zien hoe we met engineeringexpertise, productiecapaciteit en een geïntegreerde aanpak complexe staalconstructies realiseren.」（https://www.severfield.eu/・1回目）
+  - 「KLM Crew Training Center」（https://www.severfield.eu/・1回目）
+  - 「Staalconstructies voor de procesindustrie | Severfield - Severfield Europe」（https://www.severfield.eu/procesindustrie-staalbouw・1回目）
+  - 「Staalconstructies voor procesinstallaties en industriële productielocaties」（https://www.severfield.eu/procesindustrie-staalbouw・1回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部0頁・検索12回）
 
 ## Sewio
 - 公式URL：https://www.sewio.net（given）
@@ -240879,6 +242435,46 @@ Tsao Hibiya 8階（https://prtimes.jp/main/html/rd/p/000000073.000037639.html・
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
 
+## Steinel
+- 公式URL：https://www.steinel.de/de/group/（given）
+- 採用・広告の製品：
+  - 「STEINEL entwickelt und produziert modernste Lösungen für」（https://www.steinel.de/de/group/・1回目）
+  - 「. Seit 1959 haben wir für unsere Erfindungen mehr als 300 Patente, Gebrauchs- und Geschmacksmuster eingetragen. Daraus entstanden über 3.000 Produkte, die zu den besten ihrer Art gehören. Manche haben sogar ganze Branchen revolutioniert.」（https://www.steinel.de/de/group/・1回目）
+  - 「4 Produktionsstandorte」（https://www.steinel.de/de/unternehmen/ueber-steinel/karriere/・1回目）
+  - 「- Produkte mit hoher Qualität, intelligenter Sensorik und moderner Steuerungstechnik prägen die Lösungen von STEINEL. An sechs Produktionsstandorten und in weltweiten Niederlassungen arbeiten mehr als 1.600 Mitarbeitende daran, Technologien und Anwendungen für die Gebäudetechnik kontinuierlich weiterzuentwickeln.」（https://www.steinel.de/de/unternehmen/ueber-steinel/karriere/・1回目）
+  - 「Interview mit Thomas Möller」（https://www.steinel.de/de/unternehmen/ueber-steinel/karriere/・1回目）
+  - 「Warum sieht sich STEINEL in seinem Leitbild als Erfinder? Was macht unsere Produkte so besonders und welche Themen sind aktuell im Bereich Innovationsmanagement relevant? Diese Fragen und mehr beantwortet heute Thomas Möller, unser Geschäftsführer für Entwicklung & Produktion.」（https://www.steinel.de/de/unternehmen/ueber-steinel/karriere/・1回目）
+  - 「Best-in-class products, 100% made in Germany.」（https://www.steinel.com/en/us・3回目）
+  - 「Unbeatable in precision and durability.」（https://www.steinel.com/en/us・3回目）
+  - 「Full product range from one single source.」（https://www.steinel.com/en/us・3回目）
+  - 「Highest flexibility through in-house production.」（https://www.steinel.com/en/us・3回目）
+  - 「As our partner you will distribute the following products:」（https://www.steinel.com/en/us・3回目）
+  - 「STEINEL was founded 1925 in Germany. With a powerful team of 130 specialists, STEINEL is the ideal partner for punching and bending technology as well as a specialist for high-precision machine elements. The 100% in-house production in state-of-the-art manufacturing facilities in Germany guarantees best quality standards and highest flexibility.」（https://www.steinel.com/en/us・3回目）
+- 製造業の実績：
+  - 「STEINEL was founded 1925 in Germany. With a powerful team of 130 specialists, STEINEL is the ideal partner for punching and bending technology as well as a specialist for high-precision machine elements. The 100% in-house production in state-of-the-art manufacturing facilities in Germany guarantees best quality standards and highest flexibility.」（https://www.steinel.com/en/us・3回目）
+  - 「Yes, we already have business in the US, but mainly focused on the support of European companies with production facilities in the US. Our goal now is to roll out our products to US manufacturers too, a market in which we see a huge demand.」（https://www.steinel.com/en/us・3回目）
+  - 「No, we also have a full range of standard inch products developed for the US market. Furthermore, due to our flexible manufacturing facilities on-site in Germany, we can also produce short-term any dimensions required by the customer.」（https://www.steinel.com/en/us・3回目）
+  - 「Today, a wide variety of rifle ammunition is favored by the likes of long-range marksmen, hunters, and military operators. This is because its accuracy, reliability, and lethality are unmatched in the world of ammunition and firearms. Shop Steinel Ammo for the right kind of rifle ammunition for you and your specific needs!」（https://steinelammo.com/product-category/rifle-ammo/・3回目）
+  - 「STEINEL is a global organization dedicated to the development of cutting-edge technology for sensor-controlled lighting. Professionals have come to expect the superior performance, reliability and value only an industry leader can provide. The highest standards in design, manufacturing and service have made the STEINEL name synonymous with quality and innovation.」（https://www.steinel.net/en/products/・3回目）
+- 規模・親会社：
+  - 「Karriere bei STEINEL | STEINEL」（https://www.steinel.de/de/unternehmen/ueber-steinel/karriere/・1回目）
+- 連絡先：
+  - 「We are pleased that you have chosen our STEINEL quality. Do you still have a question regarding our company or our products? Please feel free to contact us. We are happy to help you!」（https://www.steinel.net/en/products/・3回目）
+- 検索結果の抜粋：
+  - 「US: STEINEL — STEINEL was founded 1925 in Germany. With a powerful team of 130 specialists, STEINEL is the ideal partner for punching and bending technology as well as a specialist for high-precision machine elements.」（https://www.steinel.com/en/us・3回目）
+  - 「Rifle Ammunition | High Performance Rifle Ammo - Steinel... — Check out high-performance rifle ammo from Steinel. Discover the variety of rifle ammo we carry, with options for vintage, defense, & hunting rounds.」（https://steinelammo.com/product-category/rifle-ammo/・3回目）
+  - 「STEINEL | Controls — STEINEL is a global organization dedicated to the development of cutting-edge technology for sensor-controlled lighting. Professionals have come to expect the superior performance, reliability and value only an industry leader can provide. The highest standards in design, manufacturing and service have made the STEINEL name synonymous with quality and innovation.」（https://www.steinel.net/en/products/・3回目）
+  - 「Group | STEINEL — STEINEL sensors are characterised by unique features. Their technology and quality provide reliable light and more. Decades ago, we revolutionised the world of light with motion detectors. Today, we are automating modern buildings. Our intelligent sensors control light, ventilation, heating and air conditioning efficiently and in line with demand.」（https://www.steinel.de/en/group/・3回目）
+  - 「STEINEL | Products — STEINEL is a global organization dedicated to the development of cutting-edge technology for delivery of controlled heat. Professionals have come to expect the superior performance, reliability and value only an industry leader can provide. The highest standards in design, manufacturing and service have made the STEINEL name synonymous with quality and innovation.」（https://www.steineltools.net/en/products/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索12回）
+
 ## Stenova Technologies
 - 公式URL：https://www.stenova-group.com/（given）
 - 採用・広告の製品：
@@ -245260,6 +246856,21 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部39頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部39頁・検索20回）
 
+## TAIWAN MACHINE TOOL AND ACCESSORY BUILDERS ASSOCIATION TMBA
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
 ## TAIZHOU CASSAR PRECISION TOOLS CO.,LTD
 - 公式URL：http://www.cassartools.com/（search:ddgs:yahoo:TAIZHOU CASSAR PRECISION TOOLS CO.,LTD）
 - 採用・広告の製品：
@@ -246117,6 +247728,21 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 
+## TEKNOMASYON MAKİNA MET. EL. TUR. SAN. VE TİC. LTD. ŞTİ.
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
 ## TEKNO 2000 PAZARLAMA VE İNŞAAT TİC. LTD. ŞTİ.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -246493,6 +248119,21 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+
+## TEZAYMAK TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## TE Instruments B.V.
 - 公式URL：https://www.teinstruments.com（given）
@@ -246914,6 +248555,38 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）
 
+## TK Elevator International Holding B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Tk Elevator International Holding B.V. full company profile on Creditsafe」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「Private Limited Liability Company (Bv) With Ordinary Structure」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「Pre-Tax Profit (Total Profit):」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「Adverse payment profiles」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「Previous Directors / Secretaries」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「Protect your business when trading in less familiar locations with comprehensive international reports.」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「Easily add company profile data and director information into your apps and build bespoke tools for your business.」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「Netherlands Company Registry : Registration number, adress, legal representatives and executives, filings ans records, proceedings and suits,...」（https://www.info-clipper.com/en/company/netherlands/tk-elevator-international-holding-bv.nld83wrw4.html・3回目）
+- 規模・親会社：
+  - 「This business is part of a corporate group.」（https://www.info-clipper.com/en/company/netherlands/tk-elevator-international-holding-bv.nld83wrw4.html・3回目）
+- 検索結果の抜粋：
+  - 「家庭用いす式階段昇降機のTKE | 階段昇降機のTKE会社概要 | 階段昇降機のTKEJapanese bidders eye TK Elevator's European assetsTK Elevator International Holding B.V. - 企查查ティッセンクルップのエレベーター事業の概要とアドベント連合の戦略... — Sep 1, 2026 · ティーケー・ホームソリューションズは、階段昇降機メーカーとしてもよく知られていますが、実は階段昇降機以外のさまざまなモビリティソリューションに取り組んでいます。 親会社であるTK Elevatorは、家庭用のエレベーターや階段昇降機だ... Sep 1, 2026 · 会社概要 ティーケー・ホームソリューションズ・ジャパンについて 弊社は、本社をドイツ・デュッセルドルフに置き、ヨーロッパを起点として世界に製品を供給して」（https://kaidan-noboru.com/・3回目）
+  - 「会社概要 | 階段昇降機のTKEJapanese bidders eye TK Elevator's European assetsTK Elevator International Holding B.V. - 企查查ティッセンクルップのエレベーター事業の概要とアドベント連合の戦略... — Sep 1, 2026 · 会社概要 ティーケー・ホームソリューションズ・ジャパンについて 弊社は、本社をドイツ・デュッセルドルフに置き、ヨーロッパを起点として世界に製品を供給しているTK Elevator社の日本法人です。 Oct 5, 2026 · Mitsubishi Electric, Fujitec and buyout firms weigh bids for TK Elevator's €5B+ European business as Kone pursues divestments」（https://kaidan-noboru.com/company/・3回目）
+  - 「Tk Elevator International Holding B.V. full company profile ... — Tk Elevator International Holding B.V. operates within the Financial holding companies industry. It was incorporated in 2011. Its headquarters are located at Fascinatio Boulevard 806, 2909 VA, Capelle Aan Den Ijssel. The company number for Tk Elevator International Holding B.V. is 53549252, with a safe number NL02948206.」（https://www.creditsafe.com/business-index/en-gb/company/tk-elevator-international-holding-bv-nl02948206・3回目）
+  - 「TK Elevator International Holding B.V. Netherlands, Capelle ... — Obtain information about TK Elevator International Holding B.V. : Get Dutch Registry information, check legal status, identify shareholders and directors, assess financial performance. Start here KYC, compliance and Due Diligence processes.」（https://www.info-clipper.com/en/company/netherlands/tk-elevator-international-holding-bv.nld83wrw4.html・3回目）
+  - 「TK Elevator International Holding B.V. - 企查查 — 企查查为您提供TK Elevator International Holding B.V.的最新工商信息、公司简介、公司地址、电话号码、招聘信息、信用信息、财务信息、法律诉讼等多维度详细信息查询，让您对TK Elevator International Holding B.V.能够做到全面的了解！」（https://www.qcc.com/firm/z013d17600bf038b7622f7162d51833c.html・3回目）
+  - 「Tk Elevator International Holding Bv 53549252 - Dato Capital — TK Elevator International Holding B.V. (Netherlands) Searches ©2026 https://en.datocapital.com 2013-7 0 1」（https://www.datocapital.nl/companies/Tk-Elevator-International-Holding-Bv.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
 ## TLB Holding B.V.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -246956,6 +248629,39 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+
+## TMS Industrial Services Nederland B.V.
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「Tms Industrial Services Nederland B.v. - Klundert 4791 RP ... — 役員 TMS Industrial Services Nederland B.V. Buy the executives list from same sector Dhr. M. de Bat MD/Chief Operating Officer (Algemeen directeur)」（https://jp.kompass.com/ja/c/tms-industrial-services-nederland-b-v/nl381550/・3回目）
+  - 「TMS Industrial Services Nederland B.V. - B2BHint — TMS Industrial Services Nederland B.V. Netherlands company. Company number: 20077406. See official company registration details & status — free on B2BHint.」（https://b2bhint.com/en/company/nl/tms-industrial-services-nederland-bv--20077406・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）
+
+## TMT MAKİNE SANAYİ VE TİCARET LTD. ŞTİ.
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 
 ## TOOLSPRESS
 - 公式URL：https://toolspress.com/（search:yahoo_jp:TOOLSPRESS）
@@ -247310,6 +249016,21 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+
+## TRANSOR Filter GmbH
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 
 ## TRIDIAM Oy
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -248417,6 +250138,21 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 売上高：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部38頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部38頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部38頁・検索12回）
+
+## Takım Tezgahları Sanayici ve İş İnsanları Derneği (TİAD) -TİAD TAKIM TEZGAHLARI SANAYİ VE TİCARET A.Ş.
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
 
 ## Talkshoplive
 - 公式URL：https://talkshop.live（given）
@@ -250414,6 +252150,21 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部33頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部33頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部33頁・検索12回）
+
+## Teclock
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索19回）
 
 ## Tecnip
 - 公式URL：https://www.tecnip.com/（search:ddgs:google:Tecnip）
@@ -254191,6 +255942,39 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+
+## ThyssenKrupp Presta
+- 公式URL：https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering（given）
+- 採用・広告の製品：
+  - 「Ein Ziel ist es, sparsamere Fahrzeuge mit höherem Komfort und Sicherheit zu entwickeln. Einen ebenso großen Wert legen wir auf einen hohen Qualitätsstandard und ausgeprägtes Umweltdenken. Umgesetzt wird unsere Unternehmensphilosophie von motivierten und engagierten Mitarbeitern.」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「Nehmen Sie teil an unserer langjährigen Erfolgsgeschichte und informieren Sie sich über aktuelle Stellenangebote, Ausbildungsmöglichkeiten und Praktika.」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「Wir sind kontinuierlich auf der Suche nach leistungsfähigen Lieferanten, die gemeinsam mit uns die Qualität unserer Produkte verbessern und sich den Anforderungen der Automobilindustrie hinsichtlich Termintreue, Qualität, Innovation, Wettbewerbsfähigkeit täglich neu stellen.」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「thyssenkrupp Presta AG - Eschen - FL」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「Allgemeine Einkaufsbedingungen - thyssenkrupp Presta AG - Eschen - FL」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「General terms and conditions - thyssenkrupp Presta AG - Eschen - FL」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「thyssenkrupp Presta Mülheim GmbH - Mülheim - DE」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「Allgemeine Einkaufsbedingungen - thyssenkrupp Presta Mülheim GmbH - Mülheim - DE」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「thyssenkrupp Presta Schönebeck GmbH - Schönebeck - DE」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「Allgemeine Einkaufsbedingungen - thyssenkrupp Presta Schönebeck GmbH - Schönebeck - DE」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「thyssenkrupp Presta France S.A.S. - Florange - FR」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「General terms and conditions - thyssenkrupp Presta France S.A.S. - Florange - FR」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+- 製造業の実績：
+  - 「Automotive Technology」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/cn/company/organizational-structure/steering・1回目）
+  - 「Automotive Technology」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/business-units/bilstein-motion-solutions・1回目）
+  - 「Automotive Technology」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/business-units/cn/company/organizational-structure/bilstein-motion-solutions・1回目）
+- 再販・ホワイトラベル：
+  - 「Wir setzen auf eine weltweite Präsenz, die eng auf die Entwicklungszentren der OEMs abgestimmt ist. Gleichzeitig investieren wir gezielt in den Ausbau unserer lokalen Aktivitäten in China – dem wichtigsten Automobilmarkt der Welt.」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/business-units/bilstein-motion-solutions・1回目）
+- 規模・親会社：
+  - 「(Starre oder höhen- und/ oder längsverstellbare Lenksäulen, Lenkspindeln, Lenkwellen)」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+  - 「Machen Sie bei uns Karriere」（https://www.thyssenkrupp-automotive-technology.com/de/unternehmen/organisationsstruktur/steering・1回目）
+- 創業年度：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）
+- 株主：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）
 
 ## Tiamat Energy
 - 公式URL：https://www.tiamat-energy.com/（given）
@@ -258877,6 +260661,60 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）
 
+## Tsudakoma
+- 公式URL：https://www.tsudakoma.co.jp/（search:ddgs:google:Tsudakoma）
+- 創業年度：株式会社設立：昭和14年12月30日（創業　明治42年3月）（https://www.tsudakoma.co.jp/company/info/index.html・1回目）
+- 創業年度：創業50周年：34年 (1959) ユニバーサル傾斜テーブル完成（https://www.tsudakoma.co.jp/company/history/index.html・1回目）
+- 創業年度：ツダコマ・ゼネラル・サービス株式会社 設立：51年 (1976) ZW・ZAを大阪国際繊維機械展（OTEMAS）で初公開 タオル用TAV型レピアルーム開発 TO-5型撚糸機生産開始 準備機の開発本格化 ホイスタ開発 400－HP型油圧式高精度割出台発売（https://www.tsudakoma.co.jp/company/history/index.html・1回目）
+- 従業員数：751名（令和7年11月30日現在）（https://www.tsudakoma.co.jp/company/info/index.html・1回目）
+- 所在地：本社および工場 〒921-8650 石川県金沢市野町5丁目18番18号 ※電話番号のご案内 野々市工場（工作機械関連事業） 〒921-8529 石川県野々市市粟田5丁目100番地 ※電話番号のご案内 鋳造（松任工場） 〒924-0016 石川県白山市宮永市町500番 TEL(076)276-3131(代)（https://www.tsudakoma.co.jp/company/info/index.html・1回目）
+- 採用・広告の製品：
+  - 「ITMA ASIA + CITME, Singapore 2025 Press Releaseを掲載」（https://www.tsudakoma.co.jp/・1回目）
+  - 「TSUDAKOMA SERVICE INDIA PRIVATE LIMITED」（https://www.tsudakoma.co.jp/company/info/index.html・1回目）
+  - 「TSUDAKOMA SERVICE INDIA PRIVATE LIMITED 設立」（https://www.tsudakoma.co.jp/company/history/index.html・1回目）
+  - 「Tsudakoma Europe Srl was born in January 2021 in Assago (MI), to strengthen the TSUDAKOMA industrial production reality and the poles in the world and thus be able to guarantee assistance and after-sales.」（https://www.tsudakomaeurope.com/・3回目）
+  - 「Prepreg Slitting to Your Desired Width」（https://www.tsudakomaeurope.com/・3回目）
+  - 「From more than 100 years of experience TSUDAKOMA is one of the biggest producer of high quality rotary tables.」（https://www.tsudakomaeurope.com/・3回目）
+  - 「Ever since its founding in 1909, TSUDAKOMA has produced cutting-edge technologies and products, as an innovator in the textile machinery and of the machine tool attachments industries.」（https://www.tsudakomaeurope.com/・3回目）
+  - 「Through exporting our ultra-high speed jet looms and sizing machines to more than 60 countries all over the world, we have realized the spread of various new fabrics, such as high-class dress fabric, high function cloth, and industrial materials, and made a contribution to the economic development in emerging markets.」（https://www.tsudakomaeurope.com/・3回目）
+  - 「” for CFRP Carbon Fiber Reinforced Plastic that revolutionizes material in the 21st century. While allowing mass-production, quality enhancement, and production cost saving of CFRP products,」（https://www.tsudakomaeurope.com/front-page/composite-machinery/・3回目）
+  - 「TSUDAKOMA was founded in 1909. Since then, as an innovator in the field of textile machinery and machine tool attachments, the company provided products in response to the needs of the times. TSUDAKOMA moves forward together with our customers.」（https://www.samarli.com/tsudakoma/・3回目）
+  - 「In composite machinery, TSUDAKOMA is a leader by developing Japan’s first automated tape lay-up machine for carbon-fiber reinforced plastic and automated process equipment as well as robotic system integration support service. These are helpful in times of labor shortages. (TRI: TSUDAKOMA Robotic Integration)」（https://www.samarli.com/tsudakoma/・3回目）
+- 製造業の実績：
+  - 「Tsudakoma Europe Srl was born in January 2021 in Assago (MI), to strengthen the TSUDAKOMA industrial production reality and the poles in the world and thus be able to guarantee assistance and after-sales.」（https://www.tsudakomaeurope.com/・3回目）
+  - 「Through exporting our ultra-high speed jet looms and sizing machines to more than 60 countries all over the world, we have realized the spread of various new fabrics, such as high-class dress fabric, high function cloth, and industrial materials, and made a contribution to the economic development in emerging markets.」（https://www.tsudakomaeurope.com/・3回目）
+  - 「Automated manufacturing equipments」（https://www.tsudakomaeurope.com/front-page/composite-machinery/・3回目）
+  - 「For textile machinery, TSUDAKOMA develops jet looms with the Weave Navigation® System. The Weave Navigation® System packs necessary weaving know-how built up over many years. We also create the IoT system to deliver the highest performance in the mill. TSUDAKOMA pursues the optimum weaving environment in various fields such as garment, industrial textile materials, and new materials.」（https://www.samarli.com/tsudakoma/・3回目）
+- 日本の担い手：
+  - 「TCTJapan2026に出展」（https://www.tsudakoma.co.jp/・1回目）
+  - 「企業情報 | TSUDAKOMA 津田駒工業株式会社」（https://www.tsudakoma.co.jp/company/index.html・1回目）
+  - 「津田駒とは | TSUDAKOMA 津田駒工業株式会社」（https://www.tsudakoma.co.jp/about/index.html・1回目）
+  - 「トップメッセージ・社是・規範 | 企業情報 | TSUDAKOMA 津田駒工業株式会社」（https://www.tsudakoma.co.jp/company/message/index.html・1回目）
+  - 「祖業である繊維機械は、日本の輸出産業の先駆けとなり、世界60カ国以上の国々に、超高速ジェットルームや高性能サイジングマシンを提供して、一般衣料から高級服地や高機能繊維、産業資材まで様々な織物の普及に貢献するとともに、新興諸国の経済発展に寄与してまいりました」（https://www.tsudakoma.co.jp/company/message/index.html・1回目）
+  - 「そして、2008年からは新たに炭素繊維の加工機械分野に進出し、日本初のCFRP（炭素繊維複合材料）自動積層機や高精度スリッターを開発」（https://www.tsudakoma.co.jp/company/message/index.html・1回目）
+  - 「会社概要 | 企業情報 | TSUDAKOMA 津田駒工業株式会社」（https://www.tsudakoma.co.jp/company/info/index.html・1回目）
+  - 「会社紹介動画 | 企業情報 | TSUDAKOMA 津田駒工業株式会社」（https://www.tsudakoma.co.jp/company/movie/index.html・1回目）
+  - 「環境 | 企業情報 | TSUDAKOMA 津田駒工業株式会社」（https://www.tsudakoma.co.jp/company/environment/index.html・1回目）
+  - 「津田駒工業株式会社は、石川県の豊かな水と空気と緑の恩恵を受けながら事業を展開し、常に最高の品質をめざしたモノづくりと人財育成を通し、地域社会、国際社会の発展に貢献いたします」（https://www.tsudakoma.co.jp/company/environment/index.html・1回目）
+  - 「沿革 | 企業情報 | TSUDAKOMA 津田駒工業株式会社」（https://www.tsudakoma.co.jp/company/history/index.html・1回目）
+  - 「『津田駒工業株式会社』に改組 資本金250万円」（https://www.tsudakoma.co.jp/company/history/index.html・1回目）
+- 規模・親会社：
+  - 「「連結子会社に対する債権の株式化（デット・エクイティ・スワップ）に関するお知らせ」を開示いたしました」（https://www.tsudakoma.co.jp/・1回目）
+  - 「東証・大証第2部上場」（https://www.tsudakoma.co.jp/company/history/index.html・1回目）
+  - 「東証・大証1部上場」（https://www.tsudakoma.co.jp/company/history/index.html・1回目）
+  - 「準備機械販売子会社として 株式会社T-Tech Japan 設立」（https://www.tsudakoma.co.jp/company/history/index.html・1回目）
+- 検索結果の抜粋：
+  - 「TSUDAKOMA — TSUDAKOMA created the "de facto standard" in textile machines and machine tool attachments. Applying such reliability and original technology in cutting-edge composite material, we create the future.」（https://www.tsudakoma.co.jp/english/・3回目）
+  - 「Tsudakoma Europe — Ever since its founding in 1909, TSUDAKOMA has produced cutting-edge technologies and products, as an innovator in the textile machinery and of the machine tool attachments industries.」（https://www.tsudakomaeurope.com/・3回目）
+  - 「Composite Machinery – Tsudakoma Europe — TSUDAKOMA created the “de facto standard in textile machines and machine tool attachments. Applying such reliability and original technology in cutting-edge composite material, we create the future. TSUDAKOMA aims for “The Composite Evolution.”」（https://www.tsudakomaeurope.com/front-page/composite-machinery/・3回目）
+  - 「Tsudakoma – SAMARLI SRL — In composite machinery, TSUDAKOMA is a leader by developing Japan’s first automated tape lay-up machine for carbon-fiber reinforced plastic and automated process equipment as well as robotic system integration support service.」（https://www.samarli.com/tsudakoma/・3回目）
+  - 「Home - Tsudakoma — Ever since its founding in 1909, Tsudakoma has produced cutting-edge technologies and products, as an innovator in the textile machinery and of the machine tool attachment industries.」（https://en.industryarena.com/tsudakoma・3回目）
+- 株主：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）
+- 料金：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）
+
 ## Tulip
 - 公式URL：https://tulip.co（given）
 - 株主：$152.5M（https://getlatka.com/companies/tulip.co・3回目）
@@ -259004,6 +260842,38 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）
+
+## Tummers Metal Solutions B.V.
+- 公式URL：https://tummersmetalsolutions.nl（given）
+- 採用・広告の製品：
+  - 「Bekijk de volledige video」（https://tummersmetalsolutions.nl/・1回目）
+  - 「Van werkvoorbereiding tot eindproduct!」（https://tummersmetalsolutions.nl/・1回目）
+  - 「Efficiënte en betrouwbare productie in grote aantallen!」（https://tummersmetalsolutions.nl/・1回目）
+  - 「Wil je meer weten over de mogelijkheden voor jouw project of wil je graag een offerte volledig afgestemd op jouw wensen en specificaties?」（https://tummersmetalsolutions.nl/・1回目）
+  - 「Tummers Metal Solutions B.V. full company profile on Creditsafe」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+  - 「Private Limited Liability Company (Bv) With Ordinary Structure」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+  - 「Pre-Tax Profit (Total Profit):」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+  - 「Adverse payment profiles」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+  - 「Previous Directors / Secretaries」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+  - 「The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+  - 「Protect your business when trading in less familiar locations with comprehensive international reports.」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+  - 「Easily add company profile data and director information into your apps and build bespoke tools for your business.」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+- 再販・ホワイトラベル：
+  - 「Bij Tummers Metal Solutions zijn we dag in dag uit bezig met metaalbewerking. Met een expertise van ruim 25 jaar mogen we ons specialist noemen en bedienen we vele industrieën met altijd dezelfde kernbelofte: kwaliteit, flexibiliteit en oog voor de persoonlijke klantreis!」（https://tummersmetalsolutions.nl/・1回目）
+- 連絡先：
+  - 「Email notifications for new publications, people, addresses」（https://www.northdata.com/Tummers+Metal+Solutions+B%C2%B7V%C2%B7,+Hoogerheide/KVK+20056335・3回目）
+- 検索結果の抜粋：
+  - 「Tummers Metal Solutions B.V. full company profile on Creditsafe — Tummers Metal Solutions B.V. operates within the Metalworking and powder metallurgy industry. It was incorporated in 1988. Its headquarters are located at Wattweg 4, 4631 SM, Hoogerheide. The company number for Tummers Metal Solutions B.V. is 20056335, with a safe number NL01024364.」（https://www.creditsafe.com/business-index/en-gb/company/tummers-metal-solutions-bv-nl01024364?fromLanguageSwitcher=1・3回目）
+  - 「Tummers Metal Solutions B.V., Hoogerheide, Netherlands — Tummers Metal Solutions B.V., Hoogerheide, Netherlands, Kamer van Koophandel 20056335: Total assets, Revenue, Financial information」（https://www.northdata.com/Tummers+Metal+Solutions+B·V·,+Hoogerheide/KVK+20056335・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
 
 ## Tummers Plaatbewerking II B.V.
 - 公式URL：特定できず（not_found）
@@ -264422,6 +266292,32 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
 
+## VDL Konings B.V.
+- 公式URL：https://www.vdlkonings.com/nl（given）
+- 採用・広告の製品：
+  - 「UW CO-DESIGN EN PRODUCTIEPARTNER VOOR HIGH-TECH MECHATRONISCHE SYSTEMEN」（https://www.vdlkonings.com/nl・1回目）
+  - 「Wij ontwikkelen, integreren en produceren uiterst nauwkeurige mechatronische systemen, modules en samenstellingen voor:」（https://www.vdlkonings.com/nl・1回目）
+  - 「Wij werken nauw samen met onze klanten, van het eerste concept tot serieproductie. Daarbij bieden wij ondersteuning in co‑engineering, prototyping, industrialisatie, productie en lifecycle services. Deze geïntegreerde manier van werken zorgt voor snelle besluitvorming, voorspelbare uitvoering en consistente kwaliteit.」（https://www.vdlkonings.com/nl・1回目）
+  - 「Werken bij VDL Konings betekent werken bij een innovatief, ondernemend bedrijf waar 'kracht door samenwerking' centraal staat. We hechten veel waarde aan een collegiale, prettige werksfeer. We bieden uitdagend werk en leuke collega's.」（https://www.vdlkonings.com/nl・1回目）
+  - 「Wij werken voor high-tech OEM’s en systeemleveranciers die vertrouwen op precisie, betrouwbaarheid en schaalbare Europese productie.」（https://www.vdlkonings.com/nl・1回目）
+  - 「Willem van der Leegte spreekt op eerste Benelux Defence Industry Day」（https://www.vdlkonings.com/nl・1回目）
+  - 「Productie militair materieel bij VDL in Born gestart」（https://www.vdlkonings.com/nl・1回目）
+  - 「VDL Bus Group presenteert nieuwe touringcar op Busworld in Brussel」（https://www.vdlkonings.com/nl・1回目）
+- 製造業の実績：
+  - 「Wij werken nauw samen met onze klanten, van het eerste concept tot serieproductie. Daarbij bieden wij ondersteuning in co‑engineering, prototyping, industrialisatie, productie en lifecycle services. Deze geïntegreerde manier van werken zorgt voor snelle besluitvorming, voorspelbare uitvoering en consistente kwaliteit.」（https://www.vdlkonings.com/nl・1回目）
+  - 「Renewi en VDL brengen gerecyclede kunststoffen naar de automotive industrie」（https://www.vdlkonings.com/nl・1回目）
+- 再販・ホワイトラベル：
+  - 「Wij werken voor high-tech OEM’s en systeemleveranciers die vertrouwen op precisie, betrouwbaarheid en schaalbare Europese productie.」（https://www.vdlkonings.com/nl・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）
+
 ## VDL MPC B.V.
 - 公式URL：https://www.vdlmpc.com/（given）
 - 採用・広告の製品：
@@ -266843,6 +268739,40 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）
 
+## Ventura Systems B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Ventura Systems is the leading manufacturer of innovative door systems for urban transport. Our products are delivered worldwide to many renowned manufacturers of buses, urban trucks and autonomous vehicles. We focus on development of reliable, safe and state-of-the-art door systems for high intensive use.」（https://www.venturasystems.com/・3回目）
+  - 「Ventura Systems was the first to develop a Plug Sliding Door for buses. We are constantly improving the system.」（https://www.venturasystems.com/・3回目）
+  - 「The Inward Gliding Door has been used and improved for many years, resulting in a low maintenance solution.」（https://www.venturasystems.com/・3回目）
+  - 「The Wheelchair Ramp is a lightweight to provide safe wheelchair access to public transport vehicles」（https://www.venturasystems.com/・3回目）
+  - 「Our flagship product, the Plug Sliding door, enhances interior space.」（https://www.venturasystems.com/・3回目）
+  - 「Ventura Systems showcases its door systems and connects with public transport professionals at Singapore Urban Mobility Week 2026.」（https://www.venturasystems.com/・3回目）
+  - 「We are proud suppliers for」（https://www.venturasystems.com/・3回目）
+  - 「We have opened a new sales and service office in Kobe, Japan. This strengthens our local presence and enhances our ability to support bus manufacturers and Japanese operators in the transition to a modern, zero-emission bus fleet. With on-site service engineers and dedicated parts availability, we can provide fast and reliable support for our door systems.」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+- 製造業の実績：
+  - 「Ventura Systems is the leading manufacturer of innovative door systems for urban transport. Our products are delivered worldwide to many renowned manufacturers of buses, urban trucks and autonomous vehicles. We focus on development of reliable, safe and state-of-the-art door systems for high intensive use.」（https://www.venturasystems.com/・3回目）
+  - 「We have opened a new sales and service office in Kobe, Japan. This strengthens our local presence and enhances our ability to support bus manufacturers and Japanese operators in the transition to a modern, zero-emission bus fleet. With on-site service engineers and dedicated parts availability, we can provide fast and reliable support for our door systems.」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+- 日本の担い手：
+  - 「Ventura Systems Japan」（https://www.venturasystems.com/・3回目）
+  - 「Ventura Systems expands with new sales and service office in Japan – Ventura Systems | Innovative door systems」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+  - 「Ventura Systems Japan」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+  - 「Ventura Systems expands with new sales and service office in Japan」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+  - 「We have opened a new sales and service office in Kobe, Japan. This strengthens our local presence and enhances our ability to support bus manufacturers and Japanese operators in the transition to a modern, zero-emission bus fleet. With on-site service engineers and dedicated parts availability, we can provide fast and reliable support for our door systems.」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+  - 「Japan is moving decisively towards a carbon-neutral future. With a national target to reduce greenhouse gas emissions by 46% by 2030 and achieve net-zero emissions by 2050, the country is reimagining its public transport infrastructure as a key driver of sustainable urban development.」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+  - 「Cities like Tokyo are leading this transformation, investing in zero-emission vehicles and committing to cleaner, smarter and safer mobility. Our door systems have supported this transition, for example in the Toyora Sora fuel cell bus.」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+  - 「EV Motors Japan F8 series2-City bus」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+  - 「EV Motors Japan F8 series4-Mini bus」（https://www.venturasystems.com/ventura-systems-expands-with-new-sales-and-service-office-in-japan/・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
 ## Ventus
 - 公式URL：https://ventusbikes.us/（search:yahoo_jp:Ventus）
 - 採用・広告の製品：
@@ -267531,6 +269461,38 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）
+
+## Vestas Benelux B.V.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Vestas South America Service and Training (excluding Brazil)」（https://www.vestas.com/en/about/our-locations/sales-and-service・3回目）
+  - 「Service and Training Center」（https://www.vestas.com/en/about/our-locations/sales-and-service・3回目）
+  - 「Vestas Benelux B.V. Company Profile: Financials, Valuation, and Growth | PrivCo」（https://system.privco.com/company/vestas-benelux-bv・3回目）
+  - 「No AI Training or Automated Data Extraction.」（https://system.privco.com/company/vestas-benelux-bv・3回目）
+  - 「Use of this page or any content or data made available by PrivCo for scraping, crawling, indexing, caching, extracting, copying, reproducing, storing, or for training or developing any artificial intelligence or machine learning system is strictly prohibited without prior written consent. All access to and use of this page and PrivCo's services are subject to the PrivCo Terms of Use:」（https://system.privco.com/company/vestas-benelux-bv・3回目）
+  - 「https://www.privco.com/terms-of-use」（https://system.privco.com/company/vestas-benelux-bv・3回目）
+- 製造業の実績：
+  - 「Vestas Benelux B.V. is a publicly-traded company that operates in the industrial machinery industry. Vestas Benelux B.V. was founded in 1998. Vestas Benelux B.V. headquarters are located in Arnhem, Netherlands.」（https://system.privco.com/company/vestas-benelux-bv・3回目）
+- 日本の担い手：
+  - 「107-0062 Tokyo」（https://www.vestas.com/en/about/our-locations/sales-and-service・3回目）
+- 規模・親会社：
+  - 「WA3 6XG Warrington」（https://www.vestas.com/en/about/our-locations/sales-and-service・3回目）
+  - 「Pasaje Paseo De Las Carretas 2580, Piso 4」（https://www.vestas.com/en/about/our-locations/sales-and-service・3回目）
+  - 「Oficina 404, Edificio Punta Carretas Tower」（https://www.vestas.com/en/about/our-locations/sales-and-service・3回目）
+- 検索結果の抜粋：
+  - 「Vestas Benelux BV - Company Profile and News - Bloomberg MarketsSales and Service - VestasGlobal Leader in Sustainable Energy | VestasVestas | 洋上風力タービンVestas Japan: Distributor in Japan · BizDirect AsiaVestas Benelux B.V. - FME — Sep 23, 1998 · Company profile page for Vestas Benelux BV including stock price, company news, executives, board members, and contact information Discover Vestas' global 」（https://www.bloomberg.com/profile/company/5520613Z:NA・3回目）
+  - 「Vestas Benelux B.V. - FME — Adres Vestas Benelux B.V. Rijksweg-West 2 6842 BD Arnhem Nederland Postadres Postbus 208 6800 AE Arnhem Nederland Bezoek de website」（https://www.fme.nl/onze-leden/vestas-benelux-bv・3回目）
+  - 「Vestas Benelux B.V. Company Profile: Financials, Valuation ... — Vestas Benelux B.V. is a publicly-traded company that operates in the industrial machinery industry. Vestas Benelux B.V. was founded in 1998. Vestas Benelux B.V. headquarters are located in Arnhem, Netherlands.」（https://system.privco.com/company/vestas-benelux-bv・3回目）
+  - 「Vestas Revenue, Funding & ValuationReports - VestasVestas Benelux BV - Company Profile and News - Bloomberg MarketsVestas Benelux Bv 30151792 - Dato CapitalVestas Benelux B.V. | Company.info — Vestas has revenue of $18,875,300,000, estimated valuation of $60,400,900,000, $487,200,000 in total funding. Find contacts and company information on Prospeo. Vestas publishes its results four times a year 」（https://prospeo.io/c/vestas-revenue・3回目）
+  - 「Vestas Benelux BV - Company Profile and News - Bloomberg MarketsVestas Benelux Bv 30151792 - Dato CapitalVestas Benelux B.V. | Company.info — Sep 23, 1998 · Company profile page for Vestas Benelux BV including stock price, company news, executives, board members, and contact information Jul 17, 2020 · Reports, financial statements, director data and filing documents of Vestas Benelux BV, in delta 」（https://www.bloomberg.com/profile/company/5520613Z:NA・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## Vetrec
 - 公式URL：https://vetrec.io（given）
@@ -271129,6 +273091,33 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）
 
+## Wago
+- 公式URL：https://www.wago.com/de/（given）
+- 採用・広告の製品：
+  - 「Ganz gleich, ob im Montageprozess von Komponenten, Maschinen oder beim Geräteanschluss: Mit der」（https://www.wago.com/de/・1回目）
+  - 「Ob Stromversorgung oder Messumformer: Die Interface-Module von WAGO erfüllen höchste Ansprüche.」（https://www.wago.com/de/・1回目）
+  - 「Unsere Geschichte ist geprägt von Innovationen, mutigen Entscheidungen und Menschen, die uns voranbringen. Ein Rückblick auf 75 Jahre voller Meilensteine, die unser Unternehmen ausmachen.」（https://www.wago.com/de/・1回目）
+  - 「Sie wollen mehr über die WAGO Welt erfahren? Ganz gleich, ob interessante Use-Cases mit unseren Kunden oder informative Experteninterviews – in unserem Blog finden Sie auf einen Blick alle aktuellen Themen und Neuigkeiten.」（https://www.wago.com/de/・1回目）
+  - 「Ihr Ansprechpartner bei WAGO」（https://www.wago.com/de/・1回目）
+  - 「Hide Ads with Patreon」（https://wago.io/・3回目）
+- 検索結果の抜粋：
+  - 「WAGO GmbH - Wikipedia — WAGO GmbH & Co. KG (/ ˈvɑːˌɡoʊ /, [3] German pronunciation: [ˈvaːˌɡoː][4]) is a German company based in Minden, Germany, that manufactures components for electrical connection technology, interface electronics as well as systems and electronic components for automation technology.」（https://en.wikipedia.org/wiki/WAGO_GmbH・3回目）
+  - 「WAGO USA | Revolutionizing Automation, Interconnections, and... — Discover WAGO Corporation’s innovative solutions for electrical interconnections, interface electronics, and automation technology. Explore our reliable, high-performance products designed to enhance efficiency and security across various applications.」（https://www.wago.com/us/・3回目）
+  - 「Import | Wago.io — Wago ist eine Plattform, um WeakAuras und Addons für World of Warcraft zu finden, erstellen und teilen.」（https://wago.io/・3回目）
+  - 「WAGO | Reliable Solutions for Many Sectors and Industries — Discover WAGO's innovative solutions for electrical interconnections, automation technology, and industrial applications. Empowering industries worldwide with reliable products and expertise.」（https://www.wago.com/global/・3回目）
+  - 「Wago Addons — Nov 25, 2026 · Explore and download addons, WeakAuras, and UI packs for World of Warcraft on Wago Addons platform.」（https://addons.wago.io/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）
+
 ## Waites Sensor Technologies
 - 公式URL：https://waites.net/（given）
 - 採用・広告の製品：
@@ -272842,6 +274831,60 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像4件／外部35頁・検索12回）
 
+## Weir Minerals Europe
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「PART INCOME PRODUCING INDUSTRIAL COMPLEX WITH VACANT LETTING OPPORTUNITIES & ADDITIONAL LAND」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「159,000 SQ FT on 18 ACRES (APPROX.)」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「E: dcrossley@edwardsprop.com」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「E: lmcque@edwardsprop.com」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「For further information on the sale of the site and property, please submit your details below. You will receive a confirmation email, which will allow you to download plans and documentation related to the sale.」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「Halifax Road, Todmorden, Lancashire, OL14 5RT」（https://find-and-update.company-information.service.gov.uk/company/00076959・3回目）
+  - 「Private limited Company」（https://find-and-update.company-information.service.gov.uk/company/00076959・3回目）
+  - 「4 April 1903」（https://find-and-update.company-information.service.gov.uk/company/00076959・3回目）
+  - 「Previous company names」（https://find-and-update.company-information.service.gov.uk/company/00076959・3回目）
+  - 「04 Apr 1903 -」（https://find-and-update.company-information.service.gov.uk/company/00076959・3回目）
+  - 「Improving Manufacturing Performance With MES Solutions & Real Time Data | Case Study | 42-Q」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Drive innovation and precision in automotive manufacturing.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+- 製造業の実績：
+  - 「PART INCOME PRODUCING INDUSTRIAL COMPLEX WITH VACANT LETTING OPPORTUNITIES & ADDITIONAL LAND」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「Improving Manufacturing Performance With MES Solutions & Real Time Data | Case Study | 42-Q」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Connected Manufacturing」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Real-time visibility across your entire manufacturing network.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Start your digital factory journey in just a few weeks.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「42Q GenAI assistant for real-time manufacturing insights and accelerated decision-making.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Geographical mapping, real-time KPI aggregation, and multi-plant visualization.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Developed by manufacturers for manufacturers & continuously enhanced for 30+ years.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Rewarding careers at the leading edge of manufacturing software innovation.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Trusted by manufacturers worldwide to support their manufacturing needs.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Leading medical manufacturers trust us to deliver advanced MES capabilities.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Drive innovation and precision in automotive manufacturing.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+- 規模・親会社：
+  - 「To arrange a viewing please call or click on the details below:」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「Weir Minerals, a part of the Weir Group plc, is a global market leader in the supply of engineered solutions and aftermarket products to the mining industry. Their customers require fast order fulfillment lead times, which are met by manufacturing products as quickly as possible within their 12 core manufacturing plants.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「90-day proof of concept for a portion of your operation. Quick deployment is part of our DNA!」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+- 連絡先：
+  - 「For further information on the sale of the site and property, please submit your details below. You will receive a confirmation email, which will allow you to download plans and documentation related to the sale.」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「info@42-q.com」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+- 検索結果の抜粋：
+  - 「Homepage - WEIR MINERALS EUROPE LIMITED — WEIR MINERALS EUROPE LIMITED HALIFAX ROAD TODMORDEN OL14 5RT Download Brochure Download Images」（https://www.halifaxroadtodmorden.co.uk/・3回目）
+  - 「Weir Minerals Europe Ltd Todmorden, United Kingdom — Explore 254 import-export shipments By Weir Minerals Europe Ltd Todmorden, mapped to buyers & 5 suppliers - products and verified decision maker phone number, email, LinkedIn, address.」（https://www.volza.com/company-profile/weir-minerals-europe-ltd-todmorden-64892640/・3回目）
+  - 「WEIR MINERALS EUROPE LIMITED overview - Find and update ... — WEIR MINERALS EUROPE LIMITED - Free company information from Companies House including registered office address, filing history, accounts, annual return, officers, charges, business activity」（https://find-and-update.company-information.service.gov.uk/company/00076959・3回目）
+  - 「Weir Minerals Europe - Customer Case Study — Weir Minerals Europe partnered with Shrewdd Marketing to solve key challenges. "Weir Minerals Europe - Customer Case Study" is their real-world success story.」（https://www.casestudies.com/company/shrewdd-marketing/case-study/weir-minerals-europe-customer-case-study・3回目）
+  - 「Improving Manufacturing Performance With MES Solutions & Real ... — The Challenge Weir Minerals European Manufacturing Headquarters is located in Todmorden, U.K.. The facility specializes in the manufacturing and assembly of specialist and high duty pumping systems. The product portfolio ranges in weight from around 3kg up to 19,000kg and when fully assembled can be in excess of 45,000kg.」（https://www.42-q.com/resources/case-studies/weir-increased-throughput-by-53-and-reduced-wip-by-37-in-their-facility-in-todmorden-uk/・3回目）
+  - 「Case Study — Weir Minerals European Manufacturing Headquarters is located in Todmorden, U.K. The facility specializes in the manufacturing and assembly of specialist and high duty pumping systems.」（https://www.42-q.com/wp-content/uploads/2024/02/Weir-Todmorden-42Q-CS.pdf・3回目）
+  - 「Weir Minerals Europe Information - RocketReachWeir 2025 Annual Report & Accounts | Weir - global.weirWeir Minerals Europe Limited Company Profile: Financials ...WEIR MINERALS EUROPE LIMITED - Profile & FinancialsWeir Minerals – Financials, Industry Trends & Funding Info – 2026WEIR MINERALS EUROPE LIMITED overview - Find and update ... — Weir Minerals Europe is a Machinery Manufacturing, Metals & M」（https://rocketreach.co/weir-minerals-europe-profile_b5d67457f42e3250・3回目）
+  - 「Weir Minerals Europe Limited Company Profile: Financials ... — Weir Minerals Europe Limited is a privately-held company that operates in the machinery and tools manufacturing industry. Weir Minerals Europe Limited was founded in 1903.」（https://www.privco.com/company/weir-minerals-europe-limited・3回目）
+  - 「WEIR MINERALS EUROPE LIMITED - Profile & Financials — WEIR MINERALS EUROPE LIMITED (00076959) is an active UK company registered in Lancashire, incorporated in 1903. Turnover £93.4M (2025). See its directors, shareholders, financials and filings.」（https://companytrack.com/company/00076959/weir-minerals-europe-limited・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+
 ## Weir Minerals Netherlands B.V.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -274190,6 +276233,22 @@ SG恵比寿ビル2F（https://prtimes.jp/main/html/rd/p/000000005.000181227.html
 - 売上高：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
 - 料金：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部25頁・検索12回）
+
+## Wisa B.V.
+- 公式URL：https://www.wisa-sanitair.com/nl（given）
+- 採用・広告の製品：
+  - 「We are running a quick security check to protect this site from bots. This should only take a few seconds.」（https://www.wisa-sanitair.com/nl・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 
 ## Wisetack
 - 公式URL：https://www.wisetack.com（given）
@@ -278405,6 +280464,62 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
+## ZF Friedrichshafen
+- 公式URL：https://www.zf.com/mobile/en/homepage/homepage.html（given）
+- 創業年度：Founded：20 August 1915 ; 111 years ago ( 1915-08-20 )（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+- 売上高：€ 38.8 billion (2025) [ 1 ]（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+- 所在地：Friedrichshafen , Baden-Württemberg , Germany（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+- 採用・広告の製品：
+  - 「Click on (+) to learn more about our products and technologies」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「Hotspot 2 Products」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「We supply mobility systems for passenger cars, commercial vehicles and industrial technology. ZF offers comprehensive product and software solutions for established vehicle manufacturers and newly emerging transport and mobility service providers.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「Our product portfolio」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「Our aftermarket product portfolio」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「ZF offers a wide range of solutions for propulsion, electrification, chassis and passive safety. Alongside the automotive sector – passenger cars and commercial vehicles – ZF also serves market segments such as construction and agricultural machinery, wind power, marine propulsion, rail drives and test systems, and has a broad portfolio of aftermarket products and services.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「With approximately 153,000 employees worldwide, ZF reported sales of €38.8 billion in 2025. The company operates 162 production locations in 29 countries.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「Use our Press Center to find press releases as well as photos and videos from all areas and on all topics within ZF Group.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「Dive deeper into ZF Group and learn more about its global activities. Our stories provide new insights.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「We develop technical solutions that can make journeys in a passenger car safer, more comfortable, and more enjoyable. Through our innovations, we improve and simplify everyday mobility for millions of people around the world. Discover here a wide range of passenger car products from various fields that are transforming driving into a whole new experience.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「As freight traffic on roads around the world continues to grow, the decarbonization of heavy-duty trucks is becoming increasingly important. With the TraXon 2 Hybrid, ZF is developing a driveline solution that reduces greenhouse gas emissions while meeting upcoming, more stringent emissions standards.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「Used as a strategic tool, artificial intelligence optimizes processes and enhances products. Torsten Gollewski, Executive Vice President R&D Innovation & Technology at ZF, discusses the growing importance.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+- 製造業の実績：
+  - 「We supply mobility systems for passenger cars, commercial vehicles and industrial technology. ZF offers comprehensive product and software solutions for established vehicle manufacturers and newly emerging transport and mobility service providers.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「ZF offers a wide range of solutions for propulsion, electrification, chassis and passive safety. Alongside the automotive sector – passenger cars and commercial vehicles – ZF also serves market segments such as construction and agricultural machinery, wind power, marine propulsion, rail drives and test systems, and has a broad portfolio of aftermarket products and services.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「Products for Industrial Technology」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「All Product Worlds Industrial Technology」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「Industrial Technology」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「, is a German technology manufacturing company that supplies systems for passenger cars, commercial vehicles and industrial technology. It is headquartered in」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「. Specializing in engineering, it is primarily known for its design, research and development, and manufacturing activities in the」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「and is one of the largest automotive suppliers in the world.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「technology for cars and commercial vehicles, along with specialized plant equipment such as construction equipment. It is also involved in the rail, marine, defense and aviation industries, as well as general industrial applications. ZF has 162 production locations in 29 countries with approximately 153,000 (2025) employees.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「translates to 'gear factory' or」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「TRW Automotive Holdings」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「for $13.5 billion. The acquisition would create the world's second largest automotive parts concern, ranked just behind」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+- 再販・ホワイトラベル：
+  - 「1984: Majority shareholding gained in Lemförder Metallwaren AG, rebranded as ZF Lemförder GmbH.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+- 規模・親会社：
+  - 「With approximately 153,000 employees worldwide, ZF reported sales of €38.8 billion in 2025. The company operates 162 production locations in 29 countries.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「The Code of Conduct sets out clear standards that regulate how all employees conduct themselves with integrity in line with compliance rules.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「ZF Trustline is ZF Friedrichshafen AG's electronic notification system. It is available to all employees and business partners.」（https://www.zf.com/mobile/en/homepage/homepage.html・1回目）
+  - 「technology for cars and commercial vehicles, along with specialized plant equipment such as construction equipment. It is also involved in the rail, marine, defense and aviation industries, as well as general industrial applications. ZF has 162 production locations in 29 countries with approximately 153,000 (2025) employees.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「and embarked on a company-wide restructure that shut down unprofitable locations, particularly outside Germany, the total number of employees was reduced from 63,000 to 59,000 worldwide.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「for $13.5 billion. The acquisition would create the world's second largest automotive parts concern, ranked just behind」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「1929: A thriving auto industry warrants the series production of the innovative helical ZF Aphon transmission for cars and commercial vehicles.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「2001: Acquisition of Mannesmann Sachs AG, renamed」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「2008: Acquisition of keyboard manufacturers」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「acquired for $13.5 billion.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「2015: Acquired the」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「2020: ZF completes acquisition of WABCO, which will be integrated into ZF as its Commercial Vehicle Control Systems Division.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+- 検索結果の抜粋：
+  - 「ZF Friedrichshafen - Wikipedia — ZF Friedrichshafen AG, also known as ZF Group, originally Zahnradfabrik Friedrichshafen (lit. ' Friedrichshafen Gear Factory'), and commonly abbreviated to ZF, is a German technology manufacturing company that supplies systems for passenger cars, commercial vehicles and industrial technology.」（https://en.wikipedia.org/wiki/ZF_Friedrichshafen・3回目）
+  - 「List of ZF transmissions - Wikipedia — ZF Friedrichshafen AG is a German technology manufacturing company that supplies systems, in particular transmissions for all kind of passenger cars and SUVs, light commercial vehicles such as vans and light trucks, as well as all types of heavy and special vehicles like trucks and buses.」（https://en.wikipedia.org/wiki/List_of_ZF_transmissions・3回目）
+  - 「Homepage ZF Friedrichshafen AG - ZF — ZF is a global technology company supplying highly advanced dynamic systems for passenger cars, commercial vehicles and industrial technology.」（https://www.zf.com/・3回目）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）
 
 ## ZF Services Nederland B.V.
 - 公式URL：特定できず（not_found）

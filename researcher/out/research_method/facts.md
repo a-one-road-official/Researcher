@@ -339,6 +339,7 @@
 ## 統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方（how to use Japanese government statistics time series）
 - 文脈：統計
 - 手順・やり方：
+  - 「ビッグデータを活用した商業動態統計調査（試験調査：家電大型専門店分野）」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
   - 「e-Stat の都道府県統計を Claude Code で「検索→取得→整形→集計→チャート出力」まで一気通貫で扱う実務手順のセットです(無料3本+有料9本)」（https://note.com/stats47/n/n7e4572d23a1b）
   - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky Handbook」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
   - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
@@ -353,8 +354,8 @@
   - 「統計を探す方法には、「すべて（政府統計の一覧から探す）」から公開している全ての…」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
   - 「「統計データを探す」では、統計を探す手順について解説します」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
   - 「統計を探す方法は、「すべて（政府統計一覧）から探す）」、「主要な統計（基幹統計）から探す」、「キーワードで探す（検索オプション）」などがあります」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
-  - 「ビッグデータを活用した商業動態統計調査（試験調査：家電大型専門店分野）」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
 - 突き合わせ・推定：
+  - 「家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
   - 「家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「「データベースから探す」の最初は「人口推計」」（https://note.com/yukionoguchi/n/n72456a1984f8）
   - 「Major methods of statistics production include the method mainly based on statistical survey, method to tabulate materials held by government agencies, and method to estimate by processing and calculating other statistics and data. Statistical survey is produced in the SBJ basically following the flow as shown below.」（https://www.stat.go.jp/english/info/guide/2025pamphlet.html）
@@ -369,8 +370,9 @@
   - 「: 国勢調査 / 人口推計 / 経済センサス / 学校基本調査 / 賃金構造基本統計調査 など」（https://note.com/stats47/n/n7e4572d23a1b）
   - 「市町村別農業産出額（推計）」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
   - 「家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
-  - 「同ウェブサイトにて、四半期速報および年次推計などの各種データや解説が提供されている」（https://note.com/keisemi/n/naf14ab3c9062）
 - 一次情報の探し方：
+  - 「「e-Stat」が膨大過ぎる！という場合、簡易的に主な統計を確認できる「」（https://note.com/keisemi/n/naf14ab3c9062）
+  - 「それでは次から、統計の紹介とリンク先の列挙に移ります！」（https://note.com/keisemi/n/naf14ab3c9062）
   - 「e-Stat の統計表 ID を最短で特定する — search-estat スキルで政府統計を 1 分で見つける｜統計で見る都道府県」（https://note.com/stats47/n/n7e4572d23a1b）
   - 「e-Stat の統計表 ID を最短で特定する — search-estat スキルで政府統計を 1 分で見つける」（https://note.com/stats47/n/n7e4572d23a1b）
   - 「「待機児童数の都道府県別データを e-Stat から取りたい」「県民所得の最新」（https://note.com/stats47/n/n7e4572d23a1b）
@@ -384,9 +386,8 @@
   - 「現在は Claude Code で 47 都道府県の統計サイト」（https://note.com/stats47/n/n7e4572d23a1b）
   - 「人口 10-30 万人規模の自治体では、企画課・統計担当が月 5-10 件の「データ取得依頼」を受けますが、その半分以上の時間が「該当する統計表 ID を探す」段階に消えるケースが少なくありません」（https://note.com/stats47/n/n7e4572d23a1b）
   - 「背景: なぜ e-Stat の検索 UI は複雑か」（https://note.com/stats47/n/n7e4572d23a1b）
-  - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky Handbook」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
-  - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
 - 失敗・落とし穴：
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
   - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「取り方、表の形、業種の母数と企業等の数と売上の数え方、記号などの落とし穴、利用の条件を、取った記録と公式の説明でまとめます」（https://gomumari.com/knowledge/keizai-census-katsuyo/）
   - 「この記事は、業種の母数や営業先の数の当たりを付けたい担当者に向けて、取り方・表の形・落とし穴・規約を、取った記録と公式の説明でまとめます」（https://gomumari.com/knowledge/keizai-census-katsuyo/）
@@ -401,8 +402,15 @@
   - 「キーワード検索を使う場合の注意（単語の間のスペース）」（https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf）
   - 「相関と因果の区別・母集団と標本・バイアスの把握が統計リテラシーの三本柱」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
   - 「相関と因果・母集団と標本・バイアスの把握」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
-  - 「バイアスの型を見抜く」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
 - 実例：
+  - 「この調査では、事業所数、従業者数、売上（収入）金額等の産業横断的な事項や製造品出荷額等の産業に特化した事項などの結果を、産業分類別、地域別などの区分で提供しています」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
+  - 「消費者事故等に関する情報の集約及び分析の取りまとめ結果の報告」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
+  - 「衆議院議員総選挙 最高裁判所裁判官国民審査結果調」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
+  - 「地方公共団体における人事評価結果の活用状況等調査」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
+  - 「関税及び内国消費税脱税事件に係る犯則調査結果」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
+  - 「関税及び内国消費税の申告内容の輸入事後調査結果」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
+  - 「採石業者の業務の状況に関する報告書の集計結果」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/files?layout=normal&iroha=42&toukei=00200553）
   - 「消費者事故等に関する情報の集約及び分析の取りまとめ結果の報告」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
   - 「Link to related reference cases (Collaborative Reference Database)」（https://ndlsearch.ndl.go.jp/en/rnavi/business/post_102100）
   - 「Hakkyの案件事例や提供するソリューションを確認する」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
@@ -410,14 +418,6 @@
   - 「ただし、総務省所管の基幹統計調査である国勢調査の平成2年結果のように、データベースのみで提供される例もあります」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
   - 「検索結果で地域区分を絞る、データベースの軸を組み替える、地域別のCSVを選ぶなど、提供状況に合う方法を使います」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
   - 「検索結果画面では「集計地域区分で絞込み」から全国や都道府県などを選べます」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
-  - 「総務省所管の基幹統計調査である国勢調査では、平成2年結果がデータベース形式だけで提供されています」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
-  - 「検索結果の【DB】を押すと、レイアウト設定画面に進みます」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
-  - 「主要な統計調査の結果表をデータベース化し、政府統計の総合窓口（ｅ－Ｓｔａｔ）を通じて、表の検索、データ抽出、表表示、グラフの作成、データのダウンロード等の機能を提供しています」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
-  - 「消費者事故等に関する情報の集約及び分析の取りまとめ結果の報告」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「この調査では、事業所数、従業者数、売上（収入）金額等の産業横断的な事項や製造品出荷額等の産業に特化した事項などの結果を、産業分類別、地域別などの区分で提供しています」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「衆議院議員総選挙 最高裁判所裁判官国民審査結果調」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「地方公共団体における人事評価結果の活用状況等調査」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「関税及び内国消費税脱税事件に係る犯則調査結果」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
 - 検索結果の抜粋：
   - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky ... — Nov 12, 2026 · e-Statで統計表を検索し、CSVやExcelでダウンロードして分析に使うまでの手順を説明します。 統計表検索とデータベース形式の違い、古い調査の取得方法、地域や時系列の絞り込み、取得後の文字コードや列指向形式の整形の注意点を実例を交えて紹介します。」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
 
@@ -966,22 +966,29 @@
 ## 出典の独立性と確度の判定（ソース・トライアンギュレーション）（source triangulation independence confidence grading）
 - 文脈：凄腕・突き合わせ
 - 手順・やり方：
-  - 「Independence was judged by method/data, not by outlet count」（https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html）
-  - 「通常検索・エージェント型検索・Deep Research・ファイル検索を使い分ける」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「現在の主要AIサービスには、最新Web情報を取得する検索、複数の検索を自律的に進めるエージェント型検索、長時間の調査と統合を行うDeep Research、アップロード資料から関連箇所を検索するファイル検索・RAGなどがあります」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「では、適切な方法が異なります」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「情報源と調査方法を決める」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「この流れは、AIを信用しないための手順ではありません」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「次の問いは、それぞれ調査方法が違います」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「検索語を変えながら論点を掘るならエージェント型検索を使う」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「エージェント型検索では、AIが検索結果を読み、」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「Deep Researchは、複数ステップの探索、情報源の評価、質問の改善、結果の統合をまとめて進める用途に向いています」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「サンプル数・期間・方法を確認する」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「測定方法が違う」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「調査方法が違う」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「一方、効果はタスク、利用者、利用方法、評価指標によって異なります」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「使用する調査方法：」（https://note.com/gtminami/n/n5d18b36d3acc）
+  - 「, which covers combining methods, analysts, and theoretical lenses, and correctly insists on analysing each method cleanly before pooling. That article is about the independence of your methods and your analysts. This one is about the independence of your sources - the people and channels the raw observations came from - which can collapse even when your methods are impeccably separated.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Every claim in a Koji report traces to a timestamped transcript you can open. That moves the evidence up two rungs of the ISA 500 ladder at once - obtained directly rather than by inference, and documentary rather than oral - and it removes the relay step where an account manager's summary of a customer becomes the customer's view.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「No, it states triangulation's precondition. Triangulation works because different methods have different weaknesses, so the errors do not line up. When the sources share an origin, an instrument, or an analyst, the errors do line up, and combining them concentrates the error instead of cancelling it.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「- independence of methods and analysts, the companion to source independence」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「The definitive guide to attitudinal vs. behavioral research — understand the say-do gap, NNG's 2x2 framework, when to use each method type, and how AI-powered interviews scale attitudinal research.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Groupthink bends opinions. Memory conformity bends recalled facts: in Gabbert, Memon and Allan's study, 71% of witnesses who discussed an event reported details only their partner had seen. Where co-witnesses hide in customer research, and how to keep accounts independent.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Nonresponse bias occurs when the people who do not answer your survey differ systematically from those who do. Learn why a low response rate is not the same as bias, how to detect it, and how to reduce it.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Auditing made skepticism a written requirement with named trigger conditions. Learn the four conditions that oblige further work, why a trusted source never lowers the evidence bar, and how to stop scrutiny being applied only to findings you dislike.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Auditing defines three levels of assurance - reasonable, limited, and none. Research reports use one voice for all three. Here is how to pick and state the level before you field a study.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「The Research Risk Model: How to Decide Which Questions Deserve a Rigorous Study」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Customers routinely say one thing and do another — the say-do gap. This guide explains stated vs. revealed preferences, why the gap exists, what the data shows about its size, and how to design research that gets past what people claim to what they actually do.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Some of the worst research-driven decisions trace to no bad study at all. Every study was true; the loss came from the interactions between them. The safety-engineering framework for losses with no component failure, applied to research.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Triangulation is the practice of using multiple data sources, methods, researchers, or theories to validate a finding. Learn Denzin's four types, when to use each, and how AI-native research platforms make multi-method studies practical instead of aspirational.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「The harder you look, the more you find. Surveillance and lead time bias make well-instrumented teams look worse and useless interventions look effective. Here is how to tell the difference.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
 - 突き合わせ・推定：
+  - 「triangulation in research」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「addresses with investigator triangulation, and it is a genuine remedy for this failure mode specifically.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Does this contradict triangulation?」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「No, it states triangulation's precondition. Triangulation works because different methods have different weaknesses, so the errors do not line up. When the sources share an origin, an instrument, or an analyst, the errors do line up, and combining them concentrates the error instead of cancelling it.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Triangulation in Research」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Triangulation is the practice of using multiple data sources, methods, researchers, or theories to validate a finding. Learn Denzin's four types, when to use each, and how AI-native research platforms make multi-method studies practical instead of aspirational.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
   - 「npx get-skill add mohitagw15856/source-triangulation」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
   - 「https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
   - 「source: https://skillmd.com/skills/mohitagw15856/source-triangulation」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
@@ -990,13 +997,6 @@
   - 「“Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html”」（https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html）
   - 「<div data-pm-skill="source-triangulation"></div>」（https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html）
   - 「企業の公式発表を、第三者が検証した市場評価のように扱っていた」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「検証を始めるための入口です」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「AI活用成熟度のフェーズ4では、問い、前提、仮説、代替案、判断基準を整理しました」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「フェーズ5では、その判断に使う情報が本当に信頼できるのかを検証します」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「フェーズ5｜調査・検証・信頼性管理」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「原典へ戻って照合する」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「反証・限界・矛盾・取得漏れを確認する」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「情報源同士の矛盾候補を見つける」（https://note.com/gtminami/n/n5d18b36d3acc）
 - 一次情報の探し方：
   - 「どの情報源を最終根拠として採用するか」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「AIが情報を提示したことと、人間がその情報を判断材料として採用したことは分けます」（https://note.com/gtminami/n/n5d18b36d3acc）
@@ -1014,6 +1014,12 @@
   - 「統計的に差があっても、実務上は小さな差かもしれません」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「公的機関の資料でも、今回の質問と対象が違えば、直接の根拠にはなりません」（https://note.com/gtminami/n/n5d18b36d3acc）
 - 失敗・落とし穴：
+  - 「survivorship bias in customer research」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Nonresponse Bias: How Missing Respondents Skew Your Data」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Nonresponse bias occurs when the people who do not answer your survey differ systematically from those who do. Learn why a low response rate is not the same as bias, how to detect it, and how to reduce it.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「The five threats to independence from professional ethics codes, applied to product research - and why structural independence is a different problem from cognitive bias.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「Surveillance Bias: Why the Team That Measures Best Looks Worst (2026)」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
+  - 「The harder you look, the more you find. Surveillance and lead time bias make well-instrumented teams look worse and useless interventions look effective. Here is how to tell the difference.」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
   - 「効果がなかった研究や失敗事例も確認する」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「矛盾は、どちらかが間違いとは限りません」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「AI時代には、仮説を速く作ることだけでなく、間違いに気づき、現実に合わせて修正する速度が重要であることを扱っています」（https://note.com/gtminami/n/n5d18b36d3acc）
@@ -1023,13 +1029,8 @@
   - 「a source is likely to report accurately vs. biasedly.」（https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework）
   - 「Chinese state media reports on Indian troop movements may be operationally accurate even if framed to support CCP messaging. Russian state media reports on Western political dynamics may be accurate on facts while biased in framing.」（https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework）
   - 「Selection bias:」（https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework）
-  - 「What was NOT leaked? Leaks are typically incomplete; the leaker’s selection criteria bias what’s available」（https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework）
-  - 「Cognitive Biases in Intelligence Analysis」（https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework）
-  - 「Sources that share the same bias, such as two surveys of the same people」（https://www.monitoringevaluationstudio.com/resources/reference/triangulation）
-  - 「Decide before you collect what counts as agreement. Two of three sources? All three within a stated margin? Without this, the analyst decides after seeing the data, which is where bias re-enters.」（https://www.monitoringevaluationstudio.com/resources/reference/triangulation）
-  - 「The point is complementary bias. Pair breadth with depth, self-report with observation, recall with records.」（https://www.monitoringevaluationstudio.com/resources/reference/triangulation）
-  - 「Agreement across sources raises confidence; it does not establish causation. Three sources can share the same underlying bias.」（https://www.monitoringevaluationstudio.com/resources/reference/triangulation）
 - 実例：
+  - 「The same person coded both datasets, and the second coding inherited the first one's theme structure. This is the case」（https://www.koji.so/docs/evidence-corroboration-independent-sources）
   - 「Example Trigger Phrases」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
   - 「## Example Trigger Phrases」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
   - 「AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計｜南翔伍 / AIコンパニオンとSNSの間くらいの「Jams」開発中」（https://note.com/gtminami/n/n5d18b36d3acc）
@@ -1044,7 +1045,6 @@
   - 「制度・研究・企業事例を組み合わせる分析」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「複数国の事例比較」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「Deep Researchは、複数ステップの探索、情報源の評価、質問の改善、結果の統合をまとめて進める用途に向いています」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「回答が検索結果ではなく、モデルの一般知識を混ぜていないか」（https://note.com/gtminami/n/n5d18b36d3acc）
 
 ## 非上場企業の売上・従業員数を推定する実務（官報・決算公告・求人）（estimate private company revenue headcount methods）
 - 文脈：凄腕・推定
@@ -2479,6 +2479,8 @@
 ## OSINTの出どころ評価と検証の型（intelligencenotes・osint-software）（OSINT source verification framework reliability grading provenance）
 - 文脈：探し先
 - 手順・やり方：
+  - 「Mastering the OSINT Framework for Modern Digital Investigations | McAfee Institute」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E960LZGj7ipG6XZPvm9HidtqTwG9UmiA9ABokfxRTtixUnNEFPEI_）
+  - 「open source intelligence framework」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E960LZGj7ipG6XZPvm9HidtqTwG9UmiA9ABokfxRTtixUnNEFPEI_）
   - 「Mastering the OSINT Framework for Modern Digital Investigations | McAfee Institute」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962a2JCgaMb_fORPkppRrb3k_GLn7D5vPbnA2YuaeOg5uIA4Np3n）
   - 「open source intelligence framework」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962a2JCgaMb_fORPkppRrb3k_GLn7D5vPbnA2YuaeOg5uIA4Np3n）
   - 「Mastering the OSINT Framework for Modern Digital Investigations | McAfee Institute」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962QyAkH6rgUPfIdhrlVbhY5DNRVoI_ir5pJ7n_PbNIUeUc5I5aa）
@@ -2492,8 +2494,6 @@
   - 「While sharing common roots, these frameworks have been adapted over time to meet the specific needs of different organisations and countries. The evolution of these grading frameworks reflects ongoing efforts to improve the accuracy and reliability of intelligence evaluation.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Sample of an Intelligence Grading Framework」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Standardised grading frameworks like 3x5x2 streamline this process, making it easier for private and public organisations to collaborate. However, intelligence sharing must remain segmented, and where appropriate, "」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
-  - 「, due diligence, or law enforcement fails to draw a line between reliable data and less credible data. Such a gap highlights the need for a robust methodology combined with advanced analytics for accurate」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
-  - 「Grading between private and public sector investigators is also valuable. It standardises methods and builds confidence. It enhances the audibility of intelligence, a critical element of compliance and operational oversight. For example, assigning confidence levels and grades can further refine assessments, helping investigators prioritise and corroborate their intelligence more effectively.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
 - 突き合わせ・推定：
   - 「observed, derived and estimated data」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「DERIVED and ESTIMATED values have no origin of their own. Their origin is the set of origins of their inputs.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
@@ -2699,6 +2699,10 @@
 ## 代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率）（entity resolution survivorship rules precision recall human review）
 - 文脈：同一性
 - 手順・やり方：
+  - 「Entity Resolution: Definition, Methods, Uses and Applications」（https://emergent.sh/glossary/entity-resolution）
+  - 「Entity Resolution Methods: Deterministic, Probabilistic, and Machine Learning」（https://emergent.sh/glossary/entity-resolution）
+  - 「Different methods fit different data quality levels and risks. Many systems combine them.」（https://emergent.sh/glossary/entity-resolution）
+  - 「How to Evaluate and Improve Entity Resolution Quality」（https://emergent.sh/glossary/entity-resolution）
   - 「How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching」（https://dataladder.com/best-entity-resolution-software/）
   - 「CRM Data Cleansing: How to Audit, Clean, and Maintain Customer Records」（https://dataladder.com/best-entity-resolution-software/）
   - 「How to Detect Duplicate Invoices Using Fuzzy and Numeric Matching」（https://dataladder.com/best-entity-resolution-software/）
@@ -2710,11 +2714,9 @@
   - 「What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「The comparison step inside entity resolution」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「Pairwise decisions must become entities. The simplest approach takes connected components of the link graph. That has a known danger: if A matches B and B matches C, all three merge even if A and C are clearly different, and one wrong link can chain two large clusters together. More careful methods use cluster-level scoring, constraints (“these two must never merge”) or correlation clustering.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「We made performance a first-class concern early with a learned blocking model, which learns from the fields in your data and your labels how to group records efficiently (」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「When we open sourced Zingg we didn’t expect platform-native runs to be so well loved. Enterprises are increasingly wary of sending their most valuable data to a third party, and they want to use the tooling and frameworks they already have (」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「It depends on the data, the method and where you set the threshold. Measure precision and recall on a labelled sample, and expect to trade one against the other. The right balance differs by use case: sanctions screening and patient matching tolerate errors very differently from marketing.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「Merging and survivorship are different steps」（https://entitybind.com/guides/survivorship-and-golden-records）
 - 突き合わせ・推定：
+  - 「Apply exact rules, weighted scores, or models to estimate whether pairs match.」（https://emergent.sh/glossary/entity-resolution）
+  - 「Uses documents, credentials, or checks. Entity resolution estimates whether records refer to the same entity. See」（https://emergent.sh/glossary/entity-resolution）
   - 「Principled, interpretable, can estimate without labels」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「For each field, estimate two probabilities:」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「You rarely have a labelled answer key, and Pew found the same in healthcare. Estimate precision by reviewing a random sample of declared matches, and estimate recall by sampling across score bands or seeding known duplicates.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
@@ -2744,10 +2746,18 @@
   - 「PDF and DOCX manifestations of one document;」（https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/）
   - 「A repository contains five identical copies of a PDF and one later corrected edition. Checksums collapse the exact copies into one storage identity, while the corrected edition remains a distinct version linked to the same logical document.」（https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/）
 - 失敗・落とし穴：
+  - 「Practical Limits and Common Pitfalls」（https://emergent.sh/glossary/entity-resolution）
+  - 「Common names, stale data, and biased historical data can create uneven results across groups.」（https://emergent.sh/glossary/entity-resolution）
   - 「One mistake in the matching criteria can hide many true matches.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「Conflating them is the commonest architectural mistake in this area, and it produces bugs that are very hard to diagnose because they present as matching errors.」（https://entitybind.com/guides/survivorship-and-golden-records）
   - 「High-consequence identity systems should generally bias toward review when evidence is ambiguous.」（https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/）
 - 実例：
+  - 「A Simple Example of Entity Resolution」（https://emergent.sh/glossary/entity-resolution）
+  - 「Survivorship rules choose the preferred value when records disagree. For example, a verified customer profile may outrank an old marketing list. Strong systems preserve source lineage, timestamps, match reasons, audit logs, and a human review queue. Reviewer feedback should improve rules and models, especially when a」（https://emergent.sh/glossary/entity-resolution）
+  - 「Learns patterns from labeled match and non-match examples.」（https://emergent.sh/glossary/entity-resolution）
+  - 「Large, changing datasets with enough reviewed examples.」（https://emergent.sh/glossary/entity-resolution）
+  - 「Common Entity Resolution Use Cases」（https://emergent.sh/glossary/entity-resolution）
+  - 「Public-sector case management for permitted records about the same person or household.」（https://emergent.sh/glossary/entity-resolution）
   - 「DataMatch Enterprise can profile, cleanse, standardize, and match these records using configurable multi-field rules and thresholds. Teams must define what constitutes a household for their specific use case and route ambiguous relationships for review. A shared address or telephone number should be treated as relationship evidence rather than proof of a duplicate identity. Learn more about」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
   - 「This supports use cases including merchant deduplication, counterparty consolidation, customer 360, and the customer-data layer of」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
   - 「finance and insurance data-quality use cases」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
@@ -2757,12 +2767,6 @@
   - 「The two errors, false merges and missed matches, are not equally costly, so the right threshold depends on the use case.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「jon.smith@example.net」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「Case, spacing and punctuation」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「The “1–10–100 rule” is often used to argue the cost case: roughly $1 to prevent a bad record, $10 to fix it later, $100 to live with it (」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「Profile the sources, then standardise: parse names and addresses into components, normalise case and punctuation, convert phones to one format, expand abbreviations and map nicknames (“Jon” to “Jonathan”). Preparation raises match quality, but don’t destroy the originals, which you need for display and audit.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「Resolves cases attributes alone cannot」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「A worked example (illustrative)」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「Precision is the share of declared matches that are correct (TP/(TP+FP)). Recall is the share of true matches you found (TP/(TP+FN)). F1 is their harmonic mean. Example: a run declares 1,000 matching pairs and 950 are right, while there were 1,250 true pairs. Precision is 95%, recall is 76% and F1 is about 0.84.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「Pew found healthcare institutions tend to err toward avoiding false merges, so failure to link a patient’s own records is the more common problem. In sanctions screening a missed match is the costly error, while false positives burden analysts. In marketing a missed duplicate is usually minor. Set thresholds per use case.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
 - 検索結果の抜粋：
   - 「Survivorship Rules and Golden Records | Entity Bind — Oct 12, 2026 · Modelled as a field, survivorship can drop pass-through facts before assembling a record that will be stored, and an export can be filtered to what is genuinely redistributable. Per-field provenance also makes disagreement legible instead of embarrassing.」（https://entitybind.com/guides/survivorship-and-golden-records）
   - 「Golden records: what entity resolution actually decides — Aug 29, 2026 · Entity resolution decides which records are the same thing; survivorship decides which value survives into the golden record. Deterministic rules resolve the clean majority, probabilistic scoring handles the residue, and the threshold you choose is a business decision about whether a false merge or a missed duplicate costs mo」（https://prolyz.com/blog/master-data-management-entity-resolution）
@@ -5814,7 +5818,7 @@
   - 「Case Study: Recruiting YouTubers For Market Research – Veridata Insights」（https://veridatainsights.com/expert-interviews-research/）
   - 「). However, members of the elite are not necessarily knowledgeable about the political process or event of interest. In this case, they do not qualify as experts and the researcher should desist from selecting them as interview partners. For most research objectives, the selection of expert interview partners should therefore be problem- and expertise-centered rather than status-oriented.」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
   - 「). Inside experts are decision makers who actually shaped the political or social process of interest. In this case, expert interviews are a proxy for participant observation (Pouliot」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
-- 一次情報の探し方：記載なし（読んだ13頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
 
 ## 統計の改訂の片寄りの検定（平均改訂のt検定・改訂の起きやすさ・推計方法の変更による改訂）（revision bias significance test mean revision t-test methodological revisions）
 - 文脈：統計の版
@@ -10504,9 +10508,9 @@
   - 「A decision log serves a different purpose. It documents the decisions made in response to those risks, assumptions, or issues. For example, a risk entry may identify a potential vendor delay, while the decision log records the final decision to switch vendors or adjust timelines.」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「What is a bug life cycle? Stages, workflow, and examples」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「Every team, every use case,」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ0頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ0頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ0頁・検索12回）
 
 ## 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）（diagnosing empty search results retrieval vs extraction failure data journalism data diary）
 - 文脈：手法
@@ -17506,38 +17510,41 @@
 ## 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）（source criticism Bayesian dependence between sources stemmatics reliability weighting）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「Humans often exhibit systematic biases in judgments under uncertainty, such as conservatism bias and base-rate neglect. This study investigates the context dependence of these biases within a Bayesian framework.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「). Here they operate in a “non-causal” framework, as in an “empire of chance.” In contrast, large-world problems involve ill-defined probabilities and often contain information that invites causal interpretations. Kahneman and Tversky (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「In a second step, the effectiveness of manipulating the task content from the small-world (urn) problem to the large-world scenario was tested after collapsing the data from the two content versions of the cab problem. In」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「, provides an adaptive framework for Bayesian inference. Distinctive features of the ABC model include its use of log odds transformations to simplify the integration of probabilistic information and its parameter flexibility, where γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「and λ are dynamic and adapt to the task context. This integrated framework highlights the importance of further empirical investigation to disentangle the distinct contributions of γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「In conclusion, within the ABC framework, heuristic reasoning (e.g., representativeness) is not qualitatively different from Bayesian reasoning (Gigerenzer and Brighton,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「parameters and appropriate hierarchical modeling is a crucial step for future research on probabilistic belief-updating behavior.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「). In this way, the ABC model could become a valuable framework for linking Bayesian cognition to its neural substrates (Kopp,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「BK: Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing – original draft, Writing – review & editing.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「Koehler J. (1996). The base rate fallacy reconsidered: descriptive, normative, and methodological challenges. Behav. Brain Sci.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「Tversky A., Kahneman D. (1977). “Causal thinking in judgment under uncertainty,” in Basic Problems in Methodology and Linguistics, eds. R. Butts and J. Hintikka (Dordrecht, NL: Reidel), 167–190. 10.21236/ADA056667」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「この方法論は19世紀ドイツで体系化された」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「その方法論はベルンハイムの『歴史的方法教本』とその入門書（日本では『歴史とは何ぞや』として読まれた）や、ラングロワ＝セニョボスの『歴史研究入門』によって教科書化され[3]、日本では今井登志喜『歴史学研究法』（初出1935年）が古典的方法論の代表的な入門書となった[1]」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「「偽書だから全部捨てる」「一次史料だから信じる」という二値処理は、どちらも古典的方法論の水準にすら達していない」（https://note.com/reading_monkey/n/nb4523f84f3df）
+  - 「The denominator is approximated using Markov Chain Monte Carlo (MCMC) methods, which simulate thousands of combinations of parameter values (for more technical details, see Kruschke,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「). By default, the MCMC chain has 100,000 steps, with no thinning to correct for autocorrelation. The default priors are uninformative. Since this is, to the best of our knowledge, the first study to these content/source predictions, uninformative priors are justified. The prior for」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「We analyzed the data using the same method, model and programs as Experiments 1a and b. Recall that the method estimates the parameter values for the mean (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「Financial support for this work was provided by the UK ESRC Bloomsbury Doctoral Training Centre (PC, grant ES/J500021/1), the Swedish Research Council's Hesselgren Professorship (UH), and the Swedish Research Council framework project “Knowledge in a Digital World” (EO, YvG).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「Lagnado D. A., Fenton N., Neil M. (2013). Legal idioms: a framework for evidential reasoning. Argum. Cogn.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「potential outcomes framework. We review the」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「causal inference is about building a framework that (i)」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「A mainstream statistical framework for causal inference is the potential outcomes framework」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「[1–3]. Under this framework, following the dictum ‘ no causation without manipulation ’[ 3], a」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「causal inference has increasingly relied on observational data. The potential outcomes framework」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「observational data. This framework is applicable to a wide range of problems in many disciplines」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「and has been increasingly adopted in the area of machine learning. Other frameworks for causal」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「There are three primary inferential approaches within the potential outcomes framework [ 6]:」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「topic, but rather discuss the big picture of why and how to conduct Bayesian causal inference」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「Section 2 introduces the preliminaries of the potential outcomes framework, and brieﬂy」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
 - 突き合わせ・推定：
-  - 「, which is a free parameter estimated from the data (see」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「, can be seamlessly integrated with recent meta-analytic results. These provide empirical estimates of the weights assigned to priors and evidence in sequential urn tasks (Zhu et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「) applied hierarchical Bayesian modeling to estimate γ separately for each participant and task, assuming these individual γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「\text{史料批判} = \text{データ来歴の確認} + \text{誤差モデルの推定} + \text{バイアスの評価} + \text{独立データによる検証}」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「そのうえで実際の戦果を推定するには、少なくとも三つを分けて考える必要がある」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「「この史料は信用できるか」という問いは、ベイズ的には「この史料の記述は、仮説の真偽によってどれだけ生じやすさが変わるか」という尤度比の問いに置き換わる」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「「史料間の依存グラフを推定する」という問題は、実は歴史学・文献学が19世紀から取り組んできた古典的問題である」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「写本の系統関係を、共有される誤り（共通の書き間違い）を手がかりに樹形図（ステンマ）として復元するラハマン法は、系統推定のアルゴリズムそのものだった」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「そしてこの問題は、生物の系統推定と、誤りを伴う複製から系統を推定するという点でよく似ている」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「保存されなかった史料は観測できない以上、保存機構を現存史料だけから完全に推定することはできず、目録・引用記録・失われた文書への言及・考古学的状況といった外部情報が必要になる」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「正確を期せば、これはベイジアンネットワーク全体の同時事後分布を推定したものではなく、依存グラフの概念設計と、手作業で置いたベイズ因子による感度分析、すなわち将来のネットワーク化に向けた最小モデルである」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「本稿では、この事例の条件付き確率を経験的に推定できる校正データを用意していない」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「ただし断っておくと、これらの事後確率は、仮説を「19日」と「15日」の二つに限定し、事前オッズを1対1とした条件付きの値である」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「なお、ここで推定しているのはあくまで「内応があったか」という発生の有無であって、「内応が敗因だったか」という因果命題ではない」（https://note.com/reading_monkey/n/nb4523f84f3df）
+  - 「The one-group analyses for Experiments 1a and b estimate the most credible parameter values, given the data, for the following model:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「The mean estimate for」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「was 1.84 (95% HDI [1.37, 2.3]). The modal estimate for」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「1.39 (95% HDI [1.01, 1.81]). The modal estimate for log」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「) was 1.37 (95% HDI [0.42, 2,04]). Lastly, the modal estimate for effect size—(」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「was −0.72 (95% HDI [−1.15, −0.29]). The modal estimate for」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「was 1.46 (95% HDI [0.97, 1.88]). The modal estimate for」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「was 1.36 (95% HDI [0.37, 1.99]). Lastly, the modal estimate for effect size was −0.49 (95% HDI [−0.87, −0.17]), which falls outside the conventional ROPE. Figure」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「was 0.45 (95% HDI [0.18, 0.74]). The modal estimate for」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「was .93 (95% HDI [0.75, 1.18]). The modal estimate for log」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「) was 1.53. The modal estimate for effect size was 0.49 (95% HDI [0.15, 0.79]), which falls outside the conventional ROPE. Figure」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「was −1.12 (95% HDI [−1.43, −0.8]). The modal estimate for」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「was 1.37 (95% HDI [1.09, 1.65]). The modal estimate for log」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「) was 1.16 (95% HDI [0.59, 1.96]). The modal estimate for effect size was −0.82 (95% HDI [−1.11, −0.56]), which falls outside the conventional ROPE. Figure」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「We analyzed the data using the same method, model and programs as Experiments 1a and b. Recall that the method estimates the parameter values for the mean (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
 - 一次情報の探し方：
+  - 「PDF (1.3 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「papers/07-harmeling-tr.pdf.」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「WassermanExmpl/WassermanR4a.pdf.」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
   - 「PDF (3.1 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
   - 「本稿では、19世紀以来の古典的史料批判の骨格を確認したうえで、それがベイズ推論・グラフィカルモデル・欠損データ理論といった現代の統計的道具立てでどこまで形式化できるか、そして形式化の限界はどこにあるかを論じる」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「統計学で同じ標本を複製してサンプルサイズを水増ししてはいけないのと同じである」（https://note.com/reading_monkey/n/nb4523f84f3df）
@@ -17547,120 +17554,120 @@
   - 「papers/07-harmeling-tr.pdf.」（http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
   - 「WassermanExmpl/WassermanR4a.pdf.」（http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
 - 失敗・落とし穴：
-  - 「Cognitive biases as Bayesian probability weighting in context - PMC」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「Cognitive biases as Bayesian probability weighting in context」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「Humans often exhibit systematic biases in judgments under uncertainty, such as conservatism bias and base-rate neglect. This study investigates the context dependence of these biases within a Bayesian framework.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「Bayesian inference, decision making, cognitive biases, learning from context, computational models, decision support」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「The experimental demonstration of cognitive biases, particularly narrower probabilistic biases such as conservatism bias and base-rate neglect, has been taken as evidence that human probabilistic reasoning deviates in significant ways from normative Bayesian theory (Kahneman et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「). These two probabilistic biases have led to two different prevailing interpretations: In the case of conservatism bias, where individuals inadequately update their prior beliefs in response to additional evidence, it is often argued that these inherently Bayesian cognitive processes are systematically biased in some way, perhaps due to certain cognitive limitations (Phillips and Edwards,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「The current study focuses on understanding the context sensitivity of these probabilistic biases. First, I examine how task content influences the weighting of prior information and evidence in belief updating. Traditionally, conservatism bias has been studied in so-called small-world (Savage,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「fre), were strongly biased toward the likelihood of the evidence (0.775). This indicates poor calibration to the Bayesian posterior and is commonly referred to as base-rate neglect.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「tasks, indicating a strong conservatism bias. Thus, these average subjective posteriors were poorly calibrated to the Bayesian posterior of 0.878. In contrast, average subjective probability judgments in the cab scenarios exhibited limited sensitivity to evidence. Subjective posteriors in cab」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「). Notably, few participants provided responses close to the Bayesian posterior in the cab tasks, confirming that group-level biases reflect consistent individual patterns. Additionally, a considerable number of responses in all conditions fell into the “other” category, indicating variability beyond the main trends.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「A process model of probabilistic biases is presented in the remainder of this discussion. It formalizes the current results in the Adaptive Bayesian Cognition (ABC) model, which builds on the literature on probability weighting. This literature is further elaborated in」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「)], including the manipulation of its strength, receives proportionally less cognitive attention. This results in the conservatism bias, which increases with the amount of evidence. In contrast, large-world scenarios, have an impression of potentially causal variables and present seemingly convincing evidence. They seem to favor low γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「values anchor posteriors to priors even in the presence of strong evidence, reflecting probabilistic biases such as conservatism and possibly related behavioral tendencies such as perseveration or rumination (Kopp,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「Taken together, these observations suggest that the highly competitive interaction between priors and evidence considered in the ABC model may account for a number of probabilistic biases observed in a variety of empirical studies. The ABC model balances the competitive interaction between priors and evidence through the weighting parameter γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「approaches 0). Both cases lead to strongly biased posteriors, as shown in the bottom row of」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「). (4) Sources can bias thinking. For example, source expertise can affect the direction of thoughts, so long as the message is ambiguous and the task is important (Chaiken and Maheswaran,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「This exceptionality is also apparent in studies which investigate debiasing from source characteristics (e.g., Petty et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「Birnbaum M. H., Stegner S. E. (1979). Source credibility in social judgment: bias, expertise, and the judge's point of view. J. Pers. Soc. Psychol.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「Chaiken S., Maheswaran D. (1994). Heuristic processing can bias systematic processing: effects of source credibility, argument ambiguity, and task importance on attitude judgment. J. Pers. Soc. Psychol.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「Hahn U., Harris A. J. L. (2014). What does it mean to be biased: motivated reasoning and rationality. Psychol. Learn. Motiv.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「Vrij A., Granhag P. A., Porter S. (2010). Pitfalls and opportunities in nonverbal and verbal lie detection. Psychol. Sci. Public Interest」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「patients, without adjusting for the difference in their baseline health conditions, would bias」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「the causal comparisons and mistakenly conclude that the treatment is harmful. Randomized」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「{∑Ni=1 YiZi/ ∑Ni=1 Zi}−{ ∑Ni=1 Yi(1 − Zi)/ ∑Ni=1(1 − Zi)}, is unbiased for τ S and τ P; furthermore,」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「give biased estimates of the causal effects. Moreover, the ﬁt of an outcome model would rely」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「bias of the estimator ˆτdr is a product of the residual of the propensity score model and that of」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「potential bias with wider credible interval as overlap decreases and produces a more adaptive」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「parameters may indirectly regularize important causal parameters and thus induce bias, namely」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「Linero [62] deﬁnes the selection bias as δz = E(Yi | Zi = z) − E{Yi(z)}, and showed that, under the」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
+  - 「would ap r i o r iinduce the selection bias δz to sharply concentrate around zero as the number」（https://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
 - 実例：
-  - 「). These two probabilistic biases have led to two different prevailing interpretations: In the case of conservatism bias, where individuals inadequately update their prior beliefs in response to additional evidence, it is often argued that these inherently Bayesian cognitive processes are systematically biased in some way, perhaps due to certain cognitive limitations (Phillips and Edwards,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「), accounts for all possibilities, including the blue ball being drawn from a green urn. This normalization ensures that the posterior probabilities sum to 1 and correctly reflect the updated belief. In the example above, by substitution,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「) often occurs with single pieces of evidence in real-world scenarios, where individuals tend to overlook prior probabilities in favor of salient, case-specific details. These paradigms underscore the critical role that the content and amount of evidence play in shaping probabilistic reasoning, and unfortunately, these two factors are deeply confounded in the literature.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「Third, the task framing was adjusted to present the problem as either a single-case problem, focusing on the probability of a particular event, or a long-term problem, emphasizing relative frequencies over repeated events. Previous work highlights the influence of this type of framing on reasoning, particularly the distinction between probabilities and frequencies (Sedlmeier and Gigerenzer,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「For example, if the prior probability was 0.20, responses ranging from 0.17 to 0.23 would be classified as prior probability responses. “Other” refers to responses outside these ranges. Statistical mode values highlighted in bold.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「is just a case of the generalized two-parameter ABC model where λ is fixed at 1. In this model, γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「The rational Bayesian norm is another special case of the generalized ABC model where λ is fixed at 2 and γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「highlights the importance of this principle of indifference, which favors equal weights for priors and evidence, when cognitive attention is extended such that λ≫1. Using λ = 2 as an example, it is clear that equal weights for priors and evidence lead to normative Bayesian posteriors (being achieved when」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「approaches 0). Both cases lead to strongly biased posteriors, as shown in the bottom row of」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「). Limited cognitive resources induce biased competition between priors and evidence, which is determined by contextual salience. Thus, what appear as heuristics are simply cases where attention is preferentially directed toward certain cues, yielding adaptive yet bounded Bayesian inference (Lieder and Griffiths,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
-  - 「後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「9. 実例：塩尻峠の合戦」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「以上の枠組みを、具体的な史料批判の古典的な実例に当ててみよう」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「本稿では、この事例の条件付き確率を経験的に推定できる校正データを用意していない」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「前節の独立性の原理が、この事例では結論の反転として現れる」（https://note.com/reading_monkey/n/nb4523f84f3df）
+  - 「, have evidential value on the “analytic” route. (3) Sources can affect metacognition. For example, when source information comes after an argument, credible sources can increase people's confidence in their thoughts (Briñol et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「). (4) Sources can bias thinking. For example, source expertise can affect the direction of thoughts, so long as the message is ambiguous and the task is important (Chaiken and Maheswaran,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「). (5) Sources can affect the extent of thinking. For example, when there are multiple sources for a claim, people tend to think longer, magnifying differences attributable to argument strengths: strong arguments become more persuasive; weak arguments, less persuasive (Harkins and Petty,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「). Other times both content and source information seem relevant. In such cases, how should we combine the information; how separable are the two types? Where the ELM has addressed this question, it has suggested that argument and source provide」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「cues. If source characteristics are deemed “informative and relevant when scrutinized” (such as in the case of the attractiveneness of the person advertising beauty products) they provide an independent potential argument supporting the advocacy of the message, which “adds to the impact of the other information” within the analytic route (Petty and Wegener,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「The persuasion literature echoes a large and venerable prescriptive literature on argumentation. In this literature, arguments are supposed to speak for themselves. Where arguments rely on source information, they are deemed fallacious, as, for example, with」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「will be revised downward, as in the flat Earth example above. After a plausible, expected, message [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「> 0.5], belief in the source's reliability will go up. Within the psychological literature, consequences of this simple model have been explored, for example, in Jarvstad and Hahn (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「of what is being asserted. For example, a used-car dealer saying that one vehicle is better than the other is taken as evidence of the opposite. Unreliability in the sense of random responding is simply one of many possible reliability profiles along the continuum from “completely reliable” to “anti-reliable,” and a given source can, in principle, adopt any point along the way.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「Participants read brief texts about six topics. Each text took the following form. Participants first read a claim and rated its convincingness by responding to the question “How convincing is the claim?” on a Likert-style scale from 0 (not at all convincing) to 10 (completely convincing). For example,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「). When assessing predictions, we can ask whether the 95% HDI includes a specific point value: for example, for the null hypothesis, zero. In reality, requiring a point value may be too stringent. In such cases, a ROPE can prove helpful: values within this region are considered practically equivalent to the comparison value. Kruschke (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「). Of course, alternative Bayesian accounts differ in detail (such as the difference with respect to anti-reliability we considered here). Which account is preferable from a normative perspective requires further consideration. However, descriptively, we found at least some evidence of anti-reliability. At the same time these and other Bayesian accounts (including for example, Schum,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「) study, for example, involves a (fictitious) high energy sports drink “FIZZ” whose qualities are recommended either through a message giving facts and figures or reporting (anonymous) personal opinions—in line with argument quality considerations put forward in the ELM literature (Petty et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「Different strands in prior research have focused on different aspects of source reliability. The ELM seems to have been primarily concerned with the testimonial aspect, touching on transmission only where source considerations are assumed to affect processing: for example, where source expertise affects the direction of thoughts (Chaiken and Maheswaran,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
+  - 「) have been concerned with transmission. The present studies focus on the testimonial aspect. However, in everyday life, most examples of persuasive communication will likely involve aspects of both.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5797680/）
 
 ## 統計の不適切事案・訂正の検証報告から学ぶ点検（影響の期間・遡及の有無・公表されなかった方法の変更）（official statistics error investigation report revision affected period lessons）
 - 文脈：統計の読み方
 - 手順・やり方：
-  - 「毎月勤労統計調査の調査手法の検討等に関するワーキンググループの目的及び進め方について」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「毎月勤労統計調査の公表方法等の改善に関する対応（案）について」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「本日の議事でございますが、「１.毎月勤労統計調査の調査手法の検討等に関するワーキンググループの目的及び進め方について」、「２.毎月勤労統計調査の公表方法等の改善に関する対応(案)について」、「３.第14回日本標準産業分類への対応(案)について」、「４.令和７年度調査研究事業の結果及び今後の検討方針(案)について」、「５.その他」となっております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「それでは、議題１の「毎月勤労統計調査の調査手法の検討等に関するワーキンググループの目的及び進め方について」です」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「公表方法等の改善ということで、先ほどの資料２ページの（Ⅴ）に該当する所です」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「先ほど説明した２つの課題につきましては、中長期的な対応となるため、当面の措置として公表方法の改善により、統計ユーザーに誤解を与えず利便性を高める公表を検討するということで書かせていただいたものです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「ベンチマークの更新につきましては、令和９年１月、新産業分類の対応につきましては令和10年１月から対応することを予定しておりますが、対応方法等について御議論いただきたいと思っております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「本日の第１回では、今、説明しておりますワーキングの進め方のほか、当面の対応として掲げておりました公表方法等の改善案と新産業分類への対応に加えて、昨年度、令和７年に実施した調査研究の結果とそれを踏まえた対応方針について説明したいと思います」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「第３回目では当面対応等ができる、当面の措置となる公表方法の改善やベンチマーク更新、新産業分類について、中間取りまとめをしたいと思っております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「資料７ページは、繰り返しになりますが本日の検討事項と今後の作業予定ということで、本日の進め方のほか、内容につきましては議題２、３で公表方法の改善と産業分類の対応について御議論いただければと思います」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「ただいま御説明をいただきましたように、今回のワーキンググループの検討課題としては、回収率向上と精度の改善、そして調査員の負担軽減、公表方法の改善、ベンチマーク更新、新産業分類への対応等、いろいろございます」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「それでは、次の議題「毎月勤労統計調査の公表方法等の改善に関する対応（案）について」ということで、それでは事務局から御説明をお願いいたします」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「１ページをめくっていただきまして、利便性を高める公表方法の改善ということで、どのようなものが考えられるかということで、具体例として、２つほど掲げております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「こちらが公表方法に関する改善策の１つ目ということで、公表方法(プレスリリース・概況)に関する指摘と対応案をまとめました」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「これらへの対応ということで、右側の所ですが、賃金・労働時間について、これまで就業形態計の実数、指数及び増減率をヘッドラインとして取り扱ってきましたが、今後は、一般労働者、パートタイム労働者の実数、指数及び増減率がヘッドラインとなるよう、プレスリリース・概況の記載方法を見直したらどうかということです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
+  - 「②適切かつ合理的な方法により作成すること、」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「第４号 報告を求める個人又は法人その他団体 報告者の数、報告者の具体的な選定の方法、統計法第 13条に規定する報告義務を負う個人又は法人その他の団体を記載する」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「第５号 報告を求めるために用いる方法」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「別について明らかにした上で、具体的な実施方法について」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「第８号 調査結果の公表の方法及び期日 集計事項にしたがって集計した結果である調査結果について公表に使用する媒体、公表の予定期日又は時期を記載する」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「ば、集計方法は調査計画の記載事項となって」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「また、基幹統計調査の調査方法又は集計方」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「調査方法等の変更の場合は、同法第11条第２項において準用する第９条第４項ただし書」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「報告を求める期間（第６号） 調査結果の公表の方法及び期日（第８号）時間軸」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「「報告を求めるために用いる方法」（第５号）」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「載することとなっているが、集計方法につい」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「そのため、集計方法を変更したにもかかわら」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「調査から、調査項目及び推計方法の見直しを」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「方法に変更したにもかかわらず、同統計調査」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「るが、集計方法などの細かい点については」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
 - 突き合わせ・推定：
-  - 「第２回につきましては、先ほど申しましたベンチマーク更新のほか、本日産業分類につきまして御議論いただいたものを受けて、事業所データベースを用いた推計等について準備いたしますので、御意見を頂ければと思っております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「こちらがe-Statにおける公表系列のイメージですが、現在、e-Statは、e-Statの中から毎月勤労統計調査を見ると、毎月勤労統計調査についてということで、毎月勤労統計調査の説明があった以降に最新の概況、最新の結果表、長期時系列表があって、実数原表・実数推計等ということで、その中に実数原表があったり、給付のための推計ということで、様々なものが入っています」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「なお書きとして、ローテーション・サンプリング導入以降、推計方法に一貫性がなかったというところもあるので、一貫性を持たせた上で、それ以前のベンチマークの取扱いも更新するということも考えられるのですが、この場合については、既に公表している数値の変更も考えられるので、こちらについては慎重に考えていく必要があると考えております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「これについて、対応案としては、一般・パート別の雇用について、パートタイム労働者比率の推計方法と、実際のベンチマークで出している常用雇用指数、一般・パート別のものが現在、整合的ではないので、このようなことになっているのですが、それが整合的になるように一般・パート別の指数について、伸び率の算出方法を変更してはどうかということ」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「就業形態別の雇用指数の推計方法ですが、常用雇用指数、就業形態計は一般・パートそれぞれあるのですが、ベンチマークとして存在するのは基本的には全体で、それを利用して数値が滑らかになるように、ギャップ修正を行うような形で接続を実施しているところです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「２点目は、パートタイム労働者比率の推計方法と整合的になるように、これは樋田先生もおっしゃったように、もう少し数式で具体的に示していただければうれしいかなと思いました」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「また、共通事業所の推計をどうするか」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「そういう意味で毎勤は、産業分類の変更によってどういう影響を受けるか分からないということを検証しなければいけないという使命というか、任務というか、責任というか、そういうものを否応なく負っているような形になるのです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「できれば影響力が少ないということが、検証できれば本当にいいのですけれども、そういうこともできる限りやっていただきたいというのが申し上げたかったことです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「丸３の集計方法をどうするかに関しては、そもそも推計をどうしているのかにも依存するかと思うのです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「最初にある事業所の抽出率の逆数を変更する必要はあるかというのは、抽出したときの確率として抽出率を使っているということであれば、確率は抽出したときにもう決まってしまうので、そういう意味からすれば変わらないだろうと思いますけれども、この集計方法をどうするかというところは、全体として推計方法をどうしていくかというところから考えていく必要があるかと思いました」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「集計方法はそもそも推計方法によってというのは、御指摘のとおりかと思っております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「調査員の負担軽減につきましては、それらも踏まえた上で対応策を考えたところですけれども、改善に向けた検証ということで書いているものでは、業務の見直し、調査票の回収率の向上に関して２点」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「また、統計精度の向上に関して２点ありまして、１つ目は、データ検証ということで抽出方法を改善したときの影響などを検証しました」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「３点目としましては、統計精度の向上ということで、「標本抽出の方法の見直し」、「集計・推計方法の改善」、「標本入替時の断層縮小」ということで、ローテーション頻度の見直しについての影響を検証したということです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
+  - 「保するため、不適切事案の徹底した検証と再発」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「調査から、調査項目及び推計方法の見直しを」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「45 第４回点検検証部会（令和元年５月 16日）資料2-2「一斉点検で報告のあった調査等の影響度評価」<https://www.soum」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「その後、点検検証部会は、総務省政策統括」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「果について検証を行い、その結果、24基幹統」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「また、統計委員会は、点検検証部会での審」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「観点から事後検証を行い、その結果を次回以降の調査計画の見直し」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「履行状況等の観点から事後検証を行い、次回」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「効性、妥当性等の検証を行うという論点整理」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「調査を意味する（建設工事受注動態統計調査の不適切処理に係る検証委員会「建設工事受注動態統計調査の不適切処理に係」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「76 建設工事受注動態統計調査の不適切処理に係る検証委員会「建設工事受注動態統計調査の不適切処理に係る調査報告書」」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「処理に係る検証委員会）を公表するなどした84」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「用され、この推計は、ある月において調査票」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「79 各報告書において「合算処理」（建設工事受注動態統計調査の不適切処理に係る検証委員会・前掲注76）、「合算集計処理」」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「80 建設工事受注動態統計調査の不適切処理に係る検証委員会・前掲注76 23頁」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
 - 一次情報の探し方：
-  - 「第１回毎月勤労統計調査の調査手法の検討等に関する ワーキンググループ 議事録｜厚生労働省」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「政策統括官（総合政策、労使関係担当）が実施する検討会等（統計関係）」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「毎月勤労統計調査の調査手法の検討等に関するワーキンググループ」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「2026年７月31日 第１回毎月勤労統計調査の調査手法の検討等に関する ワーキンググループ 議事録」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「厚生労働省政策統括官（統計・情報システム管理、労使関係担当）内会議室」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「糸賀 宏平（東京都総務局統計部人口統計課長）」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「小此木統計管理官（雇用・賃金福祉統計室長）」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「渡邉雇用・賃金福祉統計室労働施策情報分析官」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「毎月勤労統計調査の調査手法の検討等に関するワーキンググループの目的及び進め方について」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「毎月勤労統計調査の公表方法等の改善に関する対応（案）について」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「定刻になりましたので、ただいまから第１回毎月勤労統計調査の調査手法の検討等に関するワーキンググループを開催いたします」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「参考資料３の「毎月勤労統計調査の調査手法の検討等に関するワーキンググループについて」を御覧ください」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「本ワーキンググループの構成員及び主査は、本年３月18日に開催しました第32回厚生労働統計の整備に関する検討会において座長から指名されており、構成員につきましては、参考資料３の１のとおりとなっております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「また、本日は審議協力者として、東京都総務局統計部人口統計課の糸賀課長、早稲田大学政治経済学術院教授の西郷先生に御出席いただいております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「雇用・賃金福祉統計室統計管理官の小此木です」（https://www.mhlw.go.jp/stf/newpage_76958.html）
+  - 「―建設工事受注動態統計調査の不適切処理を踏まえた考察―」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「国土交通省所管の建設工事受注動態統計調査において、合算処理や二重計上などの不適切な」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「本事案では、同統計調査で不適切な集計が行われても、統計法違反とすることについて、総」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「また、「公的統計の整備に関する基本的な計画」」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「追加されたが、これらの実効性などを含め、各府省において不適切な公的統計が作成されるこ」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「今回、明らかになった課題及び「公的統計の総合的な品質向上に向けて（建議）」（令和４年」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「８月 10 日統計委第 11 号）を踏まえ、統計法等の見直しなどのより一層踏み込んだ対策を視野」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「に入れた議論を引き続き行い、公的統計の信頼回復につなげていくことが望まれる」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「Ⅲ 建設受注統計不適切事案の発生と集計に係」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「「統計法」（平成19年法律第53号）は、公」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「的統計1の作成及び提供に関し基本となる事」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「項を定めることにより、公的統計の体系的か」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「1 国の行政機関、地方公共団体又は独立行政法人等（行政機関等）が作成する統計をいう（統計法第２条第３項）」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「2 統計法第１条」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「3 総務省ホームページ「統計法について」<https://www.soumu.go.jp/toukei_toukatsu/index/seido/1-1n.htm>（2022.10.」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
 - 失敗・落とし穴：
-  - 「一般のユーザーが分かりやすいように、本系列と共通事業所の系列の違いを説明することが必要と思いますので、その辺りも注意深い検討をしていただければと思います」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「また、共通事業所につきましては、違いとかの説明が必要ということですが、共通事業所の公表につきましては、共通事業所が何ぞやみたいな話につきましては、利用上の注意というか、そういったところに掲載しながらということになるかと思いますが、その点についても書きぶりなどを考えていきたいと思います」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「ただ、同時にサンプルサイズがほかの統計よりも少ないので、ときとして注意が必要であるということを指摘したほうがいいのではないかと思いました」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「共通事業所につきましてサンプルが少ないので注意してほしいという点は、注意書きを書く場合については、その辺も何かコメントとして入れられるかどうかも含めて考えていきたいと思います」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「ただし、その際の検討会には土屋先生と元山先生に御参加いただきましたが、例えば、サバイバルバイアス的な影響など事業所固有の断層原因もしっかり調べるべきであるとの御指摘を受けたところです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「Ⅱ．誤り発生への対応 ･･････P７」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「５．プログラムミスによる統計数値の誤り発生の防止について ･･････P30」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「12．プログラムミスによる統計数値の誤り発生の防止について ･･････P91」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「・ ヒューマンエラーを皆無にすることは難しいこと、結果 数値等に誤りが発生した事案」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「を考えると、検討に 当たっては誤りの発生率をいかに低下させるか、万が一発生し た場」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「もに、データが正確に流れ、組織やプロセス間でデータの欠落や転記ミス等の誤りが発」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「結果数値等の誤り発見後の原因分析と再発防止策検討状況の管理等を実施する」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「・ 利活用の拡大は、 統計の改善を促すとともに結果数値等の誤り発見の観点からも有効」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「統計作成プロセスの改善により、誤り発生を抑制する必要があるが、結果 数値等の誤」（https://www.soumu.go.jp/main_content/000646902.pdf）
-  - 「め、結果数値 等の誤りが発見された場合の対応方策をあらかじめ定めておくことにより、」（https://www.soumu.go.jp/main_content/000646902.pdf）
+  - 「また、統計に誤りが判明した場合には、あらかじめ策定した対」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「の改修等の取組への参画、統計の誤りが発生」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「(2) 誤り発見時の対応ルールの策定」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「変更後の第Ⅲ期基本計画では、統計に誤り」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「作成における誤りを発見した際には、速やか、」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「（以下、当該ルールを「誤り発見時の対応ル」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「ける合算書き換えの継続、②回収率の計算方法の誤り、③完成予定年月の書き換えの３点と、建設工事受注動態統計調査に」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「元推計の誤りについては明示的に点検を行わせ」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「96 統計法違反に関し、「今般の書換えの評価につきましては、元々の調査票に記入された正しいデータが損なわれ、誤りの」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「Ⅱ２(2)のとおり、統計作成における誤りを」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「しかし、国土交通省は2020年９月に、誤り」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「に関する疑義及び誤り発見後の対応について」」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「価されており111、誤り発見時の対応ルールの」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「において、誤り発生時の対応ルールを部内に」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「その点、誤り発見」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
 - 実例：
-  - 「令和７年度調査研究事業の結果及び今後の検討方針（案）について」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「本日の議事でございますが、「１.毎月勤労統計調査の調査手法の検討等に関するワーキンググループの目的及び進め方について」、「２.毎月勤労統計調査の公表方法等の改善に関する対応(案)について」、「３.第14回日本標準産業分類への対応(案)について」、「４.令和７年度調査研究事業の結果及び今後の検討方針(案)について」、「５.その他」となっております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「本日の第１回では、今、説明しておりますワーキングの進め方のほか、当面の対応として掲げておりました公表方法等の改善案と新産業分類への対応に加えて、昨年度、令和７年に実施した調査研究の結果とそれを踏まえた対応方針について説明したいと思います」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「また、第２回までの間に、事務局において毎月勤労統計調査のユーザーへのヒアリングも実施して、その結果を御報告したいと思います」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「まず、１つ目の例ですが、資料の左側になりますけれども、現在、毎月勤労統計調査の公表にあたりまして、プレスリリース・概況、調査結果を取りまとめたものを作っております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「現在、プレスリリース・概況で調査結果の概要を案内している所の作り方ですが、御覧のとおり、調査、就業形態計というものをメインに、その内訳として、一般労働者やパートタイム労働者をそれぞれ記載しております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「こちらがe-Statにおける公表系列のイメージですが、現在、e-Statは、e-Statの中から毎月勤労統計調査を見ると、毎月勤労統計調査についてということで、毎月勤労統計調査の説明があった以降に最新の概況、最新の結果表、長期時系列表があって、実数原表・実数推計等ということで、その中に実数原表があったり、給付のための推計ということで、様々なものが入っています」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「その後に、参考として共通事業所データがあって、夏季賞与があって、年末賞与があって、年報があって、また、参考として、令和３年12月以前に公表した結果等ということで、様々な系列をいろいろ入れ込んだような形になっているというのが、現在のe-Statでの公表になっておりますが、それを、こちらもまた御議論いただきまして、実際の変更方法については、これから検討していきたいと思います」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「現在、考えているイメージということですと、まず、毎月勤労統計調査についてということで、その中に、基準値などを入れ込むのと、あと、最新の概況、最新の結果表、続きまして、本系列データということで、実数・指数累積データや実数原表等を掲げる」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「イメージとしては、左側のイメージで、例えば令和６年の経済センサスの見直しという形で行うときに、実数はベンチマーク更新の遡及の見直しをしていないので、灰色の線ということで、階段状になっている所を、常用雇用指数については、そこが滑らかになるような形で、この点線の所を、赤い線の所を見直すことをやっている」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「断層の原因につきましては、これから説明すると思いますが、資料４に昨年度行った調査研究がありまして、その中では、パートタイム比率の高い層や、回収率の低い層が何らかの影響をしているといったような分析結果は示しております」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「ただし、その際の検討会には土屋先生と元山先生に御参加いただきましたが、例えば、サバイバルバイアス的な影響など事業所固有の断層原因もしっかり調べるべきであるとの御指摘を受けたところです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「１ページ、第14回日本標準産業分類が令和６年４月から施行されておりまして、経済センサスなどがその結果を踏まえた形で実施されまして、それが利用できる状況になってきたということで、毎月勤労統計調査を現在の第13回、平成25年に改定したものを引き続き使っておりますので、その改定を考える必要があるところです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「次のページから、旧分類から複数の産業小分類に移動するような産業について、毎月勤労統計調査でどれぐらいあるのか、例えば図で見ると、一番上の所、ほかに分類されない卸売業があるのですが、今回の産業分類変更によって、従来、ここの旧他に分類されない卸売業になったものが、新しい産業分類だと電気業にいくもの、ガス業にいくもの、従来どおり他に分類されないその他の卸売業になったものという３つに分かれますということで、ここは調査しないとなかなか分からないものが、それぞれ何事業所あるのかを集計したものです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
-  - 「ガスと電気については結構な人数がいて、分類変更で公表結果に与える影響が大きいように見えるのです」（https://www.mhlw.go.jp/stf/newpage_76958.html）
+  - 「29 年４月 20 日）資料３「統計法遵守に係る各府省等所管の統計調査等一斉点検の結果について」（平成 29 年４月 20 日総」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「21 会計検査院「公的統計の整備に関する会計検査の結果について」（令和３年９月）４頁」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「（出所）会計検査院「公的統計の整備に関する会計検査の結果について」（令和３年９月）４頁図表 1-1」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「第８号 調査結果の公表の方法及び期日 集計事項にしたがって集計した結果である調査結果について公表に使用する媒体、公表の予定期日又は時期を記載する」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「（出所）会計検査院「公的統計の整備に関する会計検査の結果について」（令和３年９月）40頁図表 2-2-10、」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「25 統計委員会企画部会対応精査タスクフォース「統計委員会タスクフォース精査結果報告書－建設工事受注動態統計調査を」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「報告を求める期間（第６号） 調査結果の公表の方法及び期日（第８号）時間軸」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「結果を改ざんする場合、基幹統計調査に関す」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「38 抽出して調査した結果を母集団の調査結果として扱うために行われる統計的処理（会計検査院・前掲注21 14頁注５）」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「た自己点検の結果43を取りまとめて公表した44」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「果について検証を行い、その結果、24基幹統」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「議を踏まえて、平成31年の一斉点検の結果を」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「調査実施後において、各府省の幹事の下、回収率等の結果精度に関」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「する事項を含めた調査計画の履行状況、調査結果の利活用状況等の」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
+  - 「観点から事後検証を行い、その結果を次回以降の調査計画の見直し」（https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2022ron19-15.pdf/$File/2022ron19-15.pdf）
 
 ## 掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り）（how to verify reported CAGR annual growth rate calculation method endpoints）
 - 文脈：数字の点検

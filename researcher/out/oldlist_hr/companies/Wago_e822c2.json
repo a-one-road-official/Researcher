@@ -1,0 +1,367 @@
+{
+ "name": "Wago",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-06T07:36:30.473542+00:00",
+ "official_url": "https://www.wago.com/de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Ganz gleich, ob im Montageprozess von Komponenten, Maschinen oder beim Geräteanschluss: Mit der",
+    "url": "https://www.wago.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ob Stromversorgung oder Messumformer: Die Interface-Module von WAGO erfüllen höchste Ansprüche.",
+    "url": "https://www.wago.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Geschichte ist geprägt von Innovationen, mutigen Entscheidungen und Menschen, die uns voranbringen. Ein Rückblick auf 75 Jahre voller Meilensteine, die unser Unternehmen ausmachen.",
+    "url": "https://www.wago.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie wollen mehr über die WAGO Welt erfahren? Ganz gleich, ob interessante Use-Cases mit unseren Kunden oder informative Experteninterviews – in unserem Blog finden Sie auf einen Blick alle aktuellen Themen und Neuigkeiten.",
+    "url": "https://www.wago.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ihr Ansprechpartner bei WAGO",
+    "url": "https://www.wago.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Hide Ads with Patreon",
+    "url": "https://wago.io/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "WAGO GmbH - Wikipedia — WAGO GmbH & Co. KG (/ ˈvɑːˌɡoʊ /, [3] German pronunciation: [ˈvaːˌɡoː][4]) is a German company based in Minden, Germany, that manufactures components for electrical connection technology, interface electronics as well as systems and electronic components for automation technology.",
+    "url": "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "WAGO USA | Revolutionizing Automation, Interconnections, and... — Discover WAGO Corporation’s innovative solutions for electrical interconnections, interface electronics, and automation technology. Explore our reliable, high-performance products designed to enhance efficiency and security across various applications.",
+    "url": "https://www.wago.com/us/",
+    "pass": 3
+   },
+   {
+    "quote": "Import | Wago.io — Wago ist eine Plattform, um WeakAuras und Addons für World of Warcraft zu finden, erstellen und teilen.",
+    "url": "https://wago.io/",
+    "pass": 3
+   },
+   {
+    "quote": "WAGO | Reliable Solutions for Many Sectors and Industries — Discover WAGO's innovative solutions for electrical interconnections, automation technology, and industrial applications. Empowering industries worldwide with reliable products and expertise.",
+    "url": "https://www.wago.com/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Wago Addons — Nov 25, 2026 · Explore and download addons, WeakAuras, and UI packs for World of Warcraft on Wago Addons platform.",
+    "url": "https://addons.wago.io/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wago.com/de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wago.com/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://wago.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://wago.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://wago.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://wago.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://wago.io/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wago 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.wago.org/annual-meeting/",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Wago 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.wago.org/annual-meeting/",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Wago Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.wago.org/annual-meeting/",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Wago manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.wago.org/annual-meeting/",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Wago white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Wago founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.wago.org/annual-meeting/",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Wago",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D",
+    "https://www.wago.org/annual-meeting/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Wago",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D",
+    "https://www.wago.org/annual-meeting/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Wago",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D",
+    "https://www.wago.org/annual-meeting/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Wago",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D",
+    "https://www.wago.org/annual-meeting/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Wago note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.wago.org/annual-meeting/",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Wago X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAGO_GmbH",
+    "https://www.wago.com/us/",
+    "https://wago.io/",
+    "https://www.wago.com/global/",
+    "https://addons.wago.io/",
+    "https://addons.wago.io/?category=1",
+    "https://www.homedepot.com/b/Electrical-Electrical-Tools-Wire-Conduit-Tools-Wire-Connectors-Wire-Terminals/WAGO/N-5yc1vZbmcoZtyk",
+    "https://www.amazon.com/wago-connectors/s?k=wago+connectors",
+    "https://www.wago.org/annual-meeting/",
+    "https://www.amazon.com/stores/WAGO/page/6BCBF11B-031D-43F9-8046-1A587B9FF91D"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部10頁・検索12回）"
+ }
+}

@@ -1,0 +1,765 @@
+{
+ "name": "Tsudakoma",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-06T08:08:26.933622+00:00",
+ "official_url": "https://www.tsudakoma.co.jp/",
+ "identified_by": "search:ddgs:google:Tsudakoma",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "株式会社設立",
+    "value": "株式会社設立：昭和14年12月30日（創業　明治42年3月）",
+    "url": "https://www.tsudakoma.co.jp/company/info/index.html",
+    "pass": 1
+   },
+   {
+    "label": "創業50周年",
+    "value": "創業50周年：34年 (1959) ユニバーサル傾斜テーブル完成",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "label": "ツダコマ・ゼネラル・サービス株式会社 設立",
+    "value": "ツダコマ・ゼネラル・サービス株式会社 設立：51年 (1976) ZW・ZAを大阪国際繊維機械展（OTEMAS）で初公開 タオル用TAV型レピアルーム開発 TO-5型撚糸機生産開始 準備機の開発本格化 ホイスタ開発 400－HP型油圧式高精度割出台発売",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "label": "創業80周年 新ロゴマーク制定",
+    "value": "創業80周年 新ロゴマーク制定：平成 元年 (1989) ZA209i型エアジェットルーム生産開始 FR001型レピアルーム生産開始 自動車専用機ライン用テーブル開発 RNC-XX5シリーズ発売",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "label": "津田駒機械製造（常熟）有限公司 設立",
+    "value": "津田駒機械製造（常熟）有限公司 設立：22年 (2010) 大形NC円テーブル RCVシリーズ発売",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社および工場 〒921-8650 石川県金沢市野町5丁目18番18号 ※電話番号のご案内 野々市工場（工作機械関連事業） 〒921-8529 石川県野々市市粟田5丁目100番地 ※電話番号のご案内 鋳造（松任工場） 〒924-0016 石川県白山市宮永市町500番 TEL(076)276-3131(代)",
+    "url": "https://www.tsudakoma.co.jp/company/info/index.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "751名（令和7年11月30日現在）",
+    "url": "https://www.tsudakoma.co.jp/company/info/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ITMA ASIA + CITME, Singapore 2025 Press Releaseを掲載",
+    "url": "https://www.tsudakoma.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "TSUDAKOMA SERVICE INDIA PRIVATE LIMITED",
+    "url": "https://www.tsudakoma.co.jp/company/info/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "TSUDAKOMA SERVICE INDIA PRIVATE LIMITED 設立",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Tsudakoma Europe Srl was born in January 2021 in Assago (MI), to strengthen the TSUDAKOMA industrial production reality and the poles in the world and thus be able to guarantee assistance and after-sales.",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Prepreg Slitting to Your Desired Width",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From more than 100 years of experience TSUDAKOMA is one of the biggest producer of high quality rotary tables.",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ever since its founding in 1909, TSUDAKOMA has produced cutting-edge technologies and products, as an innovator in the textile machinery and of the machine tool attachments industries.",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Through exporting our ultra-high speed jet looms and sizing machines to more than 60 countries all over the world, we have realized the spread of various new fabrics, such as high-class dress fabric, high function cloth, and industrial materials, and made a contribution to the economic development in emerging markets.",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "” for CFRP Carbon Fiber Reinforced Plastic that revolutionizes material in the 21st century. While allowing mass-production, quality enhancement, and production cost saving of CFRP products,",
+    "url": "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "TSUDAKOMA was founded in 1909. Since then, as an innovator in the field of textile machinery and machine tool attachments, the company provided products in response to the needs of the times. TSUDAKOMA moves forward together with our customers.",
+    "url": "https://www.samarli.com/tsudakoma/",
+    "pass": 3
+   },
+   {
+    "quote": "In composite machinery, TSUDAKOMA is a leader by developing Japan’s first automated tape lay-up machine for carbon-fiber reinforced plastic and automated process equipment as well as robotic system integration support service. These are helpful in times of labor shortages. (TRI: TSUDAKOMA Robotic Integration)",
+    "url": "https://www.samarli.com/tsudakoma/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "TCTJapan2026に出展",
+    "url": "https://www.tsudakoma.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報 | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "津田駒とは | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "トップメッセージ・社是・規範 | 企業情報 | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/company/message/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "祖業である繊維機械は、日本の輸出産業の先駆けとなり、世界60カ国以上の国々に、超高速ジェットルームや高性能サイジングマシンを提供して、一般衣料から高級服地や高機能繊維、産業資材まで様々な織物の普及に貢献するとともに、新興諸国の経済発展に寄与してまいりました",
+    "url": "https://www.tsudakoma.co.jp/company/message/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして、2008年からは新たに炭素繊維の加工機械分野に進出し、日本初のCFRP（炭素繊維複合材料）自動積層機や高精度スリッターを開発",
+    "url": "https://www.tsudakoma.co.jp/company/message/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 企業情報 | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/company/info/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社紹介動画 | 企業情報 | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/company/movie/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "環境 | 企業情報 | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/company/environment/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "津田駒工業株式会社は、石川県の豊かな水と空気と緑の恩恵を受けながら事業を展開し、常に最高の品質をめざしたモノづくりと人財育成を通し、地域社会、国際社会の発展に貢献いたします",
+    "url": "https://www.tsudakoma.co.jp/company/environment/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 | 企業情報 | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "『津田駒工業株式会社』に改組 資本金250万円",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "倉庫精練と共同出資の興国工業株式会社で弾丸製造",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "戦後日本の経済復興を支えたのは繊維産業でした",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京営業所・大阪営業所・本社間にテレックス開通",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "フランスSACM社と無杼織機の技術提携し、日本初の国産レピアルーム",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ツダコマ・ゼネラル・サービス株式会社 設立",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ZAX9100型エアジェットルーム 優秀省エネルギー機器表彰（日本機械工業連合会）",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "準備機械販売子会社として 株式会社T-Tech Japan 設立",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "その結果、2008年、日本初の炭素繊維素材の自動積層機の開発に成功し、コンポジット機械事業を立ち上げました",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "野々市工場 川崎重工業株式会社 検査認定工場認証取得",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本初 曲面積層機－熱硬化ロボットAFP（TFLファイバー積層機）開発",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本初 熱可塑ロボットAFP (TFLファイバー積層機) 開発",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "津田駒次郎翁と織機作り | 津田駒とは | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/about/tsudakoma/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "この年の出来事を見てみると、エジソンの発明した蓄音機が世界で初めて特許を獲得したことや、日本で初めての電灯が東京で点灯されたことなどが記されている",
+    "url": "https://www.tsudakoma.co.jp/about/tsudakoma/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そんな上昇志向を抱いていた駒次郎にとって、一足早く明治三十八年（１９０５）に東京へ出て麻布の松尾工場との提携により力織機を生産していた米次郎からの上京の誘いを、断る理由などあるはずもなかった",
+    "url": "https://www.tsudakoma.co.jp/about/tsudakoma/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "明治四十年（１９０７）上京、東京での二人三脚は順調だったが、金沢の大西文次郎機業場から織機９０台の注文を受けたことが転機となった",
+    "url": "https://www.tsudakoma.co.jp/about/tsudakoma/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりスピリット | 津田駒とは | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/about/spirits/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本が戦時体制に突入すると、外国製工作機械の輸入が停止され、多くの国内機械メーカーは軍需工場に指定されました",
+    "url": "https://www.tsudakoma.co.jp/about/spirits/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "津田駒や地域の有力メーカーもまた、軍需用品生産のために日本では未開拓分野であった工作機械開発に着手します",
+    "url": "https://www.tsudakoma.co.jp/about/spirits/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "2007年、日本初の炭素繊維複合素材自動積層機の開発は、国内の大手航空機関連メーカーの担当者による、この2つのキーワード検索から始まりました",
+    "url": "https://www.tsudakoma.co.jp/about/spirits/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "こうして完成した日本初の炭素繊維複合素材自動積層機およびスリッター装置、ドレープ装置は、国内大手重工メーカーに納められ、新型航空機の部材製造に使われています",
+    "url": "https://www.tsudakoma.co.jp/about/spirits/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ヒストリーアーカイブス | 津田駒とは | TSUDAKOMA 津田駒工業株式会社",
+    "url": "https://www.tsudakoma.co.jp/about/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "この度、TCT Japan‐3D プリンティング＆AM 技術の総合展‐に出展いたします",
+    "url": "https://www.tsudakoma.co.jp/uploads/download/GYoWMgVAA",
+    "pass": 1
+   },
+   {
+    "quote": "ブ ー スNo.：南 2 ホール 2S-P13 (日本 AM 協会共同ブース)",
+    "url": "https://www.tsudakoma.co.jp/uploads/download/GYoWMgVAA",
+    "pass": 1
+   },
+   {
+    "quote": "公式サイト：https://www.tctjapan.jp/",
+    "url": "https://www.tsudakoma.co.jp/uploads/download/GYoWMgVAA",
+    "pass": 1
+   },
+   {
+    "quote": "TCTJapan2026 出展のご案",
+    "url": "https://www.tsudakoma.co.jp/uploads/download/F5TXzgVAA",
+    "pass": 1
+   },
+   {
+    "quote": "この度、TCT Japan - 3D プリンティング&AM 技術の総合展 - に出展いたします",
+    "url": "https://www.tsudakoma.co.jp/uploads/download/F5TXzgVAA",
+    "pass": 1
+   },
+   {
+    "quote": "ブースNo. : 南3 ホール 3S-C03 (日本 AM 協会共同ブース)",
+    "url": "https://www.tsudakoma.co.jp/uploads/download/F5TXzgVAA",
+    "pass": 1
+   },
+   {
+    "quote": "公式サイト : https://www. tctjapan. jp/",
+    "url": "https://www.tsudakoma.co.jp/uploads/download/F5TXzgVAA",
+    "pass": 1
+   },
+   {
+    "quote": "In 2014, the Japanese Ministry of Economy, Trade and Industry selected TSUDAKOMA as one of the “Global Top Companies selection 100”. (Textile machinery)",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "In composite machinery, TSUDAKOMA is a leader by developing Japan’s first automated tape lay-up machine for carbon-fiber reinforced plastic and automated process equipment as well as robotic system integration support service. These are helpful in times of labor shortages. (TRI: TSUDAKOMA Robotic Integration)",
+    "url": "https://www.samarli.com/tsudakoma/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "「連結子会社に対する債権の株式化（デット・エクイティ・スワップ）に関するお知らせ」を開示いたしました",
+    "url": "https://www.tsudakoma.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東証・大証第2部上場",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "東証・大証1部上場",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "準備機械販売子会社として 株式会社T-Tech Japan 設立",
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Tsudakoma Europe Srl was born in January 2021 in Assago (MI), to strengthen the TSUDAKOMA industrial production reality and the poles in the world and thus be able to guarantee assistance and after-sales.",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Through exporting our ultra-high speed jet looms and sizing machines to more than 60 countries all over the world, we have realized the spread of various new fabrics, such as high-class dress fabric, high function cloth, and industrial materials, and made a contribution to the economic development in emerging markets.",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated manufacturing equipments",
+    "url": "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "For textile machinery, TSUDAKOMA develops jet looms with the Weave Navigation® System. The Weave Navigation® System packs necessary weaving know-how built up over many years. We also create the IoT system to deliver the highest performance in the mill. TSUDAKOMA pursues the optimum weaving environment in various fields such as garment, industrial textile materials, and new materials.",
+    "url": "https://www.samarli.com/tsudakoma/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TSUDAKOMA — TSUDAKOMA created the \"de facto standard\" in textile machines and machine tool attachments. Applying such reliability and original technology in cutting-edge composite material, we create the future.",
+    "url": "https://www.tsudakoma.co.jp/english/",
+    "pass": 3
+   },
+   {
+    "quote": "Tsudakoma Europe — Ever since its founding in 1909, TSUDAKOMA has produced cutting-edge technologies and products, as an innovator in the textile machinery and of the machine tool attachments industries.",
+    "url": "https://www.tsudakomaeurope.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Composite Machinery – Tsudakoma Europe — TSUDAKOMA created the “de facto standard in textile machines and machine tool attachments. Applying such reliability and original technology in cutting-edge composite material, we create the future. TSUDAKOMA aims for “The Composite Evolution.”",
+    "url": "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "pass": 3
+   },
+   {
+    "quote": "Tsudakoma – SAMARLI SRL — In composite machinery, TSUDAKOMA is a leader by developing Japan’s first automated tape lay-up machine for carbon-fiber reinforced plastic and automated process equipment as well as robotic system integration support service.",
+    "url": "https://www.samarli.com/tsudakoma/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Tsudakoma — Ever since its founding in 1909, Tsudakoma has produced cutting-edge technologies and products, as an innovator in the textile machinery and of the machine tool attachment industries.",
+    "url": "https://en.industryarena.com/tsudakoma",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tsudakoma.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/company/message/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/company/info/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/company/movie/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/company/environment/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/company/history/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/about/tsudakoma/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/about/spirits/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/about/products/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/uploads/download/GYoWMgVAA",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tsudakoma.co.jp/uploads/download/F5TXzgVAA",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tsudakomaeurope.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samarli.com/tsudakoma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samarli.com/tsudakoma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samarli.com/tsudakoma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samarli.com/tsudakoma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samarli.com/tsudakoma/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Tsudakoma",
+   "results": [
+    "https://grokipedia.com/page/tsudakoma",
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Tsudakoma 日本 導入",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Tsudakoma 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Tsudakoma Japan",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Tsudakoma manufacturing customer case study",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Tsudakoma white label OR reseller OR partner program",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Tsudakoma founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Tsudakoma",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Tsudakoma",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Tsudakoma",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Tsudakoma",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Tsudakoma note 社長",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Tsudakoma X 投稿",
+   "results": [
+    "https://www.tsudakoma.co.jp/english/",
+    "https://www.tsudakomaeurope.com/",
+    "https://www.tsudakomaeurope.com/front-page/composite-machinery/",
+    "https://www.samarli.com/tsudakoma/",
+    "https://en.industryarena.com/tsudakoma",
+    "https://www.cbinsights.com/company/tsudakoma",
+    "https://www.marketscreener.com/quote/stock/TSUDAKOMA-CORP-6494933/company/",
+    "https://www.tsudakoma.co.jp/",
+    "https://komaprecision.com/products/tsudakoma-twa-series/",
+    "https://komaprecision.com/products/rotary-tables/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部15頁・検索13回）"
+ }
+}

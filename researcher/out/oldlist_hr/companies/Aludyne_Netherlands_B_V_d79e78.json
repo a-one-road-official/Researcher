@@ -1,0 +1,617 @@
+{
+ "name": "Aludyne Netherlands B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T07:15:19.575029+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Lightweighting solutions expert, Aludyne, is one of the world’s leading providers of chassis, subframe, EV, powertrain, and structural components for the mobility industry. Serving a global portfolio of automotive OEMs, their motto is “Less Mass Starts with a Better Cast”.",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "And at Aludyne Netherlands b.v., home to one of their major European HPDC facilities, they believe a “better cast” starts with StrikoMelter. Having relied on their melting furnace for almost three decades, they asked us to propose updates that would boost the performance and prolong the life of their favorite furnace.",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "A clear plan for powerful improvements.",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "I was impressed with the process. Everything was clearly presented so that we could see the benefits each proposed update would deliver. It was seamless",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "To increase the operational safety and efficiency of the melting furnace, boost melting capacity, and optimize charging cycles, we suggested an overhaul of charging unit, and adopting technology to automate the charging process for maximum energy and process efficiency. This is achieved using our shaft filling laser.\"",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser precision for energy efficient filling.",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "The laser continuously monitors the level of charge material in the shaft, automating the charging process accordingly. This ensures the furnace is fed with the right amount of material at exactly the right time to optimize energy recovery and productivity. Savings of up to 10% are achievable.",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "From start to finish the Strikowestofen team communicated clearly, worked efficiently, and collaborated closely with our experts. We love our StrikoWestofen furnaces, and having seen how successful this project has been I look forward to working with them on future modernizations",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "Proven StrikoMelter shaft technology with dedicated chip pocket for melting and recycling aluminum.",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "This site is protected by reCAPTCHA and the Google",
+    "url": "https://www.aludyne.com/suppliers",
+    "pass": 3
+   },
+   {
+    "quote": "Navigation Opened. Press tab to navigate the menu.",
+    "url": "https://www.aludyne.com/suppliers",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Lightweighting solutions expert, Aludyne, is one of the world’s leading providers of chassis, subframe, EV, powertrain, and structural components for the mobility industry. Serving a global portfolio of automotive OEMs, their motto is “Less Mass Starts with a Better Cast”.",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   },
+   {
+    "quote": "Aludyne Automotive Mexico City",
+    "url": "https://www.aludyne.com/suppliers",
+    "pass": 3
+   },
+   {
+    "quote": "DMI (Suzhou) Automotive Components Co., LTD",
+    "url": "https://www.aludyne.com/suppliers",
+    "pass": 3
+   },
+   {
+    "quote": "SMW Automotive Parts (Wuhan) Co., LTD",
+    "url": "https://www.aludyne.com/suppliers",
+    "pass": 3
+   },
+   {
+    "quote": "Suzhou Alutech Automotive Parts Co., Ltd.",
+    "url": "https://www.aludyne.com/suppliers",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Lightweighting solutions expert, Aludyne, is one of the world’s leading providers of chassis, subframe, EV, powertrain, and structural components for the mobility industry. Serving a global portfolio of automotive OEMs, their motto is “Less Mass Starts with a Better Cast”.",
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.aludyne.com/contact/oss-netherlands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yfF6yDUkfio",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aludyne.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.strikowestofen.com/ja/news/aludyne/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aludyne.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aludyne.com/suppliers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Aludyne/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aludyne.com/contact/oss-netherlands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/aludyne_mobilitysolutions-lightweighting-aludyneoss-activity-7284621247160684544-VzG0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aludyne.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960Ugnsb47iIBcGTYhumYUaHwKHkARTKICF3eihL0reRSaXws9M0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Aludyne",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/aludyne/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/aludyne/481175218",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aludyne/__N-pwF5EkFymjEfTpL9TKOU2KvOpUzbkdDDHNK-n4Z_o",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aludyne Netherlands B.V.",
+   "results": [
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.aludyne.com/",
+    "https://www.creditsafe.com/business-index/en-ie/company/aludyne-netherlands-bv-nl05705193",
+    "https://www.youtube.com/watch?v=yfF6yDUkfio",
+    "https://www.fme.nl/onze-leden/aludyne-netherlands-bv",
+    "https://panjiva.com/Aludyne-Netherlands-B-V/133558953",
+    "https://nl.linkedin.com/company/aludyne",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://gb.kompass.com/c/aludyne-netherlands-b-v/nlc0818230/",
+    "https://www.cylex.nl/bedrijf/aludyne-netherlands-b-v--13385196.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社Aludyne Netherlands B.V.",
+   "results": [
+    "https://www.aludyne.com/",
+    "https://www.youtube.com/watch?v=yfF6yDUkfio",
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.facebook.com/Aludyne/",
+    "https://www.instagram.com/aludyne/",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://www.linkedin.com/company/aludyne",
+    "https://www.fme.nl/onze-leden/aludyne-netherlands-bv",
+    "https://www.prnewswire.com/news-releases/aludyne-a-global-lightweighting-solutions-and-components-supplier-to-the-mobility-industry-announced-today-that-it-has-joined-the-aluminium-stewardship-initiative-asi-301536366.html",
+    "https://in.kompass.com/en/c/aludyne-netherlands-b-v/nlc0818230/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Aludyne Netherlands B.V. 株式会社",
+   "results": [
+    "https://www.aludyne.com/",
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.facebook.com/Aludyne/",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://www.linkedin.com/company/aludyne",
+    "https://www.instagram.com/aludyne/",
+    "https://www.linkedin.com/posts/aludyne_mobilitysolutions-lightweighting-aludyneoss-activity-7284621247160684544-VzG0",
+    "https://www.foundrymag.com/issues-and-ideas/news/55323064/automotive-supplier-taking-over-aludyne-us-plants-linamar",
+    "https://www.bloomberg.com/profile/company/0849214D:US",
+    "https://in.kompass.com/en/c/aludyne-netherlands-b-v/nlc0818230/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ａｌｕｄｙｎｅ　Ｎｅｔｈｅｒｌａｎｄｓ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.creditsafe.com/business-index/en-ie/company/aludyne-netherlands-bv-nl05705193",
+    "https://www.aludyne.com/",
+    "https://www.fme.nl/onze-leden/aludyne-netherlands-bv",
+    "https://www.waze.com/en-GB/live-map/directions/nl/nb/oss/aludyne-netherlands-b.v.?to=place.ChIJGUeVvkr8xkcRytIUXKekRUI",
+    "https://panjiva.com/Aludyne-Netherlands-B-V/133558953",
+    "https://gb.kompass.com/c/aludyne-netherlands-b-v/nlc0818230/",
+    "https://sentometrics.com/fr/companies/nl/82038112/aludyne-netherlands-b-v",
+    "https://www.linkedin.com/company/aludyne",
+    "https://www.cylex.nl/bedrijf/aludyne-netherlands-b-v--13385196.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "AludyneNetherlandsB.V.",
+   "results": [
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.aludyne.com/",
+    "https://www.youtube.com/watch?v=yfF6yDUkfio",
+    "https://www.fme.nl/onze-leden/aludyne-netherlands-bv",
+    "https://www.linkedin.com/posts/aludyne-netherlands-bv_aludyne-netherlands-bv-is-contributing-to-activity-7532043784507834368-XRsQ",
+    "https://www.strikowestofen.com/ja/news/aludyne/",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://www.linkedin.com/posts/aludyne_mobilitysolutions-lightweighting-aludyneoss-activity-7284621247160684544-VzG0",
+    "https://www.waze.com/nl/live-map/directions/nl/nb/oss/aludyne-netherlands-b.v.?to=place.ChIJGUeVvkr8xkcRytIUXKekRUI",
+    "https://www.cylex.nl/bedrijf/aludyne-netherlands-b-v--13385196.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Aludyne Netherlands B.V. Japan",
+   "results": [
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.linkedin.com/posts/aludyne_mobilitysolutions-lightweighting-aludyneoss-activity-7284621247160684544-VzG0",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://www.aludyne.com/",
+    "https://www.linkedin.com/company/aludyne",
+    "https://www.facebook.com/Aludyne/",
+    "https://www.foundrymag.com/issues-and-ideas/news/55323064/automotive-supplier-taking-over-aludyne-us-plants-linamar",
+    "https://www.instagram.com/aludyne/",
+    "https://www.prnewswire.com/news-releases/aludyne-a-global-lightweighting-solutions-and-components-supplier-to-the-mobility-industry-announced-today-that-it-has-joined-the-aluminium-stewardship-initiative-asi-301536366.html",
+    "https://aludyne.pl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Aludyne Netherlands B.V. 日本",
+   "results": [
+    "https://www.aludyne.com/about-us/why-aludyne",
+    "https://nl.linkedin.com/company/aludyne",
+    "https://www.marklines.com/ja/automotive-industry-keywords/supplier/aludyne",
+    "https://www.burenlegal.com/de/credentials/buren-beraet-aludyne",
+    "https://www.linkedin.com/in/gkcrao",
+    "https://www.aludec.com/ja/tosha-ni-tsuite",
+    "https://www.altium.com/jp?srsltid=AY6E960hcYsc_PFdEYD0v5nYY-4n1OO_K0qhhOoFX01FMHvEIiZ8x1I2",
+    "https://www.solid-japan.com/",
+    "https://www.aludyne.com/",
+    "https://companyinfo.nl/organisatieprofiel/gieten-van-lichte-metalen/aludyne-netherlands-b-v-oss-82038112-000048293938"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aludyne Netherlands B.V. K.K.",
+   "results": [
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.aludyne.com/",
+    "https://www.youtube.com/watch?v=yfF6yDUkfio",
+    "https://www.fme.nl/onze-leden/aludyne-netherlands-bv",
+    "https://www.strikowestofen.com/ja/news/aludyne/",
+    "https://www.linkedin.com/posts/aludyne-netherlands-bv_aludyne-netherlands-bv-is-contributing-to-activity-7532043784507834368-XRsQ",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://www.linkedin.com/posts/aludyne_mobilitysolutions-lightweighting-aludyneoss-activity-7284621247160684544-VzG0",
+    "https://www.creditsafe.com/business-index/nl-nl/company/aludyne-netherlands-bv-nl05705193",
+    "https://aludyne.pl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Aludyne Netherlands B.V. 日本 導入",
+   "results": [
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.youtube.com/watch?v=yfF6yDUkfio",
+    "https://www.aludyne.com/",
+    "https://www.strikowestofen.com/ja/news/aludyne/",
+    "https://www.facebook.com/Aludyne/videos/our-farsund-norway-facility/1118147618766698/",
+    "https://www.fme.nl/onze-leden/aludyne-netherlands-bv",
+    "https://www.linkedin.com/posts/aludyne-netherlands-bv_aludyne-netherlands-bv-is-contributing-to-activity-7532043784507834368-XRsQ",
+    "https://www.aludyne.com/suppliers",
+    "https://www.unica.nl/klantcases/klantcase-klanten-willen-jaren-later-nog-kunnen-zien-wat-de-productieparameters-waren",
+    "https://panjiva.com/Aludyne-Netherlands-B-V/133558953"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Aludyne Netherlands B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.aludyne.com/",
+    "https://www.aludyne.com/suppliers",
+    "https://www.facebook.com/Aludyne/",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://www.bloomberg.com/profile/company/0849214D:US",
+    "https://www.marklines.com/ja/automotive-industry-keywords/supplier/aludyne",
+    "https://pitchbook.com/profiles/company/60668-02",
+    "https://www.albrightinternational.com/jp/contact/",
+    "https://www.shibaura-e.co.jp/company/agencies_list/",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aludyne Netherlands B.V. Japan",
+   "results": [
+    "https://www.aludyne.com/contact/oss-netherlands",
+    "https://www.linkedin.com/posts/aludyne_mobilitysolutions-lightweighting-aludyneoss-activity-7284621247160684544-VzG0",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://www.aludyne.com/",
+    "https://www.linkedin.com/company/aludyne",
+    "https://www.facebook.com/Aludyne/",
+    "https://www.foundrymag.com/issues-and-ideas/news/55323064/automotive-supplier-taking-over-aludyne-us-plants-linamar",
+    "https://www.instagram.com/aludyne/",
+    "https://www.prnewswire.com/news-releases/aludyne-a-global-lightweighting-solutions-and-components-supplier-to-the-mobility-industry-announced-today-that-it-has-joined-the-aluminium-stewardship-initiative-asi-301536366.html",
+    "https://aludyne.pl/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Aludyne Netherlands B.V. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960Ugnsb47iIBcGTYhumYUaHwKHkARTKICF3eihL0reRSaXws9M0",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://lirias.kuleuven.be/retrieve/ef55657c-912f-416a-92a4-9fd45018d064",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.goengineer.com/customer-stories",
+    "http://aludyne.pl/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aludyne Netherlands B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://www.intermedia.com/resellers",
+    "https://webinone.com/reseller-program",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.aludyne.com/news/1220/aludyne-to-divest-certain-north-american-business-assets-to-linamar-corporation",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aludyne Netherlands B.V. founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Aludyne",
+    "https://www.reveliolabs.com/companies/aludyne/employees",
+    "https://www.zoominfo.com/c/aludyne/481175218",
+    "https://tracxn.com/d/companies/aludyne/__N-pwF5EkFymjEfTpL9TKOU2KvOpUzbkdDDHNK-n4Z_o",
+    "https://pitchbook.com/profiles/company/60668-02",
+    "https://www.foundry-planet.com/profiles/foundries/show/aludyne-netherlands/",
+    "https://bullfincher.io/",
+    "https://dealroom.co/countries/netherlands/",
+    "https://www.owler.com/company/arlanxeo",
+    "https://compworth.com/company/aludyne"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com Aludyne Netherlands B.V.",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/keiga/n/n679dddf768cf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aludyne Netherlands B.V.",
+   "results": [
+    "https://x.com/BIUAuctions/status/2016858878005104796",
+    "https://x.com/STPS_mx/status/1931090440591138996",
+    "https://x.com/teddyriner/status/2128221860366291403",
+    "https://x.com/antoinejumel81/status/2111753531443270109",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/sebchenu/status/2127799073860382734",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aludyne Netherlands B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/aludyne",
+    "https://www.linkedin.com/company/aludyne/?viewAsMember=true",
+    "https://br.linkedin.com/company/aludyne",
+    "https://mx.linkedin.com/company/aludyne",
+    "https://fr.linkedin.com/company/aludyne",
+    "https://nl.linkedin.com/in/sebastiaan-van-swam-ba559423",
+    "https://www.linkedin.com/posts/aludyne-netherlands-bv_overview-of-the-production-plant-aludyne-activity-7526946843344388096-VBnj"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aludyne Netherlands B.V.",
+   "results": [
+    "https://www.facebook.com/Aludyne/",
+    "https://www.facebook.com/Aludyne/videos/step-into-the-future-of-advanced-manufacturing-with-aludynes-european-plants-str/1947568882295549/",
+    "https://www.facebook.com/Aludyne/videos/nestled-in-the-charming-landscape-of-oss-netherlands-our-facility-boasts-a-dynam/1482078385911738/",
+    "https://www.facebook.com/Aludyne/videos/our-plant-in-oss-netherlands-recently-reached-70-years-of-being-in-business-empl/706608017464340/",
+    "https://www.facebook.com/Aludyne/reels/",
+    "https://www.facebook.com/Aludyne/posts/the-leadership-team-at-aludyne-pierceton-is-committed-to-providing-outstanding-q/904730838476719/",
+    "https://www.facebook.com/Aludyne/posts/congratulations-to-the-aludyne-oss-netherlands-location-for-receiving-their-iso-/3895758897202818/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aludyne Netherlands B.V. note 社長",
+   "results": [
+    "https://companyinfo.nl/organisatieprofiel/gieten-van-lichte-metalen/aludyne-netherlands-b-v-oss-82038112-000048293938",
+    "https://www.aludyne.com/",
+    "https://nl.linkedin.com/in/roy-könisser",
+    "https://www.cbinsights.com/company/aludyne/people",
+    "https://wiza.co/d/aludyne/eb28/jos-smeets",
+    "https://www.creditsafe.com/business-index/en-gb/company/aludyne-netherlands-bv-nl05705193",
+    "https://www.aludyne.com/contact/oss-netherlands"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aludyne Netherlands B.V. X 投稿",
+   "results": [
+    "https://www.aludyne.com/",
+    "https://www.fme.nl/onze-leden/aludyne-netherlands-bv",
+    "https://www.linkedin.com/posts/aludyne-netherlands-bv_overview-of-the-production-plant-aludyne-activity-7526946843344388096-VBnj",
+    "https://www.datocapital.nl/companies/Aludyne-Netherlands-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/aludyne-netherlands-bv-nl05705193",
+    "https://in.kompass.com/en/c/aludyne-netherlands-b-v/nlc0818230/",
+    "https://www.aludyne.com/contact/oss-netherlands"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

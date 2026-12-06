@@ -8,9 +8,421 @@
  ],
  "context": "凄腕・突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-03T10:56:24.402561+00:00",
+ "researched_at": "2026-12-06T07:24:54.034765+00:00",
  "evidence": {
+  "実例": [
+   {
+    "quote": "The same person coded both datasets, and the second coding inherited the first one's theme structure. This is the case",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Example Trigger Phrases",
+    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "## Example Trigger Phrases",
+    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計｜南翔伍 / AIコンパニオンとSNSの間くらいの「Jams」開発中",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "重要なのは、検索結果を大量に集めることでも、参考文献の数を増やすことでもありません",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査結果を誰が何に使うかで、確認密度を変える",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査結果を何の判断に使うか",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査結果の用途：",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、検索結果の要約やスニペットだけで確定せず、最終的には該当ページを開きます",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "エージェント型検索では、AIが検索結果を読み、",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "関連性の低い結果を除外する",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "制度・研究・企業事例を組み合わせる分析",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "複数国の事例比較",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Deep Researchは、複数ステップの探索、情報源の評価、質問の改善、結果の統合をまとめて進める用途に向いています",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "回答が検索結果ではなく、モデルの一般知識を混ぜていないか",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索結果のスニペット",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "研究結果を対象外へ一般化していないか確認する",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example:",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Triangulation in M&E: 4 Types and Examples | M&E Studio",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Triangulation in M&E: Four Types, Examples and What to Do When Sources Disagree",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Most methodologies describe what happens when sources agree and are silent on the case that actually requires judgment.",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "If the sources differ, give the range, the likely reason and what you checked. See the examples below.",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A joint display lines up survey and interview findings by question, population and period. A fictional case shows how to read agreement, silence and conflict without forcing a single story.",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Negative Case Analysis: Testing a Finding Against What Does Not Fit",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Negative case analysis searches for accounts that contradict an emerging explanation, then revises the explanation or limits its claim.",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Contribution Analysis: Building a Credible Case Without a Control Group",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "研究や報告書には、肯定的な結果と同時に限定条件が書かれている場合があります",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索結果に含まれた資料だけを正確に引用していても、調査全体として偏っている可能性があります",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同時に、研究結果には適用範囲があります",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "原因と結果まで確定するには、追加の設計や証拠が必要です",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "成功事例だけでは、成功条件を判断できません",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "別の原因でも同じ結果を説明できないか考える",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "どの情報源を最終根拠として採用するか",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIが情報を提示したことと、人間がその情報を判断材料として採用したことは分けます",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "引用先が一次情報か、別資料の要約か",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "統計：公的統計・一次データ",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "導入率を示す統計",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "しかし、実際にFACTとして採用するには、",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「一次情報を使えばよい」と言われることがあります",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "方向性としては正しいのですが、一次情報だけで調査が完了するとは限りません",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一次情報は、事実の原点を確認するために使う",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一次情報の例です",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一次情報が何を意味するかを理解したり、複数の一次資料を比較したりする際に役立ちます",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一次情報を「中立的な情報」と決めつけず、",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "統計的有意差と実務上の大きさを分ける",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "統計的に差があっても、実務上は小さな差かもしれません",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公的機関の資料でも、今回の質問と対象が違えば、直接の根拠にはなりません",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and",
+    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "1. **Trace to the birth certificate:** follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and *with what incentive* (vendor research isn't wrong by default, but its selection pressure is part of the record).",
+    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Does the source’s reporting infrastructure reach the target location, or is it filing from a distance based on secondary information?",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "POI Profiling Methodology",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIによって調査を速くしながら、何を根拠として採用したかを説明できる状態を作ることです",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": ", which covers combining methods, analysts, and theoretical lenses, and correctly insists on analysing each method cleanly before pooling. That article is about the independence of your methods and your analysts. This one is about the independence of your sources - the people and channels the raw observations came from - which can collapse even when your methods are impeccably separated.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Every claim in a Koji report traces to a timestamped transcript you can open. That moves the evidence up two rungs of the ISA 500 ladder at once - obtained directly rather than by inference, and documentary rather than oral - and it removes the relay step where an account manager's summary of a customer becomes the customer's view.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "No, it states triangulation's precondition. Triangulation works because different methods have different weaknesses, so the errors do not line up. When the sources share an origin, an instrument, or an analyst, the errors do line up, and combining them concentrates the error instead of cancelling it.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- independence of methods and analysts, the companion to source independence",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The definitive guide to attitudinal vs. behavioral research — understand the say-do gap, NNG's 2x2 framework, when to use each method type, and how AI-powered interviews scale attitudinal research.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Groupthink bends opinions. Memory conformity bends recalled facts: in Gabbert, Memon and Allan's study, 71% of witnesses who discussed an event reported details only their partner had seen. Where co-witnesses hide in customer research, and how to keep accounts independent.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Nonresponse bias occurs when the people who do not answer your survey differ systematically from those who do. Learn why a low response rate is not the same as bias, how to detect it, and how to reduce it.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Auditing made skepticism a written requirement with named trigger conditions. Learn the four conditions that oblige further work, why a trusted source never lowers the evidence bar, and how to stop scrutiny being applied only to findings you dislike.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Auditing defines three levels of assurance - reasonable, limited, and none. Research reports use one voice for all three. Here is how to pick and state the level before you field a study.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The Research Risk Model: How to Decide Which Questions Deserve a Rigorous Study",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Customers routinely say one thing and do another — the say-do gap. This guide explains stated vs. revealed preferences, why the gap exists, what the data shows about its size, and how to design research that gets past what people claim to what they actually do.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Some of the worst research-driven decisions trace to no bad study at all. Every study was true; the loss came from the interactions between them. The safety-engineering framework for losses with no component failure, applied to research.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation is the practice of using multiple data sources, methods, researchers, or theories to validate a finding. Learn Denzin's four types, when to use each, and how AI-native research platforms make multi-method studies practical instead of aspirational.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The harder you look, the more you find. Surveillance and lead time bias make well-instrumented teams look worse and useless interventions look effective. Here is how to tell the difference.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "Independence was judged by method/data, not by outlet count",
     "url": "https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html",
@@ -390,129 +802,189 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "どの情報源を最終根拠として採用するか",
+    "quote": "survivorship bias in customer research",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Nonresponse Bias: How Missing Respondents Skew Your Data",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Nonresponse bias occurs when the people who do not answer your survey differ systematically from those who do. Learn why a low response rate is not the same as bias, how to detect it, and how to reduce it.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The five threats to independence from professional ethics codes, applied to product research - and why structural independence is a different problem from cognitive bias.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Surveillance Bias: Why the Team That Measures Best Looks Worst (2026)",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The harder you look, the more you find. Surveillance and lead time bias make well-instrumented teams look worse and useless interventions look effective. Here is how to tell the difference.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "効果がなかった研究や失敗事例も確認する",
     "url": "https://note.com/gtminami/n/n5d18b36d3acc",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "AIが情報を提示したことと、人間がその情報を判断材料として採用したことは分けます",
+    "quote": "矛盾は、どちらかが間違いとは限りません",
     "url": "https://note.com/gtminami/n/n5d18b36d3acc",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "引用先が一次情報か、別資料の要約か",
+    "quote": "AI時代には、仮説を速く作ることだけでなく、間違いに気づき、現実に合わせて修正する速度が重要であることを扱っています",
     "url": "https://note.com/gtminami/n/n5d18b36d3acc",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "統計：公的統計・一次データ",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "導入率を示す統計",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "しかし、実際にFACTとして採用するには、",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「一次情報を使えばよい」と言われることがあります",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "方向性としては正しいのですが、一次情報だけで調査が完了するとは限りません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一次情報は、事実の原点を確認するために使う",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一次情報の例です",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一次情報が何を意味するかを理解したり、複数の一次資料を比較したりする際に役立ちます",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一次情報を「中立的な情報」と決めつけず、",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "統計的有意差と実務上の大きさを分ける",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "統計的に差があっても、実務上は小さな差かもしれません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公的機関の資料でも、今回の質問と対象が違えば、直接の根拠にはなりません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and",
-    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "1. **Trace to the birth certificate:** follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and *with what incentive* (vendor research isn't wrong by default, but its selection pressure is part of the record).",
-    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Does the source’s reporting infrastructure reach the target location, or is it filing from a distance based on secondary information?",
+    "quote": "Pattern of inaccuracy; questionable access; biased reporting",
     "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "POI Profiling Methodology",
+    "quote": "Known falsification or bias; hostile disinformation source",
     "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "AIによって調査を速くしながら、何を根拠として採用したかを説明できる状態を作ることです",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "quote": "State-aligned media (RT, CGTN, Press TV) will systematically bias toward state narratives; this doesn’t mean everything they publish is false, but it affects what they choose to report and how they frame it",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "a source is likely to report accurately vs. biasedly.",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Chinese state media reports on Indian troop movements may be operationally accurate even if framed to support CCP messaging. Russian state media reports on Western political dynamics may be accurate on facts while biased in framing.",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Selection bias:",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What was NOT leaked? Leaks are typically incomplete; the leaker’s selection criteria bias what’s available",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Cognitive Biases in Intelligence Analysis",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Sources that share the same bias, such as two surveys of the same people",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Decide before you collect what counts as agreement. Two of three sources? All three within a stated margin? Without this, the analyst decides after seeing the data, which is where bias re-enters.",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The point is complementary bias. Pair breadth with depth, self-report with observation, recall with records.",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Agreement across sources raises confidence; it does not establish causation. Three sources can share the same underlying bias.",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Remove a bias that all your sources share. Three sources that all rely on the same people's memory share the same recall error",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A savings group program showed strong income gains in participant recall data. Administrative records from partner financial institutions showed the same direction but a third of the magnitude. The evaluation reported the range and flagged recall bias explicitly, without asserting which source was correct solely because two sources disagreed.",
+    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "triangulation in research",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "addresses with investigator triangulation, and it is a genuine remedy for this failure mode specifically.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Does this contradict triangulation?",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "No, it states triangulation's precondition. Triangulation works because different methods have different weaknesses, so the errors do not line up. When the sources share an origin, an instrument, or an analyst, the errors do line up, and combining them concentrates the error instead of cancelling it.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation in Research",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation is the practice of using multiple data sources, methods, researchers, or theories to validate a finding. Learn Denzin's four types, when to use each, and how AI-native research platforms make multi-method studies practical instead of aspirational.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
    {
     "quote": "npx get-skill add mohitagw15856/source-triangulation",
     "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
@@ -879,304 +1351,6 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "実例": [
-   {
-    "quote": "Example Trigger Phrases",
-    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "## Example Trigger Phrases",
-    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計｜南翔伍 / AIコンパニオンとSNSの間くらいの「Jams」開発中",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "重要なのは、検索結果を大量に集めることでも、参考文献の数を増やすことでもありません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査結果を誰が何に使うかで、確認密度を変える",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査結果を何の判断に使うか",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査結果の用途：",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、検索結果の要約やスニペットだけで確定せず、最終的には該当ページを開きます",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "エージェント型検索では、AIが検索結果を読み、",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "関連性の低い結果を除外する",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "制度・研究・企業事例を組み合わせる分析",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "複数国の事例比較",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Deep Researchは、複数ステップの探索、情報源の評価、質問の改善、結果の統合をまとめて進める用途に向いています",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "回答が検索結果ではなく、モデルの一般知識を混ぜていないか",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索結果のスニペット",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "研究結果を対象外へ一般化していないか確認する",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Example:",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Triangulation in M&E: 4 Types and Examples | M&E Studio",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Triangulation in M&E: Four Types, Examples and What to Do When Sources Disagree",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Most methodologies describe what happens when sources agree and are silent on the case that actually requires judgment.",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "If the sources differ, give the range, the likely reason and what you checked. See the examples below.",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A joint display lines up survey and interview findings by question, population and period. A fictional case shows how to read agreement, silence and conflict without forcing a single story.",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Negative Case Analysis: Testing a Finding Against What Does Not Fit",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Negative case analysis searches for accounts that contradict an emerging explanation, then revises the explanation or limits its claim.",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Contribution Analysis: Building a Credible Case Without a Control Group",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "研究や報告書には、肯定的な結果と同時に限定条件が書かれている場合があります",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索結果に含まれた資料だけを正確に引用していても、調査全体として偏っている可能性があります",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同時に、研究結果には適用範囲があります",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "原因と結果まで確定するには、追加の設計や証拠が必要です",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "成功事例だけでは、成功条件を判断できません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "別の原因でも同じ結果を説明できないか考える",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "効果がなかった研究や失敗事例も確認する",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "矛盾は、どちらかが間違いとは限りません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AI時代には、仮説を速く作ることだけでなく、間違いに気づき、現実に合わせて修正する速度が重要であることを扱っています",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Pattern of inaccuracy; questionable access; biased reporting",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Known falsification or bias; hostile disinformation source",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "State-aligned media (RT, CGTN, Press TV) will systematically bias toward state narratives; this doesn’t mean everything they publish is false, but it affects what they choose to report and how they frame it",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "a source is likely to report accurately vs. biasedly.",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Chinese state media reports on Indian troop movements may be operationally accurate even if framed to support CCP messaging. Russian state media reports on Western political dynamics may be accurate on facts while biased in framing.",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Selection bias:",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What was NOT leaked? Leaks are typically incomplete; the leaker’s selection criteria bias what’s available",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Cognitive Biases in Intelligence Analysis",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Sources that share the same bias, such as two surveys of the same people",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Decide before you collect what counts as agreement. Two of three sources? All three within a stated margin? Without this, the analyst decides after seeing the data, which is where bias re-enters.",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The point is complementary bias. Pair breadth with depth, self-report with observation, recall with records.",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Agreement across sources raises confidence; it does not establish causation. Three sources can share the same underlying bias.",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Remove a bias that all your sources share. Three sources that all rely on the same people's memory share the same recall error",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A savings group program showed strong income gains in participant recall data. Administrative records from partner financial institutions showed the same direction but a third of the magnitude. The evaluation reported the range and flagged recall bias explicitly, without asserting which source was correct solely because two sources disagreed.",
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
@@ -1213,32 +1387,27 @@
     "method": "http"
    },
    {
-    "url": "https://note.kogakuin.ac.jp/n/n92bee155823e?gs=af5d4565c67be178ac7e5e548c3683f2",
+    "url": "http://apje.es/wordpress/wp-content/uploads/2017/02/%E7%AC%AC17%E5%9B%9E%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%95%99%E8%82%B2%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E3%80%80%E5%A0%B1%E5%91%8A%E3%83%BB%E7%99%BA%E8%A1%A8%E8%AB%96%E6%96%87%E9%9B%86.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
-    "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/95555/2/NAKAMURA_Kosuke_review.pdf",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.jilis.org/report/data/JILIS_Report_Vol1.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://fserc.kyoto-u.ac.jp/wp/blog/archives/date/2015/04",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.sc.ouj.ac.jp/center/oita/news/upload/%E5%8D%92%E6%A5%AD%E7%A0%94%E7%A9%B6%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95_2027%E5%B9%B4%E5%BA%A6%E5%B1%A5%E4%BF%AE%E8%80%85%E7%94%A8.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94147/",
-    "status": "http_404",
-    "method": "http"
+    "url": "https://www.j-mac.or.jp/wordpress/wp-content/uploads/2015/01/proceedings02.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://www.tsuji.ac.jp/column/cat661/post-72.html?ref=mnchrm.co",
+    "url": "https://www.reportprime.com/ja/%E6%B3%A2%E9%95%B7%E5%88%86%E5%89%B2%E5%A4%9A%E9%87%8DWDM%E5%85%89%E4%BC%9D%E9%80%81%E8%A3%85%E7%BD%AE-r4352",
     "status": "ok",
     "method": "http"
    },
@@ -1248,67 +1417,37 @@
     "method": "http"
    },
    {
+    "url": "https://scholarcompass.net/columns/184",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://clitama.human-relation.net/triangulation/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sgk.ac.jp/dousoukai/knowledge/point_a3.html",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.id.yamagata-u.ac.jp/Tiken/pdf/download/t-20-2.pdf",
-    "status": "network_error:ConnectTimeout",
-    "method": "pdf"
-   },
-   {
-    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/jissen/gakusyu/H21_enkakusyakai/pdf/ch4-3.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
-    "status": "http_406",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.tsuji.ac.jp/report/cat669/post-61.html?training=&2011%2C02%2C02=&2011%2C01%2C26=",
+    "url": "https://jlta2016.sakura.ne.jp/tutorial/Qualitative%20Methods/contents/page_032.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.rakuten.ne.jp/gold/loupe-studio/evidence/images/tim-2016/evidence-tim_201602.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.sci.tohoku.ac.jp/docs/tohoku-univ/taiou_08_0728.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.048514200700121430",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://repository.dl.itc.u-tokyo.ac.jp/records/48584",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/",
+    "url": "https://www.igaku-shoin.co.jp/paper/archive/old/old_article/n2000dir/n2374dir/n2374_03.htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "url": "https://www.tmd.ac.jp/archive-tmdu/kokujyouhou/Vol.63-No.2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
     "status": "ok",
     "method": "http"
    },
@@ -1318,18 +1457,23 @@
     "method": "http"
    },
    {
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://libguides.princeton.edu/medialiteracy/triangulation",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.researchgate.net/publication/367314874_Application_of_triangulation_in_qualitative_research",
-    "status": "http_403",
+    "url": "https://www.thesisroom.com/blog/triangulation-in-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlasworkspace.ai/blog/researcher-triangulation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketintelligencetools.com/learn/data-triangulation/",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -1344,10 +1488,10 @@
     "https://note.com/jack4manastalk/n/nca3847ebb626",
     "https://note.com/goldmist1959/n/nb892f5128ad2",
     "https://note.com/near_lab/n/n100bd07232a2",
-    "https://note.com/kasano/n/n5300393c2f30",
     "https://note.com/saito_lab/n/n554cd436c4ae",
-    "https://note.com/sgsjapan_fsafety/n/nec9806cf57d6",
-    "https://note.com/watanabemasafumi/n/n80434a7d87f1"
+    "https://note.com/kasano/n/n5300393c2f30",
+    "https://note.com/docsfirst/n/n25a23ffdf117",
+    "https://note.com/mai_no714/n/n7e95f3f8ab4b"
    ],
    "engines": [
     "ddgs:google",
@@ -1358,15 +1502,15 @@
   {
    "query": "出典の独立性と確度の判定（ソース・トライアンギュレーション） note",
    "results": [
-    "https://note.com/tomohiko_naba/n/nadf414935ef3",
     "https://note.com/everprogress/n/nc066813442e3",
-    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
-    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
-    "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/95555/2/NAKAMURA_Kosuke_review.pdf",
-    "https://fserc.kyoto-u.ac.jp/wp/blog/archives/date/2015/04",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94147",
-    "https://www.tsuji.ac.jp/column/cat661/post-72.html?ref=mnchrm.co",
-    "https://note.com/courage_sapuri/n/n8ccf9319ee56"
+    "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "https://note.com/jack4manastalk/n/nca3847ebb626",
+    "https://note.com/misaki_ai_work/n/ncf3719c7972c",
+    "http://apje.es/wordpress/wp-content/uploads/2017/02/%E7%AC%AC17%E5%9B%9E%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%95%99%E8%82%B2%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E3%80%80%E5%A0%B1%E5%91%8A%E3%83%BB%E7%99%BA%E8%A1%A8%E8%AB%96%E6%96%87%E9%9B%86.pdf",
+    "https://www.jilis.org/report/data/JILIS_Report_Vol1.pdf",
+    "https://www.sc.ouj.ac.jp/center/oita/news/upload/%E5%8D%92%E6%A5%AD%E7%A0%94%E7%A9%B6%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95_2027%E5%B9%B4%E5%BA%A6%E5%B1%A5%E4%BF%AE%E8%80%85%E7%94%A8.pdf",
+    "https://www.j-mac.or.jp/wordpress/wp-content/uploads/2015/01/proceedings02.pdf",
+    "https://www.reportprime.com/ja/%E6%B3%A2%E9%95%B7%E5%88%86%E5%89%B2%E5%A4%9A%E9%87%8DWDM%E5%85%89%E4%BC%9D%E9%80%81%E8%A3%85%E7%BD%AE-r4352"
    ],
    "engines": [
     "yahoo_jp"
@@ -1377,14 +1521,14 @@
    "query": "出典の独立性と確度の判定（ソース・トライアンギュレーション） やり方",
    "results": [
     "https://qualitati.com/blog/ja/what-is-triangulation-qualitative-research-2026",
+    "https://scholarcompass.net/columns/184",
+    "https://note.com/goldmist1959/n/nb892f5128ad2",
+    "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
     "https://clitama.human-relation.net/triangulation/",
-    "https://www.sgk.ac.jp/dousoukai/knowledge/point_a3.html",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://www.id.yamagata-u.ac.jp/Tiken/pdf/download/t-20-2.pdf",
-    "https://www.nier.go.jp/jissen/gakusyu/H21_enkakusyakai/pdf/ch4-3.pdf",
-    "https://unipa.fit.ac.jp/uprx/up/pk/pky001/Pky00102.xhtml",
-    "https://www.yamanashi.ac.jp/wp-content/uploads/2016/01/R03_sougouIIq_7am2.pdf",
-    "https://www.issp.u-tokyo.ac.jp/maincontents/docs/tayori62-3_Part10.pdf"
+    "https://jlta2016.sakura.ne.jp/tutorial/Qualitative%20Methods/contents/page_032.html",
+    "https://www.igaku-shoin.co.jp/paper/archive/old/old_article/n2000dir/n2374dir/n2374_03.htm",
+    "https://note.com/everprogress/n/nc066813442e3",
+    "https://keywordkatakanagojiten2013.blogspot.com/2015/04/blog-post_55.html"
    ],
    "engines": [
     "yahoo_jp"
@@ -1394,15 +1538,15 @@
   {
    "query": "出典の独立性と確度の判定（ソース・トライアンギュレーション） 事例",
    "results": [
-    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
-    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
-    "https://www.tsuji.ac.jp/report/cat669/post-61.html?training=&2011%2C02%2C02=&2011%2C01%2C26=",
-    "https://www.rakuten.ne.jp/gold/loupe-studio/evidence/images/tim-2016/evidence-tim_201602.pdf",
-    "https://www.sci.tohoku.ac.jp/docs/tohoku-univ/taiou_08_0728.pdf",
-    "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.048514200700121430",
     "https://note.com/everprogress/n/nc066813442e3",
-    "https://repository.dl.itc.u-tokyo.ac.jp/records/48584",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7402238/1379393.url"
+    "https://www.sc.ouj.ac.jp/center/oita/news/upload/%E5%8D%92%E6%A5%AD%E7%A0%94%E7%A9%B6%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95_2027%E5%B9%B4%E5%BA%A6%E5%B1%A5%E4%BF%AE%E8%80%85%E7%94%A8.pdf",
+    "https://www.jilis.org/report/data/JILIS_Report_Vol1.pdf",
+    "https://www.j-mac.or.jp/wordpress/wp-content/uploads/2015/01/proceedings02.pdf",
+    "http://apje.es/wordpress/wp-content/uploads/2017/02/%E7%AC%AC17%E5%9B%9E%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%95%99%E8%82%B2%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E3%80%80%E5%A0%B1%E5%91%8A%E3%83%BB%E7%99%BA%E8%A1%A8%E8%AB%96%E6%96%87%E9%9B%86.pdf",
+    "https://www.tmd.ac.jp/archive-tmdu/kokujyouhou/Vol.63-No.2.pdf",
+    "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "https://note.com/misaki_ai_work/n/ncf3719c7972c",
+    "https://note.com/jack4manastalk/n/nca3847ebb626"
    ],
    "engines": [
     "yahoo_jp"
@@ -1412,22 +1556,22 @@
   {
    "query": "source triangulation independence confidence grading",
    "results": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/",
-    "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "https://www.koji.so/docs/evidence-corroboration-independent-sources",
     "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
     "https://libguides.princeton.edu/medialiteracy/triangulation",
-    "https://www.researchgate.net/publication/367314874_Application_of_triangulation_in_qualitative_research",
+    "https://www.thesisroom.com/blog/triangulation-in-research",
     "https://www.atlasworkspace.ai/blog/researcher-triangulation",
-    "https://casrai.org/guides/triangulation-in-research",
-    "https://nsuworks.nova.edu/cgi/viewcontent.cgi?article=6071&context=tqr",
+    "https://marketintelligencetools.com/learn/data-triangulation/",
+    "https://sk.sagepub.com/ency/edvol/the-sage-encyclopedia-of-communication-research-methods/chpt/triangulation",
+    "https://quali-fi.com/learn/triangulation",
+    "https://www.simplypsychology.org/credibility-in-qualitative-research.html",
     "https://altss.com/glossary/source-triangulation"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "site:note.com 出典の独立性と確度の判定（ソース・トライアンギュレーション）",
@@ -1435,11 +1579,11 @@
     "https://note.com/everprogress/n/nc066813442e3",
     "https://note.com/goldmist1959/n/nb892f5128ad2",
     "https://note.com/near_lab/n/n100bd07232a2",
-    "https://note.com/kasano/n/n5300393c2f30",
     "https://note.com/saito_lab/n/n554cd436c4ae",
-    "https://note.com/sgsjapan_fsafety/n/nec9806cf57d6",
-    "https://note.com/watanabemasafumi/n/n80434a7d87f1",
-    "https://note.com/sphonline/n/n745627994514"
+    "https://note.com/kasano/n/n5300393c2f30",
+    "https://note.com/docsfirst/n/n25a23ffdf117",
+    "https://note.com/mai_no714/n/n7e95f3f8ab4b",
+    "https://note.com/sphonline/n/nfd6879241d0f"
    ],
    "engines": [
     "ddgs:google",
@@ -1450,13 +1594,29 @@
   {
    "query": "site:x.com 出典の独立性と確度の判定（ソース・トライアンギュレーション）",
    "results": [
+    "https://x.com/MLB_Connection/status/2081382401394245969",
     "https://x.com/milmil0003/status/2123557975726182719",
     "https://x.com/Gingamerge/status/2125547122934321273",
     "https://x.com/reijikan/status/2126099613614801364",
-    "https://x.com/tqyedceO5r54138/status/2125851991931080764",
     "https://x.com/grok/status/2125852102379323474",
-    "https://x.com/grok/status/2125847604269384000",
-    "https://x.com/aLionEditor/status/2120442962375053705"
+    "https://x.com/tqyedceO5r54138/status/2125851991931080764",
+    "https://x.com/grok/status/2125847604269384000"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 出典の独立性と確度の判定（ソース・トライアンギュレーション）",
+   "results": [
+    "https://in.linkedin.com/in/sandeep-das-1b343719",
+    "https://fr.linkedin.com/in/simoncazals",
+    "https://www.linkedin.com/advice/0/how-do-you-use-triangulation-enhance",
+    "https://www.linkedin.com/pulse/学びの窓-72-確度と精度-誠一郎-眞部-xxr7c/",
+    "https://jp.linkedin.com/pulse/domain-3-global-internal-audit-standards-strengthened-eduardo-jejof?tl=ja",
+    "https://jp.linkedin.com/learning/cert-prep-system-development-for-fundamental-information-technology-engineer-examination/4470167",
+    "https://de.linkedin.com/advice/0/how-do-you-use-triangulation-enhance?lang=de"
    ],
    "engines": [
     "ddgs:google"
@@ -1464,86 +1624,254 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com 出典の独立性と確度の判定（ソース・トライアンギュレーション）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
    "query": "site:facebook.com 出典の独立性と確度の判定（ソース・トライアンギュレーション）",
    "results": [
-    "https://www.facebook.com/marketplace/item/29804044095897528/",
+    "https://www.facebook.com/groups/aiacademy.jp/",
     "https://www.facebook.com/shinpeimuto/",
     "https://www.facebook.com/ibooks.japan/photos/chatgptでの卒論作成はバレるのかai判定出典管理ドラフト運用のコツ1-なぜバレるのかai判定と人的判定のメカニズム1-1-ツールによるai判定文体の統計的/1208298017979702/",
-    "https://www.facebook.com/linuxfoundationjp/photos/lf-researchの調査研究に興味はありませんか-lf-researchは-オープンソース-のコラボレーションコミュニティ業界の動向を体系的に調査し独立した/1070914501733314/",
+    "https://www.facebook.com/ipaprjp/posts/申込受付中36にopen-source-meetupオープンソース戦略をオープンに議論する会を開催しますオープンソース-の持続可能なエコシステムの未来に向けてど/1184750396988506/",
     "https://www.facebook.com/ibooks.japan/posts/chatgptでの卒論作成はバレるのかai判定出典管理ドラフト運用のコツ1-なぜバレるのかai判定と人的判定のメカニズム1-1-ツールによるai判定文体の統計的/1208298237979680/",
-    "https://www.facebook.com/kouta.atsumi.9/videos/先生のための商業出版プロジェクトがどれだけ確度の高い事業かと言えばたとえば令和の龍では今まで放送された10回のうちで見ていただくと分かるポジティブな結末になった/1128350599881389/",
-    "https://www.facebook.com/ossan.suzuki/posts/亨さん調べ直しました東大の和田先生はかなり高い確度で特定できましたその方は和田照男わだてるお先生です当時農業経済学農村計画の研究者で後に農村計画学会会長を務めた/27525323747147189/"
+    "https://www.facebook.com/groups/548266103946448/",
+    "https://www.facebook.com/kouta.atsumi.9/videos/先生のための商業出版プロジェクトがどれだけ確度の高い事業かと言えばたとえば令和の龍では今まで放送された10回のうちで見ていただくと分かるポジティブな結末になった/1128350599881389/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "出典の独立性と確度の判定（ソース・トライアンギュレーション） note 社長",
    "results": [
-    "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "https://www.tsuji.ac.jp/column/cat660/post-262.html?135029=&2006%2C08%2C23=",
-    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94038",
     "https://note.com/everprogress/n/nc066813442e3",
-    "https://researchmap.jp/toshihito_takagi/others/47353862/attachment_file.pdf",
-    "https://fserc.kyoto-u.ac.jp/wp/blog/archives/date/2014/03",
-    "https://www.fcss.jp/lm/LecturerPages/LecMessage2",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406"
+    "https://www.j-mac.or.jp/wordpress/wp-content/uploads/2015/01/proceedings02.pdf"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 2
   },
   {
    "query": "出典の独立性と確度の判定（ソース・トライアンギュレーション） X 投稿",
    "results": [
-    "https://note.com/goldmist1959/n/nb892f5128ad2",
-    "https://qualitati.com/blog/ja/what-is-triangulation-qualitative-research-2026",
-    "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
-    "https://www.ritsumei.ac.jp/file.jsp?id=254534",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://www.easylatex.ai/ja/blogs/how-to-verify-a-research-paper",
-    "https://rde.ac/DOIx.php?id=10.5395/rde.2021.46.2.e19",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://www.editage.jp/insights/tips-to-identify-whether-a-source-is-scholarly-and-reliable"
+    "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "https://www.tmd.ac.jp/archive-tmdu/kokujyouhou/Vol.63-No.2.pdf",
+    "https://www.sc.ouj.ac.jp/center/saga/news/upload/%E5%8D%92%E6%A5%AD%E7%A0%94%E7%A9%B6%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95-2025%E5%B9%B4%E5%BA%A6%E5%B1%A5%E4%BF%AE%E8%80%85%E7%94%A8-_5.pdf",
+    "https://www.tokaisanfujinka.com/img/magazine_list/20160302.pdf",
+    "https://note.com/misaki_ai_work/n/ncf3719c7972c",
+    "https://www.j-mac.or.jp/wordpress/wp-content/uploads/2015/01/proceedings02.pdf",
+    "https://www.jilis.org/report/data/JILIS_Report_Vol1.pdf",
+    "https://note.com/jack4manastalk/n/nca3847ebb626"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 8
   },
   {
    "query": "source triangulation independence confidence grading site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/dear-oecd-only-takes-two-triangulate-steve-powell",
+    "https://www.linkedin.com/posts/julie-brown-124620215_core-attributes-for-an-expert-in-evidence-activity-7502960602328432640-_Zl0",
     "https://www.linkedin.com/posts/mpettiette_keep-the-student-in-the-loop-activity-7525711853981696000-aDiL",
-    "https://www.linkedin.com/posts/venkatanarayana-motkuri-361a4315_cess-dssi-wp-activity-7508353898072592384-fIfx",
-    "https://www.linkedin.com/in/elishagras",
+    "https://www.linkedin.com/posts/abel-simiyu-730529241_sampling-in-qualitative-research-activity-7336661571533733888-gICC",
     "https://www.linkedin.com/top-content/science/science-journalism-insights/evaluating-sources-in-science-reporting/",
     "https://www.linkedin.com/top-content/artificial-intelligence/challenges-of-ai-adoption/challenges-of-public-trust-in-models/",
-    "https://www.linkedin.com/posts/abel-simiyu-730529241_sampling-in-qualitative-research-activity-7336661571533733888-gICC",
     "https://www.linkedin.com/top-content/science/scientific-methodological-standards/assessing-scientific-study-validity/",
-    "https://www.linkedin.com/posts/david-bann-22b6b4281_agentic-coding-without-the-cloud-evaluating-activity-7490305734845394944-NRLu",
-    "https://pt.linkedin.com/in/elena-kolocharova"
+    "https://www.linkedin.com/in/elishagras",
+    "https://www.linkedin.com/in/bishal-bashyal-80a261184",
+    "https://www.linkedin.com/posts/david-bann-22b6b4281_agentic-coding-without-the-cloud-evaluating-activity-7490305734845394944-NRLu"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 27,
+ "new_this_run": {
+  "実例": [
+   {
+    "quote": "The same person coded both datasets, and the second coding inherited the first one's theme structure. This is the case",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": ", which covers combining methods, analysts, and theoretical lenses, and correctly insists on analysing each method cleanly before pooling. That article is about the independence of your methods and your analysts. This one is about the independence of your sources - the people and channels the raw observations came from - which can collapse even when your methods are impeccably separated.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Every claim in a Koji report traces to a timestamped transcript you can open. That moves the evidence up two rungs of the ISA 500 ladder at once - obtained directly rather than by inference, and documentary rather than oral - and it removes the relay step where an account manager's summary of a customer becomes the customer's view.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "No, it states triangulation's precondition. Triangulation works because different methods have different weaknesses, so the errors do not line up. When the sources share an origin, an instrument, or an analyst, the errors do line up, and combining them concentrates the error instead of cancelling it.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "- independence of methods and analysts, the companion to source independence",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The definitive guide to attitudinal vs. behavioral research — understand the say-do gap, NNG's 2x2 framework, when to use each method type, and how AI-powered interviews scale attitudinal research.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Groupthink bends opinions. Memory conformity bends recalled facts: in Gabbert, Memon and Allan's study, 71% of witnesses who discussed an event reported details only their partner had seen. Where co-witnesses hide in customer research, and how to keep accounts independent.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Nonresponse bias occurs when the people who do not answer your survey differ systematically from those who do. Learn why a low response rate is not the same as bias, how to detect it, and how to reduce it.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Auditing made skepticism a written requirement with named trigger conditions. Learn the four conditions that oblige further work, why a trusted source never lowers the evidence bar, and how to stop scrutiny being applied only to findings you dislike.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Auditing defines three levels of assurance - reasonable, limited, and none. Research reports use one voice for all three. Here is how to pick and state the level before you field a study.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The Research Risk Model: How to Decide Which Questions Deserve a Rigorous Study",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Customers routinely say one thing and do another — the say-do gap. This guide explains stated vs. revealed preferences, why the gap exists, what the data shows about its size, and how to design research that gets past what people claim to what they actually do.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Some of the worst research-driven decisions trace to no bad study at all. Every study was true; the loss came from the interactions between them. The safety-engineering framework for losses with no component failure, applied to research.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation is the practice of using multiple data sources, methods, researchers, or theories to validate a finding. Learn Denzin's four types, when to use each, and how AI-native research platforms make multi-method studies practical instead of aspirational.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The harder you look, the more you find. Surveillance and lead time bias make well-instrumented teams look worse and useless interventions look effective. Here is how to tell the difference.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "survivorship bias in customer research",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Nonresponse Bias: How Missing Respondents Skew Your Data",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Nonresponse bias occurs when the people who do not answer your survey differ systematically from those who do. Learn why a low response rate is not the same as bias, how to detect it, and how to reduce it.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The five threats to independence from professional ethics codes, applied to product research - and why structural independence is a different problem from cognitive bias.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Surveillance Bias: Why the Team That Measures Best Looks Worst (2026)",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "The harder you look, the more you find. Surveillance and lead time bias make well-instrumented teams look worse and useless interventions look effective. Here is how to tell the difference.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "triangulation in research",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "addresses with investigator triangulation, and it is a genuine remedy for this failure mode specifically.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Does this contradict triangulation?",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "No, it states triangulation's precondition. Triangulation works because different methods have different weaknesses, so the errors do not line up. When the sources share an origin, an instrument, or an analyst, the errors do line up, and combining them concentrates the error instead of cancelling it.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation in Research",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   },
+   {
+    "quote": "Triangulation is the practice of using multiple data sources, methods, researchers, or theories to validate a finding. Learn Denzin's four types, when to use each, and how AI-native research platforms make multi-method studies practical instead of aspirational.",
+    "url": "https://www.koji.so/docs/evidence-corroboration-independent-sources",
+    "pass": 3,
+    "first_seen": "2026-12-06"
+   }
+  ]
+ },
+ "runs": 28,
  "first_researched_at": "2026-11-05T00:07:26.055012+00:00"
 }

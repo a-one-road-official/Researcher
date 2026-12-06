@@ -1,0 +1,546 @@
+{
+ "name": "Icon Production B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T07:35:42.834825+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://icons-dream.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iconplc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.com/story/detail/xWwo9ZiJ3ox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.the-icon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimarutrading.co.jp/news/news_list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ferring.co.jp/about-ferring/ferring-japan/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bekaert.com/ja/functional/search/contact-search",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sulfolane-company.com/ja/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iconproductionusa.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/The_icon",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://iconkk.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iconproduction.ro/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iconinternational.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.co-production.net/get-started/resource-library/case-studies/icon-aircraft-case-study.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cse-icon.com/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iconplc.com/solutions/all-case-studies/medical-imaging-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iconinternational.com/solutions/production",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iconnetworks.com/partner-program-info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iconmerchandise.com/solutions/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iconinternational.com/solutions/media-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/226029-79",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iconplc.com/news-events/mediakit/facts-and-figures",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/icon/kxvubjyy0014c8vas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/icon-productions-profile_b5c6d899f42e0cfa",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Icon Production B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Icon_Productions",
+    "https://www.imdb.com/list/ls566727798/",
+    "https://letterboxd.com/studio/icon-productions/",
+    "https://iconproduction.ro/",
+    "https://www.productionlist.com/production-contact/icon-productions",
+    "https://www.iconfilm.com.au/about",
+    "https://www.avid.wiki/Icon_Productions",
+    "https://uk.linkedin.com/company/icon-films",
+    "https://iconfilms.ro/",
+    "https://iconproductionusa.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社Icon Production B.V.",
+   "results": [
+    "https://www.linkedin.com/company/iconproductionyerevan",
+    "https://iconproductionusa.com/",
+    "https://icon.com.my/about/",
+    "https://en.wikipedia.org/wiki/Icon_Productions",
+    "https://iconproduction.ro/about-us/",
+    "https://manekineco-ex.seesaa.net/article/521107022.html",
+    "https://www.imdb.com/list/ls566727798/",
+    "https://www.facebook.com/iconsproduction2022/",
+    "https://www.datocapital.nl/companies/Icon-Production-Bv.html",
+    "https://www.linkedin.com/company/icon-production-sdn-bhd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Icon Production B.V. 株式会社",
+   "results": [
+    "https://iconproductionusa.com/",
+    "https://manekineco-ex.seesaa.net/article/521107022.html",
+    "https://en.wikipedia.org/wiki/Icon_Productions",
+    "https://www.linkedin.com/company/iconproductionyerevan",
+    "https://icon.com.my/",
+    "https://iconproductionusa.com/about-us/",
+    "https://iconproduction.ro/",
+    "https://fuguja.com/icon_productions",
+    "https://icon-corp.jp/",
+    "https://icon-kk.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Ｉｃｏｎ　Ｐｒｏｄｕｃｔｉｏｎ　Ｂ．Ｖ．",
+   "results": [
+    "https://en.wikipedia.org/wiki/Icon_Productions",
+    "https://www.productionlist.com/production-contact/icon-productions",
+    "https://www.imdb.com/list/ls566727798/",
+    "https://www.avid.wiki/Icon_Productions",
+    "https://www.iconfilm.com.au/about",
+    "https://iconeventproduction.com/",
+    "https://www.privco.com/company/icon-productions",
+    "https://letterboxd.com/studio/icon-productions/",
+    "https://icon.com.my/",
+    "https://www.google.com/?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "IconProductionB.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Icon_Productions",
+    "https://icon-productions.com/",
+    "https://iconproductionusa.com/",
+    "https://www.avid.wiki/Icon_Productions",
+    "https://icon.com.my/",
+    "https://www.iconfilm.com.au/",
+    "https://iconproduction.ro/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Icon Production B.V. Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/The_icon",
+    "https://iconproductionusa.com/",
+    "https://compalyze.co.jp/company/4011001044015",
+    "https://iconkk.jp/contact.html",
+    "https://www.linkedin.com/company/iconproductionyerevan",
+    "https://iconproduction.ro/about-us/",
+    "https://icon.com.my/",
+    "http://www.e-icon.co.jp/english/",
+    "https://www.iconcreativestudio.com/",
+    "https://www.dramabl.com/production-company/the-icon/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Icon Production B.V. 日本",
+   "results": [
+    "https://iconproductionusa.com/",
+    "https://companydata.tsujigawa.com/company2/9020001124977/",
+    "http://www.viconjapan.com/home",
+    "https://www.corning.com/worldwide/en.html",
+    "https://www.prg.com/en-gb/meta/imprint",
+    "https://www.instagram.com/p/DeLWUctgOyi/",
+    "https://be.linkedin.com/in/yeli-camerier",
+    "https://www.atotech.com/japan/",
+    "https://en.wikipedia.org/wiki/Icon_Productions",
+    "https://www.iconplc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Icon Production B.V. K.K.",
+   "results": [
+    "https://iconproductionusa.com/",
+    "https://iconproduction.ro/about-us/",
+    "https://en.wikipedia.org/wiki/Icon_Productions",
+    "https://www.youtube.com/channel/UCD5eYh3kDow7GM_iB8VDOig/about",
+    "https://www.avid.wiki/Icon_Productions",
+    "https://www.imdb.com/list/ls566727798/",
+    "https://www.productionlist.com/production-contact/icon-productions",
+    "https://closinglogogroup.fandom.com/wiki/Icon_Productions",
+    "https://icon.com.my/",
+    "https://www.linkedin.com/company/iconproductionyerevan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Icon Production B.V. 日本 導入",
+   "results": [
+    "https://icons-dream.com/about/",
+    "https://www.iconplc.co.jp/",
+    "https://prtimes.com/story/detail/xWwo9ZiJ3ox",
+    "https://www.the-icon.co.jp/",
+    "https://www.iconplc.co.jp/leadership",
+    "https://www.daijob.com/jobs/company/8417",
+    "https://www.kk-icon.co.jp/",
+    "https://www.iconplc.co.jp/services",
+    "https://fuguja.com/icon_productions",
+    "https://en.wikipedia.org/wiki/Icon_Productions"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Icon Production B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ichimarutrading.co.jp/news/news_list.html",
+    "https://www.ferring.co.jp/about-ferring/ferring-japan/company-profile/",
+    "https://www.bekaert.com/ja/functional/search/contact-search",
+    "https://sulfolane-company.com/ja/about-us/",
+    "https://www.jll.com/en-us/",
+    "https://www.digima-japan.com/company/cone-x/",
+    "https://www.texim-europe.com/",
+    "https://www.digima-japan.com/company/opti/",
+    "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A9%E3%83%AB%E3%83%88%E3%83%BB%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%83%BB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "https://www.phonak.com/ja-jp/global-locations"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Icon Production B.V. Japan",
+   "results": [
+    "https://iconproductionusa.com/",
+    "https://ja.wikipedia.org/wiki/The_icon",
+    "https://iconkk.jp/company.html",
+    "https://iconproduction.ro/about-us/",
+    "https://www.linkedin.com/company/iconproductionyerevan",
+    "http://www.e-icon.co.jp/english/",
+    "https://www.youtube.com/channel/UCD5eYh3kDow7GM_iB8VDOig/about",
+    "https://icon.com.my/",
+    "https://www.dramabl.com/production-company/the-icon/",
+    "https://www.iconplc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Icon Production B.V. manufacturing customer case study",
+   "results": [
+    "https://www.iconinternational.com/case-studies",
+    "https://www.co-production.net/get-started/resource-library/case-studies/icon-aircraft-case-study.html",
+    "https://www.cse-icon.com/category/case-studies/",
+    "https://www.iconplc.com/solutions/all-case-studies/medical-imaging-case-studies",
+    "https://www.iconconnect.com/case-studies/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.iconplc.com/",
+    "https://www.co-production.net/mexico-shelter-company/case-studies/icon-aircraft.html",
+    "https://www.iconplc.com/solutions/all-case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Icon Production B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.iconinternational.com/solutions/production",
+    "https://www.iconnetworks.com/partner-program-info.html",
+    "https://iconmerchandise.com/solutions/white-label/",
+    "https://www.iconinternational.com/solutions/media-partners",
+    "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "https://elioplus.com/white-label/vendors/affiliate_marketing",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://elioplus.com/white-label/vendors/sales_intelligence",
+    "https://epssw.com/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Icon Production B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/226029-79",
+    "https://www.iconplc.com/news-events/mediakit/facts-and-figures",
+    "https://www.thecompanycheck.com/company/b/icon/kxvubjyy0014c8vas",
+    "https://rocketreach.co/icon-productions-profile_b5c6d899f42e0cfa",
+    "https://growjo.com/company/ICON",
+    "https://finance.yahoo.com/real-estate/articles/3d-printing-construction-firm-icon-123000768.html",
+    "https://www.zoominfo.com/c/icon/33851671",
+    "https://seedtable.com/companies/icon-2/funding-rounds/other-2026-08",
+    "https://www.iconbuild.com/newsroom/icon-raises-seriesd",
+    "https://prospeo.io/c/icon-digital-productions-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Icon Production B.V.",
+   "results": [
+    "https://note.com/shownet/n/n9ae3cbf93c04",
+    "https://note.com/_____noma/n/n61b7fae36bce",
+    "https://note.com/assiston/n/n52d80a48d579?hl=en",
+    "https://note.com/smv_gami/n/n97e88df281b6?hl=en",
+    "https://note.com/vivion_design/n/nfe1121e3a25f?hl=en",
+    "https://note.com/yukikkoaimanabi/n/n2cc01e43b032",
+    "https://note.com/pdnob_japan/n/nf7c9797b9436",
+    "https://note.com/slidedogs_biz/n/n9b475f1892e7",
+    "https://note.com/mofp/n/n932045d4106c",
+    "https://note.com/suits_ceo/n/n33532f0b38bd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Icon Production B.V.",
+   "results": [
+    "https://x.com/productionicon",
+    "https://x.com/TotalEnergies",
+    "https://x.com/TheBunnyVas",
+    "https://x.com/SABIC",
+    "https://x.com/IamEluruSreenu",
+    "https://x.com/danlevitt",
+    "https://x.com/JasonHorton_uk",
+    "https://x.com/Trinseo",
+    "https://x.com/GFP_Japan",
+    "https://x.com/nsd_india"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Icon Production B.V.",
+   "results": [
+    "https://www.linkedin.com/company/iconproductionyerevan",
+    "https://ca.linkedin.com/company/icon-digital-productions",
+    "https://www.linkedin.com/company/icon-production?trk=similar-pages",
+    "https://ca.linkedin.com/company/icon-creative-studio",
+    "https://uk.linkedin.com/company/icon-films",
+    "https://www.linkedin.com/company/icon-production-sdn-bhd",
+    "https://nl.linkedin.com/in/bojeploeg",
+    "https://au.linkedin.com/company/icon-film-distribution",
+    "https://www.linkedin.com/company/icon",
+    "https://fr.linkedin.com/company/icone-production"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Icon Production B.V.",
+   "results": [
+    "https://www.facebook.com/iconsproduction2022/",
+    "https://www.facebook.com/ICONproductions/",
+    "https://www.facebook.com/iconfilm.ro/",
+    "https://www.facebook.com/iconproduction/",
+    "https://www.facebook.com/johnnyrayroyfrankieelvis/",
+    "https://www.facebook.com/iconproductionsvideo/",
+    "https://www.facebook.com/icon.productions.eu/",
+    "https://www.facebook.com/IconArtProduction/",
+    "https://www.facebook.com/itsiconps/",
+    "https://www.facebook.com/icon.FP/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Icon Production B.V. note 社長",
+   "results": [
+    "https://irbank.net/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9NOTE",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.wikipedia.org/wiki/Icon_Productions",
+    "https://www.datocapital.nl/companies/Icon-Production-Bv.html",
+    "https://www.liza.nl/nl/60100885/icon-production",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-uitleenbureaus/icon-production-b-v-harlingen-60100885-000029330734",
+    "https://www.linkedin.com/company/icon-production-sdn-bhd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Icon Production B.V. X 投稿",
+   "results": [
+    "https://www.instagram.com/iconproductionagency/",
+    "https://iconproductionusa.com/",
+    "https://iconeproduction.com/en/",
+    "https://iconproduction.ro/",
+    "https://icon.com.my/",
+    "https://www.instagram.com/iconeproduction/",
+    "https://www.facebook.com/iconproductionsstudio/?locale=zh_CN",
+    "https://www.instagram.com/icon_production7/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

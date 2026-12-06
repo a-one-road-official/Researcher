@@ -1,0 +1,574 @@
+{
+ "name": "Kanon Loading Equipment B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T08:45:40.077991+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Kanon Loading Equipment B.v. Company Profile | UTLANDET ... — Find company research, competitor information, contact details & financial data for Kanon Loading Equipment B.v. of UTLANDET. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kanon Loading Equipment B.V. - LinkedIn — KANON Loading Equipment BV is a Netherlands-based first-class supplier on the international market for Marine, Rail and Road liquid transfer systems. KANON distinguishes itself by designing ...",
+    "url": "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "pass": 3
+   },
+   {
+    "quote": "Kanon Loading Equipment B.V. Information - RocketReachKANON Loading Equipment - Overview, News & Similar companies ...Kanon Loading Equipment - Crunchbase Company Profile & FundingKanon Loading Equipment B.v. Company Profile | UTLANDET ...Kanon Liquid Handling Revenue, Funding & ValuationKanon Loading Equipment - 2026 Company Profile | The Company ...KANON LOADING EQUIPMENT BV : Chiffre d'affaires",
+    "url": "https://rocketreach.co/kanon-loading-equipment-bv-profile_b5d13692f42e4294",
+    "pass": 3
+   },
+   {
+    "quote": "Kanon Loading Equipment - Crunchbase Company Profile & Funding — Kanon Loading Equipment B.V. specializes in the manufacturing of loading equipment such as Marine Loading Arms and bunkering solutions. The company caters to the oil and gas industry, providing equipment for marine, rail, and road liquid transfer companies. Their product range includes Marine Loading Arms, which offer a significant i",
+    "url": "https://www.crunchbase.com/organization/kanon-loading-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Kanon Liquid Handling Revenue, Funding & Valuation — Kanon Liquid Handling Ltd supply, install and maintain liquid transfer systems for the process manufacturing industry. We are a sister company of Kanon Loading Equipment B.V. and a Main Distributor For Mann Tek Couplings.",
+    "url": "https://prospeo.io/c/kanon-liquid-handling-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kanon Loading Equipment B.V. - LinkedIn KANON Loading Equipment BV is a Netherlands-based first-class supplier on the international market for Marine, Rail and Road liquid transfer systems. KANON distinguishes itself by designing ...",
+    "url": "https://www.linkedin.com/company/kanon-loading-equipment-b.v./",
+    "pass": 3
+   },
+   {
+    "quote": "Kanon Loading Equipment B.V. | LinkedIn KANON Loading Equipment BV is a Netherlands-based first-class supplier on the international market for Marine, Rail and Road liquid transfer systems. KANON distinguishes itself by designing according to the latest development with regard to efficient design, safety, ultra-low maintenance and operator convenience. KANON operates on a worldwide basis via a wel",
+    "url": "https://my.linkedin.com/company/kanon-loading-equipment-b.v.",
+    "pass": 3
+   },
+   {
+    "quote": "Pieter Smits - at Kanon Loading Equipment BV | LinkedInDirk Kanon - President/ Owner | LinkedInAnn Christine Buenviaje - Kanon Loading Equipment B.V. | LinkedInKanon Loading Equipment B.V. on LinkedIn: 𝐒𝐞𝐫𝐯𝐢𝐜𝐞 Highly ....tom g - Kanon Loading Equipment B.V. | LinkedIn at Kanon Loading Equipment BV · Ervaring: Kanon Loading Equipment BV · Opleiding: HBO · Locatie: Apeldoorn · 389 connecties op Link",
+    "url": "https://nl.linkedin.com/in/pieter-smits-a720627",
+    "pass": 3
+   },
+   {
+    "quote": "Dirk Kanon - President/ Owner | LinkedInAnn Christine Buenviaje - Kanon Loading Equipment B.V. | LinkedInKanon Loading Equipment B.V. on LinkedIn: 𝐒𝐞𝐫𝐯𝐢𝐜𝐞 Highly ....tom g - Kanon Loading Equipment B.V. | LinkedIn President/ Owner · Ervaring: Kanon Loading Equipment BV · Locatie: Zeewolde · 500+ connecties op LinkedIn. Bekijk het profiel van Dirk Kanon op LinkedIn, een professionele community van ",
+    "url": "https://nl.linkedin.com/in/dirk-kanon-7532a551",
+    "pass": 3
+   },
+   {
+    "quote": "Kanon Loading Equipment B.V. - LinkedIn KANON Loading Equipment BV is a Netherlands-based first-class supplier on the international market for Marine, Rail and Road liquid transfer systems. KANON distinguishes itself by designing ...",
+    "url": "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kanon Loading Equipment B.V. Profiles - Facebook View the profiles of people named Kanon Loading Equipment B.V. Join Facebook to connect with Kanon Loading Equipment B.V. and others you may know....",
+    "url": "https://www.facebook.com/public/Kanon-Loading-Equipment-B.V.",
+    "pass": 3
+   },
+   {
+    "quote": "Kanon Loading Equipment B.V. | 𝗞𝗮𝗻𝗼𝗻 𝗽𝗿𝗼𝘂𝗱𝗹𝘆 𝗽𝗿𝗲𝘀... 3y 3 years ago View 1 reply View more comments 2 of 5 Pages Businesses Commercial & Industrial Industrial Company Kanon Loading Equipment BV Videos Kanon Loading Equipment B.V. Home Live Shows",
+    "url": "https://www.facebook.com/Kanon-Loading-Equipment-BV-291941734157787/videos/kanon-loading-equipment-bv/222725222504600/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kanon.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanon.nl/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kanon-usa.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nrsgr.com/en/network/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuehne-nagel.com/jp/company/local-contacts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanon.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanon.nl/applications/?doing_wp_cron=1796546969.8043680191040039062500",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kanonloadingequipment.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kanon.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanon.nl/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vekamaf.com/wp-content/uploads/2025/10/Kanon-hydraulic-QCDC-case-study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://kanon-usa.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.canva.com/partners/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://lightburnsoftware.com/pages/affiliates_resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redcanyonmedia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/kanon-loading-equipment-bv-profile_b5d13692f42e4294",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/kanon-loading-equipment-bv/372751386",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/kanon-loading-equipment",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kanon-loading-equipment-b.v./",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.linkedin.com/company/kanon-loading-equipment-b.v.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/pieter-smits-a720627",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/dirk-kanon-7532a551",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Kanon-Loading-Equipment-B.V.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Kanon-Loading-Equipment-BV-291941734157787/videos/kanon-loading-equipment-bv/222725222504600/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.linkedin.com/company/kanon-loading-equipment-b.v.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kanon Loading Equipment B.V.",
+   "results": [
+    "https://kanon.nl/",
+    "https://kanon.nl/about-us/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./",
+    "http://kanonloadingequipment.com/",
+    "https://my.linkedin.com/company/kanon-loading-equipment-b.v.",
+    "https://kanon.es/",
+    "https://kanonloadingequipment.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Kanon Loading Equipment B.V.",
+   "results": [
+    "https://kanon.nl/",
+    "https://kanon.nl/about-us/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "https://www.stocexpo.com/en/exhibitors/kanon-loading-equipment-bv-256995/",
+    "https://my.linkedin.com/company/kanon-loading-equipment-b.v.",
+    "http://kanonloadingequipment.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. 株式会社",
+   "results": [
+    "https://kanon.nl/",
+    "https://kanon.nl/about-us/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "http://kanonloadingequipment.com/",
+    "https://kanon.es/",
+    "http://kanon-usa.com/",
+    "https://www.stocexpo.com/en/exhibitors/kanon-loading-equipment-bv-256995/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｋａｎｏｎ　Ｌｏａｄｉｎｇ　Ｅｑｕｉｐｍｅｎｔ　Ｂ．Ｖ．",
+   "results": [
+    "https://kanon.nl/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./",
+    "https://kanon.nl/product/",
+    "http://kanonloadingequipment.com/",
+    "https://kanonloadingequipment.de/",
+    "https://kanon.es/",
+    "https://my.linkedin.com/company/kanon-loading-equipment-b.v."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KanonLoadingEquipmentB.V.",
+   "results": [
+    "https://www.youtube.com/@kanonloadingequipmentb.v.7941",
+    "https://kanon.nl/",
+    "https://kanon.nl/about-us/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./",
+    "https://www.bloomberg.com/profile/company/1192342D:NA",
+    "http://kanonloadingequipment.com/",
+    "https://www.stocexpo.com/en/exhibitors/kanon-loading-equipment-bv-256995/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. Japan",
+   "results": [
+    "https://kanon.nl/",
+    "https://kanon.nl/applications/",
+    "http://kanonloadingequipment.com/",
+    "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "https://kanon.es/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "https://www.bloomberg.com/profile/company/1192342D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. 日本",
+   "results": [
+    "https://kanon.nl/",
+    "https://kanon.nl/about-us/",
+    "http://kanonloadingequipment.com/",
+    "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "https://www.stocexpo.com/en/exhibitors/kanon-loading-equipment-bv-256995/",
+    "https://kanon.es/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. K.K.",
+   "results": [
+    "https://kanon.nl/",
+    "http://kanonloadingequipment.com/",
+    "https://kanon.nl/about-us/",
+    "https://kanon.es/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./",
+    "https://kanonloadingequipment.de/",
+    "https://www.bloomberg.com/profile/company/1192342D:NA"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. 日本 導入",
+   "results": [
+    "https://kanon.nl/",
+    "https://kanon.nl/about-us/",
+    "http://kanon-usa.com/",
+    "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "https://bestool-kanon.co.jp/english/",
+    "https://my.linkedin.com/company/kanon-loading-equipment-b.v."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.nrsgr.com/en/network/japan/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.kuehne-nagel.com/jp/company/local-contacts",
+    "https://www.koeitool.com/",
+    "https://jp.brinks.com/local-overview",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. Japan",
+   "results": [
+    "https://kanon.nl/",
+    "https://kanon.nl/applications/",
+    "http://kanonloadingequipment.com/",
+    "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "https://kanon.es/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "https://www.bloomberg.com/profile/company/1192342D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. manufacturing customer case study",
+   "results": [
+    "https://kanon.nl/",
+    "https://kanon.nl/about-us/",
+    "https://vekamaf.com/wp-content/uploads/2025/10/Kanon-hydraulic-QCDC-case-study.pdf",
+    "http://kanon-usa.com/",
+    "https://www.appsruntheworld.com/customers-database/customers/view/kanon-loading-equipment-netherlands",
+    "https://www.linkedin.com/posts/kanon-loading-equipment-b.v._customerjourney-kanon-loadingequipment-activity-7333794292286554130-6d0W",
+    "https://plmxpert.nl/en/references/kanon-loading-equipment"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.canva.com/partners/",
+    "https://lightburnsoftware.com/pages/affiliates_resellers",
+    "https://www.redcanyonmedia.com/",
+    "https://www.canva.com/partners/reseller/",
+    "https://canonical.com/partners/find-a-partner",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/kanon-loading-equipment-bv-profile_b5d13692f42e4294",
+    "https://www.zoominfo.com/c/kanon-loading-equipment-bv/372751386",
+    "https://www.crunchbase.com/organization/kanon-loading-equipment",
+    "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html",
+    "https://prospeo.io/c/kanon-liquid-handling-revenue",
+    "https://www.thecompanycheck.com/company/b/kanon-loading-equipment/o32amvx8bpsijl8ha",
+    "https://www.pappers.fr/entreprise/kanon-loading-equipment-bv-521051599"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Kanon Loading Equipment B.V.",
+   "results": [
+    "https://note.com/mb_kanon/n/nf8b288f11f4a",
+    "https://note.com/pei_umapro",
+    "https://note.com/tomokos33/n/na20d05db8c5c",
+    "https://note.com/sekhmet_games/n/nfd13c653dd14",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/clear_whale9447/n/n353b714026b3",
+    "https://note.com/toyotafiles/n/n91c3865e7fe6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kanon Loading Equipment B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Kanon Loading Equipment B.V.",
+   "results": [
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./",
+    "https://my.linkedin.com/company/kanon-loading-equipment-b.v.",
+    "https://nl.linkedin.com/in/pieter-smits-a720627",
+    "https://nl.linkedin.com/in/dirk-kanon-7532a551",
+    "https://ph.linkedin.com/in/annchristine-buenviaje",
+    "https://www.linkedin.com/posts/kanon-loading-equipment-b.v._???????-highly-skilled-and-experienced-activity-7199318139598163968-tZDp",
+    "https://be.linkedin.com/in/tom-g-3a3333184"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Kanon Loading Equipment B.V.",
+   "results": [
+    "https://www.facebook.com/p/Kanon-Loading-Equipment-BV-100057145883203/",
+    "https://www.facebook.com/public/Kanon-Loading-Equipment-B.V.",
+    "https://www.facebook.com/kanon-loading-equipment-BV-660088717337290/",
+    "https://www.facebook.com/Kanon-Loading-Equipment-BV-291941734157787/videos/kanon-loading-equipment-bv/222725222504600/",
+    "https://www.facebook.com/Kanon-Loading-Equipment-BV-291941734157787/posts/",
+    "https://www.facebook.com/Kanon-Loading-Equipment-BV-291941734157787/photos/2384086618276611/",
+    "https://www.facebook.com/profile.php/?id=61563799940926"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. note 社長",
+   "results": [
+    "https://kanon.nl/about-us/",
+    "https://kanon.nl/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "https://my.linkedin.com/company/kanon-loading-equipment-b.v.",
+    "https://nl.linkedin.com/in/dirk-kanon-7532a551",
+    "https://rocketreach.co/kanon-loading-equipment-bv-management_b5d13692f42e4294",
+    "https://www.dnb.com/business-directory/company-profiles.kanon_loading_equipment_bv.ac3456096b437660309b7e06f8ec2bac.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kanon Loading Equipment B.V. X 投稿",
+   "results": [
+    "https://kanon.nl/",
+    "http://kanonloadingequipment.com/",
+    "https://kanon.nl/about-us/",
+    "https://www.linkedin.com/company/kanon-loading-equipment-b.v./?originalSubdomain=nl",
+    "https://my.linkedin.com/company/kanon-loading-equipment-b.v.",
+    "https://www.facebook.com/Kanon-Loading-Equipment-BV-291941734157787/posts/",
+    "https://www.linkedin.com/posts/kanon-loading-equipment-b.v._inside-kanons-production-facilities-activity-7296121006547484672-3hzX"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）"
+ }
+}

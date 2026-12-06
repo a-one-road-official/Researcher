@@ -1,0 +1,531 @@
+{
+ "name": "REEGAO Intelligent Equipment CO.,LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-06T08:09:19.398628+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "HOSTECH by TUSİD İSTANBUL, Hotel, Restaurant, Cafe, Gastronomy, Bakery Products and Technologies Fair",
+    "url": "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "REEGAO Intelligent Equipment CO.,LTD - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "REEGAO Intelligent Equipment CO.,LTD Representative Company — Affiliated Company ATLAS CNC MAKİNA TİCARET AŞ Go to Company Profile Location Hall: 12 Booth: 1231 Contact +8613220570318 HEBEİ https://www.reegao.cn/ Return to Participant List",
+    "url": "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.reegao.cn/About.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.reegao.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jsreego.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.reegao.cn/About.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.reegao.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/www-reegaocnc-com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.reegao.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=h8y-4VvVU-s",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.exagrid.com/reseller-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekahau.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/reegao-robot-technology-co",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/165094-75",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/rega",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://craft.co/greatoo-intelligent-equipment",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD",
+   "results": [
+    "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/About.html",
+    "https://en.reegao.cn/",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://www.maktekfuari.com/brand/reegao-intelligent-equipment-coltd",
+    "https://www.jsreego.com/",
+    "https://www.reegao.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社REEGAO Intelligent Equipment CO.,LTD",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://www.jsreego.com/",
+    "https://en.reegao.cn/About.html",
+    "https://en.reegao.cn/",
+    "https://www.reegao.cn/",
+    "https://www.reegao.cn/About.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD 株式会社",
+   "results": [
+    "https://www.reebow-smart.com/",
+    "https://www.europages.co.uk/companies/reegao-intelligent-equipment-co.html",
+    "https://en.reegao.cn/About.html",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/Home_1.html",
+    "https://www.jsreego.com/",
+    "https://www.reegao.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＲＥＥＧＡＯ　Ｉｎｔｅｌｌｉｇｅｎｔ　Ｅｑｕｉｐｍｅｎｔ　ＣＯ．，ＬＴＤ",
+   "results": [
+    "https://en.reegao.cn/",
+    "https://en.reegao.cn/About.html",
+    "https://www.reegao.cn/",
+    "https://www.jsreego.com/",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://www.linkedin.com/company/www-reegaocnc-com",
+    "https://www.reegao.cn/About.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAOIntelligentEquipmentCO.,LTD",
+   "results": [
+    "https://www.hengnatech.com/en/",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://reeman.en.alibaba.com/",
+    "https://www.reebow-smart.com/",
+    "http://www.reebow-smart.com/About/",
+    "https://stockanalysis.com/quote/she/301603/company/",
+    "https://heron-welder.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD Japan",
+   "results": [
+    "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/About.html",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/",
+    "https://www.jsreego.com/",
+    "http://regao-japan.co.jp/",
+    "https://www.reegao.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD 日本",
+   "results": [
+    "https://en.reegao.cn/Home_1.html",
+    "https://en.reegao.cn/History.html",
+    "https://en.reegao.cn/About.html",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/",
+    "https://www.jsreego.com/",
+    "http://regao-japan.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD K.K.",
+   "results": [
+    "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://www.europages.co.uk/companies/reegao-intelligent-equipment-co.html",
+    "https://www.linkedin.com/company/www-reegaocnc-com",
+    "https://en.reegao.cn/",
+    "https://en.reegao.cn/About.html",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://www.jsreego.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD 日本 導入",
+   "results": [
+    "https://en.reegao.cn/About.html",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/",
+    "https://www.jsreego.com/",
+    "http://regao-japan.co.jp/",
+    "https://www.reegao.cn/",
+    "https://innovativesale.co.jp/brand/regeo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.ieiworld.com/en/about/worldwide-offices.php",
+    "https://www.koeitool.com/",
+    "https://en.siasun.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD Japan",
+   "results": [
+    "https://hostechbytusid.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/About.html",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/",
+    "https://www.jsreego.com/",
+    "http://regao-japan.co.jp/",
+    "https://www.reegao.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD manufacturing customer case study",
+   "results": [
+    "https://www.linkedin.com/company/www-reegaocnc-com",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://en.reegao.cn/",
+    "https://www.youtube.com/watch?v=h8y-4VvVU-s",
+    "https://en.reegao.cn/About.html",
+    "https://www.jsreego.com/",
+    "https://www.reegao.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD white label OR reseller OR partner program",
+   "results": [
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.exagrid.com/reseller-partner-program/",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.ekahau.com/partners/",
+    "https://wayfront.com/features/resellers",
+    "https://learn.microsoft.com/en-us/partner-center/marketplace-offers/resale-enabled-offers-faq",
+    "https://learn.microsoft.com/en-us/partner-center/marketplace-offers/resale-enabled-offers-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/reegao-robot-technology-co",
+    "https://pitchbook.com/profiles/company/165094-75",
+    "https://craft.co/rega",
+    "https://craft.co/greatoo-intelligent-equipment",
+    "https://www.crunchbase.com/organization/reebow-intelligent-equipment",
+    "https://en.reegao.cn/About.html",
+    "https://www.qcc.com/firm/fb142a4133f83175af47a8a6bb908ce9.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com REEGAO Intelligent Equipment CO.,LTD",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tag/フランスデモ",
+    "https://note.com/pure_shrew6292/n/n99578aaae1ed",
+    "https://note.com/aki1155/n/n023952135ba5",
+    "https://note.com/sikakusiken/n/n5a35f88034a3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com REEGAO Intelligent Equipment CO.,LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com REEGAO Intelligent Equipment CO.,LTD",
+   "results": [
+    "https://www.linkedin.com/company/www-reegaocnc-com",
+    "https://www.linkedin.com/posts/www-reegaocnc-com_reegaos-coil-fed-laser-cutting-systemworking-activity-6878994199769948160-sgc8",
+    "https://my.linkedin.com/company/山东瑞邦智能装备股份有限公司",
+    "https://cn.linkedin.com/company/eulai-intelligent-equipment-co-ltd",
+    "https://cn.linkedin.com/in/玉言-clark-赵-a80427211",
+    "https://in.linkedin.com/company/lead-intelligent-equipment",
+    "https://gt.linkedin.com/posts/玉言-clark-赵-a80427211_we-will-provide-the-detailed-solution-according-activity-6975732210838499328-OFdg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com REEGAO Intelligent Equipment CO.,LTD",
+   "results": [
+    "https://www.facebook.com/p/Reegao-Coil-Laser-61568697162981/",
+    "https://www.facebook.com/people/Reegao-Coil-Laser/61568697162981/",
+    "https://www.facebook.com/mrisecnc/videos/advanced-software-intelligent-automation-competitive-chinese-manufacturinginside/1817037726410255/",
+    "https://www.facebook.com/reebowautomation/",
+    "https://www.facebook.com/profile.php/?id=61556858057172",
+    "https://www.facebook.com/BestIntelligent/",
+    "https://www.facebook.com/p/ZOPO-Intelligent-Equipment-Co-Ltd-61556826610176/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD note 社長",
+   "results": [
+    "https://en.reegao.cn/About.html",
+    "https://www.maktekfuari.com/en/brand/reegao-intelligent-equipment-coltd",
+    "https://www.reegao.cn/About.html",
+    "https://www.qcc.com/firm/fb142a4133f83175af47a8a6bb908ce9.html",
+    "https://www.reegao.cn/",
+    "https://aiqicha.baidu.com/company_detail_59077465941622",
+    "https://aiqicha.baidu.com/company_detail_30235135310324"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REEGAO Intelligent Equipment CO.,LTD X 投稿",
+   "results": [
+    "https://www.instagram.com/riegao.etc/",
+    "https://en.reegao.cn/Home_1.html",
+    "https://en.reegao.cn/",
+    "https://en.reegao.cn/About.html",
+    "https://en.reegao.cn/Contact.html",
+    "https://www.jsreego.com/",
+    "https://www.reegao.cn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

@@ -1,0 +1,377 @@
+{
+ "name": "TMS Industrial Services Nederland B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-06T08:02:55.967511+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Tms Industrial Services Nederland B.v. - Klundert 4791 RP ... — 役員 TMS Industrial Services Nederland B.V. Buy the executives list from same sector Dhr. M. de Bat MD/Chief Operating Officer (Algemeen directeur)",
+    "url": "https://jp.kompass.com/ja/c/tms-industrial-services-nederland-b-v/nl381550/",
+    "pass": 3
+   },
+   {
+    "quote": "TMS Industrial Services Nederland B.V. - B2BHint — TMS Industrial Services Nederland B.V. Netherlands company. Company number: 20077406. See official company registration details & status — free on B2BHint.",
+    "url": "https://b2bhint.com/en/company/nl/tms-industrial-services-nederland-bv--20077406",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TMS Industrial Services - FacebookTMS Industrial Services is ook... - TMS Industrial ServicesTMS Industrial Services Werknemers Groep | FacebookTMS Technical & Maritime Services B.V. | Werkendam - FacebookDe Nederlandse afdeling van... - TMS Industrial ServicesTMS Industrial Services - Meer dan enkel onderhoud - FacebookTMS Industrial Services NV - Facebook Nov 12, 2026 · We zijn trots om te kunne",
+    "url": "https://www.facebook.com/TMSIndustrialServices/",
+    "pass": 3
+   },
+   {
+    "quote": "TMS Technical & Maritime Services B.V. | Werkendam - FacebookDe Nederlandse afdeling van... - TMS Industrial ServicesTMS Industrial Services - Meer dan enkel onderhoud - FacebookTMS Industrial Services NV - Facebook Feb 8, 2023 · TMS Technical & Maritime Services B.V., Werkendam. 269 followers · 14 were here. Developer of mechanical installations. Our practical and innovative know-how results in u",
+    "url": "https://www.facebook.com/TMSingenieursbureau/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tmsindustrialservices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tmsindustrialservices.com/over-ons/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tms.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.kompass.com/ja/c/tms-industrial-services-nederland-b-v/nl381550/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tmsindustrialservices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/siemens-plm/case-study/tms-turnkey-manufacturing-solutions-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/tms-steel-mill-services-is-aligned-for-the-future",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tms.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://systeme.io/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mscdirect.com/resources/resale-link",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/TMSIndustrialServices/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TMSingenieursbureau/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TMS Industrial Services Nederland B.V.",
+   "results": [
+    "https://www.tmsindustrialservices.com/",
+    "https://www.tmsindustrialservices.com/over-ons/",
+    "https://tms.nl/",
+    "https://b2bhint.com/en/company/nl/tms-industrial-services-nederland-bv--20077406",
+    "https://www.tms.nl/en.html",
+    "https://www.linkedin.com/company/tms-industrial-services",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/tms-industrial-services-nederland-b-v-klundert-20077406-000018187269"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社TMS Industrial Services Nederland B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＴＭＳ　Ｉｎｄｕｓｔｒｉａｌ　Ｓｅｒｖｉｃｅｓ　Ｎｅｄｅｒｌａｎｄ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.tmsindustrialservices.com/",
+    "https://tms.nl/",
+    "https://www.tmsindustrialservices.com/over-ons/",
+    "https://b2bhint.com/en/company/nl/tms-industrial-services-nederland-bv--20077406",
+    "https://www.facebook.com/TMSIndustrialServices/info/",
+    "https://www.creditsafe.com/business-index/en-gb/company/tms-industrial-services-nederland-bv-nl01032965",
+    "https://www.zoominfo.com/c/tms-industrial-services-nv/431605498"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMSIndustrialServicesNederlandB.V.",
+   "results": [
+    "https://www.tmsindustrialservices.com/",
+    "https://tms.nl/",
+    "https://www.pappers.be/nl/company/tms-industrial-services-nederland-bv-1004534869",
+    "https://www.tmsindustrialservices.com/over-ons/",
+    "https://www.creditsafe.com/business-index/en-gb/company/tms-industrial-services-nederland-bv-nl01032965",
+    "https://www.oozo.nl/bedrijven/terneuzen/buitengebied-hoek/buitengebied-hoek/8244959/tms-industrial-services-nederland-b-v",
+    "https://www.youtube.com/watch?v=JALgPqOQLI0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. Japan",
+   "results": [
+    "https://www.tmsindustrialservices.com/",
+    "https://www.tmsindustrialservices.com/over-ons/",
+    "https://tms.nl/",
+    "https://jp.kompass.com/ja/c/tms-industrial-services-nederland-b-v/nl381550/",
+    "https://b2bhint.com/en/company/nl/tms-industrial-services-nederland-bv--20077406",
+    "https://www.pappers.be/nl/company/tms-industrial-services-nederland-bv-1004534869",
+    "https://www.tms.nl/en.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. 日本",
+   "results": [
+    "https://www.tmsindustrialservices.com/",
+    "https://tms.nl/",
+    "https://jp.kompass.com/ja/c/tms-industrial-services-nederland-b-v/nl381550/",
+    "https://www.tmsindustrialservices.com/over-ons/",
+    "https://www.tms.nl/en.html",
+    "https://b2bhint.com/en/company/nl/tms-industrial-services-nederland-bv--20077406",
+    "https://www.tms-japan.co.jp/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. K.K.",
+   "results": [
+    "https://www.tmsindustrialservices.com/",
+    "https://www.tmsindustrialservices.com/over-ons/",
+    "https://tms.nl/",
+    "https://www.tms.nl/en.html",
+    "https://www.pappers.be/nl/company/tms-industrial-services-nederland-bv-1004534869",
+    "https://tmsgrup.com/nl/",
+    "https://b2bhint.com/en/company/nl/tms-industrial-services-nederland-bv--20077406"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. Japan",
+   "results": [
+    "https://www.tmsindustrialservices.com/",
+    "https://www.tmsindustrialservices.com/over-ons/",
+    "https://tms.nl/",
+    "https://jp.kompass.com/ja/c/tms-industrial-services-nederland-b-v/nl381550/",
+    "https://b2bhint.com/en/company/nl/tms-industrial-services-nederland-bv--20077406",
+    "https://www.pappers.be/nl/company/tms-industrial-services-nederland-bv-1004534869",
+    "https://www.tms.nl/en.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. manufacturing customer case study",
+   "results": [
+    "https://www.tmsindustrialservices.com/",
+    "https://www.casestudies.com/company/siemens-plm/case-study/tms-turnkey-manufacturing-solutions-customer-case-study",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/tms-steel-mill-services-is-aligned-for-the-future",
+    "https://tms.nl/",
+    "https://www.tms-lp.com/why-tms-case-studies",
+    "https://www.youtube.com/watch?v=JALgPqOQLI0",
+    "https://www.tms.nl/en.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://systeme.io/white-label",
+    "https://www.mscdirect.com/resources/resale-link",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://insider.crossbeam.com/entry/partnerships-101-isv-vs-var-vs-si-vs-msp-vs-oem",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com TMS Industrial Services Nederland B.V.",
+   "results": [
+    "https://note.com/drp_japan2026/n/n4b5501e6069d",
+    "https://note.com/yurufuwa_news/n/n14651ec9d272",
+    "https://note.com/asajuku_yobi/n/n59c37d4750a6",
+    "https://note.com/yasuhitoo/n/na45eb9fd9407",
+    "https://note.com/crt03/n/nf7c4a255bea0",
+    "https://note.com/yasaitokudamono_/n/n55d5f026f21a",
+    "https://note.com/deep_walrus6574/n/n9fa24b8a1f2a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TMS Industrial Services Nederland B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com TMS Industrial Services Nederland B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/tms-industrial-services",
+    "https://www.linkedin.com/company/tms-industrial-services",
+    "https://hr.linkedin.com/company/tms-industrial-services",
+    "https://www.linkedin.com/company/tmsingenieursbureau",
+    "https://nl.linkedin.com/in/albert-holl-401b9910a",
+    "https://be.linkedin.com/in/jurgen-van-osselaer-9aa89749",
+    "https://be.linkedin.com/in/walterkestens"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TMS Industrial Services Nederland B.V.",
+   "results": [
+    "https://www.facebook.com/TMSIndustrialServices/",
+    "https://www.facebook.com/TMSIndustrialServices/posts/tms-industrial-services-is-ook-gespecialiseerd-in-piping-en-kan-dit-eveneens-pre/2996849727045744/",
+    "https://business.facebook.com/groups/WerknemersTMS/",
+    "https://www.facebook.com/TMSingenieursbureau/",
+    "https://www.facebook.com/TMSIndustrialServices/posts/-de-nederlandse-afdeling-van-tms-industrial-services-organiseerde-onlangs-een-le/512350907567235/",
+    "https://www.facebook.com/TMSIndustrialServices/videos/tms-industrial-services-meer-dan-enkel-onderhoud/310140207911933/",
+    "https://www.facebook.com/TMS-Industrial-Services-NV-192963787555183/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. note 社長",
+   "results": [
+    "https://www.pappers.be/nl/company/tms-industrial-services-nederland-bv-1004534869",
+    "https://www.tmsindustrialservices.com/",
+    "https://tms.nl/",
+    "https://www.tmsindustrialservices.com/over-ons/",
+    "https://in.linkedin.com/company/tms-industrial-services",
+    "https://hr.linkedin.com/company/tms-industrial-services",
+    "https://nl.linkedin.com/in/marco-de-bat-a5b1962a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TMS Industrial Services Nederland B.V. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）"
+ }
+}
